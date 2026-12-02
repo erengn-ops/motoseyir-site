@@ -1,0 +1,113 @@
+{
+  "slug": "karadeniz-motosiklet-rotasi",
+  "sira": 8,
+  "baslik": "Karadeniz Motosiklet Rotası: Ayder, Zigana, Ovit ve Kop",
+  "aciklama": "Doğu Karadeniz’de motosikletle Ayder yaylası, Zigana, Ovit ve Kop geçitleri: yükseklikler, tüneller, eski geçit yolları ve kışın yol durumuna bakma yolu.",
+  "h1": "Karadeniz motosiklet rotası: Ayder’den Kop’a",
+  "eyebrow": "Rotalar · Doğu Karadeniz",
+  "lead": "Doğu Karadeniz’de kıyıdan iç bölgeye çıkan her yol bir dağ geçidinden aşıyor. Bu yazıda Rize’den Ayder yaylasına giden vadi yolu ile Zigana, Ovit ve Kop geçitleri var; yükseklikler ve tünel bilgileri Vikipedi’den alındı, yol durumu için Karayolları’nın kapalı yollar sayfası gösterildi.",
+  "yayin": "2026-12-02",
+  "guncelleme": "2026-12-02",
+  "ozet": "Ayder yaylası ile Zigana, Ovit ve Kop geçitleri: yükseklik, tünel ve eski geçit yolu bilgileri, ayrıca sezon dışında yol durumuna nereden bakılacağı.",
+  "bolumler": [
+    {
+      "id": "bir-bakista",
+      "h2": "Rotanın duraklarını bir bakışta gör",
+      "icerik": [
+        {"p": "Aşağıdaki dört nokta kıyıdan iç bölgeye çıkan dört ayrı yolun üzerinde duruyor. Hepsini tek turda bağlamak da, birini seçip günübirlik sürmek de mümkün; tablo yalnız yükseklik ve yol bilgisini topluyor."},
+        {"tablo": {
+          "baslik_metni": "Doğu Karadeniz’de motosikletle görülecek dört yüksek nokta",
+          "baslik": ["Yer", "Yükseklik", "Yol / bağlantı", "Not"],
+          "satirlar": [
+            ["Ayder Yaylası", "1.350 m", "Çamlıhemşin (Rize)", "Çamlıhemşin’in yaklaşık 19 km güneydoğusu"],
+            ["Zigana Geçidi", "2.032 m", "D 885 (E97), Maçka – Torul", "Gümüşhane’ye 60 km, Trabzon’a 75 km"],
+            ["Ovit Geçidi", "2.640 m", "İkizdere (Rize) – İspir (Erzurum)", "Geçit yolu 1930’da yapıldı; bugün D 925 tünelle geçiyor"],
+            ["Kop Geçidi", "2.409 m", "D 915, Bayburt – Erzurum", "Bayburt’a 36 km, Erzurum’a 72 km"]
+          ],
+          "not": "Kaynaklar: Vikipedi (Ayder, Zigana Geçidi, Ovit Tüneli, Kop Geçidi). Uzaklıklar sayfalarda verildiği gibi; yol mesafesi rotaya göre değişir."
+        }}
+      ]
+    },
+    {
+      "id": "ayder",
+      "h2": "Fırtına Vadisi’nden Ayder’e",
+      "icerik": [
+        {"p": "Çamlıhemşin ilçe merkezi denizden ortalama 298 m yüksekte, kıyıya karayoluyla 22 km uzaklıkta. Fırtına Deresi, Kaçkar ve Verçenik vadilerinden gelen Elevit ve Palovit derelerinin Hala (Ayder) Deresi’yle birleşmesinden doğuyor ve Pazar ile Ardeşen arasında denize dökülüyor. Yol vadinin içinden dereyle birlikte yükseliyor; Vikipedi ilçenin tarihî yapıları arasında kemer köprüleri de sayıyor."},
+        {"p": "Ayder Yaylası, Çamlıhemşin’in yaklaşık 19 km güneydoğusunda ve 1.350 m yükseklikte. Yaylada kaplıca var; Vikipedi’deki Ayder sayfası suyun sıcaklığını bir yerde 50, başka bir yerde 55 derece olarak veriyor. Kaçkar Dağı 3.932 m, Verçenik Dağı 3.711 m ile vadinin üstünde yükseliyor."},
+        {"p": "Motoseyir’in hazır rotalarında Ardeşen’den başlayan Ayder–Çamlıhemşin güzergâhı 49,0 km."}
+      ]
+    },
+    {
+      "id": "zigana",
+      "h2": "Zigana: tünel ile eski geçit yolu",
+      "icerik": [
+        {"p": "Trabzon’dan Gümüşhane’ye giden D 885, Maçka ile Torul arasında Zigana Dağı’nı aşıyor. Zigana Geçidi 2.032 m yüksekte ve Vikipedi’ye göre kar yılda beş ay yerde kalıyor."},
+        {"p": "2023’ten beri trafiğin çoğu geçidin altından, Zigana Tüneli’nden geçiyor. Tünelin uzunluğu Türkçe Vikipedi’de 14.476 m, İngilizce Vikipedi’de 14.481 m olarak yazıyor; açılış tarihi de biri 3 Mayıs, öteki 4 Mayıs 2023 diyor. İki sayfa da tünelin yolu yaklaşık 8 km kısalttığını ve Türkiye’nin en uzun karayolu tüneli olduğunu söylüyor. 1988’de tamamlanan eski tünel ve geçidin kendi yolu böylece ana trafiğin dışında kaldı."},
+        {"p": "Manzara için geçidin tepesinden aşmak isteyen motorcu eski yolu seçiyor. Bu yolun kışın açık tutulup tutulmadığı her yıl değişebiliyor; yola çıkmadan aşağıdaki kapalı yollar listesine bak. Motoseyir’deki Trabzon–Zigana–Torul hazır rotası 138,8 km. Geçidin rakımı ve çevresindeki geçitler <a href=\"/gecitler/zigana-gecidi/\">Zigana Geçidi sayfasında</a> duruyor."}
+      ]
+    },
+    {
+      "id": "ovit",
+      "h2": "Ovit: Rize’den Erzurum’a",
+      "icerik": [
+        {"p": "İkizdere’den İspir’e giden yol Ovit Dağı’nı aşıyor. Ovit Geçidi 2.640 m yüksekte ve bu yazıdaki en yüksek nokta. Vikipedi’ye göre dağın üstünden geçen karayolu 1930’da 1.500 kişilik bir işgücüyle yapıldı."},
+        {"p": "Bugün D 925 geçidi Ovit Tüneli’yle dolaşıyor. Tünel 13 Haziran 2018’de açıldı; iki tüplü ve 1.369 m’lik çığ galerisiyle birlikte 14.346 m uzunluğunda. Geçidin üstündeki yolun kışın ne zaman kapandığı kaynak sayfada yazmıyor; bu yüzden burada tarih verilmedi. Geçit sayfası: <a href=\"/gecitler/ovit-gecidi/\">Ovit Geçidi</a>."}
+      ]
+    },
+    {
+      "id": "kop",
+      "h2": "Kop: Karadeniz ile Doğu Anadolu arasında",
+      "icerik": [
+        {"p": "Kop Geçidi, Bayburt ile Erzurum arasındaki D 915 üzerinde, 2.409 m yüksekte. Karadeniz ile Doğu Anadolu’yu birbirine bağlıyor ve Bayburt’un 36 km güneydoğusunda kalıyor. Zirvede Kop Dağı Müdafaası Tarihî Millî Parkı’na ait bir anıt var."},
+        {"p": "Geçidin batısındaki Kop Dağı Tüneli yolu kısaltıyor. Vikipedi’ye göre sert kışlarda kar ve sis geçidi açık tutmayı zorlaştırıyor. Ayrıntı: <a href=\"/gecitler/kop-gecidi/\">Kop Geçidi</a>."},
+        {"p": "Bölgenin geri kalan geçitlerini <a href=\"{@turkiye-gecitleri}\">Türkiye’nin dağ geçitleri</a>, öteki bölgelerin rotalarını <a href=\"{@turkiye-rotalari}\">Türkiye’nin motosiklet rotaları</a> yazısında bulursun."}
+      ]
+    },
+    {
+      "id": "yol-durumu",
+      "h2": "Yola çıkmadan yol durumuna bak",
+      "icerik": [
+        {"p": "Karayolları Genel Müdürlüğü trafiğe kapalı yolları <a href=\"https://yol.kgm.gov.tr/kapaliyollar\">yol.kgm.gov.tr/kapaliyollar</a> adresinde yayımlıyor. Aynı liste e-Devlet’teki “Trafiğe Kapalı Yol Sorgulama” hizmetinde de var: her kayıtta yolun adı, kapanma nedeni (kar ve tipi, heyelan, sel, yol çalışması), kapanan kesimin kilometresi ve kış programı durumu yazıyor."},
+        {"p": "Kış programı kodları üç tane: D daimi açık, I imkân bulundukça açık, PD program dışı anlamına geliyor. Tünelin dışında kalan yolu planlarken bu koda bakarsan yolun kışın temizlenip temizlenmediğini hemen anlarsın. Telefonla sormak istersen Karayolları’nın Yol Danışma hattı 159."},
+        {"liste": [
+          "Yükseklik farkı büyük: kıyıda yağmur yağarken geçitte sis ya da kar olabilir. Yağmurluk ve sıcak eldiveni yanına al.",
+          "Yakıtı vadiye girmeden tamamla; yaylaya ve geçide çıktıkça bir sonraki istasyon uzaklaşabilir.",
+          "Geçidin tepesinden aşan yolları gün ışığında sür; tenha bir kesimde aksilik çıkarsa yardımın gelmesi uzun sürebilir."
+        ]}
+      ]
+    }
+  ],
+  "sss": [
+    {"s": "Zigana’da tünelden mi, eski geçit yolundan mı geçmeliyim?", "c": "Hızlı geçmek istiyorsan Zigana Tüneli yolu yaklaşık 8 km kısaltıyor. Geçidin 2.032 m’lik tepesini görmek istiyorsan eski yolu seç; kar yılda beş ay yerde kaldığı için önce Karayolları’nın kapalı yollar listesine bak."},
+    {"s": "Doğu Karadeniz’in en yüksek motosiklet geçidi hangisi?", "c": "Bu yazıdakiler arasında Ovit Geçidi 2.640 m ile en yüksek; ardından Kop (2.409 m) ve Zigana (2.032 m) geliyor. Ana yol bugün Ovit Tüneli’nden geçiyor, eski geçit yolu ayrı."},
+    {"s": "Karadeniz’de kapalı yolları nereden öğrenirim?", "c": "Karayolları Genel Müdürlüğü’nün yol.kgm.gov.tr/kapaliyollar sayfasından ya da e-Devlet’teki Trafiğe Kapalı Yol Sorgulama hizmetinden. Kayıtlarda kapanma nedeni ve kış programı kodu yazıyor; telefonla Yol Danışma hattı 159."}
+  ],
+  "kaynaklar": [
+    {"ad": "Ayder, Vikipedi (rakım, Çamlıhemşin’e uzaklık, kaplıca)", "url": "https://tr.wikipedia.org/wiki/Ayder"},
+    {"ad": "Çamlıhemşin, Vikipedi (ilçe rakımı, Fırtına Deresi, Kaçkar ve Verçenik)", "url": "https://tr.wikipedia.org/wiki/%C3%87aml%C4%B1hem%C5%9Fin"},
+    {"ad": "Zigana Geçidi, Vikipedi (yükseklik, uzaklıklar, kar süresi)", "url": "https://tr.wikipedia.org/wiki/Zigana_Ge%C3%A7idi"},
+    {"ad": "Zigana Tüneli, Vikipedi (14.476 m, 3 Mayıs 2023)", "url": "https://tr.wikipedia.org/wiki/Zigana_T%C3%BCneli"},
+    {"ad": "Zigana Tunnel (2023), Wikipedia (14,481 m, 4 May 2023)", "url": "https://en.wikipedia.org/wiki/Zigana_Tunnel_(2023)"},
+    {"ad": "Ovit Tunnel, Wikipedia (tünel, geçit yüksekliği, 1930 yolu)", "url": "https://en.wikipedia.org/wiki/Ovit_Tunnel"},
+    {"ad": "Kop Geçidi, Vikipedi (yükseklik, D 915, uzaklıklar, anıt)", "url": "https://tr.wikipedia.org/wiki/Kop_Ge%C3%A7idi"},
+    {"ad": "Karayolları Genel Müdürlüğü, trafiğe kapalı yollar", "url": "https://yol.kgm.gov.tr/kapaliyollar"},
+    {"ad": "e-Devlet, Trafiğe Kapalı Yol Sorgulama (KGM)", "url": "https://www.turkiye.gov.tr/karayollari-trafige-kapali-yol-sorgulama"},
+    {"ad": "Motoseyir hazır rotaları (Ayder–Çamlıhemşin, Trabzon–Zigana–Torul uzunlukları)", "url": "https://motoseyir-app.com/ozellikler.html"}
+  ],
+  "urun": {
+    "h2": "Karadeniz turunu kendi duraklarınla kur",
+    "p": [
+      "Kıyıdan başlayıp hangi vadiden yukarı çıkacağına sen karar veriyorsun. Ayder, Zigana ya da Kop’u arama kutusundan durak olarak ekleyebilir, adı haritada görünmeyen bir yayla sapağını haritaya uzun basarak işaretleyebilirsin. Durakların sırası sonradan da değişebiliyor.",
+      "Geçit listesinde Türkiye’nin geçitleri rakımlarıyla duruyor; Zigana, Ovit ve Kop da bu listede. Turun kapalı olabilecek bir geçitten geçiyorsa uygulama haber veriyor, ama son sözü yine Karayolları’nın kapalı yollar listesi söylüyor."
+    ],
+    "adimlar": [
+      "Turlarım’da yeni bir tur aç, başlangıç olarak kıyıdaki şehri seç.",
+      "Ayder’i, geçitleri ve konaklayacağın yeri durak olarak ekle.",
+      "Tünel yerine geçidin üstünden aşmak için haritada o yola uzun bas ve “Buradan geç”i seç.",
+      "Turu başlat; navigasyon durakları sırayla izler."
+    ],
+    "ikincil": "Başlangıç olarak Efsane sekmesindeki Ayder–Çamlıhemşin ya da Trabzon–Zigana–Torul rotasını da açabilirsin; durakları kendi turuna kopyalanır.",
+    "gorsel": "gecit",
+    "gorsel_alt": "Motoseyir’de Dağ geçitleri ekranı: rakım ve kapanma aylarıyla geçit listesi"
+  }
+}
