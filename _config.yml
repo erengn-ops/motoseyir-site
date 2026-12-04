@@ -1,0 +1,6 @@
+# İç notlar ve üretim betikleri sitede yayınlanmaz (GitHub Pages / Jekyll).
+exclude:
+  - "*.md"
+  - "*.py"
+  - "gecit/*.py"
+  - tur-araci/README.md
