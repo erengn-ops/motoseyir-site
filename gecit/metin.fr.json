@@ -1,0 +1,165 @@
+{
+  "dizin": "cols",
+  "ad": "Cols des Alpes",
+  "sayi_bin": " ",
+  "ondalik": ",",
+  "index": {
+    "baslik": "Cols des Alpes à moto : tous les cols par pays",
+    "aciklama": "Altitude, revêtement, route et fermeture hivernale habituelle de {n_alp} cols des Alpes en France, Italie, Suisse, Autriche, Allemagne et Slovénie.",
+    "eyebrow": "Cols",
+    "h1": "Cols des Alpes à moto",
+    "lead": "Chaque col alpin de la carte Motoseyir : son altitude, la route qui le franchit, si elle est goudronnée, les mois où elle est en général fermée et les cols voisins. Choisis un pays, ouvre un col et prépare une boucle qui passe par lui.",
+    "abd_h2": "États-Unis, par État",
+    "abd_p": "{n} cols dans {s} États.",
+    "alp_h2": "Les Alpes, par pays",
+    "alp_p": "{n} cols dans les Alpes et les Dolomites. Un col sur une frontière figure dans les deux pays.",
+    "diger": "Autres",
+    "en_yuksek_h2": "Les dix plus hauts",
+    "hub_satir": "{n} cols · le plus haut : {ad}, {rakim}"
+  },
+  "hub_alp": {
+    "baslik": "Cols des Alpes {bolge_in} à moto",
+    "h1": "Cols des Alpes {bolge_in}",
+    "eyebrow": "Cols à moto · Alpes",
+    "aciklama": [
+      "Les {n} cols alpins {bolge_in} de la carte Motoseyir, du plus haut ({ilk}) au plus bas, avec revêtement et mois de fermeture habituels.",
+      "{n} cols des Alpes {bolge_in} classés par altitude, à partir de {ilk} : revêtement, fermeture hivernale habituelle et boucle moto pour chaque col.",
+      "{n} cols alpins {bolge_in} pour motards, classés par altitude : revêtement, fermeture hivernale habituelle et cols voisins, avec un planificateur de boucle."
+    ]
+  },
+  "hub_lead": "La carte des cols de Motoseyir compte {n} cols {bolge_in}. Le plus haut est {ilk}, à {rakim}. {toprak_cumle}{kis_cumle}Ouvre un col pour voir sa position, la route qui le franchit, les cols voisins et une boucle qui passe par lui.",
+  "toprak_cumle": "{t} d’entre eux sont sur des routes non revêtues. ",
+  "toprak_yok": "Tous sont sur des routes revêtues. ",
+  "kis_cumle": "Pour {k} d’entre eux, nous connaissons les mois où la route est en général fermée aux véhicules à moteur. ",
+  "tablo": {
+    "gecit": "Col",
+    "rakim": "Altitude",
+    "yuzey": "Revêtement",
+    "kis": "Fermé en général"
+  },
+  "asfalt": "Goudronné",
+  "toprak": "Non revêtu (terre ou gravier)",
+  "toprak_kisa": "Non revêtu",
+  "bilinmiyor": "—",
+  "gecit": {
+    "baslik": [
+      "{ad} ({rakim}) à moto – col, {bolge}",
+      "{ad} ({rakim}) à moto",
+      "{ad} à moto"
+    ],
+    "eyebrow": "Col · {bolge}",
+    "h1": "{ad} à moto",
+    "aciklama_bas": "{ad} {bolge_in} culmine à {rakim_tam}{yuzey_kisa}{kis_kisa}.",
+    "aciklama_kuyruk": [
+      " Route, cols voisins et une boucle moto qui passe par le col, à préparer dans Motoseyir.",
+      " Cols voisins, position exacte et une boucle moto qui passe par le col.",
+      " Ici : la route qui le franchit, les cols voisins, sa position exacte et une boucle moto gratuite à envoyer sur ton téléphone.",
+      " Position, cols voisins et planificateur de boucle gratuit.",
+      " Cols voisins et une boucle par le col.",
+      " Planificateur d’itinéraire gratuit.",
+      " Vérifie l’état de la route avant de partir."
+    ],
+    "yuzey_kisa_toprak": " sur une route non revêtue",
+    "kis_kisa": ", en général fermé de {ay1} à {ay2}",
+    "lead": "{ad} culmine à {rakim_tam} {bolge_in}. {siralama} Plus bas : la route, le revêtement, la période de fermeture habituelle, les cols voisins et une boucle à faire par le col.",
+    "siralama": "Il se classe {sira} par l’altitude parmi les {n} cols {bolge_in} de la carte Motoseyir.",
+    "siralama_ilk": "C’est le plus haut des {n} cols {bolge_in} de la carte Motoseyir.",
+    "siralama_tek": "C’est le seul col {bolge_in} de la carte Motoseyir.",
+    "bilgi_h2": "En bref",
+    "b_rakim": "Altitude",
+    "b_yer": "Pays",
+    "b_yol": "Route",
+    "ref_ch": "route principale {n}",
+    "b_yuzey": "Revêtement",
+    "b_kis": "Hiver",
+    "b_konum": "Coordonnées",
+    "b_kaynak": "Sources",
+    "kis_var": "En général fermé aux véhicules à moteur de {ay1} à {ay2}, d’après la fermeture saisonnière enregistrée pour cette route. Les dates bougent chaque année avec la neige : consulte l’avis à jour du gestionnaire de la route avant de partir.",
+    "kis_yok": "Aucune fermeture saisonnière n’est enregistrée pour cette route dans nos données. Une route d’altitude peut tout de même fermer après une chute de neige : vérifie avant de partir.",
+    "konum_osm": "sur OpenStreetMap",
+    "rakim_not": "L’altitude est celle de la fiche OpenStreetMap du col ou de sa page source ; le point est le sommet sur la route elle-même. Le numéro de route vient d’OpenStreetMap.",
+    "tur_h2": "Une boucle via {ad}",
+    "tur_p": "Le planificateur d’itinéraires web (en anglais pour l’instant) s’ouvre avec {ad} comme point de départ. Choisis une direction, la durée de la sortie et le niveau de virages : il dessine jusqu’à trois boucles qui reviennent au col. Envoie celle qui te plaît sur ton téléphone avec un code QR et roule-la dans Motoseyir.",
+    "tur_dugme": "Préparer une boucle via {ad}",
+    "yakin_h2": "Cols proches de {ad}",
+    "yakin_satir": "{mesafe} {yon} · {rakim}",
+    "uyg_h2": "{ad} dans l’application Motoseyir",
+    "uyg_p1": "{ad} figure sur la carte des cols de Motoseyir avec son altitude et sa position exacte, parmi plus de 1 600 cols dans 36 pays. Ajoute-le à ton tour et pars.",
+    "uyg_p2": "Si ton itinéraire passe par un col qui peut être fermé ce mois-ci, l’application te prévient avant le départ, et Générer un circuit évite les cols fermés. Les cols que tu franchis sont cochés automatiquement dans ton carnet de route.",
+    "foto_alt": "Photo : {ad}, col de montagne à {rakim} d’altitude (Wikimedia Commons)",
+    "foto_atif": "Photo : {yazar}, {lisans}, via Wikimedia Commons",
+    "foto_atif_genel": "Photo : Wikimedia Commons, {lisans}",
+    "veri_not": "Données des cols : liste des cols de Motoseyir, établie à partir d’OpenStreetMap (© contributeurs d’OpenStreetMap, ODbL) et de la page source indiquée plus haut.",
+    "hub_baglanti": "Tous les cols {bolge_in} →",
+    "index_baglanti": "Tous les cols des Alpes →",
+    "tur_ust": [
+      "Préparer une boucle via {ad} avec le planificateur d’itinéraires moto",
+      "{ad} : préparer une sortie moto autour du col",
+      "Construire une boucle via {ad} dans le planificateur"
+    ],
+    "tur_ust_arac": [
+      "Planificateur d’itinéraires moto (en anglais)",
+      "Planificateur de sorties moto (en anglais)",
+      "Générateur de circuits moto (en anglais)"
+    ],
+    "tur_alt": "Ouvrir {ad} dans le planificateur et générer une boucle",
+    "tur_hub": "Préparer une sortie moto par ces cols avec le planificateur d’itinéraires"
+  },
+  "yonler": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+  ],
+  "ay_kisa": [
+    "janv.",
+    "févr.",
+    "mars",
+    "avr.",
+    "mai",
+    "juin",
+    "juil.",
+    "août",
+    "sept.",
+    "oct.",
+    "nov.",
+    "déc."
+  ],
+  "ulkeler": {
+    "AT": "Autriche",
+    "IT": "Italie",
+    "FR": "France",
+    "CH": "Suisse",
+    "DE": "Allemagne",
+    "SI": "Slovénie",
+    "US": "États-Unis"
+  },
+  "ulke_in": {
+    "AT": "en Autriche",
+    "IT": "en Italie",
+    "FR": "en France",
+    "CH": "en Suisse",
+    "DE": "en Allemagne",
+    "SI": "en Slovénie"
+  },
+  "ulke_slug": {
+    "AT": "autriche",
+    "IT": "italie",
+    "FR": "france",
+    "CH": "suisse",
+    "DE": "allemagne",
+    "SI": "slovenie"
+  },
+  "eksonim": {
+    "stelvio": "Col du Stelvio"
+  },
+  "populer": {
+    "h2": "Cols populaires",
+    "p": "Pour lancer le planificateur depuis un col, ouvre sa page : un lien y charge le col comme point de départ.",
+    "tum": "Tous les cols des Alpes →"
+  }
+}

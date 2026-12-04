@@ -1,0 +1,169 @@
+{
+  "dizin": "passi",
+  "ad": "Passi alpini",
+  "sayi_bin": ".",
+  "ondalik": ",",
+  "index": {
+    "baslik": "Passi alpini in moto: tutti i passi per paese",
+    "aciklama": "Altitudine, fondo, strada e chiusura invernale abituale di {n_alp} passi alpini in Italia, Francia, Svizzera, Austria, Germania e Slovenia, per chi va in moto.",
+    "eyebrow": "Passi",
+    "h1": "Passi alpini in moto",
+    "lead": "Ogni passo alpino sulla mappa di Motoseyir: quanto è alto, quale strada lo attraversa, se è asfaltata, in quali mesi di solito è chiusa e quali passi ci sono intorno. Scegli un paese, apri un passo e prepara un giro che ci passa sopra.",
+    "abd_h2": "Stati Uniti, per stato",
+    "abd_p": "{n} passi in {s} stati.",
+    "alp_h2": "Le Alpi, per paese",
+    "alp_p": "{n} passi nelle Alpi e nelle Dolomiti. Un passo di confine compare in tutti e due i paesi.",
+    "diger": "Altri",
+    "en_yuksek_h2": "I dieci più alti",
+    "hub_satir": "{n} passi · il più alto: {ad}, {rakim}"
+  },
+  "hub_alp": {
+    "baslik": "Passi alpini {bolge_in} in moto",
+    "h1": "Passi alpini {bolge_in}",
+    "eyebrow": "Passi in moto · Alpi",
+    "aciklama": [
+      "Tutti i {n} passi alpini {bolge_in} sulla mappa di Motoseyir, dal più alto ({ilk}) in giù, con fondo stradale e mesi di chiusura abituali.",
+      "{n} passi alpini {bolge_in} in ordine di altitudine, a partire da {ilk}: fondo, chiusura invernale abituale e un giro in moto per ogni passo.",
+      "{n} passi alpini {bolge_in} per motociclisti, in ordine di altitudine: fondo, chiusura invernale abituale e passi vicini, con il pianificatore di giri."
+    ]
+  },
+  "hub_lead": "Sulla mappa dei passi di Motoseyir ci sono {n} passi {bolge_in}. Il più alto è {ilk}, a {rakim}. {toprak_cumle}{kis_cumle}Apri un passo per vedere dove si trova, la strada che lo attraversa, i passi vicini e un giro che ci passa sopra.",
+  "toprak_cumle": "{t} sono su strade sterrate. ",
+  "toprak_yok": "Sono tutti su strade asfaltate. ",
+  "kis_cumle": "Per {k} conosciamo i mesi in cui la strada di solito è chiusa ai veicoli a motore. ",
+  "tablo": {
+    "gecit": "Passo",
+    "rakim": "Altitudine",
+    "yuzey": "Fondo",
+    "kis": "Di solito chiuso"
+  },
+  "asfalt": "Asfaltato",
+  "toprak": "Sterrato (terra o ghiaia)",
+  "toprak_kisa": "Sterrato",
+  "bilinmiyor": "—",
+  "gecit": {
+    "baslik": [
+      "{ad} ({rakim}) in moto – passo, {bolge}",
+      "{ad} ({rakim}) in moto",
+      "{ad} in moto"
+    ],
+    "eyebrow": "Passo · {bolge}",
+    "h1": "{ad} in moto",
+    "aciklama_bas": "{ad} {bolge_in} arriva a {rakim_tam}{yuzey_kisa}{kis_kisa}.",
+    "aciklama_kuyruk": [
+      " Strada, passi vicini e un giro in moto che ci passa sopra, da preparare in Motoseyir.",
+      " Passi vicini, posizione esatta e un giro in moto che passa dal valico.",
+      " Qui trovi la strada che lo attraversa, i passi vicini, la posizione esatta e un giro in moto gratuito da mandare al telefono.",
+      " Posizione, passi vicini e pianificatore di giri gratuito.",
+      " Passi vicini e un giro dal valico.",
+      " Pianificatore di percorsi gratuito.",
+      " Controlla la strada prima di partire."
+    ],
+    "yuzey_kisa_toprak": " su una strada sterrata",
+    "kis_kisa": ", di solito chiuso da {ay1} a {ay2}",
+    "lead": "{ad} arriva a {rakim_tam} {bolge_in}. {siralama} Qui sotto: la strada, il fondo, quando di solito è chiuso, i passi intorno e un giro da fare passando dal valico.",
+    "siralama": "È il {sira} più alto dei {n} passi {bolge_in} sulla mappa di Motoseyir.",
+    "siralama_ilk": "È il più alto dei {n} passi {bolge_in} sulla mappa di Motoseyir.",
+    "siralama_tek": "È l’unico passo {bolge_in} sulla mappa di Motoseyir.",
+    "bilgi_h2": "In breve",
+    "b_rakim": "Altitudine",
+    "b_yer": "Paese",
+    "b_yol": "Strada",
+    "ref_ch": "strada principale {n}",
+    "b_yuzey": "Fondo",
+    "b_kis": "Inverno",
+    "b_konum": "Coordinate",
+    "b_kaynak": "Fonti",
+    "kis_var": "Di solito chiuso ai veicoli a motore da {ay1} a {ay2}, secondo la chiusura stagionale registrata per la strada. Le date cambiano ogni anno con la neve: prima di partire controlla l’avviso aggiornato dell’ente che gestisce la strada.",
+    "kis_yok": "Nei nostri dati non risulta una chiusura stagionale per questa strada. Una strada d’alta quota può comunque chiudere dopo una nevicata: controlla prima di partire.",
+    "konum_osm": "su OpenStreetMap",
+    "rakim_not": "L’altitudine è quella della scheda OpenStreetMap del passo o della sua pagina di origine; il punto è il culmine sulla strada stessa. Il numero della strada viene da OpenStreetMap.",
+    "tur_h2": "Un giro ad anello passando per {ad}",
+    "tur_p": "Il pianificatore di percorsi web (per ora in inglese) si apre con {ad} come punto di partenza. Scegli una direzione, quanto vuoi guidare e quante curve vuoi: disegna fino a tre giri ad anello che tornano al passo. Manda quello che ti piace al telefono con un codice QR e percorrilo in Motoseyir.",
+    "tur_dugme": "Prepara un giro passando per {ad}",
+    "yakin_h2": "Passi vicino a {ad}",
+    "yakin_satir": "{mesafe} {yon} · {rakim}",
+    "uyg_h2": "{ad} nell’app Motoseyir",
+    "uyg_p1": "{ad} è sulla mappa dei passi di Motoseyir con altitudine e posizione esatta, insieme a oltre 1.600 passi in 36 paesi. Aggiungilo al tuo tour e parti.",
+    "uyg_p2": "Se il percorso passa da un valico che questo mese può essere chiuso, l’app te lo dice prima della partenza, e Genera un giro salta i passi chiusi. I passi che attraversi vengono spuntati da soli nel diario dei giri.",
+    "foto_alt": "Foto di {ad}, passo di montagna a {rakim} di altitudine (Wikimedia Commons)",
+    "foto_atif": "Foto: {yazar}, {lisans}, via Wikimedia Commons",
+    "foto_atif_genel": "Foto: Wikimedia Commons, {lisans}",
+    "veri_not": "Dati dei passi: elenco dei passi di Motoseyir, compilato da OpenStreetMap (© contributori di OpenStreetMap, ODbL) e dalla pagina di origine indicata sopra.",
+    "hub_baglanti": "Tutti i passi {bolge_in} →",
+    "index_baglanti": "Tutti i passi alpini →",
+    "tur_ust": [
+      "Prepara un giro passando per {ad} con il pianificatore di percorsi per moto",
+      "{ad}: prepara un giro in moto intorno al passo",
+      "Costruisci un anello passando per {ad} nel pianificatore"
+    ],
+    "tur_ust_arac": [
+      "Pianificatore di percorsi moto (in inglese)",
+      "Pianificatore di giri in moto (in inglese)",
+      "Generatore di giri in moto (in inglese)"
+    ],
+    "tur_alt": "Apri {ad} nel pianificatore e genera un giro",
+    "tur_hub": "Prepara un giro in moto da questi passi con il pianificatore di percorsi"
+  },
+  "yonler": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+  ],
+  "ay_kisa": [
+    "gen",
+    "feb",
+    "mar",
+    "apr",
+    "mag",
+    "giu",
+    "lug",
+    "ago",
+    "set",
+    "ott",
+    "nov",
+    "dic"
+  ],
+  "ulkeler": {
+    "AT": "Austria",
+    "IT": "Italia",
+    "FR": "Francia",
+    "CH": "Svizzera",
+    "DE": "Germania",
+    "SI": "Slovenia",
+    "US": "Stati Uniti"
+  },
+  "ulke_in": {
+    "AT": "in Austria",
+    "IT": "in Italia",
+    "FR": "in Francia",
+    "CH": "in Svizzera",
+    "DE": "in Germania",
+    "SI": "in Slovenia"
+  },
+  "ulke_slug": {
+    "AT": "austria",
+    "IT": "italia",
+    "FR": "francia",
+    "CH": "svizzera",
+    "DE": "germania",
+    "SI": "slovenia"
+  },
+  "eksonim": {
+    "buyuk-st-bernard": "Colle del Gran San Bernardo",
+    "kucuk-st-bernard": "Colle del Piccolo San Bernardo",
+    "agnello": "Colle dell’Agnello",
+    "timmelsjoch": "Passo del Rombo",
+    "umbrail": "Passo Umbrail"
+  },
+  "populer": {
+    "h2": "Passi famosi",
+    "p": "Per avviare il pianificatore da un passo, apri la sua pagina: un collegamento carica il passo come punto di partenza.",
+    "tum": "Tutti i passi alpini →"
+  }
+}

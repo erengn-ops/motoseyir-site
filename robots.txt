@@ -2,6 +2,19 @@
 User-agent: *
 Allow: /
 
+# Arama motorları: izinli
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: YandexBot
+Allow: /
+
 # Yapay zekâ arama ve yanıt robotları: izinli
 User-agent: OAI-SearchBot
 Allow: /
@@ -24,4 +37,36 @@ Allow: /
 User-agent: Applebot
 Allow: /
 
+# Yapay zekâ eğitim robotları: izinli (4 Ara 2026 kararı)
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: cohere-ai
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+# Yapay zekâ için özet: https://motoseyir-app.com/llms.txt · tam metin: https://motoseyir-app.com/llms-full.txt
 Sitemap: https://motoseyir-app.com/sitemap.xml

@@ -58,7 +58,7 @@
     "kis_var": "Yolun mevsimlik kapanış kaydına göre genellikle {ay1}–{ay2} arası motorlu taşıta kapalı. Tarihler her yıl kara göre değişir; yola çıkmadan karayolu idaresinin güncel duyurusuna bak.",
     "kis_yok": "Verimizde bu yol için mevsimlik kapanış kaydı yok. Yüksek yollar kar yağınca yine kapanabilir; yola çıkmadan yol durumuna bak.",
     "konum_osm": "OpenStreetMap'te",
-    "rakim_not": "Rakım, geçidin OpenStreetMap kaydındaki ya da kaynak sayfasındaki değer; nokta yolun üstündeki geçit tepesi.",
+    "rakim_not": "Rakım, geçidin OpenStreetMap kaydındaki ya da kaynak sayfasındaki değer; nokta yolun üstündeki geçit tepesi. Yol numarası OpenStreetMap'ten alınır.",
     "tur_h2": "{ad} üstünden geçen bir tur",
     "tur_p": "Tarayıcıdaki tur oluşturucu {ad} başlangıç noktası olarak seçili açılır. Yönü, ne kadar süreceğini ve yolların ne kadar virajlı olacağını seçersin; oluşturucu geçide dönen en fazla üç tur çizer. Beğendiğin turu QR kodla telefonuna gönderip Motoseyir'de sürebilirsin.",
     "tur_dugme": "{ad} üstünden tur çiz",
@@ -113,7 +113,9 @@
     "gecilir_kapali": "; yol genellikle {ay1}–{ay2} arası motorlu taşıta kapalı, geri kalan aylarda geçilebilir. Tarihler her yıl kara göre değişir; yola çıkmadan yol durumuna bak.",
     "b_il": "İl / ilçe",
     "b_alt": "Diğer adı",
-    "il_not": "İl ve ilçe, noktanın OpenStreetMap idari sınırlarındaki yerine göre."
+    "il_not": "İl ve ilçe, noktanın OpenStreetMap idari sınırlarındaki yerine göre.",
+    "b_yol": "Yol",
+    "ref_ch": "İsviçre {n} numaralı ana yol"
   },
   "yonler": [
     "K",

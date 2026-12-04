@@ -71,7 +71,7 @@
     "kis_var": "Laut der Wintersperre, die für die Straße eingetragen ist, meist von {ay1} bis {ay2} für Kraftfahrzeuge gesperrt. Die Termine ändern sich jedes Jahr mit dem Schnee; prüfe vor der Abfahrt die aktuelle Meldung der Straßenverwaltung.",
     "kis_yok": "In unseren Daten ist für diese Straße keine Wintersperre eingetragen. Hohe Straßen können nach Schneefall trotzdem gesperrt sein; prüfe das vor der Abfahrt.",
     "konum_osm": "auf OpenStreetMap",
-    "rakim_not": "Die Höhe stammt aus dem OpenStreetMap-Eintrag des Passes oder seiner Quellseite; der Punkt ist die Passhöhe auf der Straße selbst.",
+    "rakim_not": "Die Höhe stammt aus dem OpenStreetMap-Eintrag des Passes oder seiner Quellseite; der Punkt ist die Passhöhe auf der Straße selbst. Die Straßennummer stammt aus OpenStreetMap.",
     "tur_h2": "Eine Runde über {ad}",
     "tur_p": "Der Routenplaner im Browser startet mit {ad} als Startpunkt. Wähle Richtung, Fahrzeit und Kurvigkeit, und er zeichnet bis zu drei Rundtouren, die zum Pass zurückführen. Die Tour, die dir gefällt, schickst du per QR-Code aufs Handy und fährst sie in Motoseyir.",
     "tur_dugme": "Runde über {ad} planen",
@@ -98,7 +98,9 @@
       "Rundtouren-Planer fürs Motorrad"
     ],
     "tur_alt": "{ad} in den Routenplaner laden und eine Rundtour berechnen",
-    "tur_hub": "Rundtour über diese Pässe mit dem Motorrad-Routenplaner planen"
+    "tur_hub": "Rundtour über diese Pässe mit dem Motorrad-Routenplaner planen",
+    "b_yol": "Straße",
+    "ref_ch": "Hauptstrasse {n}"
   },
   "yonler": [
     "N",

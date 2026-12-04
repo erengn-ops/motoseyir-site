@@ -253,3 +253,45 @@ Motorrad", "Independence Pass motorcycle", "Kop Geçidi") ve bölge listeleri ("
 - Rehber yazılarından bağlantı: `{@gecitler}` yer tutucusu (alpler, uc-gecit, turkiye-gecitleri); altbilgide "Mountain passes / Alpenpässe / Dağ geçitleri".
 - Yayından sonra: Search Console'a sitemap'i yeniden gönder; birkaç liste sayfası için URL Denetimi → dizine eklenmesini iste. 4–6 hafta sonra
   Performans'ta `/passes/` ve `/paesse/` sorgularına bak; gösterimi olmayan geçit sayfaları ince içerik sayılıyorsa listeyi daralt (ör. yalnız fotoğraflı).
+
+## 9. 4 Aralık 2026 turu (SEO + GEO, bütün diller)
+
+**Dil eşitliği (tur başında).** Ana sayfa, özellikler, nasıl yapılır ve AI CoRider 14 dilde var. Web rota planlayıcı (`/tur-olusturucu/`,
+`/en/motorcycle-route-generator/`, `/de/motorrad-rundtour-planen/`) ve uygulamadaki tur üreticinin tanıtımı (`/tur-uret/`, `/en/tour-generator/`,
+`/de/tourengenerator/`) yalnız TR/EN/DE. Rehber 6 dilde (TR 7, EN 9, DE 7 adres; FR/IT/ES dizin + 1 yazı). Karşılaştırma TR/EN/DE. Geçitler
+EN/DE/TR'deydi. NL, PL, CS, SK, HU, RO, HR, EL'de yalnız dört ürün sayfası var. Hakkında / veri sayfaları TR/EN/DE.
+
+**Yapılanlar.**
+- **Geçitler FR/IT/ES:** `/fr/cols/`, `/it/passi/`, `/es/puertos/` — 535 Alp geçidi + 6 ülke listesi + dizin, her dilde. Metin `gecit/metin.{fr,it,es}.json`;
+  yerel ad (`eksonim`: Colle del Gran San Bernardo, Passo del Rombo, Paso del Stelvio …), ülke adı/edatı (`ulke_in`), sıra eki (1er/2e, 2°, 2.º).
+  Alp geçidi, Alp ülke listesi ve dizin sayfası artık EN/DE/FR/IT/ES beşli hreflang kümesi (x-default EN). Web tur aracı bu dillerde yok:
+  "tur" bağlantıları İngilizce araca gider, metin "(en anglais / in inglese / en inglés)" diyor. FR/IT/ES altbilgisine geçit dizini girdi.
+- **Yol numarası (bütün geçit sayfaları):** `gecit/yol.py` geçidin OSM düğümünden geçen `highway` yollarının `ref` ve `name` etiketini Overpass'tan
+  okur → `gecit/yol.json`; sayfada "Yol / Road / Straße / Route / Strada / Carretera" satırı (ör. Stelvio: SS38 · Strada Statale 38 dello Stelvio).
+  İsviçre'de çıplak sayı "Hauptstrasse 19" biçiminde. Veri yoksa satır çıkmaz. 945 geçidin 815'inde (Alp+ABD+TR) veri var. `llms-full.txt` geçit tablosunda da var.
+- **Dizine girme eşiği:** Vikipedi maddesi, fotoğraf, kapanış ayı ve toprak yol bilgisinin HİÇBİRİ olmayan geçit sayfası (yalnız koordinat +
+  rakım) `noindex,follow` ve sitemap dışı (`gecit_dizinlenir`): 34 Alp + 18 ABD geçidi, her dilde. TR geçitleri il/ilçe taşıdığı için eşik dışı.
+  Sayfalar durur, liste ve "yakın geçitler" bağlantıları çalışır. 4–6 hafta sonra Search Console › Sayfalar: "Tarandı, dizine eklenmedi" sayısı
+  düşmüyorsa eşiği fotoğraf + Vikipedi'ye sıkılaştır.
+- **Sitemap dizini:** `/sitemap.xml` artık sitemap dizini (adres aynı; GSC/Bing'e yeniden gönderme gerekmez ama "yeniden gönder" zararsız).
+  Parçalar: `sitemap-sayfalar.xml`, `sitemap-rehber.xml`, `sitemap-gecit-{en,de,tr,fr,it,es}.xml`. Dizindeki lastmod = parçadaki en yeni sayfa.
+  `seo-denetim.py` dizini ve parçaları okuyor (lastmod tutarlılığı, 50.000 sınırı).
+- **lastmod düzeltmeleri:** gizlilik TR/EN/DE 18 Kas → 24 Kas (o gün metin değişmişti), veri kaynakları 23 Eki → 18 Kas. Geçit sayfaları 4 Ara
+  (Yol satırı gerçekten yeni içerik).
+- **robots.txt:** arama motorları (Googlebot, Bingbot, DuckDuckBot, YandexBot), yapay zekâ arama robotları ve eğitim robotları (GPTBot, ClaudeBot,
+  anthropic-ai, Google-Extended, Applebot-Extended, CCBot, meta-externalagent, Amazonbot, cohere-ai, Bytespider) açıkça `Allow: /`
+  (kullanıcı kararı; 8 Kas'taki "eğitim robotu kararı verilmedi" notunun yerine). `llms.txt` / `llms-full.txt` adresleri yorum satırında.
+- **llms-full.txt (yeni):** llms.txt + EN/TR ürün sayfalarının, bütün dillerdeki rehber ve karşılaştırma yazılarının tam görünür metni
+  (`<main>`'den, Markdown) + her geçit sayfası için bir tablo satırı (ad, bölge, rakım, kapanış, yol, adres). `uret.py` › `llms_full_txt`.
+- **llms.txt:** özellik satırı (Back roads/Coast, Tur üret, en uygun sıra, geçit haritası ve kapanış uyarısı, grup + interkom, AI CoRider, CarPlay,
+  tur günlüğü + 3B tekrar, sürüşte canlı konum bağlantısı), sitede listelenen son sürüm (anasayfa sürüm notlarından), geçit dizininin beş dili.
+- **Şema:** rehber dizinlerinde `ItemList` (yazılar); geçitte `containedInPlace` ülke adı artık o dilde ("IT" yerine "Italia").
+  Zaten doğru olanlar: Article (author/publisher = Organization, datePublished/dateModified, inLanguage), FAQPage = görünür SSS,
+  MobileApplication `operatingSystem: iOS 16.4+, Android` + iki teklif + App Store/Play indirme adresleri, Organization `sameAs` (iki Instagram, App
+  Store, Play). YouTube/TikTok resmî Motoseyir hesabı doğrulanamadığı için eklenmedi.
+- **hesap-silme:** Google Play silme adresi `noindex` yapıldı (denetimde 15 hata veriyordu: og/JSON-LD/hreflang yok; aramada yeri yok).
+
+**Bilerek yapılmayanlar.** Web tur aracı ve tanıtımı FR/IT/ES'ye çevrilmedi (aracın 28 KB arayüz metni + JS dil desteği; ayrı iş). NL…EL için
+rehber/araç sayfası yok (Search Console'da bu dillerde gösterim yok; önce veri). Karşılaştırma sayfaları 24 Kas'ta yazıldı, yeniden yazılmadı;
+TomTom Rider / MyRoute-app satırı kuyrukta (#23). Ana sayfa H1'i marka sesinde (Bölüm 3); "Motoseyir nedir" cevabı SSS'nin ilk sorusu ve
+llms.txt'nin ilk paragrafı. Geçit sayfalarının şablon metni (çeşitlendirilmiş çapa/açıklama) değişmedi.

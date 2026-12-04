@@ -36,7 +36,7 @@ KOK = Path(__file__).resolve().parent
 ALAN = "https://motoseyir-app.com"
 DILLER = ["tr", "en", "de", "fr", "it", "es", "nl", "pl", "cs", "sk", "hu", "ro", "hr", "el"]
 HARIC_DIZIN = {"sablon", "_kanit", "node_modules", ".git", ".claude", "m", "img", "dil", "tur-araci", "arac"}  # .claude: ajan worktree kopyaları (18 Kas: 20 bin yanlış hata)
-NOINDEX_BEKLENEN = {"indir/index.html", "get/index.html", "404.html", "izle/index.html"}  # izle: kişisel canlı sürüş sayfası (25 Eki 2026)
+NOINDEX_BEKLENEN = {"indir/index.html", "get/index.html", "404.html", "izle/index.html", "hesap-silme/index.html"}  # izle: kişisel canlı sürüş sayfası (25 Eki 2026); hesap-silme: Google Play silme adresi, aramada yeri yok (4 Ara 2026)
 # Rehber sayfaları (uret.py › REHBER): her dilin kendi dizini; hreflang yalnız var olan eşleri kapsar (tek dilli yazıda hiç yok).
 REHBER_DIZIN = {"rehber", "guides", "ratgeber", "guide", "guias"}
 
@@ -52,7 +52,7 @@ OZEL_HAKKINDA = {"hakkinda/index.html", "en/about/index.html", "de/ueber-uns/ind
 OZEL_YOLLARI = OZEL_VERI | OZEL_HAKKINDA
 
 
-GECIT_DIZIN = {("tr", "gecitler"), ("en", "passes"), ("de", "paesse")}
+GECIT_DIZIN = {("tr", "gecitler"), ("en", "passes"), ("de", "paesse"), ("fr", "cols"), ("it", "passi"), ("es", "puertos")}  # fr/it/es: 4 Ara 2026
 
 
 def gecit_mi(rel: str) -> bool:
@@ -199,6 +199,10 @@ def main() -> int:
     # Yönlendirme taslakları (uret.py › GECIT_YONLENDIRME: meta refresh + noindex) beklenen noindex sayfasıdır, hata değil (18 Kas 2026).
     for rel, (p, src) in veri.items():
         if re.search(r'http-equiv=["\']refresh', src, re.I) and "noindex" in (meta(p, "robots") or ""):
+            NOINDEX_BEKLENEN.add(rel)
+    # Dizine girme eşiğinin altındaki geçit sayfaları (uret.py › gecit_dizinlenir) noindex,follow; sitemap'te olmamaları aşağıda denetlenir (4 Ara 2026).
+    for rel, (p, src) in veri.items():
+        if gecit_mi(rel) and "noindex" in (meta(p, "robots") or ""):
             NOINDEX_BEKLENEN.add(rel)
     basliklar, aciklamalar = {}, {}
     for rel, (p, src) in veri.items():
@@ -372,9 +376,28 @@ def main() -> int:
 
     # ---- sitemap ----
     ns = {"s": "http://www.sitemaps.org/schemas/sitemap/0.9"}
-    kok = ET.parse(KOK / "sitemap.xml").getroot()
-    adresler = [u.find("s:loc", ns).text for u in kok.findall("s:url", ns)]
-    for u in kok.findall("s:url", ns):
+    # 4 Ara 2026: /sitemap.xml bir sitemap DİZİNİ olabilir (uret.py › sitemap_yaz); parçalar okunup birleştirilir.
+    kok0 = ET.parse(KOK / "sitemap.xml").getroot()
+    if kok0.tag.endswith("sitemapindex"):
+        urller = []
+        for sm in kok0.findall("s:sitemap", ns):
+            loc = sm.find("s:loc", ns).text
+            lm = sm.find("s:lastmod", ns)
+            parca = KOK / urlsplit(loc).path.lstrip("/")
+            if not parca.exists():
+                hatalar.append(f"sitemap dizini: parça dosyası yok {loc}")
+                continue
+            pu = ET.parse(parca).getroot().findall("s:url", ns)
+            if len(pu) > 50000:
+                hatalar.append(f"sitemap dizini: {loc} 50.000 adresi aşıyor")
+            son = max((u.find("s:lastmod", ns).text or "" for u in pu), default="")
+            if lm is None or lm.text != son:
+                hatalar.append(f"sitemap dizini: {loc} lastmod parçadaki en yeni tarihle aynı değil ({lm.text if lm is not None else '-'} ≠ {son})")
+            urller += pu
+    else:
+        urller = kok0.findall("s:url", ns)
+    adresler = [u.find("s:loc", ns).text for u in urller]
+    for u in urller:
         lm = u.find("s:lastmod", ns)
         if lm is None or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", lm.text or ""):
             hatalar.append(f"sitemap: lastmod geçersiz {u.find('s:loc', ns).text}")
@@ -394,7 +417,7 @@ def main() -> int:
             hatalar.append(f"sitemap'te yok: {rel}")
     # rehber sayfalarında sitemap'teki hreflang grubu sayfanın kendi <link> kümesiyle aynı mı
     xh = "{http://www.w3.org/1999/xhtml}link"
-    for u in kok.findall("s:url", ns):
+    for u in urller:
         loc = u.find("s:loc", ns).text
         yol = urlsplit(loc).path.lstrip("/")
         hedef = yol + "index.html" if (yol == "" or yol.endswith("/")) else yol

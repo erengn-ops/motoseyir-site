@@ -160,5 +160,12 @@ rozet ifadesi). Bağlantı `uret.py` `play_esi()` ile App Store bağlantısında
 
 ## Geçit sayfaları
 
-`python3 uret.py` uygulamanın geçit listesinden EN (`/en/passes/`, ABD + Alpler), DE (`/de/paesse/`, Alpler) ve TR (`/gecitler/`) sayfalarını da
-yazar (27 Eki 2026'da 1.516 dosya). Veri ve fotoğraflar `gecit/` altındaki üç betikle yenilenir; ayrıntı ve kurallar: `SEO.md` Bölüm 8.
+`python3 uret.py` uygulamanın geçit listesinden EN (`/en/passes/`, ABD + Alpler), DE (`/de/paesse/`), FR (`/fr/cols/`), IT (`/it/passi/`),
+ES (`/es/puertos/`) (Alpler; 4 Ara 2026'dan beri beş dil tek hreflang kümesi) ve TR (`/gecitler/`) sayfalarını da yazar. Veri ve fotoğraflar
+`gecit/` altındaki betiklerle yenilenir (`veri.mjs`, `eyalet.py`, `foto.py`, `yer.py`, yol numarası için `yol.py`); ayrıntı ve kurallar:
+`SEO.md` Bölüm 8 ve 9. Vikipedi/fotoğraf/kapanış/toprak bilgisi olmayan geçit sayfası `noindex` ve sitemap dışı (`gecit_dizinlenir`).
+
+## Sitemap ve yapay zekâ dosyaları
+
+`/sitemap.xml` bir sitemap dizinidir; parçalar `sitemap-sayfalar.xml`, `sitemap-rehber.xml`, `sitemap-gecit-<dil>.xml`. `llms.txt` (özet) ve
+`llms-full.txt` (ürün sayfaları + bütün rehberlerin tam metni + geçit tablosu) her koşuda üretilir. Commit'e hepsini kat.

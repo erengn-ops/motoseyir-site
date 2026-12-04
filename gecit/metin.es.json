@@ -1,0 +1,167 @@
+{
+  "dizin": "puertos",
+  "ad": "Puertos de los Alpes",
+  "sayi_bin": "",
+  "ondalik": ",",
+  "index": {
+    "baslik": "Puertos de los Alpes en moto: todos, por país",
+    "aciklama": "Altitud, firme, carretera y cierre invernal habitual de {n_alp} puertos de los Alpes en Francia, Italia, Suiza, Austria, Alemania y Eslovenia, para motoristas.",
+    "eyebrow": "Puertos",
+    "h1": "Puertos de los Alpes en moto",
+    "lead": "Cada puerto alpino del mapa de Motoseyir: su altitud, la carretera que lo cruza, si está asfaltada, los meses en que suele estar cerrada y los puertos que tiene cerca. Elige un país, abre un puerto y prepara una ruta circular que pase por él.",
+    "abd_h2": "Estados Unidos, por estado",
+    "abd_p": "{n} puertos en {s} estados.",
+    "alp_h2": "Los Alpes, por país",
+    "alp_p": "{n} puertos en los Alpes y los Dolomitas. Un puerto fronterizo aparece en los dos países.",
+    "diger": "Otros",
+    "en_yuksek_h2": "Los diez más altos",
+    "hub_satir": "{n} puertos · el más alto: {ad}, {rakim}"
+  },
+  "hub_alp": {
+    "baslik": "Puertos de los Alpes {bolge_in} en moto",
+    "h1": "Puertos de los Alpes {bolge_in}",
+    "eyebrow": "Puertos en moto · Alpes",
+    "aciklama": [
+      "Los {n} puertos alpinos {bolge_in} del mapa de Motoseyir, del más alto ({ilk}) hacia abajo, con firme y meses de cierre habituales.",
+      "{n} puertos de los Alpes {bolge_in} por altitud, desde {ilk}: firme, cierre invernal habitual y una ruta circular en moto para cada puerto.",
+      "{n} puertos alpinos {bolge_in} para motoristas, ordenados por altitud: firme, cierre invernal habitual y puertos cercanos, con planificador de rutas."
+    ]
+  },
+  "hub_lead": "El mapa de puertos de Motoseyir tiene {n} puertos {bolge_in}. El más alto es {ilk}, a {rakim}. {toprak_cumle}{kis_cumle}Abre un puerto para ver dónde está, la carretera que lo cruza, los puertos cercanos y una ruta circular que pasa por él.",
+  "toprak_cumle": "{t} están en carreteras sin asfaltar. ",
+  "toprak_yok": "Todos están en carreteras asfaltadas. ",
+  "kis_cumle": "De {k} sabemos los meses en que la carretera suele estar cerrada a los vehículos de motor. ",
+  "tablo": {
+    "gecit": "Puerto",
+    "rakim": "Altitud",
+    "yuzey": "Firme",
+    "kis": "Suele cerrar"
+  },
+  "asfalt": "Asfaltado",
+  "toprak": "Sin asfaltar (tierra o grava)",
+  "toprak_kisa": "Sin asfaltar",
+  "bilinmiyor": "—",
+  "gecit": {
+    "baslik": [
+      "{ad} ({rakim}) en moto – puerto, {bolge}",
+      "{ad} ({rakim}) en moto",
+      "{ad} en moto"
+    ],
+    "eyebrow": "Puerto de montaña · {bolge}",
+    "h1": "{ad} en moto",
+    "aciklama_bas": "{ad} {bolge_in} alcanza {rakim_tam}{yuzey_kisa}{kis_kisa}.",
+    "aciklama_kuyruk": [
+      " Carretera, puertos cercanos y una ruta circular en moto que pasa por él, lista en Motoseyir.",
+      " Puertos cercanos, ubicación exacta y una ruta circular en moto que pasa por el puerto.",
+      " Aquí: la carretera que lo cruza, los puertos cercanos, su ubicación exacta y una ruta en moto gratis para mandar al móvil.",
+      " Ubicación, puertos cercanos y planificador de rutas gratis.",
+      " Puertos cercanos y una ruta por el puerto.",
+      " Planificador de rutas gratis.",
+      " Consulta el estado de la carretera antes de salir."
+    ],
+    "yuzey_kisa_toprak": " por una carretera sin asfaltar",
+    "kis_kisa": ", suele cerrar de {ay1} a {ay2}",
+    "lead": "{ad} alcanza {rakim_tam} {bolge_in}. {siralama} Más abajo: la carretera, el firme, cuándo suele cerrar, los puertos de alrededor y una ruta circular para hacer por el puerto.",
+    "siralama": "Es el {sira} más alto de los {n} puertos {bolge_in} del mapa de Motoseyir.",
+    "siralama_ilk": "Es el más alto de los {n} puertos {bolge_in} del mapa de Motoseyir.",
+    "siralama_tek": "Es el único puerto {bolge_in} del mapa de Motoseyir.",
+    "bilgi_h2": "En resumen",
+    "b_rakim": "Altitud",
+    "b_yer": "País",
+    "b_yol": "Carretera",
+    "ref_ch": "carretera principal {n}",
+    "b_yuzey": "Firme",
+    "b_kis": "Invierno",
+    "b_konum": "Coordenadas",
+    "b_kaynak": "Fuentes",
+    "kis_var": "Suele estar cerrado a los vehículos de motor de {ay1} a {ay2}, según el cierre de temporada registrado para la carretera. Las fechas cambian cada año con la nieve: antes de salir, consulta el aviso actual del organismo que gestiona la carretera.",
+    "kis_yok": "En nuestros datos no consta un cierre de temporada para esta carretera. Una carretera de alta montaña puede cerrar igualmente tras una nevada: compruébalo antes de salir.",
+    "konum_osm": "en OpenStreetMap",
+    "rakim_not": "La altitud es la de la ficha del puerto en OpenStreetMap o de su página de origen; el punto es la cima en la propia carretera. El número de carretera procede de OpenStreetMap.",
+    "tur_h2": "Una ruta circular por {ad}",
+    "tur_p": "El planificador de rutas web (por ahora en inglés) se abre con {ad} como punto de salida. Elige una dirección, cuánto tiempo quieres rodar y cuántas curvas quieres: dibuja hasta tres rutas circulares que vuelven al puerto. Manda la que te guste al móvil con un código QR y ruédala en Motoseyir.",
+    "tur_dugme": "Preparar una ruta por {ad}",
+    "yakin_h2": "Puertos cerca de {ad}",
+    "yakin_satir": "{mesafe} {yon} · {rakim}",
+    "uyg_h2": "{ad} en la app Motoseyir",
+    "uyg_p1": "{ad} está en el mapa de puertos de Motoseyir con su altitud y su ubicación exacta, junto a más de 1.600 puertos en 36 países. Añádelo a tu viaje y sal a rodar.",
+    "uyg_p2": "Si tu ruta pasa por un puerto que este mes puede estar cerrado, la app te avisa antes de salir, y Generate a tour evita los puertos cerrados. Los puertos que cruzas se marcan solos en tu diario de rutas.",
+    "foto_alt": "Foto de {ad}, puerto de montaña a {rakim} de altitud (Wikimedia Commons)",
+    "foto_atif": "Foto: {yazar}, {lisans}, vía Wikimedia Commons",
+    "foto_atif_genel": "Foto: Wikimedia Commons, {lisans}",
+    "veri_not": "Datos de los puertos: lista de puertos de Motoseyir, elaborada a partir de OpenStreetMap (© colaboradores de OpenStreetMap, ODbL) y de la página de origen enlazada arriba.",
+    "hub_baglanti": "Todos los puertos {bolge_in} →",
+    "index_baglanti": "Todos los puertos de los Alpes →",
+    "tur_ust": [
+      "Prepara una ruta circular por {ad} con el planificador de rutas en moto",
+      "{ad}: prepara una salida en moto alrededor del puerto",
+      "Crea una ruta circular por {ad} en el planificador"
+    ],
+    "tur_ust_arac": [
+      "Planificador de rutas en moto (en inglés)",
+      "Planificador de viajes en moto (en inglés)",
+      "Generador de rutas en moto (en inglés)"
+    ],
+    "tur_alt": "Abrir {ad} en el planificador y generar una ruta circular",
+    "tur_hub": "Prepara una ruta en moto por estos puertos con el planificador de rutas"
+  },
+  "yonler": [
+    "N",
+    "NE",
+    "E",
+    "SE",
+    "S",
+    "SO",
+    "O",
+    "NO"
+  ],
+  "ay_kisa": [
+    "ene",
+    "feb",
+    "mar",
+    "abr",
+    "may",
+    "jun",
+    "jul",
+    "ago",
+    "sep",
+    "oct",
+    "nov",
+    "dic"
+  ],
+  "ulkeler": {
+    "AT": "Austria",
+    "IT": "Italia",
+    "FR": "Francia",
+    "CH": "Suiza",
+    "DE": "Alemania",
+    "SI": "Eslovenia",
+    "US": "Estados Unidos"
+  },
+  "ulke_in": {
+    "AT": "en Austria",
+    "IT": "en Italia",
+    "FR": "en Francia",
+    "CH": "en Suiza",
+    "DE": "en Alemania",
+    "SI": "en Eslovenia"
+  },
+  "ulke_slug": {
+    "AT": "austria",
+    "IT": "italia",
+    "FR": "francia",
+    "CH": "suiza",
+    "DE": "alemania",
+    "SI": "eslovenia"
+  },
+  "eksonim": {
+    "stelvio": "Paso del Stelvio",
+    "buyuk-st-bernard": "Paso del Gran San Bernardo",
+    "kucuk-st-bernard": "Paso del Pequeño San Bernardo"
+  },
+  "populer": {
+    "h2": "Puertos populares",
+    "p": "Para abrir el planificador desde un puerto, entra en su página: un enlace carga el puerto como punto de salida.",
+    "tum": "Todos los puertos de los Alpes →"
+  }
+}

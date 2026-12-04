@@ -28,7 +28,7 @@ Depo GitHub Pages: `main`'e push = canlı. Site üretilmiş: `icerik/*.json` + `
    bilinen eski hatalar hariç). Türkçe "yüklem sonda mı?" uyarılarını gözle değerlendir. Denetim temiz değilse
    PUSH YOK: dur, nedenini raporla.
 5. `REHBER-KUYRUK.md`: konuyu "Sırada"dan "Yayında"ya taşı (tarih, adres, hedef sorgu, kaynaklar).
-6. Commit: `git add icerik sitemap.xml <üretilen dizinler> REHBER-KUYRUK.md` (`git add -A` KULLANMA); mesaj
+6. Commit: `git add icerik sitemap.xml sitemap-*.xml llms.txt llms-full.txt <üretilen dizinler> REHBER-KUYRUK.md` (`git add -A` KULLANMA); mesaj
    "Rehber: <TR ya da EN başlık>"; sonuna `Co-Authored-By: Claude <noreply@anthropic.com>`.
 7. Yayın: `git push origin HEAD:main`. Reddedilirse `git fetch origin && git rebase origin/main`, yeniden üret +
    denetle, sonra push. ZORLA PUSH YOK.
@@ -37,6 +37,19 @@ Depo GitHub Pages: `main`'e push = canlı. Site üretilmiş: `icerik/*.json` + `
 9. IndexNow: anahtar dosyası kökte (`59ff4a2a91c4fd076ad2ad9fd82e27ad.txt`). Yeni adresleri ve ilgili hub'ı
    `POST https://api.indexnow.org/indexnow` ile gönder: `{"host":"motoseyir-app.com","key":"59ff4a2a91c4fd076ad2ad9fd82e27ad",
    "keyLocation":"https://motoseyir-app.com/59ff4a2a91c4fd076ad2ad9fd82e27ad.txt","urlList":[...]}`. 200/202 beklenir.
+
+## Kalıcı kurallar (4 Ara 2026 SEO+GEO turu)
+- `/sitemap.xml` bir sitemap DİZİNİ; adresler `sitemap-sayfalar.xml`, `sitemap-rehber.xml`, `sitemap-gecit-<dil>.xml` parçalarında.
+  Hepsini `uret.py` yazar; commit'e parçaları da kat (yukarıdaki 6. adım). Elle sitemap düzenleme yok.
+- `llms.txt` ve `llms-full.txt` (rehberlerin tam metni dahil) `uret.py` çıktısı; yeni yazı kendiliğinden girer, elle düzenleme yok.
+- `lastmod` / `dateModified` = o sayfanın GERÇEK içerik değişikliği (`guncelleme` alanı). Yalnız biçim/menü değişikliği tarihi ilerletmez.
+- Geçit sayfaları (`/en/passes/`, `/de/paesse/`, `/fr/cols/`, `/it/passi/`, `/es/puertos/`, `/gecitler/`) bu rutinin işi değil; dokunma.
+  Alp/geçit yazısında ilgili dizine `{@gecitler}` ile bağlantı ver (fr/it/es'de de çalışır).
+- Vikipedi maddesi, fotoğraf, kapanış ayı ya da toprak yol bilgisi olmayan geçit sayfası `noindex` (uret.py › `gecit_dizinlenir`);
+  rehber yazısında böyle bir geçidi ayrıca öne çıkarma, yazıyı Vikipedi/resmî kaynağı olan geçitler üzerine kur.
+- Karşılaştırma sayfalarına (`navi-vergleich`, `veri/karsilastirma.json`) rutin dokunmaz; rakip verisi yalnız rakibin kendi sayfasından,
+  elle yenilenir.
+- IndexNow'a yeni yazının adresiyle birlikte ilgili rehber dizinini ve `https://motoseyir-app.com/sitemap-rehber.xml`'i gönder.
 
 ## Bitiş
 Kısa Türkçe özet: başlık, canlı adres(ler), hedef sorgu, kaynaklar, dışarıda bırakılan doğrulanamayan bilgi, kuyrukta

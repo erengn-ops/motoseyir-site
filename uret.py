@@ -56,9 +56,9 @@ STATIK_GUNCELLEME = {
     "corider.html": "2026-11-22",        # 22 Kas: Pro'da 5 dk tadım, sonrası paket (1.2.2'den beri)
 }
 ELLE_GUNCELLEME = {  # elle tutulan sayfalar (gizlilik, impressum): son içerik commit'i
-    "/gizlilik/": "2026-11-18", "/gizlilik/en/": "2026-11-18", "/gizlilik/de/": "2026-11-18",
+    "/gizlilik/": "2026-11-24", "/gizlilik/en/": "2026-11-24", "/gizlilik/de/": "2026-11-24",  # 24 Kas: yol uyarıları, paylaşılan bağlantı, sesle yanıt
     "/impressum/": "2026-10-21", "/impressum/en/": "2026-10-21",
-    "/veri-kaynaklari/": "2026-10-23",  # yalnız TR, hreflang eşi yok (18 Kas: sitemap'e alındı)
+    "/veri-kaynaklari/": "2026-11-18",  # 18 Kas: "7 gün deneme" sözü kalktı (git log)  # yalnız TR, hreflang eşi yok (18 Kas: sitemap'e alındı)
 }
 
 # Şablon adı -> (çıktı dosya adı, sitemap changefreq, sitemap priority)
@@ -168,14 +168,23 @@ X_DEFAULT = "en"
 
 # /indir/ ve /get/ reklam yönlendirme sayfaları `noindex`; robots.txt ile ENGELLENMEZ (engellenirse
 # arama motoru noindex etiketini göremez). Sitemap'te de yoklar.
-# 8 Kas 2026 (GEO): yapay zekâ arama/yanıt robotları AÇIKÇA izinli. Yalnız bunlar: eğitim robotlarının (GPTBot, ClaudeBot,
-# Google-Extended, CCBot …) kararı bilerek verilmedi; `User-agent: *` kuralına bağlı kalırlar (şu an serbest). Değiştirmek için
-# o robotlara ayrı `Disallow` bloğu yaz. Bu bloklar `*` ile aynı sonucu verir; amaç niyeti belgelemek ve genel kuralın ileride
-# daraltılması hâlinde bu robotların dışarıda kalmaması.
+# 8 Kas 2026 (GEO): yapay zekâ arama/yanıt robotları AÇIKÇA izinli.
+# 4 Ara 2026 (SEO+GEO turu, kullanıcı: "robots'a eğitim+arama botları açık izin"): eğitim robotları (GPTBot, ClaudeBot,
+# Google-Extended, CCBot, Applebot-Extended …) ve arama motoru robotları da AÇIKÇA izinli. Bu bloklar `*` ile aynı sonucu verir;
+# amaç niyeti belgelemek ve genel kural ileride daraltılırsa bu robotların dışarıda kalmaması. Kapatmak için ilgili robota
+# ayrı `Disallow: /` bloğu yaz.
 AI_ARAMA_ROBOTLARI = ("OAI-SearchBot", "ChatGPT-User", "PerplexityBot", "Perplexity-User", "Claude-SearchBot", "Claude-User", "Applebot")
+AI_EGITIM_ROBOTLARI = ("GPTBot", "ClaudeBot", "anthropic-ai", "Google-Extended", "Applebot-Extended", "CCBot", "meta-externalagent",
+                       "Amazonbot", "cohere-ai", "Bytespider")
+ARAMA_MOTORLARI = ("Googlebot", "Bingbot", "DuckDuckBot", "YandexBot")
 ROBOTS = (f"# Motoseyir tanıtım sitesi — {ALAN}/\nUser-agent: *\nAllow: /\n\n"
-          "# Yapay zekâ arama ve yanıt robotları: izinli\n"
+          "# Arama motorları: izinli\n"
+          + "".join(f"User-agent: {r}\nAllow: /\n\n" for r in ARAMA_MOTORLARI)
+          + "# Yapay zekâ arama ve yanıt robotları: izinli\n"
           + "".join(f"User-agent: {r}\nAllow: /\n\n" for r in AI_ARAMA_ROBOTLARI)
+          + "# Yapay zekâ eğitim robotları: izinli (4 Ara 2026 kararı)\n"
+          + "".join(f"User-agent: {r}\nAllow: /\n\n" for r in AI_EGITIM_ROBOTLARI)
+          + f"# Yapay zekâ için özet: {ALAN}/llms.txt · tam metin: {ALAN}/llms-full.txt\n"
           + f"Sitemap: {ALAN}/sitemap.xml\n")
 
 
@@ -575,6 +584,51 @@ def sitemap() -> str:
 
 
 
+# SİTEMAP DİZİNİ (4 Ara 2026, SEO turu): tek sitemap.xml 1.600+ adres / 750 KB'a çıkmıştı. Artık /sitemap.xml bir sitemap DİZİNİ;
+# adresler tür ve dile göre parçalara bölünür (sitemap-sayfalar, sitemap-rehber, sitemap-gecit-<kod>). Search Console / Bing'e
+# gönderilmiş adres aynı kalır (/sitemap.xml). Dizindeki lastmod = parçadaki en yeni sayfa tarihi (sahte "bugün" yok).
+SITEMAP_BASLIK = ['<?xml version="1.0" encoding="UTF-8"?>',
+                  "<!-- Motoseyir — OTOMATİK ÜRETİLDİ: python3 uret.py. Elle düzenlemeyin. -->",
+                  '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"',
+                  '        xmlns:xhtml="http://www.w3.org/1999/xhtml">']
+
+
+def sitemap_parcasi(loc: str) -> str:
+    yol = loc[len(ALAN):]
+    for kod in GECIT_KAPSAM:
+        if yol.startswith(gecit_kok(kod)):
+            return f"gecit-{kod}"
+    if any(yol.startswith(rehber_hub_yolu(k)) for k in REHBER_DIZIN):
+        return "rehber"
+    return "sayfalar"
+
+
+def sitemap_yaz() -> list:
+    """sitemap.xml (dizin) + sitemap-<parça>.xml dosyalarını yazar; [(dosya, adres sayısı)] döner."""
+    bloklar = re.findall(r"(?s)  <url>\n.*?\n  </url>", sitemap())
+    parcalar: dict = {}
+    for b in bloklar:
+        loc = re.search(r"<loc>([^<]+)</loc>", b).group(1)
+        parcalar.setdefault(sitemap_parcasi(loc), []).append(b)
+    sira = ["sayfalar", "rehber"] + [f"gecit-{k}" for k in GECIT_KAPSAM]
+    for eski in KOK.glob("sitemap-*.xml"):
+        if eski.stem[len("sitemap-"):] not in parcalar:
+            eski.unlink()
+    dizin = ['<?xml version="1.0" encoding="UTF-8"?>',
+             "<!-- Motoseyir sitemap dizini — OTOMATİK ÜRETİLDİ: python3 uret.py. Parçalar tür ve dile göre. -->",
+             '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+    ozet = []
+    for ad in sorted(parcalar, key=lambda a: (sira.index(a) if a in sira else 99, a)):
+        b = parcalar[ad]
+        (KOK / f"sitemap-{ad}.xml").write_text("\n".join(SITEMAP_BASLIK + b + ["</urlset>"]) + "\n", encoding="utf-8")
+        son = max(re.findall(r"<lastmod>([^<]+)</lastmod>", "\n".join(b)))
+        dizin += ["  <sitemap>", f"    <loc>{ALAN}/sitemap-{ad}.xml</loc>", f"    <lastmod>{son}</lastmod>", "  </sitemap>"]
+        ozet.append((f"sitemap-{ad}.xml", len(b)))
+    dizin.append("</sitemapindex>")
+    (KOK / "sitemap.xml").write_text("\n".join(dizin) + "\n", encoding="utf-8")
+    return ozet
+
+
 # ÖNBELLEK KIRICI (19 Eki 2026): GitHub Pages /m/*.css|js'i 10 dk önbelleğe veriyor; yayından sonra tarayıcı yeni HTML'i
 # eski a.css ile çiziyordu (sahibin ekranında geçit şeridi düz liste, "Bir bakışta" bandı dağınık). Adrese içerik özeti
 # eklenir: dosya değişince adres değişir, eski önbellek kullanılmaz.
@@ -779,7 +833,7 @@ def arac_yol(kod: str) -> str:
 
 def arac_footer(kod: str) -> str:
     if kod not in arac_veri():
-        return ""
+        return gecit_footer(kod)  # 4 Ara 2026: FR/IT/ES'de araç yok ama geçit dizini var
     return (f'<li><a href="{arac_yol(kod)}">{arac_veri()[kod]["ui"]["ekmek_son"]}</a></li>'
             + f'<li><a href="{tanitim_yol(kod)}">{tanitim_veri()[kod]["ad"]}</a></li>' + gecit_footer(kod) + ozel_footer(kod))
 
@@ -1791,6 +1845,14 @@ def rehber_json_ld(kod: str, grup: str, v: dict, ui: dict, metin: dict, baslik: 
         ogeler.append({"@type": "ListItem", "position": 2, "name": duz(ui["rehber"]), "item": f"{ALAN}{rehber_hub_yolu(kod)}"})
         ogeler.append({"@type": "ListItem", "position": 3, "name": duz(v["h1"]), "item": url})
     graf = [org, site, sayfa, {"@type": "BreadcrumbList", "@id": f"{url}#ekmek", "itemListElement": ogeler}]
+    if grup == "hub":
+        # 4 Ara 2026: rehber dizininde yazıların listesi ItemList olarak (öne çıkan karşılaştırma kartı + yazı kartları, `sira` düzeninde)
+        _, makale = rehber_veri()
+        yazilar = sorted(((g, m[kod]) for g, m in makale.items() if kod in m), key=lambda x: x[1]["sira"])
+        if yazilar:
+            graf.append({"@type": "ItemList", "@id": f"{url}#liste", "numberOfItems": len(yazilar), "itemListElement": [
+                {"@type": "ListItem", "position": i + 1, "url": f"{ALAN}{rehber_yol(kod, g)}", "name": duz(y["h1"])} for i, (g, y) in enumerate(yazilar)]})
+            sayfa["mainEntity"] = {"@id": f"{url}#liste"}
     if grup != "hub":
         for b in v["bolumler"]:
             ad = next((x["adimlar"] for x in b["icerik"] if "adimlar" in x), None)
@@ -1875,19 +1937,57 @@ def rehber_yaz() -> int:
 # sayfaları hreflang eşi; ABD (yalnız EN) ve Türkiye (yalnız TR) tek dilli.
 # ---------------------------------------------------------------------------------------------------------------------
 GECIT_DIZIN = KOK / "gecit"
-GECIT_KAPSAM = {"en": ("abd", "alp"), "de": ("alp",), "tr": ("tr",)}
+GECIT_KAPSAM = {"en": ("abd", "alp"), "de": ("alp",), "tr": ("tr",), "fr": ("alp",), "it": ("alp",), "es": ("alp",)}
+# 4 Ara 2026 (SEO turu): FR /fr/cols/, IT /it/passi/, ES /es/puertos/ — Alp geçitleri, Fransız/İtalyan/İspanyol motorcunun doğal pazarı.
+# Alp geçidinin ve Alp ülke listesinin dil eşleri: aşağıdaki sırayla hreflang kümesi (x-default = en). Web tur aracı yalnız TR/EN/DE'de;
+# öteki dillerde "tur" bağlantısı İngilizce araca gider ve metin bunu söyler ("en anglais").
+GECIT_ALP_DILLERI = ("en", "de", "fr", "it", "es")
+# DİZİNE GİRME EŞİĞİ (4 Ara 2026): yalnız koordinat + rakımdan ibaret geçit sayfası (Vikipedi maddesi yok, fotoğraf yok, kapanış ayı yok,
+# toprak yol bilgisi yok) `noindex,follow` ve sitemap dışı; sayfa durur, iç bağlantılar çalışır. TR geçitleri il/ilçe bilgisi taşıdığı
+# için eşiğe tabi değil. Eşik dilden bağımsız (aynı geçidin bütün dil eşleri ya hep dizinde ya hep dışında; hreflang tutarlı kalır).
 GECIT_ETIKET = "seo-gecit"
 GECIT_HUB_EN_AZ = 3  # bu sayıdan az geçidi olan eyaletin liste sayfası yok (dizinde "diğer eyaletler")
 GECIT_YAKIN = 6
 GECIT_YAKIN_KM = 120
-GECIT_GUNCELLEME = "2026-10-27"
+GECIT_GUNCELLEME = "2026-12-04"  # 4 Ara 2026: "Yol" satırı (OSM yol numarası/adı) bütün geçit sayfalarına eklendi; FR/IT/ES eşleri
 # TR geçit sayfalarının görünür ilk paragrafı ve "Kısaca" tablosu 8 Kas 2026'da gerçekten değişti (il/ilçe, motosikletle geçilir mi cevabı):
 # yalnız TR geçit sayfaları bu tarihi taşır; EN/DE geçit sayfaları ve TR liste sayfası metni değişmediği için 27 Eki'de kalır.
-GECIT_GUNCELLEME_TR = "2026-11-08"
+GECIT_GUNCELLEME_TR = "2026-12-04"
 GECIT_YER_TR = GECIT_DIZIN / "yer.tr.json"  # {id: {il, ilce, alt:[...]}}; üretici: gecit/yer.py (OpenStreetMap Nominatim + düğüm etiketleri)
+GECIT_YOL = GECIT_DIZIN / "yol.json"  # {yollar: {id: {ref:[...], ad:[...]}}}; üretici: gecit/yol.py (Overpass: geçit düğümünden geçen highway)
+_gecit_yol_onbellek: dict = {}
+
+
+def gecit_yol_bilgisi(g: dict) -> dict:
+    if not _gecit_yol_onbellek:
+        _gecit_yol_onbellek["v"] = json.loads(GECIT_YOL.read_text(encoding="utf-8"))["yollar"] if GECIT_YOL.exists() else {}
+    return _gecit_yol_onbellek["v"].get(g["id"], {})
+
+
+def gecit_dizinlenir(g: dict) -> bool:
+    if g["bolge"] == "tr":
+        return True
+    foto = bool(g.get("foto")) and (KOK / "m" / "gecit" / f'{g["id"]}.webp').exists()
+    return "wikipedia.org" in g["kaynak"] or foto or bool(g.get("kapaliAylar")) or bool(g.get("toprak"))
+
+
+def gecit_yol_metni(g: dict, m: dict) -> str:
+    """'SS38 · Strada Statale 38 dello Stelvio' — OSM'deki yol numarası/numaraları + en çok bir yol adı; İsviçre'de çıplak sayı = ana yol."""
+    y = gecit_yol_bilgisi(g)
+    refler = []
+    for r in y.get("ref", []):
+        if r.isdigit() and "CH" in g["ulkeler"]:
+            r = m["gecit"]["ref_ch"].format(n=r)
+        refler.append(r)
+    parca = [" / ".join(refler)] if refler else []
+    ad = next((a for a in y.get("ad", []) if not any(a == r for r in y.get("ref", []))), None)
+    if ad:
+        parca.append(ad)
+    return " · ".join(parca)
 
 
 def gecit_tarih(kod: str, tur: str) -> str:
+    # 4 Ara 2026: geçit sayfaları (Yol satırı) ve liste sayfaları (yeni dil eşleri, hreflang) aynı gün değişti
     return GECIT_GUNCELLEME_TR if (kod == "tr" and tur == "gecit") else GECIT_GUNCELLEME
 # Kalkan geçit sayfalarının adresi → yeni adres (GitHub Pages'te sunucu yönlendirmesi yok: canonical + anında meta yenileme,
 # noindex; Google bunu kalıcı yönlendirme sayar). 28 Eki 2026: etiketi kopyalanmış üç ABD düğümü uygulamadan elendi
@@ -1989,15 +2089,17 @@ def gecit_hub_yol(kod: str, h: dict) -> str:
     return f'{gecit_kok(kod)}{h["slug"]}/' if h["sayfa"] else gecit_kok(kod)
 
 
-def gecit_esi(kod: str, g: dict):
-    """Alp geçidinin öbür dildeki sayfası (EN↔DE)."""
+def gecit_esleri(g: dict) -> dict:
+    """Alp geçidinin bütün dillerdeki nesnesi {kod: g} (GECIT_ALP_DILLERI sırasıyla)."""
     if g["bolge"] != "alp":
-        return None
-    diger = "de" if kod == "en" else "en"
-    for x in gecit_veri()[diger]["gecitler"]:
-        if x["id"] == g["id"]:
-            return diger, x
-    return None
+        return {}
+    es = {}
+    for k in GECIT_ALP_DILLERI:
+        if k in GECIT_KAPSAM:
+            x = next((x for x in gecit_veri()[k]["gecitler"] if x["id"] == g["id"]), None)
+            if x:
+                es[k] = x
+    return es
 
 
 def _sayi(n, m: dict) -> str:
@@ -2038,6 +2140,12 @@ def _sira(n: int, kod: str) -> str:
     if kod == "en":
         son = "th" if 10 <= n % 100 <= 20 else {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
         return f"{n}{son}"
+    if kod == "fr":
+        return "1er" if n == 1 else f"{n}e"
+    if kod == "it":
+        return f"{n}°"
+    if kod == "es":
+        return f"{n}.º"
     return f"{n}."
 
 
@@ -2070,7 +2178,7 @@ def _baslik_sec(adaylar: list) -> str:
 
 def gecit_bolge_adi(kod: str, h: dict, m: dict) -> tuple:
     """(ad, 'in …' biçimi). DE'de ülke artikelli: in der Schweiz."""
-    if kod == "de" and h.get("ulke"):
+    if h.get("ulke") and "ulke_in" in m:  # DE "in der Schweiz", FR "en Suisse", IT "in Svizzera", ES "en Suiza"
         return h["ad"], m["ulke_in"][h["ulke"]]
     return h["ad"], h["ad"]
 
@@ -2079,9 +2187,14 @@ def gecit_magaza(kod: str) -> str:
     return magaza_baglantisi(kod, "").replace(f"ct=site-{kod}&amp;", f"ct={GECIT_ETIKET}&amp;")
 
 
+def gecit_arac_yol(kod: str) -> str:
+    """Web tur aracı o dilde yoksa İngilizcesi (FR/IT/ES geçit sayfaları; metin "en anglais" diyor)."""
+    return arac_yol(kod if kod in arac_veri() else "en")
+
+
 def gecit_arac_baglanti(kod: str, g: dict) -> str:
     from urllib.parse import quote
-    return f'{arac_yol(kod)}?bas={g["lat"]:.5f},{g["lon"]:.5f}&amp;ad={quote(g["gad"])}'
+    return f'{gecit_arac_yol(kod)}?bas={g["lat"]:.5f},{g["lon"]:.5f}&amp;ad={quote(g["gad"])}'
 
 
 def _gecit_varyant(liste: list, g: dict, kaydir: int = 0) -> str:
@@ -2095,7 +2208,7 @@ def gecit_ust_tur(kod: str, g: dict, m: dict, p: dict) -> str:
     gm = m["gecit"]
     e = _html.escape
     return (f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{gecit_arac_baglanti(kod, g)}">{e(_gecit_varyant(gm["tur_ust"], g).format(**p))}</a>'
-            f' · <a href="{arac_yol(kod)}">{e(_gecit_varyant(gm["tur_ust_arac"], g, 1))}</a></p>')
+            f' · <a href="{gecit_arac_yol(kod)}">{e(_gecit_varyant(gm["tur_ust_arac"], g, 1))}</a></p>')
 
 
 def gecit_footer(kod: str) -> str:
@@ -2200,6 +2313,9 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
         satirlar.append((gm["b_il"], e(f'{g["il"]} / {g["ilce"]}' if g.get("ilce") else g["il"])))
     if g.get("alt"):
         satirlar.append((gm["b_alt"], e(", ".join(g["alt"]))))
+    yol_m = gecit_yol_metni(g, m)
+    if yol_m:
+        satirlar.append((gm["b_yol"], e(yol_m)))
     satirlar += [(gm["b_yuzey"], yuzey), (gm["b_kis"], e(p["kis"])),
                 (gm["b_konum"], f'<a href="{osm}" rel="noopener">{g["lat"]:.4f}, {g["lon"]:.4f}</a>'),
                 (gm["b_kaynak"], " · ".join(kaynaklar))]
@@ -2285,7 +2401,7 @@ def gecit_hub_govde(kod: str, h: dict, m: dict, ui: dict, metin: dict) -> tuple:
     govde = "\n".join([
         '<section class="section rehber-ust"><div class="wrap">', ekmek, f'<span class="eyebrow">{e(hm["eyebrow"])}</span>',
         f"<h1>{e(h1)}</h1>", f'<p class="section-lead">{e(lead)}</p>',
-        f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{arac_yol(kod)}">{e(m["gecit"]["tur_hub"])}</a></p>', "</div></section>",
+        f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{gecit_arac_yol(kod)}">{e(m["gecit"]["tur_hub"])}</a></p>', "</div></section>",
         '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">',
         gecit_tablo(kod, gecitler, m, ui),
         f'<section class="rehber-urun" aria-labelledby="urun-h2"><div><h2 id="urun-h2">Motoseyir</h2>'
@@ -2308,7 +2424,7 @@ def gecit_index_govde(kod: str, m: dict, ui: dict, metin: dict) -> tuple:
              f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}"><a href="{sayfa_yolu(kod, "index.html")}">{metin["nav_anasayfa"]}</a>'
              f' <span aria-hidden="true">›</span> <span aria-current="page">{m["ad"]}</span></nav>',
              f'<span class="eyebrow">{e(im["eyebrow"])}</span>', f'<h1>{e(im["h1"])}</h1>', f'<p class="section-lead">{e(im["lead"])}</p>',
-             f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{arac_yol(kod)}">{e(m["gecit"]["tur_hub"])}</a></p>', "</div></section>", '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
+             f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{gecit_arac_yol(kod)}">{e(m["gecit"]["tur_hub"])}</a></p>', "</div></section>", '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
     for bolge, h2a, pa in (("abd", "abd_h2", "abd_p"), ("alp", "alp_h2", "alp_p")):
         if bolge not in GECIT_KAPSAM[kod]:
             continue
@@ -2352,7 +2468,7 @@ def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekme
         yer = {"@type": "TouristAttraction", "@id": f"{url}#yer", "name": g["gad"], "url": url,
                "geo": {"@type": "GeoCoordinates", "latitude": round(g["lat"], 6), "longitude": round(g["lon"], 6), "elevation": g["rakimM"]},
                "sameAs": [g["kaynak"], f'https://www.openstreetmap.org/node/{g["osm"]}'] if "openstreetmap.org" not in g["kaynak"] else [g["kaynak"]],
-               "containedInPlace": {"@type": "Country", "name": g["ulkeler"][0]}}
+               "containedInPlace": {"@type": "Country", "name": gecit_veri()[kod]["metin"]["ulkeler"].get(g["ulkeler"][0], g["ulkeler"][0])}}
         diger = ([g["ad"]] if g["gad"] != g["ad"] else []) + [a for a in g.get("alt", []) if a != g["gad"]]
         if diger:
             yer["alternateName"] = diger[0] if len(diger) == 1 else diger
@@ -2387,26 +2503,29 @@ def gecit_sayfalari() -> list:
 
 
 def gecit_alternatifler(kod: str, tur: str, nesne) -> list:
-    """[(hreflang, yol)] — alp geçidi ve alp ülke listesi EN↔DE; geri kalan tek dilli."""
+    """[(hreflang, yol)] — alp geçidi, alp ülke listesi ve dizin sayfası GECIT_ALP_DILLERI arasında; ABD ve TR tek dilli."""
     if tur == "gecit" and nesne["bolge"] == "alp":
-        es = gecit_esi(kod, nesne)
-        if es:
-            yollar = {kod: gecit_yol(kod, nesne), es[0]: gecit_yol(es[0], es[1])}
-            return [(k, yollar[k]) for k in ("en", "de")]
+        es = gecit_esleri(nesne)
+        if len(es) > 1:
+            return [(k, gecit_yol(k, x)) for k, x in es.items()]
     if tur == "hub" and nesne["id"].startswith("alp-"):
-        yollar = {}
-        for k in ("en", "de"):
-            h = gecit_veri()[k]["hub"].get(nesne["id"])
+        yollar = []
+        for k in GECIT_ALP_DILLERI:
+            h = gecit_veri()[k]["hub"].get(nesne["id"]) if k in GECIT_KAPSAM else None
             if h:
-                yollar[k] = gecit_hub_yol(k, h)
-        if len(yollar) == 2:
-            return [(k, yollar[k]) for k in ("en", "de")]
+                yollar.append((k, gecit_hub_yol(k, h)))
+        if len(yollar) > 1:
+            return yollar
+    if tur == "index" and kod in GECIT_ALP_DILLERI:
+        return [(k, gecit_kok(k)) for k in GECIT_ALP_DILLERI if k in GECIT_KAPSAM]
     return []
 
 
 def gecit_sitemap() -> list:
     parca = []
     for kod, yol, tur, nesne in gecit_sayfalari():
+        if tur == "gecit" and not gecit_dizinlenir(nesne):
+            continue
         alt = gecit_alternatifler(kod, tur, nesne)
         satir = ["  <url>", f"    <loc>{ALAN}{yol}</loc>", f"    <lastmod>{gecit_tarih(kod, tur)}</lastmod>",
                  "    <changefreq>monthly</changefreq>", f'    <priority>{"0.6" if tur != "gecit" else "0.5"}</priority>']
@@ -2468,6 +2587,8 @@ def gecit_yaz() -> int:
                 return gecit_kok(k)
             return sayfa_yolu(k, "index.html")
         seo = rehber_seo_head({}, baslik_tam, aciklama, url, d["og"], False)
+        if tur == "gecit" and not gecit_dizinlenir(nesne):  # dizine girme eşiği (GECIT_KAPSAM üstündeki not)
+            seo = re.sub(r'<meta name="robots" content="[^"]*">', '<meta name="robots" content="noindex,follow">', seo)
         foto = KOK / "m" / "gecit" / f'{nesne["id"]}.webp' if tur == "gecit" else None
         if foto and foto.exists():  # paylaşım görseli geçidin fotoğrafı (boyutuyla)
             w, h = webp_boyut(foto)
@@ -2845,7 +2966,14 @@ def llms_txt() -> str:
             "- Price: the app and its routing are free to download and use; Pro is an auto-renewing in-app subscription. In the US Pro costs "
             "$8.99 a month, $22.99 for 3 months or $39.99 a year; prices differ by country and are shown in the app before purchase. "
             "There is no free trial.",
-            f"- Data: routes and maps are based on OpenStreetMap; sources and credits at {ALAN}/veri-kaynaklari/.", ""]
+            f"- Data: routes and maps are based on OpenStreetMap; sources and credits at {ALAN}/veri-kaynaklari/.",
+            # 4 Ara 2026 (GEO): özellik listesi sitedeki EN metinlerden (ozellikler/anasayfa); sürüm anasayfanın sürüm notlarından.
+            "- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, "
+            "direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about "
+            "passes that may be closed this month); group rides with live positions and a group intercom; AI CoRider, a voice assistant you talk "
+            "to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding.",
+            f"- Latest version listed on the site: {json.loads((DIL / 'anasayfa.en.json').read_text(encoding='utf-8'))['surumler'][0]['no']} "
+            f"({duz(json.loads((DIL / 'anasayfa.en.json').read_text(encoding='utf-8'))['surumler'][0]['tarih'])}); release notes at {ALAN}/en/#yenilikler.", ""]
     sat += ["## Main pages", ""]
     sat.append(f"- [Home]({ALAN}/en/): {k(en['aciklama'])}")
     sat.append(f"- [Features]({ALAN}/en/ozellikler.html): {k(en['oz_aciklama'])}")
@@ -2855,7 +2983,9 @@ def llms_txt() -> str:
         sat.append(f"- [Motorcycle route generator (web)]({ALAN}{arac_yol('en')}): {k(arac['en']['aciklama'])}")
     if "en" in tan:
         sat.append(f"- [Tour generator in the app]({ALAN}{tanitim_yol('en')}): {k(tan['en']['aciklama'])}")
-    sat.append(f"- [Mountain passes]({ALAN}/en/passes/): one page per pass in the US and the Alps with elevation, location, surface and usual closing months, from the app's own pass data.")
+    sat.append(f"- [Mountain passes]({ALAN}/en/passes/): one page per pass in the US and the Alps with elevation, road number, location, surface and usual closing months, from the app's own pass data. "
+               "Same Alpine pass pages in German, French, Italian and Spanish: " + ", ".join(f"{ALAN}{gecit_kok(k)}" for k in GECIT_ALP_DILLERI if k != "en" and k in GECIT_KAPSAM)
+               + f"; Turkish passes: {ALAN}{gecit_kok('tr')}")
     sat.append(f"- [Mountain passes in numbers]({ALAN}{ozel_yol('veri', 'en')}): original aggregate data from the Motoseyir pass database ({ozel_istatistik()['n']} passes, {len(ozel_istatistik()['ulke'])} countries): tables by region, country, elevation and winter closure, with a citation line and a CSV.")
     sat.append(f"- [About Motoseyir]({ALAN}{ozel_yol('hakkinda', 'en')}): who publishes the app and site, where the data comes from, how guides are written and corrected.")
     sat += ["", "## Guides (English)", "", f"- [All guides]({ALAN}{rehber_hub_yolu('en')}): {k(hub['en']['aciklama'])}"]
@@ -2881,6 +3011,167 @@ def llms_txt() -> str:
             f"- Privacy and support: {ALAN}/gizlilik/en/", ""]
     return "\n".join(sat)
 
+
+
+# ---------------------------------------------------------------------------------------------------------------------
+# LLMS-FULL.TXT (4 Ara 2026, GEO): llms.txt'nin işaret ettiği sayfaların TAM METNİ tek dosyada (yapay zekâ yanıt motorları için).
+# Kaynak, üretilmiş HTML'in <main> bölümü (görünür metin; menü/altbilgi/betik yok) → sade Markdown. Rehber yazıları bütün
+# dillerde (her biri kendi dilinde özgün), ürün sayfaları İngilizce + Türkçe, geçitler tek tabloda (sayfa başına bir satır).
+# Yeni içerik: llms.txt'ye giren her şey burada da kendiliğinden çıkar; elle düzenleme yok.
+# ---------------------------------------------------------------------------------------------------------------------
+from html.parser import HTMLParser as _HTMLParser
+
+
+class _MetinCikar(_HTMLParser):
+    ATLA = {"script", "style", "svg", "noscript", "video", "picture", "button", "form", "select", "template", "nav", "dialog"}
+    BLOK = {"p", "li", "h1", "h2", "h3", "h4", "tr", "dt", "dd", "figcaption", "blockquote", "summary", "section", "div", "table"}
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.ana = 0
+        self.atla = 0
+        self.satirlar: list = []
+        self.tampon: list = []
+        self.onek = ""
+        self.hucre: list = []
+        self.tablo = 0
+        self.atla_tag = ""
+
+    def _bosalt(self):
+        t = re.sub(r"\s+", " ", "".join(self.tampon)).strip()
+        if t:
+            self.satirlar.append(self.onek + t)
+        self.tampon, self.onek = [], ""
+
+    def handle_starttag(self, tag, attrs):
+        a = dict(attrs)
+        if tag == "main":
+            self.ana += 1
+        if not self.ana:
+            return
+        if self.atla:  # atlanan öğenin içindeyiz: yalnız aynı adlı iç içe öğeyi say
+            if tag == self.atla_tag:
+                self.atla += 1
+            return
+        if tag in self.ATLA or "hidden" in a or a.get("aria-hidden") == "true":
+            if tag not in ("br", "img", "input", "source", "meta", "link", "wbr", "hr"):
+                self.atla, self.atla_tag = 1, tag
+            return
+        if tag == "table":
+            self._bosalt()
+            self.tablo += 1
+        if tag in ("td", "th") and self.tablo:
+            self.tampon = []
+            return
+        if tag == "tr":
+            self.hucre = []
+            return
+        if tag in self.BLOK:
+            self._bosalt()
+            self.onek = {"h1": "# ", "h2": "## ", "h3": "### ", "h4": "#### ", "li": "- ", "dt": "**", "blockquote": "> "}.get(tag, "")
+        if tag == "br":
+            self.tampon.append(" ")
+
+    def handle_endtag(self, tag):
+        if not self.ana:
+            return
+        if self.atla:
+            if tag == self.atla_tag:
+                self.atla -= 1
+            return
+        if tag in ("td", "th") and self.tablo:
+            self.hucre.append(re.sub(r"\s+", " ", "".join(self.tampon)).strip().replace("|", "/"))
+            self.tampon = []
+            return
+        if tag == "tr" and self.tablo:
+            if self.hucre:
+                self.satirlar.append("| " + " | ".join(self.hucre) + " |")
+            self.hucre = []
+            return
+        if tag == "table":
+            self.tablo -= 1
+            return
+        if tag == "dt":
+            t = re.sub(r"\s+", " ", "".join(self.tampon)).strip()
+            if t:
+                self.satirlar.append(f"**{t}**")
+            self.tampon, self.onek = [], ""
+            return
+        if tag in self.BLOK:
+            self._bosalt()
+        if tag == "main":
+            self.ana -= 1
+
+    def handle_data(self, data):
+        if self.ana and not self.atla:
+            self.tampon.append(data)
+
+
+def sayfa_metni(yol: str) -> str:
+    """Üretilmiş sayfanın <main> metni, sade Markdown (aynı satır art arda tekrarlanmaz)."""
+    dosya = KOK / (yol.strip("/") + "/index.html" if yol.endswith("/") else yol.lstrip("/"))
+    if yol == "/":
+        dosya = KOK / "index.html"
+    c = _MetinCikar()
+    c.feed(dosya.read_text(encoding="utf-8"))
+    c._bosalt()
+    cikti, onceki = [], None
+    for sat in c.satirlar:
+        if sat == onceki:
+            continue
+        if sat.startswith("| ") and cikti and cikti[-1].startswith("| "):  # tablo satırları bitişik; başlıktan sonra ayraç
+            if "\n" not in cikti[-1]:
+                cikti[-1] += "\n|" + "---|" * cikti[-1].count(" | ") + "---|"
+            cikti[-1] += "\n" + sat
+        else:
+            cikti.append(sat)
+        onceki = sat
+    return "\n\n".join(cikti)
+
+
+def llms_full_txt() -> str:
+    hub, makale = rehber_veri()
+    sat = [llms_txt().rstrip(), "", "---", "",
+           "# Full text", "",
+           "Below is the visible text of the main Motoseyir pages, every guide in every language, and one table row per mountain pass page. "
+           f"Generated from the published HTML; each section starts with its canonical URL. Short index: {ALAN}/llms.txt", ""]
+
+    def bolum(baslik: str, yol: str):
+        sat.extend(["", "=" * 80, f"## {baslik}", f"URL: {ALAN}{yol}", "", sayfa_metni(yol), ""])
+
+    ana = [("Home (English)", "/en/"), ("Features (English)", "/en/ozellikler.html"), ("How to use Motoseyir (English)", "/en/nasil-yapilir.html"),
+           ("AI CoRider (English)", "/en/corider.html")]
+    if "en" in arac_veri():
+        ana.append(("Motorcycle route planner on the web (English)", arac_yol("en")))
+    if "en" in tanitim_veri():
+        ana.append(("Tour generator in the app (English)", tanitim_yol("en")))
+    ana += [("About Motoseyir (English)", ozel_yol("hakkinda", "en")), ("Mountain passes in numbers (English)", ozel_yol("veri", "en")),
+            ("Ana sayfa (Türkçe)", "/"), ("Özellikler (Türkçe)", "/ozellikler.html")]
+    for b, y in ana:
+        bolum(b, y)
+    for kod in hub:
+        for grup, m in sorted(makale.items(), key=lambda x: x[1].get(kod, {}).get("sira", 99)):
+            if kod in m:
+                bolum(f"{duz(m[kod]['h1'])} ({dil_bilgisi(kod)['ad']})", rehber_yol(kod, grup))
+    # geçitler: tek tablo
+    sat += ["", "=" * 80, "## Mountain pass pages (one row per page)", "",
+            "Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed' = months the road is usually closed to motor "
+            "vehicles, where known; road = OpenStreetMap road number on the summit. Data: Motoseyir pass list (© OpenStreetMap contributors, ODbL).", "",
+            "| Pass | Region | Elevation (m) | Usually closed | Road | URL |", "|---|---|---|---|---|---|"]
+    gorulen = set()
+    for kod in ("en", "tr"):
+        if kod not in GECIT_KAPSAM:
+            continue
+        m = gecit_veri()[kod]["metin"]
+        for g in gecit_veri()[kod]["gecitler"]:
+            if g["id"] in gorulen:
+                continue
+            gorulen.add(g["id"])
+            bolge = ", ".join(x[1] for x in g["hublar"])
+            kapali = f'{m["ay_kisa"][g["kapaliAylar"][0] - 1]}–{m["ay_kisa"][g["kapaliAylar"][1] - 1]}' if g.get("kapaliAylar") else ""
+            yol = ", ".join(gecit_yol_bilgisi(g).get("ref", []))
+            sat.append(f'| {g["gad_tam"]} | {bolge} | {g["rakimM"]} | {kapali} | {yol} | {ALAN}{gecit_yol(kod, g)} |')
+    return "\n".join(sat) + "\n"
 
 
 def main() -> None:
@@ -2964,13 +3255,14 @@ def main() -> None:
     yazilan += ozel_yaz()
     elle_kabuk_yaz()  # gizlilik / impressum / veri kaynakları: yalnız üst menü ve alt bilgi
 
-    (KOK / "sitemap.xml").write_text(sitemap(), encoding="utf-8")
+    sm = sitemap_yaz()
     (KOK / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     (KOK / "llms.txt").write_text(llms_txt(), encoding="utf-8")
+    (KOK / "llms-full.txt").write_text(llms_full_txt(), encoding="utf-8")
 
     diller = ", ".join(d["kod"] for d in DILLER)
     print(f"{yazilan} sayfa yazıldı — {len(DILLER)} dil ({diller}); bunların {rehber_yazilan}'i rehber, {arac_yazilan}'i araç sayfası, {gecit_yazilan}'i geçit sayfası")
-    print("sitemap.xml, robots.txt ve llms.txt yenilendi")
+    print("sitemap.xml (dizin: " + ", ".join(f"{a} {n}" for a, n in sm) + "), robots.txt, llms.txt ve llms-full.txt yenilendi")
 
 
 if __name__ == "__main__":

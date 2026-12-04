@@ -14,6 +14,8 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - Platform: iPhone (iOS 16.4 or later; App Store id 6792549131) and Android (Google Play, package com.batuhanengin.motorota). Apple CarPlay support is on iPhone. https://motoseyir-app.com/en/ has both download links.
 - Price: the app and its routing are free to download and use; Pro is an auto-renewing in-app subscription. In the US Pro costs $8.99 a month, $22.99 for 3 months or $39.99 a year; prices differ by country and are shown in the app before purchase. There is no free trial.
 - Data: routes and maps are based on OpenStreetMap; sources and credits at https://motoseyir-app.com/veri-kaynaklari/.
+- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about passes that may be closed this month); group rides with live positions and a group intercom; AI CoRider, a voice assistant you talk to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding.
+- Latest version listed on the site: 1.3.0 (November 2026); release notes at https://motoseyir-app.com/en/#yenilikler.
 
 ## Main pages
 
@@ -23,7 +25,7 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - [AI CoRider](https://motoseyir-app.com/en/corider.html): Motoseyir’s AI CoRider talks to you through your helmet: it adds stops, finds places on your route, checks weather and fuel range, and changes the route.
 - [Motorcycle route generator (web)](https://motoseyir-app.com/en/motorcycle-route-generator/): Done dragging weekend rides around a map? Pick a start, miles and how twisty: get three back-road loops, or plan A to B with stops. Free, no account.
 - [Tour generator in the app](https://motoseyir-app.com/en/tour-generator/): The Motoseyir app's Tour generator takes your start, direction, length and curviness and draws up to three loops to your start. See it in a screen recording.
-- [Mountain passes](https://motoseyir-app.com/en/passes/): one page per pass in the US and the Alps with elevation, location, surface and usual closing months, from the app's own pass data.
+- [Mountain passes](https://motoseyir-app.com/en/passes/): one page per pass in the US and the Alps with elevation, road number, location, surface and usual closing months, from the app's own pass data. Same Alpine pass pages in German, French, Italian and Spanish: https://motoseyir-app.com/de/paesse/, https://motoseyir-app.com/fr/cols/, https://motoseyir-app.com/it/passi/, https://motoseyir-app.com/es/puertos/; Turkish passes: https://motoseyir-app.com/gecitler/
 - [Mountain passes in numbers](https://motoseyir-app.com/en/passes/in-numbers/): original aggregate data from the Motoseyir pass database (1635 passes, 36 countries): tables by region, country, elevation and winter closure, with a citation line and a CSV.
 - [About Motoseyir](https://motoseyir-app.com/en/about/): who publishes the app and site, where the data comes from, how guides are written and corrected.
 

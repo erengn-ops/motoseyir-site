@@ -84,7 +84,7 @@
     "kis_var": "Usually closed to motor vehicles from {ay1} to {ay2}, going by the seasonal closure recorded for the road. Dates move with the snow every year, so check the road authority’s current notice before you go.",
     "kis_yok": "No seasonal closure is recorded for this road in our data. High roads can still close after snow, so check before you go.",
     "konum_osm": "on OpenStreetMap",
-    "rakim_not": "Elevation is the figure on the pass’s OpenStreetMap entry or its source page; the point is the summit on the road itself.",
+    "rakim_not": "Elevation is the figure on the pass’s OpenStreetMap entry or its source page; the point is the summit on the road itself. The road number is from OpenStreetMap.",
     "tur_h2": "Ride a loop over {ad}",
     "tur_p": "The web route planner opens with {ad} as the start point. Choose a direction, how long you want to ride and how twisty the roads should be, and it draws up to three round trips that come back to the pass. Send the one you like to your phone with a QR code and ride it in Motoseyir.",
     "tur_dugme": "Plan a loop over {ad}",
@@ -111,7 +111,9 @@
       "Motorcycle route generator"
     ],
     "tur_alt": "Open {ad} in the route planner and generate a loop",
-    "tur_hub": "Plan a motorcycle tour over these passes with the route planner"
+    "tur_hub": "Plan a motorcycle tour over these passes with the route planner",
+    "b_yol": "Road",
+    "ref_ch": "Swiss main road {n}"
   },
   "yonler": [
     "N",

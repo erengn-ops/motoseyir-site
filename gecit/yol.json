@@ -1,0 +1,5821 @@
+{
+ "kaynak": "OpenStreetMap (Overpass API), 2026-12-04",
+ "yollar": {
+  "agnello": {
+   "ref": [
+    "D 205t",
+    "SP251"
+   ]
+  },
+  "albula": {
+   "ad": [
+    "Via d'Alvra"
+   ]
+  },
+  "allos": {
+   "ref": [
+    "D 908"
+   ]
+  },
+  "arlberg": {
+   "ad": [
+    "Arlbergstraße"
+   ],
+   "ref": [
+    "B197"
+   ]
+  },
+  "beartooth": {
+   "ad": [
+    "Beartooth Highway"
+   ],
+   "ref": [
+    "US 212",
+    "FSR 154"
+   ]
+  },
+  "bernina": {
+   "ad": [
+    "Via dal Bernina"
+   ],
+   "ref": [
+    "29"
+   ]
+  },
+  "bielerhohe": {
+   "ad": [
+    "Silvretta Hochalpenstraße"
+   ]
+  },
+  "bonette": {
+   "ref": [
+    "M 64",
+    "M 2205"
+   ]
+  },
+  "buyuk-st-bernard": {
+   "ref": [
+    "21"
+   ]
+  },
+  "campolongo": {
+   "ref": [
+    "SP244"
+   ]
+  },
+  "caykavak": {
+   "ad": [
+    "Niğde-Ulukışla yolu"
+   ],
+   "ref": [
+    "D805"
+   ]
+  },
+  "cayolle": {
+   "ref": [
+    "D 2202",
+    "D 902"
+   ]
+  },
+  "cetibeli": {
+   "ad": [
+    "Marmaris Muğla Yolu"
+   ],
+   "ref": [
+    "D400"
+   ]
+  },
+  "croix-de-fer": {
+   "ad": [
+    "Route du Col de la Croix de Fer"
+   ],
+   "ref": [
+    "D 926"
+   ]
+  },
+  "dead-indian": {
+   "ad": [
+    "Chief Joseph Highway"
+   ],
+   "ref": [
+    "WY 296"
+   ]
+  },
+  "falzarego": {
+   "ref": [
+    "SR48"
+   ]
+  },
+  "fedaia": {
+   "ref": [
+    "SS641"
+   ]
+  },
+  "fluela": {
+   "ad": [
+    "Via Pass dal Flüela"
+   ],
+   "ref": [
+    "28"
+   ]
+  },
+  "furka": {
+   "ad": [
+    "Furkastrasse"
+   ],
+   "ref": [
+    "19"
+   ]
+  },
+  "galibier": {
+   "ad": [
+    "Route du Galibier"
+   ],
+   "ref": [
+    "D 902 B"
+   ]
+  },
+  "gardena": {
+   "ref": [
+    "SS243"
+   ]
+  },
+  "gavia": {
+   "ref": [
+    "SS300"
+   ]
+  },
+  "giau": {
+   "ref": [
+    "SP638"
+   ]
+  },
+  "gotthard": {
+   "ad": [
+    "Nuova strada del Passo del San Gottardo"
+   ],
+   "ref": [
+    "2"
+   ]
+  },
+  "grimsel": {
+   "ad": [
+    "Grimselstrasse"
+   ],
+   "ref": [
+    "6"
+   ]
+  },
+  "guzeldere": {
+   "ad": [
+    "32 Viraj Güzeldere Geçidi"
+   ]
+  },
+  "hahntennjoch": {
+   "ad": [
+    "Hahntennjochstraße"
+   ],
+   "ref": [
+    "L72"
+   ]
+  },
+  "hochtor": {
+   "ad": [
+    "Großglockner Hochalpenstraße"
+   ]
+  },
+  "ilgaz": {
+   "ad": [
+    "Kastamonu-Çankırı Yolu"
+   ],
+   "ref": [
+    "37-53"
+   ]
+  },
+  "independence": {
+   "ref": [
+    "CO 82"
+   ]
+  },
+  "iseran": {
+   "ref": [
+    "D 902"
+   ]
+  },
+  "izoard": {
+   "ad": [
+    "Route du Col d'Izoard"
+   ],
+   "ref": [
+    "D 902"
+   ]
+  },
+  "jaufen": {
+   "ad": [
+    "Jaufenstraße - Via Passo Giovo",
+    "Jaufenpass-Straße - Via Passo Giovo"
+   ],
+   "ref": [
+    "SS44"
+   ]
+  },
+  "julier": {
+   "ad": [
+    "Via dal Güglia"
+   ],
+   "ref": [
+    "3"
+   ]
+  },
+  "karabet": {
+   "ref": [
+    "65-51"
+   ]
+  },
+  "kizildag": {
+   "ad": [
+    "Erzincan - Sivas Yolu"
+   ],
+   "ref": [
+    "D200"
+   ]
+  },
+  "klausen": {
+   "ad": [
+    "Klausenstrasse"
+   ],
+   "ref": [
+    "17"
+   ]
+  },
+  "kolsuz": {
+   "ad": [
+    "Niğde-Ulukışla yolu"
+   ],
+   "ref": [
+    "D805"
+   ]
+  },
+  "kop": {
+   "ad": [
+    "Bayburt - Erzurum Yolu"
+   ],
+   "ref": [
+    "D915"
+   ]
+  },
+  "kucuk-st-bernard": {
+   "ref": [
+    "D 1090"
+   ]
+  },
+  "kuhtai": {
+   "ad": [
+    "Kühtaistraße"
+   ],
+   "ref": [
+    "L13"
+   ]
+  },
+  "lautaret": {
+   "ref": [
+    "D 1091"
+   ]
+  },
+  "loveland": {
+   "ref": [
+    "US 6"
+   ]
+  },
+  "lukmanier": {
+   "ad": [
+    "Via Lucmagn"
+   ],
+   "ref": [
+    "416"
+   ]
+  },
+  "madeleine": {
+   "ad": [
+    "Route du Col de la Madeleine"
+   ],
+   "ref": [
+    "D 213"
+   ]
+  },
+  "maloja": {
+   "ad": [
+    "Strada Cantonale",
+    "Via Ca d'Maté"
+   ],
+   "ref": [
+    "3"
+   ]
+  },
+  "milner": {
+   "ad": [
+    "Trail Ridge Road"
+   ],
+   "ref": [
+    "US 34"
+   ]
+  },
+  "monarch": {
+   "ad": [
+    "US 50"
+   ],
+   "ref": [
+    "US 50"
+   ]
+  },
+  "mont-cenis": {
+   "ref": [
+    "D 1006"
+   ]
+  },
+  "mortirolo": {
+   "ref": [
+    "SS42 dir/A"
+   ]
+  },
+  "nufenen": {
+   "ad": [
+    "Strada del Passo della Novena"
+   ],
+   "ref": [
+    "413"
+   ]
+  },
+  "oberalp": {
+   "ad": [
+    "Oberalppass"
+   ],
+   "ref": [
+    "19"
+   ]
+  },
+  "ofen": {
+   "ad": [
+    "Via Pass dal Fuorn"
+   ],
+   "ref": [
+    "28"
+   ]
+  },
+  "osm-1001124683": {
+   "ad": [
+    "St.Georgnerstraße",
+    "Treffling"
+   ],
+   "ref": [
+    "L6196",
+    "L88"
+   ]
+  },
+  "osm-1007838994": {
+   "ad": [
+    "Schneebergstraße"
+   ],
+   "ref": [
+    "B26"
+   ]
+  },
+  "osm-1009727673": {
+   "ad": [
+    "Martinsbrucker Straße"
+   ],
+   "ref": [
+    "B185"
+   ]
+  },
+  "osm-10127591373": {
+   "ad": [
+    "Apache Pass Road"
+   ]
+  },
+  "osm-10127648990": {
+   "ad": [
+    "Quartzsite–Wickenburg Highway"
+   ],
+   "ref": [
+    "US 60"
+   ]
+  },
+  "osm-10127919922": {
+   "ad": [
+    "Bixby Road"
+   ]
+  },
+  "osm-10127941079": {
+   "ad": [
+    "Redington Road"
+   ],
+   "ref": [
+    "FR 371"
+   ]
+  },
+  "osm-10127984234": {
+   "ad": [
+    "County Road 38"
+   ],
+   "ref": [
+    "CR 38",
+    "FR 60"
+   ]
+  },
+  "osm-10128034275": {
+   "ref": [
+    "CO 96"
+   ]
+  },
+  "osm-10128084743": {
+   "ref": [
+    "US 160"
+   ]
+  },
+  "osm-10128117373": {
+   "ad": [
+    "Flat Tops Scenic Byway"
+   ],
+   "ref": [
+    "CR 8"
+   ]
+  },
+  "osm-10128130659": {
+   "ad": [
+    "South State Highway 67"
+   ],
+   "ref": [
+    "CO 67"
+   ]
+  },
+  "osm-10128131320": {
+   "ad": [
+    "Highway 7"
+   ],
+   "ref": [
+    "CO 7"
+   ]
+  },
+  "osm-10147402846": {
+   "ref": [
+    "CO 9"
+   ]
+  },
+  "osm-10151331208": {
+   "ad": [
+    "Guanella Pass Road"
+   ],
+   "ref": [
+    "CR 381"
+   ]
+  },
+  "osm-10151377988": {
+   "ref": [
+    "CO 17"
+   ]
+  },
+  "osm-10151380014": {
+   "ad": [
+    "Resolution Road"
+   ],
+   "ref": [
+    "FR 702"
+   ]
+  },
+  "osm-10151518729": {
+   "ad": [
+    "Shrine Pass Road"
+   ],
+   "ref": [
+    "CR 293",
+    "FR 709.1"
+   ]
+  },
+  "osm-10154197254": {
+   "ref": [
+    "US 24"
+   ]
+  },
+  "osm-10154261590": {
+   "ad": [
+    "West U.S. Highway 160"
+   ],
+   "ref": [
+    "US 160"
+   ]
+  },
+  "osm-10154264141": {
+   "ad": [
+    "Richard B. Russell Scenic Highway"
+   ],
+   "ref": [
+    "GA 348"
+   ]
+  },
+  "osm-10154349842": {
+   "ref": [
+    "MT 87"
+   ]
+  },
+  "osm-10154368873": {
+   "ref": [
+    "US 95"
+   ]
+  },
+  "osm-10156892938": {
+   "ad": [
+    "Fandango Pass Road"
+   ]
+  },
+  "osm-10156952015": {
+   "ref": [
+    "CA 299"
+   ]
+  },
+  "osm-10156961598": {
+   "ad": [
+    "Raywood Flat Road"
+   ]
+  },
+  "osm-10157029202": {
+   "ad": [
+    "Panoche Road"
+   ],
+   "ref": [
+    "CR J1"
+   ]
+  },
+  "osm-10157029671": {
+   "ad": [
+    "Angeles Forest Highway"
+   ],
+   "ref": [
+    "CR N3",
+    "FH 59"
+   ]
+  },
+  "osm-10157067314": {
+   "ref": [
+    "CA 38"
+   ]
+  },
+  "osm-10157070974": {
+   "ad": [
+    "Tehachapi Willow Springs Road"
+   ]
+  },
+  "osm-10157087697": {
+   "ad": [
+    "Pigeon Pass Road"
+   ]
+  },
+  "osm-10157142907": {
+   "ad": [
+    "Chumash Highway"
+   ],
+   "ref": [
+    "CA 154"
+   ]
+  },
+  "osm-10157153506": {
+   "ad": [
+    "Route 79"
+   ],
+   "ref": [
+    "CA 79"
+   ]
+  },
+  "osm-10157171548": {
+   "ad": [
+    "Sherman Pass Road"
+   ],
+   "ref": [
+    "FR 22S05"
+   ]
+  },
+  "osm-10157212938": {
+   "ad": [
+    "Yerba Buena Road"
+   ]
+  },
+  "osm-10157218787": {
+   "ad": [
+    "Bear River Road"
+   ],
+   "ref": [
+    "ME 26"
+   ]
+  },
+  "osm-10157234309": {
+   "ad": [
+    "Mount Rose Highway"
+   ],
+   "ref": [
+    "SR 431"
+   ]
+  },
+  "osm-10157235172": {
+   "ref": [
+    "ME 113"
+   ]
+  },
+  "osm-10157272116": {
+   "ad": [
+    "Patrick Daily Memorial Highway"
+   ],
+   "ref": [
+    "US 50"
+   ]
+  },
+  "osm-10157285670": {
+   "ad": [
+    "Crawford Notch Road"
+   ],
+   "ref": [
+    "US 302"
+   ]
+  },
+  "osm-10157331256": {
+   "ad": [
+    "Lost River Road"
+   ],
+   "ref": [
+    "NH 112"
+   ]
+  },
+  "osm-10157331983": {
+   "ad": [
+    "Kancamagus Highway"
+   ],
+   "ref": [
+    "NH 112"
+   ]
+  },
+  "osm-10168468874": {
+   "ad": [
+    "NM 38"
+   ],
+   "ref": [
+    "NM 38"
+   ]
+  },
+  "osm-10168487659": {
+   "ref": [
+    "US 64"
+   ]
+  },
+  "osm-10168515437": {
+   "ad": [
+    "New Mexico State Highway 134"
+   ],
+   "ref": [
+    "NM 134"
+   ]
+  },
+  "osm-10168555541": {
+   "ad": [
+    "State Route 42"
+   ],
+   "ref": [
+    "NY 42"
+   ]
+  },
+  "osm-10168614835": {
+   "ad": [
+    "State Route 214"
+   ],
+   "ref": [
+    "NY 214"
+   ]
+  },
+  "osm-10168648213": {
+   "ad": [
+    "State Highway 80 South"
+   ],
+   "ref": [
+    "NC 80"
+   ]
+  },
+  "osm-10168655073": {
+   "ad": [
+    "Blue Ridge Parkway"
+   ]
+  },
+  "osm-10168661516": {
+   "ad": [
+    "Ox Creek Road"
+   ]
+  },
+  "osm-10168799959": {
+   "ref": [
+    "US 64"
+   ]
+  },
+  "osm-10169152497": {
+   "ad": [
+    "Klamath Falls-Lakeview Highway"
+   ],
+   "ref": [
+    "OR 140"
+   ]
+  },
+  "osm-10169200987": {
+   "ad": [
+    "Lytle Boulevard"
+   ]
+  },
+  "osm-10171412843": {
+   "ad": [
+    "Klamath Falls-Lakeview Highway"
+   ],
+   "ref": [
+    "OR 140"
+   ]
+  },
+  "osm-10171433368": {
+   "ad": [
+    "John Day Highway"
+   ],
+   "ref": [
+    "US 26"
+   ]
+  },
+  "osm-10171490550": {
+   "ad": [
+    "Green Springs Highway"
+   ],
+   "ref": [
+    "OR 66"
+   ]
+  },
+  "osm-10171490983": {
+   "ref": [
+    "US 395"
+   ]
+  },
+  "osm-10175705648": {
+   "ad": [
+    "Fremont Highway"
+   ],
+   "ref": [
+    "OR 31"
+   ]
+  },
+  "osm-10175893821": {
+   "ad": [
+    "State Highway 58"
+   ],
+   "ref": [
+    "OR 58"
+   ]
+  },
+  "osm-10185910647": {
+   "ad": [
+    "US Highway 85"
+   ],
+   "ref": [
+    "US 85"
+   ]
+  },
+  "osm-10185919832": {
+   "ad": [
+    "State Highway 173 North"
+   ],
+   "ref": [
+    "TX 173"
+   ]
+  },
+  "osm-10185919833": {
+   "ad": [
+    "State Highway 163"
+   ],
+   "ref": [
+    "TX 163"
+   ]
+  },
+  "osm-10185928070": {
+   "ad": [
+    "US Highway 62"
+   ],
+   "ref": [
+    "US 62",
+    "US 180"
+   ]
+  },
+  "osm-10188385134": {
+   "ref": [
+    "TX 17"
+   ]
+  },
+  "osm-10188390574": {
+   "ad": [
+    "Mirror Lake Highway"
+   ],
+   "ref": [
+    "SR 150"
+   ]
+  },
+  "osm-10188411259": {
+   "ad": [
+    "State Street"
+   ],
+   "ref": [
+    "US 6"
+   ]
+  },
+  "osm-10188420110": {
+   "ad": [
+    "U.S. Route 4"
+   ],
+   "ref": [
+    "US 4"
+   ]
+  },
+  "osm-10188462166": {
+   "ad": [
+    "Maury River Road"
+   ],
+   "ref": [
+    "VA 39"
+   ]
+  },
+  "osm-10196810129": {
+   "ad": [
+    "Coulee Corridor"
+   ],
+   "ref": [
+    "SR 155"
+   ]
+  },
+  "osm-10217262152": {
+   "ad": [
+    "Highway 28"
+   ],
+   "ref": [
+    "WY 28"
+   ]
+  },
+  "osm-10313218183": {
+   "ad": [
+    "Route du Col de la Croix Fry"
+   ],
+   "ref": [
+    "D 16"
+   ]
+  },
+  "osm-1041131280": {
+   "ad": [
+    "Yildizeli-Çırçır yolu"
+   ],
+   "ref": [
+    "58-79"
+   ]
+  },
+  "osm-1041131751": {
+   "ad": [
+    "Yildizeli-Çırçır yolu"
+   ],
+   "ref": [
+    "58-79"
+   ]
+  },
+  "osm-1074627016": {
+   "ref": [
+    "29-29",
+    "24-02"
+   ]
+  },
+  "osm-1074628153": {
+   "ref": [
+    "24-02"
+   ]
+  },
+  "osm-10941406646": {
+   "ref": [
+    "St 2006"
+   ]
+  },
+  "osm-1099522969": {
+   "ad": [
+    "Siirt - Pervari yolu"
+   ],
+   "ref": [
+    "56-03"
+   ]
+  },
+  "osm-1102704120": {
+   "ad": [
+    "Route du Col des Mosses"
+   ],
+   "ref": [
+    "11"
+   ]
+  },
+  "osm-1103329420": {
+   "ref": [
+    "73-25"
+   ]
+  },
+  "osm-110480963": {
+   "ad": [
+    "Mather Memorial Parkway"
+   ],
+   "ref": [
+    "SR 123",
+    "SR 410"
+   ]
+  },
+  "osm-11048486878": {
+   "ad": [
+    "Route du Grand Colombier"
+   ],
+   "ref": [
+    "D 120"
+   ]
+  },
+  "osm-1108624652": {
+   "ad": [
+    "South Highway 149"
+   ],
+   "ref": [
+    "CO 149"
+   ]
+  },
+  "osm-1108889451": {
+   "ad": [
+    "Yüksekova-Şemdinli yolu"
+   ],
+   "ref": [
+    "30-26"
+   ]
+  },
+  "osm-1108889485": {
+   "ad": [
+    "Yüksekova - Şemdinli Yolu"
+   ],
+   "ref": [
+    "30-26"
+   ]
+  },
+  "osm-11124710955": {
+   "ad": [
+    "Hochrindl Straße"
+   ],
+   "ref": [
+    "L65"
+   ]
+  },
+  "osm-1116355219": {
+   "ad": [
+    "Route du Logis du Pin"
+   ],
+   "ref": [
+    "D 21"
+   ]
+  },
+  "osm-1116386810": {
+   "ad": [
+    "Marshall Pass Road"
+   ],
+   "ref": [
+    "CR XX32",
+    "FR 200",
+    "FR 243"
+   ]
+  },
+  "osm-1126287547": {
+   "ad": [
+    "Route des Agittes"
+   ]
+  },
+  "osm-1133717506": {
+   "ad": [
+    "Route de la Festinière"
+   ],
+   "ref": [
+    "D 529"
+   ]
+  },
+  "osm-11484332570": {
+   "ad": [
+    "National Forest Development Road 053 Trail"
+   ]
+  },
+  "osm-1151403471": {
+   "ad": [
+    "Tenth Mountain Division Memorial Highway"
+   ],
+   "ref": [
+    "US 24"
+   ]
+  },
+  "osm-1153557554": {
+   "ad": [
+    "Corona Pass Road"
+   ],
+   "ref": [
+    "CR 80",
+    "FR 149"
+   ]
+  },
+  "osm-11544257831": {
+   "ad": [
+    "Route du Relais"
+   ],
+   "ref": [
+    "D 42"
+   ]
+  },
+  "osm-1163514761": {
+   "ad": [
+    "Seetal"
+   ],
+   "ref": [
+    "B96"
+   ]
+  },
+  "osm-11652856795": {
+   "ref": [
+    "SP62"
+   ]
+  },
+  "osm-1170127430": {
+   "ref": [
+    "33-62"
+   ]
+  },
+  "osm-1175691103": {
+   "ad": [
+    "Route de la Mure"
+   ],
+   "ref": [
+    "D 114"
+   ]
+  },
+  "osm-11774073241": {
+   "ref": [
+    "L101"
+   ]
+  },
+  "osm-11816615115": {
+   "ad": [
+    "Ghöchstrasse"
+   ]
+  },
+  "osm-11915747984": {
+   "ad": [
+    "Kreuzner Straße"
+   ],
+   "ref": [
+    "L33"
+   ]
+  },
+  "osm-11917402132": {
+   "ad": [
+    "Doğanhisar - Hüyük yolu"
+   ],
+   "ref": [
+    "42-81"
+   ]
+  },
+  "osm-11917519589": {
+   "ad": [
+    "Seydişehir-Bozkır yolu"
+   ],
+   "ref": [
+    "D340"
+   ]
+  },
+  "osm-1194129586": {
+   "ref": [
+    "D 53b"
+   ]
+  },
+  "osm-1195363123": {
+   "ad": [
+    "Route de Cuvillat"
+   ],
+   "ref": [
+    "D 57a"
+   ]
+  },
+  "osm-1203608889": {
+   "ad": [
+    "Kaşköy - Mahmat yolu"
+   ]
+  },
+  "osm-1207962214": {
+   "ref": [
+    "B70"
+   ]
+  },
+  "osm-12083308515": {
+   "ad": [
+    "Leberstraße"
+   ]
+  },
+  "osm-12118432729": {
+   "ad": [
+    "Thierseestraße"
+   ],
+   "ref": [
+    "L37"
+   ]
+  },
+  "osm-12121199948": {
+   "ad": [
+    "Death Valley Scenic Byway"
+   ],
+   "ref": [
+    "CA 190",
+    "CA 178"
+   ]
+  },
+  "osm-1213392657": {
+   "ad": [
+    "Zara - Divriği Yolu"
+   ],
+   "ref": [
+    "58-09"
+   ]
+  },
+  "osm-1219798170": {
+   "ad": [
+    "Wiener Straße"
+   ],
+   "ref": [
+    "B1"
+   ]
+  },
+  "osm-123064732": {
+   "ad": [
+    "Angeles Crest Highway"
+   ],
+   "ref": [
+    "CA 2",
+    "FH 61"
+   ]
+  },
+  "osm-1234189768": {
+   "ad": [
+    "Route de la Forêt"
+   ],
+   "ref": [
+    "D 70"
+   ]
+  },
+  "osm-12408104262": {
+   "ad": [
+    "Kağızman - Kars Yolu"
+   ],
+   "ref": [
+    "D 965"
+   ]
+  },
+  "osm-1248919282": {
+   "ad": [
+    "East Entrance Road"
+   ]
+  },
+  "osm-12509820117": {
+   "ad": [
+    "Sibratsgfäller Straße"
+   ],
+   "ref": [
+    "L24"
+   ]
+  },
+  "osm-1251838509": {
+   "ad": [
+    "Hauptstraße - Via Nazionale"
+   ],
+   "ref": [
+    "SS40"
+   ]
+  },
+  "osm-1256098859": {
+   "ad": [
+    "Panoramastrasse"
+   ]
+  },
+  "osm-12569523200": {
+   "ad": [
+    "Route de Frangy"
+   ],
+   "ref": [
+    "D 2"
+   ]
+  },
+  "osm-1257377089": {
+   "ad": [
+    "Auf der Wetterlucken"
+   ],
+   "ref": [
+    "L5232"
+   ]
+  },
+  "osm-12618669871": {
+   "ad": [
+    "Great Basin Highway"
+   ],
+   "ref": [
+    "US 6",
+    "US 50",
+    "US 93"
+   ]
+  },
+  "osm-12639409475": {
+   "ad": [
+    "Route du Valromey"
+   ],
+   "ref": [
+    "D 31"
+   ]
+  },
+  "osm-127025215": {
+   "ref": [
+    "ID 75"
+   ]
+  },
+  "osm-1271953491": {
+   "ref": [
+    "B72"
+   ]
+  },
+  "osm-1272573256": {
+   "ref": [
+    "D 3"
+   ]
+  },
+  "osm-127294714": {
+   "ad": [
+    "Pearl Road",
+    "Payette River Scenic Byway"
+   ],
+   "ref": [
+    "ID 55"
+   ]
+  },
+  "osm-1273238237": {
+   "ref": [
+    "07-55"
+   ]
+  },
+  "osm-1280371583": {
+   "ad": [
+    "Bundesstraße"
+   ],
+   "ref": [
+    "L118"
+   ]
+  },
+  "osm-128638394": {
+   "ref": [
+    "US 93"
+   ]
+  },
+  "osm-129993787": {
+   "ad": [
+    "Via Monte Piana"
+   ],
+   "ref": [
+    "SP49"
+   ]
+  },
+  "osm-130324807": {
+   "ad": [
+    "Railroad Canyon Road"
+   ],
+   "ref": [
+    "ID 29"
+   ]
+  },
+  "osm-1311792321": {
+   "ad": [
+    "Weißensee Straße"
+   ],
+   "ref": [
+    "B87"
+   ]
+  },
+  "osm-1319381346": {
+   "ad": [
+    "Gampenpassstraße - Strada statale 238 del Passo di Palade"
+   ],
+   "ref": [
+    "SS238"
+   ]
+  },
+  "osm-1321749207": {
+   "ad": [
+    "Schaidasattelstraße"
+   ],
+   "ref": [
+    "L108"
+   ]
+  },
+  "osm-132470103": {
+   "ad": [
+    "Route de Palaquit",
+    "Route du Col de Porte"
+   ],
+   "ref": [
+    "D 57",
+    "D 512"
+   ]
+  },
+  "osm-1334790141": {
+   "ad": [
+    "Four A Ridge Road",
+    "Douglas Pass Road"
+   ],
+   "ref": [
+    "CR 256",
+    "CO 139"
+   ]
+  },
+  "osm-1339478383": {
+   "ad": [
+    "Wurzenpassstraße"
+   ],
+   "ref": [
+    "B109"
+   ]
+  },
+  "osm-13416715713": {
+   "ref": [
+    "St 2376"
+   ]
+  },
+  "osm-13455791093": {
+   "ad": [
+    "Barstow Freeway / Mojave Freeway"
+   ],
+   "ref": [
+    "I 15",
+    "US 66 Hist",
+    "US 91 Hist"
+   ]
+  },
+  "osm-1346364888": {
+   "ad": [
+    "Route de Gap"
+   ],
+   "ref": [
+    "D 942A"
+   ]
+  },
+  "osm-1351800467": {
+   "ad": [
+    "Dachensteinstraße",
+    "Schlossackerweg"
+   ],
+   "ref": [
+    "L4075"
+   ]
+  },
+  "osm-1357672739": {
+   "ref": [
+    "L102"
+   ]
+  },
+  "osm-1365263015": {
+   "ref": [
+    "LS/SP64"
+   ]
+  },
+  "osm-13702163127": {
+   "ref": [
+    "B54"
+   ]
+  },
+  "osm-1375243562": {
+   "ad": [
+    "Strada Statale 620 del Passo di Lavazè"
+   ],
+   "ref": [
+    "SS620"
+   ]
+  },
+  "osm-1378890953": {
+   "ad": [
+    "Batman-Mardin yolu"
+   ],
+   "ref": [
+    "D955"
+   ]
+  },
+  "osm-1379047535": {
+   "ad": [
+    "Route du Col des Moises"
+   ],
+   "ref": [
+    "D 246"
+   ]
+  },
+  "osm-137929": {
+   "ad": [
+    "Route de la Chartreuse",
+    "Route de la Frette",
+    "Route de Chartreuse"
+   ],
+   "ref": [
+    "D 512",
+    "D 57f"
+   ]
+  },
+  "osm-1383644067": {
+   "ref": [
+    "D 1"
+   ]
+  },
+  "osm-1390050648": {
+   "ad": [
+    "Kunkelsstrasse"
+   ]
+  },
+  "osm-1390910138": {
+   "ref": [
+    "SP347"
+   ]
+  },
+  "osm-139349436": {
+   "ad": [
+    "Warm Springs Road"
+   ],
+   "ref": [
+    "SR 375"
+   ]
+  },
+  "osm-1401212974": {
+   "ad": [
+    "Nockalmstraße"
+   ]
+  },
+  "osm-1408016576": {
+   "ad": [
+    "Route Nationale 203"
+   ],
+   "ref": [
+    "D 1203"
+   ]
+  },
+  "osm-141477602": {
+   "ad": [
+    "Borgata Cima Sappada"
+   ],
+   "ref": [
+    "SR355"
+   ]
+  },
+  "osm-1417747629": {
+   "ad": [
+    "Glaubenbergstrasse"
+   ]
+  },
+  "osm-14205294": {
+   "ad": [
+    "Radlingstraße"
+   ],
+   "ref": [
+    "L731"
+   ]
+  },
+  "osm-14208120": {
+   "ref": [
+    "B145"
+   ]
+  },
+  "osm-1434204855": {
+   "ref": [
+    "219"
+   ]
+  },
+  "osm-14390072": {
+   "ref": [
+    "St 2077"
+   ]
+  },
+  "osm-1439237561": {
+   "ad": [
+    "Fernpassstraße"
+   ],
+   "ref": [
+    "B179"
+   ]
+  },
+  "osm-1447878404": {
+   "ref": [
+    "A 96"
+   ]
+  },
+  "osm-1447975551": {
+   "ad": [
+    "Am Reisch"
+   ],
+   "ref": [
+    "B164"
+   ]
+  },
+  "osm-1448592327": {
+   "ref": [
+    "US 285"
+   ]
+  },
+  "osm-1456037442": {
+   "ad": [
+    "Brünigpassstrasse"
+   ],
+   "ref": [
+    "4"
+   ]
+  },
+  "osm-1456748165": {
+   "ad": [
+    "Prättigauerstrasse"
+   ],
+   "ref": [
+    "28"
+   ]
+  },
+  "osm-146282344": {
+   "ad": [
+    "Deliktaş yolu"
+   ],
+   "ref": [
+    "58-36"
+   ]
+  },
+  "osm-1475352806": {
+   "ad": [
+    "Stossstrasse"
+   ],
+   "ref": [
+    "448"
+   ]
+  },
+  "osm-147748361": {
+   "ad": [
+    "Pyhrnpass Straße"
+   ],
+   "ref": [
+    "B138"
+   ]
+  },
+  "osm-147951297": {
+   "ad": [
+    "Riedbergstraße"
+   ],
+   "ref": [
+    "OA 9"
+   ]
+  },
+  "osm-148391791": {
+   "ref": [
+    "L110"
+   ]
+  },
+  "osm-1485137013": {
+   "ad": [
+    "Via Monte Ceneri"
+   ],
+   "ref": [
+    "2"
+   ]
+  },
+  "osm-1493329408": {
+   "ref": [
+    "L131"
+   ]
+  },
+  "osm-1496658778": {
+   "ad": [
+    "Hauptstrasse"
+   ],
+   "ref": [
+    "2"
+   ]
+  },
+  "osm-1498614257": {
+   "ad": [
+    "Strada Statale 421 dei Laghi di Molveno e Tenno"
+   ],
+   "ref": [
+    "SS421"
+   ]
+  },
+  "osm-1506831958": {
+   "ad": [
+    "Passstraße"
+   ],
+   "ref": [
+    "B 308"
+   ]
+  },
+  "osm-15175926": {
+   "ad": [
+    "Route de Léoncel"
+   ],
+   "ref": [
+    "D 68"
+   ]
+  },
+  "osm-1533696169": {
+   "ad": [
+    "Pragelstrasse"
+   ]
+  },
+  "osm-1536873702": {
+   "ad": [
+    "Strada Provinciale 14 dell'Alta Valpantena"
+   ]
+  },
+  "osm-1538607731": {
+   "ref": [
+    "SP79"
+   ]
+  },
+  "osm-15592697": {
+   "ref": [
+    "L134"
+   ]
+  },
+  "osm-1564380193": {
+   "ad": [
+    "Berwang Namloser Straße"
+   ],
+   "ref": [
+    "L21"
+   ]
+  },
+  "osm-156494494": {
+   "ad": [
+    "State Highway 130"
+   ],
+   "ref": [
+    "WY 130"
+   ]
+  },
+  "osm-156743096": {
+   "ad": [
+    "Corso Roma"
+   ],
+   "ref": [
+    "SS39"
+   ]
+  },
+  "osm-157611966": {
+   "ad": [
+    "Parkersburg Turnpike"
+   ],
+   "ref": [
+    "VA 42"
+   ]
+  },
+  "osm-1578133993": {
+   "ad": [
+    "Strada Provinciale del Monte Baldo"
+   ],
+   "ref": [
+    "SP8"
+   ]
+  },
+  "osm-1589707950": {
+   "ref": [
+    "229.4"
+   ]
+  },
+  "osm-1604293776": {
+   "ad": [
+    "Dorf",
+    "Hauptstrasse"
+   ],
+   "ref": [
+    "16"
+   ]
+  },
+  "osm-1604574991": {
+   "ad": [
+    "Metnitztal Straße"
+   ],
+   "ref": [
+    "L62"
+   ]
+  },
+  "osm-1612338085": {
+   "ad": [
+    "Wasserfluhstrasse"
+   ],
+   "ref": [
+    "8"
+   ]
+  },
+  "osm-1618583411": {
+   "ad": [
+    "Hengstpassstraße"
+   ],
+   "ref": [
+    "L550"
+   ]
+  },
+  "osm-1625394317": {
+   "ref": [
+    "B20"
+   ]
+  },
+  "osm-1626728615": {
+   "ref": [
+    "B90",
+    "SP110"
+   ]
+  },
+  "osm-1628008667": {
+   "ad": [
+    "Notschrei Passhöhe"
+   ],
+   "ref": [
+    "L 126"
+   ]
+  },
+  "osm-1629931363": {
+   "ad": [
+    "Niğde - Çiftlik yolu"
+   ],
+   "ref": [
+    "51-76"
+   ]
+  },
+  "osm-1639345922": {
+   "ad": [
+    "Etzel"
+   ]
+  },
+  "osm-1641022409": {
+   "ad": [
+    "Strada statale del Tonale e della Mendola"
+   ],
+   "ref": [
+    "SS42"
+   ]
+  },
+  "osm-1647528956": {
+   "ad": [
+    "Nez Perce National Historic Trail"
+   ],
+   "ref": [
+    "MT 43"
+   ]
+  },
+  "osm-1673236865": {
+   "ad": [
+    "Route du Mont-Ventoux"
+   ],
+   "ref": [
+    "D 974"
+   ]
+  },
+  "osm-1673698603": {
+   "ad": [
+    "Ammerwald"
+   ],
+   "ref": [
+    "L255"
+   ]
+  },
+  "osm-1680343439": {
+   "ref": [
+    "B99"
+   ]
+  },
+  "osm-1685207332": {
+   "ref": [
+    "D 30"
+   ]
+  },
+  "osm-1685207338": {
+   "ad": [
+    "Route du Col de la Biche"
+   ],
+   "ref": [
+    "D 123"
+   ]
+  },
+  "osm-1686489025": {
+   "ad": [
+    "Paulitschsattel Straße"
+   ],
+   "ref": [
+    "L132"
+   ]
+  },
+  "osm-169336336": {
+   "ad": [
+    "Blue Ridge Parkway"
+   ]
+  },
+  "osm-1701719284": {
+   "ad": [
+    "Luscha Landesstraße"
+   ],
+   "ref": [
+    "L130"
+   ]
+  },
+  "osm-170579976": {
+   "ad": [
+    "Auenwinkelstraße"
+   ],
+   "ref": [
+    "L62a"
+   ]
+  },
+  "osm-1710195942": {
+   "ad": [
+    "Via Giallo",
+    "Via Salven"
+   ],
+   "ref": [
+    "SP5"
+   ]
+  },
+  "osm-1719642994": {
+   "ad": [
+    "Perfalleckstraße"
+   ]
+  },
+  "osm-1722152022": {
+   "ad": [
+    "Kalteneckerstraße"
+   ],
+   "ref": [
+    "L104"
+   ]
+  },
+  "osm-1723384270": {
+   "ad": [
+    "Alpenstraße"
+   ],
+   "ref": [
+    "B 305"
+   ]
+  },
+  "osm-1727575449": {
+   "ref": [
+    "SR251"
+   ]
+  },
+  "osm-1758618655": {
+   "ad": [
+    "Route du Col de Gleize"
+   ]
+  },
+  "osm-176412755": {
+   "ref": [
+    "US 285"
+   ]
+  },
+  "osm-1765658493": {
+   "ad": [
+    "Großalm Straße"
+   ],
+   "ref": [
+    "L544"
+   ]
+  },
+  "osm-176584320": {
+   "ad": [
+    "Raven Ridge Road"
+   ],
+   "ref": [
+    "CR 422"
+   ]
+  },
+  "osm-176641915": {
+   "ref": [
+    "CO 69"
+   ]
+  },
+  "osm-177131456": {
+   "ad": [
+    "Cumberland Pass Road"
+   ],
+   "ref": [
+    "FR 765"
+   ]
+  },
+  "osm-177153229": {
+   "ref": [
+    "US 40"
+   ]
+  },
+  "osm-177158587": {
+   "ad": [
+    "Cebolla Creek Road",
+    "South Highway 149"
+   ],
+   "ref": [
+    "CR 50",
+    "FR 788",
+    "CO 149"
+   ]
+  },
+  "osm-177174447": {
+   "ad": [
+    "Kebler Pass Road"
+   ],
+   "ref": [
+    "CR 12"
+   ]
+  },
+  "osm-177185677": {
+   "ad": [
+    "County Road 572"
+   ]
+  },
+  "osm-177192828": {
+   "ad": [
+    "Cottonwood Pass Road"
+   ],
+   "ref": [
+    "CR 306",
+    "CR 209"
+   ]
+  },
+  "osm-177240597": {
+   "ad": [
+    "Old US 40"
+   ],
+   "ref": [
+    "CR 199",
+    "FR 315.1"
+   ]
+  },
+  "osm-177259338": {
+   "ref": [
+    "CO 14"
+   ]
+  },
+  "osm-177267399": {
+   "ref": [
+    "CO 125"
+   ]
+  },
+  "osm-177267937": {
+   "ref": [
+    "US 40"
+   ]
+  },
+  "osm-177342013": {
+   "ref": [
+    "CO 91"
+   ]
+  },
+  "osm-177472947": {
+   "ad": [
+    "Highway Of Legends"
+   ],
+   "ref": [
+    "CO 12"
+   ]
+  },
+  "osm-177483419": {
+   "ad": [
+    "County Road 364",
+    "County Road 46"
+   ],
+   "ref": [
+    "CR 364",
+    "FR 46",
+    "CR 46"
+   ]
+  },
+  "osm-177588687": {
+   "ref": [
+    "US 50"
+   ]
+  },
+  "osm-177772576": {
+   "ref": [
+    "CO 133"
+   ]
+  },
+  "osm-177785170": {
+   "ad": [
+    "Hagerman Pass Road"
+   ],
+   "ref": [
+    "CR 4",
+    "FR 105.1",
+    "FR 105"
+   ]
+  },
+  "osm-177802838": {
+   "ref": [
+    "CO 9"
+   ]
+  },
+  "osm-177962696": {
+   "ad": [
+    "Flat Tops Scenic Byway"
+   ],
+   "ref": [
+    "CR 8"
+   ]
+  },
+  "osm-1780154881": {
+   "ad": [
+    "Avenue des Diables Bleus"
+   ],
+   "ref": [
+    "M 46",
+    "M 2564"
+   ]
+  },
+  "osm-178055960": {
+   "ref": [
+    "US 550"
+   ]
+  },
+  "osm-178056150": {
+   "ref": [
+    "US 550"
+   ]
+  },
+  "osm-178060898": {
+   "ref": [
+    "CO 114"
+   ]
+  },
+  "osm-178066856": {
+   "ref": [
+    "CO 145"
+   ]
+  },
+  "osm-178112890": {
+   "ad": [
+    "Boreas Pass Road"
+   ],
+   "ref": [
+    "CR 10",
+    "CR 33",
+    "FR 33"
+   ]
+  },
+  "osm-1783482582": {
+   "ad": [
+    "Strada Colle di Joux"
+   ],
+   "ref": [
+    "SR33"
+   ]
+  },
+  "osm-1784249723": {
+   "ad": [
+    "Route de Saint-Geniez"
+   ],
+   "ref": [
+    "D 3"
+   ]
+  },
+  "osm-1817828090": {
+   "ad": [
+    "Fridaustrasse"
+   ]
+  },
+  "osm-1823097056": {
+   "ad": [
+    "Pınarbaşı-Adana yolu"
+   ],
+   "ref": [
+    "D815"
+   ]
+  },
+  "osm-1827330485": {
+   "ad": [
+    "Oberrickenstrasse"
+   ]
+  },
+  "osm-1828446570": {
+   "ref": [
+    "300-20"
+   ]
+  },
+  "osm-183229864": {
+   "ref": [
+    "OA 20"
+   ]
+  },
+  "osm-1833562514": {
+   "ad": [
+    "Angeles Crest Highway"
+   ],
+   "ref": [
+    "CA 2",
+    "FH 61"
+   ]
+  },
+  "osm-1836131744": {
+   "ad": [
+    "Yağlıdere - Alucra yolu"
+   ],
+   "ref": [
+    "28-03"
+   ]
+  },
+  "osm-1836756549": {
+   "ad": [
+    "Torul - Şiran yolu"
+   ],
+   "ref": [
+    "29-50"
+   ]
+  },
+  "osm-1838822338": {
+   "ad": [
+    "Kozan - Yahyalı Yolu"
+   ],
+   "ref": [
+    "01-02"
+   ]
+  },
+  "osm-1843228624": {
+   "ad": [
+    "Beartooth Scenic Byway"
+   ],
+   "ref": [
+    "US 212"
+   ]
+  },
+  "osm-1851538764": {
+   "ad": [
+    "Bözbergstrasse"
+   ],
+   "ref": [
+    "3"
+   ]
+  },
+  "osm-1860619494": {
+   "ref": [
+    "SS347"
+   ]
+  },
+  "osm-1864723668": {
+   "ad": [
+    "Hauptstrasse"
+   ],
+   "ref": [
+    "8"
+   ]
+  },
+  "osm-1865413674": {
+   "ad": [
+    "Ağrı - Kağızman Yolu"
+   ],
+   "ref": [
+    "D965"
+   ]
+  },
+  "osm-1883248347": {
+   "ad": [
+    "Usser Glas"
+   ]
+  },
+  "osm-1883984481": {
+   "ad": [
+    "Route du Sapenay"
+   ],
+   "ref": [
+    "D 54"
+   ]
+  },
+  "osm-1884299532": {
+   "ad": [
+    "Aladağ - Kozan Yolu"
+   ],
+   "ref": [
+    "01-20"
+   ]
+  },
+  "osm-1906893593": {
+   "ad": [
+    "Route du Col"
+   ],
+   "ref": [
+    "D 32"
+   ]
+  },
+  "osm-1909003664": {
+   "ad": [
+    "Pass Thurn"
+   ],
+   "ref": [
+    "B161"
+   ]
+  },
+  "osm-1928547834": {
+   "ad": [
+    "Bachtelstrasse",
+    "Unterbachstrasse"
+   ]
+  },
+  "osm-1946785170": {
+   "ad": [
+    "Route forestière de Charmette"
+   ],
+   "ref": [
+    "D 105"
+   ]
+  },
+  "osm-1947205676": {
+   "ad": [
+    "Route de Die",
+    "Route du Col"
+   ],
+   "ref": [
+    "D 993",
+    "D 93"
+   ]
+  },
+  "osm-194841515": {
+   "ad": [
+    "Franconia Notch Parkway"
+   ],
+   "ref": [
+    "I 93",
+    "US 3"
+   ]
+  },
+  "osm-1970540961": {
+   "ad": [
+    "Rize - Erzurum Yolu"
+   ],
+   "ref": [
+    "D925"
+   ]
+  },
+  "osm-197280375": {
+   "ad": [
+    "Elmalı-Finike yolu"
+   ],
+   "ref": [
+    "D635"
+   ]
+  },
+  "osm-1978531555": {
+   "ref": [
+    "B154"
+   ]
+  },
+  "osm-2003080891": {
+   "ad": [
+    "Route de l'Épine",
+    "Route du Col de l'Épine"
+   ],
+   "ref": [
+    "D 162"
+   ]
+  },
+  "osm-204187588": {
+   "ad": [
+    "Lincoln Gap Road"
+   ]
+  },
+  "osm-204253424": {
+   "ad": [
+    "Gap Road"
+   ],
+   "ref": [
+    "VT 73"
+   ]
+  },
+  "osm-204284746": {
+   "ad": [
+    "Vermont Route 125"
+   ],
+   "ref": [
+    "VT 125"
+   ]
+  },
+  "osm-204597109": {
+   "ad": [
+    "Vermont Route 17"
+   ],
+   "ref": [
+    "VT 17"
+   ]
+  },
+  "osm-204656201": {
+   "ad": [
+    "Vermont Route 108 South"
+   ],
+   "ref": [
+    "VT 108"
+   ]
+  },
+  "osm-2046700365": {
+   "ad": [
+    "Köse - Gümüşhane Yolu"
+   ],
+   "ref": [
+    "D885"
+   ]
+  },
+  "osm-204933637": {
+   "ad": [
+    "Tiroler Straße"
+   ],
+   "ref": [
+    "St 2075"
+   ]
+  },
+  "osm-2082471974": {
+   "ad": [
+    "Weißenbachstraße"
+   ],
+   "ref": [
+    "L137"
+   ]
+  },
+  "osm-2108923833": {
+   "ref": [
+    "230.1"
+   ]
+  },
+  "osm-2141817613": {
+   "ad": [
+    "Hochkönig Straße"
+   ],
+   "ref": [
+    "B164"
+   ]
+  },
+  "osm-2143220850": {
+   "ad": [
+    "Hochkönig Straße"
+   ],
+   "ref": [
+    "B164"
+   ]
+  },
+  "osm-2146868986": {
+   "ad": [
+    "Santiam Highway"
+   ],
+   "ref": [
+    "US 20",
+    "OR 126"
+   ]
+  },
+  "osm-2181821030": {
+   "ad": [
+    "Güterweg Siegggraben-Stadelberg"
+   ],
+   "ref": [
+    "B50"
+   ]
+  },
+  "osm-2261554739": {
+   "ad": [
+    "Ohio Creek Road"
+   ],
+   "ref": [
+    "FR 730"
+   ]
+  },
+  "osm-2312731790": {
+   "ad": [
+    "Route du Col de la Croix"
+   ]
+  },
+  "osm-2338854015": {
+   "ad": [
+    "Angeles Crest Highway"
+   ],
+   "ref": [
+    "CA 2",
+    "FH 61"
+   ]
+  },
+  "osm-2373085548": {
+   "ref": [
+    "B165"
+   ]
+  },
+  "osm-2397477763": {
+   "ad": [
+    "Gaziantep-Osmaniye Yolu"
+   ],
+   "ref": [
+    "D-400"
+   ]
+  },
+  "osm-2399750624": {
+   "ad": [
+    "Bartın-Karabük yolu"
+   ],
+   "ref": [
+    "D755"
+   ]
+  },
+  "osm-2416143119": {
+   "ref": [
+    "D 41"
+   ]
+  },
+  "osm-2423055316": {
+   "ref": [
+    "A1"
+   ]
+  },
+  "osm-243076765": {
+   "ad": [
+    "Albisstrasse"
+   ]
+  },
+  "osm-2441720566": {
+   "ad": [
+    "Güterweg Haselrast"
+   ]
+  },
+  "osm-2446149647": {
+   "ad": [
+    "Ağrı - Erzurum Yolu"
+   ],
+   "ref": [
+    "D100"
+   ]
+  },
+  "osm-2467001297": {
+   "ad": [
+    "Gaberl",
+    "Salla"
+   ],
+   "ref": [
+    "B77"
+   ]
+  },
+  "osm-247352198": {
+   "ad": [
+    "Morigrabenstraße"
+   ],
+   "ref": [
+    "L5217"
+   ]
+  },
+  "osm-248069298": {
+   "ad": [
+    "Veitscherstraße",
+    "Pretalstraße"
+   ],
+   "ref": [
+    "L102"
+   ]
+  },
+  "osm-248582151": {
+   "ad": [
+    "Klippitztörlstraße"
+   ],
+   "ref": [
+    "L91"
+   ]
+  },
+  "osm-249223302": {
+   "ad": [
+    "Sölkpaßstraße"
+   ],
+   "ref": [
+    "L704"
+   ]
+  },
+  "osm-2501960454": {
+   "ad": [
+    "Route de Vonnes"
+   ],
+   "ref": [
+    "D 22"
+   ]
+  },
+  "osm-2505944831": {
+   "ad": [
+    "St.-Josef-Straße - Via San Giuseppe"
+   ],
+   "ref": [
+    "SS52"
+   ]
+  },
+  "osm-251345720": {
+   "ad": [
+    "Rauriser Landesstraße"
+   ],
+   "ref": [
+    "L112"
+   ]
+  },
+  "osm-2522397112": {
+   "ad": [
+    "Carnero Road"
+   ],
+   "ref": [
+    "CR 41G",
+    "FR 41G"
+   ]
+  },
+  "osm-254271080": {
+   "ref": [
+    "L1342"
+   ]
+  },
+  "osm-25456364": {
+   "ref": [
+    "B 23"
+   ]
+  },
+  "osm-25470647": {
+   "ref": [
+    "B11",
+    "L4001"
+   ]
+  },
+  "osm-2548847799": {
+   "ad": [
+    "Ratenstrasse"
+   ]
+  },
+  "osm-255830620": {
+   "ad": [
+    "Route de Casternou"
+   ],
+   "ref": [
+    "D 815"
+   ]
+  },
+  "osm-25683056": {
+   "ref": [
+    "B20"
+   ]
+  },
+  "osm-25683338": {
+   "ref": [
+    "B20"
+   ]
+  },
+  "osm-25684405": {
+   "ref": [
+    "B21",
+    "L4056"
+   ]
+  },
+  "osm-257096442": {
+   "ad": [
+    "Strada Statale 350 di Folgaria e Val d'Astico"
+   ],
+   "ref": [
+    "SS350"
+   ]
+  },
+  "osm-257096916": {
+   "ref": [
+    "SS349"
+   ]
+  },
+  "osm-2578468048": {
+   "ad": [
+    "Route du Col de Merdassier"
+   ],
+   "ref": [
+    "D 160"
+   ]
+  },
+  "osm-259013738": {
+   "ad": [
+    "Güterweg Luft - Sitzenstein"
+   ],
+   "ref": [
+    "L103"
+   ]
+  },
+  "osm-260639506": {
+   "ad": [
+    "Grand Loop Road"
+   ]
+  },
+  "osm-260731380": {
+   "ad": [
+    "Route du Col de l'Épine"
+   ],
+   "ref": [
+    "D 916"
+   ]
+  },
+  "osm-2620278718": {
+   "ad": [
+    "Strada Regionale 42 Col Saint-Pantaleon",
+    "Strada Regionale 42 Col Saint-Pantaléon"
+   ],
+   "ref": [
+    "SR42"
+   ]
+  },
+  "osm-262241702": {
+   "ref": [
+    "B82",
+    "210"
+   ]
+  },
+  "osm-2633401275": {
+   "ad": [
+    "Großglockner Straße"
+   ],
+   "ref": [
+    "B107"
+   ]
+  },
+  "osm-264071175": {
+   "ad": [
+    "Via Indemini"
+   ]
+  },
+  "osm-264159712": {
+   "ad": [
+    "Route Napoléon"
+   ],
+   "ref": [
+    "N 85"
+   ]
+  },
+  "osm-264162490": {
+   "ad": [
+    "Via Croce d'Aune"
+   ],
+   "ref": [
+    "SP473"
+   ]
+  },
+  "osm-26493874": {
+   "ref": [
+    "B71"
+   ]
+  },
+  "osm-26497399": {
+   "ad": [
+    "Santa Cruz Highway"
+   ],
+   "ref": [
+    "CA 17"
+   ]
+  },
+  "osm-2654237877": {
+   "ad": [
+    "Aydoğmuş - Keçiborlu Yolu"
+   ]
+  },
+  "osm-2657367282": {
+   "ad": [
+    "Hallstätterseestraße"
+   ],
+   "ref": [
+    "L547"
+   ]
+  },
+  "osm-2664729199": {
+   "ad": [
+    "Route des Grandes Alpes"
+   ],
+   "ref": [
+    "D 902"
+   ]
+  },
+  "osm-266607226": {
+   "ad": [
+    "Strada Statale di Val D'Assa e Pedemontana Costo"
+   ],
+   "ref": [
+    "SS349"
+   ]
+  },
+  "osm-266608825": {
+   "ref": [
+    "SP347"
+   ]
+  },
+  "osm-266682066": {
+   "ad": [
+    "Route du Col de Leschaux"
+   ],
+   "ref": [
+    "D 912"
+   ]
+  },
+  "osm-266741893": {
+   "ad": [
+    "Via Santa Fosca"
+   ],
+   "ref": [
+    "SP251"
+   ]
+  },
+  "osm-2667690577": {
+   "ref": [
+    "SS13"
+   ]
+  },
+  "osm-26682430": {
+   "ad": [
+    "Rue de l'ALS"
+   ],
+   "ref": [
+    "C 1"
+   ]
+  },
+  "osm-268079492": {
+   "ad": [
+    "Strada Provinciale 23 del Colle di Sestriere"
+   ],
+   "ref": [
+    "SP23"
+   ]
+  },
+  "osm-268263629": {
+   "ad": [
+    "Passo Santèl"
+   ],
+   "ref": [
+    "SP64"
+   ]
+  },
+  "osm-268825798": {
+   "ad": [
+    "Route du Col de Moissière"
+   ],
+   "ref": [
+    "D 213"
+   ]
+  },
+  "osm-268830023": {
+   "ad": [
+    "Hauptstrasse",
+    "Staffeleggstrasse"
+   ],
+   "ref": [
+    "K 474",
+    "24"
+   ]
+  },
+  "osm-268927333": {
+   "ad": [
+    "Route de Bédoin"
+   ],
+   "ref": [
+    "D 19"
+   ]
+  },
+  "osm-269036807": {
+   "ad": [
+    "Dialer - 4B"
+   ],
+   "ref": [
+    "4B"
+   ]
+  },
+  "osm-270258334": {
+   "ad": [
+    "Route du Col du Cucheron",
+    "Route du Cucheron"
+   ],
+   "ref": [
+    "D 512"
+   ]
+  },
+  "osm-27049382": {
+   "ref": [
+    "07-52"
+   ]
+  },
+  "osm-270596763": {
+   "ad": [
+    "Weißenbacher Straße"
+   ],
+   "ref": [
+    "B153"
+   ]
+  },
+  "osm-271620522": {
+   "ad": [
+    "Strada Sampeyre - Colle Sampeyre"
+   ]
+  },
+  "osm-2728938000": {
+   "ad": [
+    "Lincoln Highway"
+   ],
+   "ref": [
+    "US 50"
+   ]
+  },
+  "osm-273143871": {
+   "ref": [
+    "SP 81"
+   ]
+  },
+  "osm-2734283660": {
+   "ad": [
+    "Coller Straße - Via Coller"
+   ],
+   "ref": [
+    "LS/SP29"
+   ]
+  },
+  "osm-27377161": {
+   "ad": [
+    "Klausner Straße"
+   ],
+   "ref": [
+    "L127"
+   ]
+  },
+  "osm-274232982": {
+   "ad": [
+    "Località Passo Cimirlo",
+    "Via Eremo"
+   ]
+  },
+  "osm-274599257": {
+   "ad": [
+    "Strada Provinciale del Passo del Manghen"
+   ],
+   "ref": [
+    "SP31"
+   ]
+  },
+  "osm-27473664": {
+   "ad": [
+    "Route de Digne"
+   ],
+   "ref": [
+    "D 4085"
+   ]
+  },
+  "osm-275027630": {
+   "ad": [
+    "Route du Col de la Couillole"
+   ],
+   "ref": [
+    "M 30"
+   ]
+  },
+  "osm-275139620": {
+   "ad": [
+    "Zürichstrasse"
+   ]
+  },
+  "osm-275163643": {
+   "ref": [
+    "L288"
+   ]
+  },
+  "osm-275203130": {
+   "ref": [
+    "SR552"
+   ]
+  },
+  "osm-275414967": {
+   "ad": [
+    "Passhöhe"
+   ],
+   "ref": [
+    "B 317"
+   ]
+  },
+  "osm-27559124": {
+   "ad": [
+    "Tauernstraße"
+   ],
+   "ref": [
+    "B114"
+   ]
+  },
+  "osm-275596515": {
+   "ad": [
+    "Bizauer Straße"
+   ],
+   "ref": [
+    "L28"
+   ]
+  },
+  "osm-276848589": {
+   "ad": [
+    "Via Maniva"
+   ]
+  },
+  "osm-278012565": {
+   "ad": [
+    "Packer Straße"
+   ],
+   "ref": [
+    "B70"
+   ]
+  },
+  "osm-278554115": {
+   "ad": [
+    "Bundschuh Landesstraße"
+   ],
+   "ref": [
+    "L267"
+   ]
+  },
+  "osm-279163729": {
+   "ad": [
+    "Bregenzerwaldstraße"
+   ],
+   "ref": [
+    "L200"
+   ]
+  },
+  "osm-279692543": {
+   "ref": [
+    "B22"
+   ]
+  },
+  "osm-2815824183": {
+   "ad": [
+    "Mieminger Straße"
+   ],
+   "ref": [
+    "B189"
+   ]
+  },
+  "osm-281779660": {
+   "ad": [
+    "Scheideggstrasse"
+   ]
+  },
+  "osm-282019536": {
+   "ad": [
+    "Fuschler Straße"
+   ],
+   "ref": [
+    "L227"
+   ]
+  },
+  "osm-2821747777": {
+   "ad": [
+    "Äule"
+   ],
+   "ref": [
+    "L 146"
+   ]
+  },
+  "osm-282379273": {
+   "ad": [
+    "Via Altinello",
+    "Via Endine",
+    "Strada Provinciale 39"
+   ],
+   "ref": [
+    "SP39"
+   ]
+  },
+  "osm-282638156": {
+   "ad": [
+    "Strada statale 470 della Val Brembana"
+   ],
+   "ref": [
+    "SS470"
+   ]
+  },
+  "osm-282672165": {
+   "ad": [
+    "Via Colle",
+    "Via Prealpina"
+   ],
+   "ref": [
+    "SP27",
+    "SP46"
+   ]
+  },
+  "osm-286011956": {
+   "ad": [
+    "Benkenstrasse"
+   ]
+  },
+  "osm-286052203": {
+   "ad": [
+    "Böhlerstrasse",
+    "Hochwachtstrasse"
+   ],
+   "ref": [
+    "285"
+   ]
+  },
+  "osm-2874342569": {
+   "ref": [
+    "L127"
+   ]
+  },
+  "osm-2889988788": {
+   "ad": [
+    "Route du Col de Menthières"
+   ]
+  },
+  "osm-2891686055": {
+   "ad": [
+    "Route du Col du Frêne"
+   ],
+   "ref": [
+    "D 911"
+   ]
+  },
+  "osm-2893596753": {
+   "ad": [
+    "Murphy Road"
+   ],
+   "ref": [
+    "US 64"
+   ]
+  },
+  "osm-289389586": {
+   "ad": [
+    "Strada Provinciale della Val Imperina"
+   ],
+   "ref": [
+    "SP3"
+   ]
+  },
+  "osm-2894465844": {
+   "ad": [
+    "Strada del Redebus"
+   ],
+   "ref": [
+    "SP224"
+   ]
+  },
+  "osm-289669293": {
+   "ref": [
+    "SS240"
+   ]
+  },
+  "osm-290420596": {
+   "ad": [
+    "Strada Regionale 48 delle Dolomiti"
+   ],
+   "ref": [
+    "SR48"
+   ]
+  },
+  "osm-2906214635": {
+   "ad": [
+    "Keban-Arapgir yolu;Malatya-Keban yolu"
+   ],
+   "ref": [
+    "D260"
+   ]
+  },
+  "osm-2909010833": {
+   "ad": [
+    "Route du Col de l'Encrenaz"
+   ],
+   "ref": [
+    "D 328"
+   ]
+  },
+  "osm-291336109": {
+   "ad": [
+    "Route du Col de Joux Plane"
+   ],
+   "ref": [
+    "D 354"
+   ]
+  },
+  "osm-292074790": {
+   "ad": [
+    "Fleimstaler Straße - Via Val di Fiemme",
+    "Spielparkweg - Via Parco"
+   ],
+   "ref": [
+    "SS48"
+   ]
+  },
+  "osm-292088693": {
+   "ad": [
+    "Route des Bauges"
+   ],
+   "ref": [
+    "D 912"
+   ]
+  },
+  "osm-2922999897": {
+   "ad": [
+    "Wolfsgrabenstraße"
+   ],
+   "ref": [
+    "L128"
+   ]
+  },
+  "osm-292754303": {
+   "ref": [
+    "B177"
+   ]
+  },
+  "osm-292950556": {
+   "ad": [
+    "Sonnleitweg",
+    "Gschaiderstraße"
+   ],
+   "ref": [
+    "L448"
+   ]
+  },
+  "osm-293012517": {
+   "ref": [
+    "L137"
+   ]
+  },
+  "osm-2938529479": {
+   "ad": [
+    "Route des Montets"
+   ],
+   "ref": [
+    "D 1506"
+   ]
+  },
+  "osm-295106363": {
+   "ad": [
+    "Lorena"
+   ]
+  },
+  "osm-29540123": {
+   "ad": [
+    "Via Carezza"
+   ],
+   "ref": [
+    "SS241"
+   ]
+  },
+  "osm-295946924": {
+   "ad": [
+    "Route de Digne"
+   ],
+   "ref": [
+    "N 202"
+   ]
+  },
+  "osm-2972587085": {
+   "ref": [
+    "B21"
+   ]
+  },
+  "osm-297629103": {
+   "ref": [
+    "US 12"
+   ]
+  },
+  "osm-297728888": {
+   "ad": [
+    "Contrada Xon"
+   ],
+   "ref": [
+    "SP246"
+   ]
+  },
+  "osm-298353403": {
+   "ref": [
+    "B76",
+    "434"
+   ]
+  },
+  "osm-298678777": {
+   "ad": [
+    "Saalstrasse"
+   ],
+   "ref": [
+    "536"
+   ]
+  },
+  "osm-29868605": {
+   "ad": [
+    "Plöckenpass Straße"
+   ],
+   "ref": [
+    "B110",
+    "SS52bis"
+   ]
+  },
+  "osm-300442527": {
+   "ad": [
+    "Strada Provinciale 78 del Tesino"
+   ],
+   "ref": [
+    "SP78"
+   ]
+  },
+  "osm-300854704": {
+   "ref": [
+    "M 332"
+   ]
+  },
+  "osm-301757594": {
+   "ref": [
+    "SP138"
+   ]
+  },
+  "osm-301904665": {
+   "ad": [
+    "Reither Kogel"
+   ]
+  },
+  "osm-302577749": {
+   "ad": [
+    "Via Vittorio Emanuele III"
+   ],
+   "ref": [
+    "SP1"
+   ]
+  },
+  "osm-302653352": {
+   "ad": [
+    "Via Strada Provinciale 8",
+    "Località Alpe Cuvignone"
+   ],
+   "ref": [
+    "SP8"
+   ]
+  },
+  "osm-303165922": {
+   "ad": [
+    "Strada Provinciale della Val di Gresta"
+   ],
+   "ref": [
+    "SP88"
+   ]
+  },
+  "osm-3036284498": {
+   "ad": [
+    "Gemstalbrücke"
+   ],
+   "ref": [
+    "B199"
+   ]
+  },
+  "osm-3036291372": {
+   "ad": [
+    "Gacher-Blick-Straße"
+   ],
+   "ref": [
+    "L63"
+   ]
+  },
+  "osm-303971106": {
+   "ad": [
+    "Località Col du Nivolet"
+   ]
+  },
+  "osm-3041957824": {
+   "ad": [
+    "Lechtalstraße"
+   ],
+   "ref": [
+    "L198"
+   ]
+  },
+  "osm-304325712": {
+   "ref": [
+    "L101"
+   ]
+  },
+  "osm-3044591796": {
+   "ref": [
+    "SP347"
+   ]
+  },
+  "osm-304568613": {
+   "ad": [
+    "Furkastraße"
+   ],
+   "ref": [
+    "L51"
+   ]
+  },
+  "osm-30569504": {
+   "ad": [
+    "Route de Talloires",
+    "Rue de la Rochette"
+   ],
+   "ref": [
+    "D 42"
+   ]
+  },
+  "osm-3059122743": {
+   "ad": [
+    "Frazione Santa Croce"
+   ],
+   "ref": [
+    "SS51"
+   ]
+  },
+  "osm-306484136": {
+   "ad": [
+    "Via Martini"
+   ],
+   "ref": [
+    "SS46"
+   ]
+  },
+  "osm-3070377103": {
+   "ad": [
+    "Sorgun - Aydıncık yolu"
+   ],
+   "ref": [
+    "66-01"
+   ]
+  },
+  "osm-307453274": {
+   "ad": [
+    "Via Passo Xomo"
+   ]
+  },
+  "osm-307766895": {
+   "ad": [
+    "Eggstrasse"
+   ]
+  },
+  "osm-3087386549": {
+   "ad": [
+    "Guardsman Pass Road"
+   ],
+   "ref": [
+    "SR 190"
+   ]
+  },
+  "osm-309193801": {
+   "ad": [
+    "Route des Égaux"
+   ],
+   "ref": [
+    "D 45"
+   ]
+  },
+  "osm-3098387428": {
+   "ad": [
+    "Schwägalpstrasse"
+   ],
+   "ref": [
+    "448"
+   ]
+  },
+  "osm-3100303927": {
+   "ad": [
+    "Via Roma"
+   ],
+   "ref": [
+    "SP48"
+   ]
+  },
+  "osm-310597772": {
+   "ad": [
+    "Manavgat - Seydişehir Yolu"
+   ],
+   "ref": [
+    "D695"
+   ]
+  },
+  "osm-31239787": {
+   "ref": [
+    "B317"
+   ]
+  },
+  "osm-313891646": {
+   "ad": [
+    "Fethiye Çameli Yolu"
+   ],
+   "ref": [
+    "48-27"
+   ]
+  },
+  "osm-317329665": {
+   "ref": [
+    "D 944"
+   ]
+  },
+  "osm-318241632": {
+   "ad": [
+    "Località Alpe Calorescio e Bogo",
+    "Strada Ex Militare che da San Michele mette a Sant'Antonio"
+   ]
+  },
+  "osm-3194476279": {
+   "ad": [
+    "Kingsbury Grade"
+   ],
+   "ref": [
+    "SR 207"
+   ]
+  },
+  "osm-323288596": {
+   "ad": [
+    "Via Pian dei Frari"
+   ],
+   "ref": [
+    "SS239"
+   ]
+  },
+  "osm-324592824": {
+   "ref": [
+    "D 34"
+   ]
+  },
+  "osm-327042930": {
+   "ref": [
+    "D 927"
+   ]
+  },
+  "osm-327425364": {
+   "ad": [
+    "Route du Col de Sarenne"
+   ]
+  },
+  "osm-3280838284": {
+   "ad": [
+    "Route de Castellane"
+   ],
+   "ref": [
+    "D 6085"
+   ]
+  },
+  "osm-3298609613": {
+   "ad": [
+    "Route des Fleuries"
+   ],
+   "ref": [
+    "D 2"
+   ]
+  },
+  "osm-330007979": {
+   "ad": [
+    "Bödelestraße"
+   ],
+   "ref": [
+    "L48"
+   ]
+  },
+  "osm-333278195": {
+   "ad": [
+    "Route du Col des Aravis"
+   ],
+   "ref": [
+    "D 909"
+   ]
+  },
+  "osm-3336805799": {
+   "ad": [
+    "Gailberg"
+   ],
+   "ref": [
+    "B110"
+   ]
+  },
+  "osm-33442857": {
+   "ad": [
+    "Forest Road 3531"
+   ],
+   "ref": [
+    "NF 3531"
+   ]
+  },
+  "osm-33519405": {
+   "ad": [
+    "Götzwiesenstraße",
+    "Kaiserhöhestraße",
+    "Hauptstraße"
+   ],
+   "ref": [
+    "L2259",
+    "L124"
+   ]
+  },
+  "osm-335204380": {
+   "ad": [
+    "Feistritz"
+   ],
+   "ref": [
+    "L62c"
+   ]
+  },
+  "osm-335244079": {
+   "ad": [
+    "Flattnitzer Straße"
+   ],
+   "ref": [
+    "L63"
+   ]
+  },
+  "osm-3357050534": {
+   "ad": [
+    "Trail Ridge Road"
+   ],
+   "ref": [
+    "US 34"
+   ]
+  },
+  "osm-335952512": {
+   "ad": [
+    "Route du Col de Cou",
+    "Route du Col"
+   ],
+   "ref": [
+    "D 12"
+   ]
+  },
+  "osm-337025380": {
+   "ad": [
+    "Ochsenheidstraße"
+   ],
+   "ref": [
+    "L4061"
+   ]
+  },
+  "osm-337140190": {
+   "ref": [
+    "B21"
+   ]
+  },
+  "osm-337180169": {
+   "ad": [
+    "Kaiseraustraße",
+    "Asterweg"
+   ],
+   "ref": [
+    "L713"
+   ]
+  },
+  "osm-338028128": {
+   "ref": [
+    "B25"
+   ]
+  },
+  "osm-3385504340": {
+   "ad": [
+    "Route du Col de la Bataille"
+   ],
+   "ref": [
+    "D 199"
+   ]
+  },
+  "osm-339247380": {
+   "ad": [
+    "Via Provinciale Monesi"
+   ],
+   "ref": [
+    "SP100"
+   ]
+  },
+  "osm-339488732": {
+   "ad": [
+    "Route des Montagnes",
+    "Route de Saint-Jeoire"
+   ],
+   "ref": [
+    "D 32",
+    "D 26"
+   ]
+  },
+  "osm-3401587415": {
+   "ad": [
+    "Güzelyurt-Çiftlik yolu"
+   ],
+   "ref": [
+    "68-26"
+   ]
+  },
+  "osm-341332662": {
+   "ref": [
+    "B 307"
+   ]
+  },
+  "osm-342269809": {
+   "ad": [
+    "Route du Col des Prés",
+    "Route des Aillons"
+   ],
+   "ref": [
+    "D 206"
+   ]
+  },
+  "osm-3434255909": {
+   "ad": [
+    "Route de Berne"
+   ],
+   "ref": [
+    "1"
+   ]
+  },
+  "osm-343802973": {
+   "ad": [
+    "Via Zovo"
+   ],
+   "ref": [
+    "SP45"
+   ]
+  },
+  "osm-34633202": {
+   "ad": [
+    "Vorauerstraße",
+    "Schloffereckstraße"
+   ],
+   "ref": [
+    "L405",
+    "L406"
+   ]
+  },
+  "osm-348081814": {
+   "ref": [
+    "D 900"
+   ]
+  },
+  "osm-349070042": {
+   "ad": [
+    "Postalmstraße"
+   ]
+  },
+  "osm-35416289": {
+   "ad": [
+    "Beaver Creek Road",
+    "Maple Dell Gap Road"
+   ],
+   "ref": [
+    "NF 20",
+    "FR 2015"
+   ]
+  },
+  "osm-35461713": {
+   "ref": [
+    "I 5"
+   ]
+  },
+  "osm-354941787": {
+   "ad": [
+    "Strada Furcia"
+   ],
+   "ref": [
+    "LS/SP43"
+   ]
+  },
+  "osm-354969806": {
+   "ref": [
+    "SP255"
+   ]
+  },
+  "osm-35831495": {
+   "ref": [
+    "I 90"
+   ]
+  },
+  "osm-358652129": {
+   "ad": [
+    "Silver City Road"
+   ]
+  },
+  "osm-358653809": {
+   "ad": [
+    "Boise Ridge Road",
+    "East Shaw Mountain Road"
+   ],
+   "ref": [
+    "NF 275"
+   ]
+  },
+  "osm-358657560": {
+   "ad": [
+    "Ponderosa Pine Scenic Route"
+   ],
+   "ref": [
+    "ID 21"
+   ]
+  },
+  "osm-358659551": {
+   "ad": [
+    "Warm Lake Road"
+   ]
+  },
+  "osm-358661550": {
+   "ad": [
+    "Clear Creek Road"
+   ],
+   "ref": [
+    "FS 409"
+   ]
+  },
+  "osm-358663048": {
+   "ad": [
+    "Clear Creek Road"
+   ],
+   "ref": [
+    "FS 261"
+   ]
+  },
+  "osm-358663083": {
+   "ad": [
+    "Clear Creek Road",
+    "Robie Creek Road"
+   ],
+   "ref": [
+    "FS 261"
+   ]
+  },
+  "osm-358663689": {
+   "ad": [
+    "North Fork Boise River Road"
+   ],
+   "ref": [
+    "FS 327"
+   ]
+  },
+  "osm-359214962": {
+   "ref": [
+    "CA 70"
+   ]
+  },
+  "osm-3608751474": {
+   "ref": [
+    "D 2204"
+   ]
+  },
+  "osm-36224443": {
+   "ad": [
+    "The Dalles-California Highway"
+   ],
+   "ref": [
+    "US 197"
+   ]
+  },
+  "osm-36758943": {
+   "ref": [
+    "B 307"
+   ]
+  },
+  "osm-368250743": {
+   "ad": [
+    "Hebalmstraße"
+   ],
+   "ref": [
+    "L606"
+   ]
+  },
+  "osm-370055003": {
+   "ad": [
+    "Route des Arces",
+    "Route du Col des Arces"
+   ],
+   "ref": [
+    "C 16",
+    "C 2"
+   ]
+  },
+  "osm-3733811902": {
+   "ad": [
+    "Veterans Memorial Highway"
+   ],
+   "ref": [
+    "US 95"
+   ]
+  },
+  "osm-3744289452": {
+   "ad": [
+    "Route de Carpentras"
+   ],
+   "ref": [
+    "D 4"
+   ]
+  },
+  "osm-3767982428": {
+   "ref": [
+    "CA 89"
+   ]
+  },
+  "osm-3774025482": {
+   "ad": [
+    "Forest Road 23"
+   ],
+   "ref": [
+    "NF 23"
+   ]
+  },
+  "osm-3777673657": {
+   "ad": [
+    "Route de la Forêt de Lente"
+   ],
+   "ref": [
+    "D 2",
+    "D 76"
+   ]
+  },
+  "osm-3783910761": {
+   "ad": [
+    "Schofield Pass Road",
+    "Crystal River Road"
+   ],
+   "ref": [
+    "FR 317",
+    "FR 314.1"
+   ]
+  },
+  "osm-3838403167": {
+   "ref": [
+    "08-78"
+   ]
+  },
+  "osm-3838730569": {
+   "ad": [
+    "Furggenstrasse"
+   ]
+  },
+  "osm-3842011748": {
+   "ad": [
+    "Kaiser Pass Road"
+   ],
+   "ref": [
+    "5S80"
+   ]
+  },
+  "osm-3846578163": {
+   "ad": [
+    "Los Pinos Pass Road"
+   ],
+   "ref": [
+    "CR KK14",
+    "FR 788"
+   ]
+  },
+  "osm-386782810": {
+   "ad": [
+    "Route du Grand Cucheron"
+   ],
+   "ref": [
+    "D 207"
+   ]
+  },
+  "osm-38770755": {
+   "ad": [
+    "Ochoco Highway"
+   ],
+   "ref": [
+    "US 26"
+   ]
+  },
+  "osm-3877165409": {
+   "ad": [
+    "Ziehbergstraße"
+   ],
+   "ref": [
+    "L553"
+   ]
+  },
+  "osm-3883437903": {
+   "ad": [
+    "Renggstrasse"
+   ]
+  },
+  "osm-390957556": {
+   "ad": [
+    "Route d'Arechettaz"
+   ],
+   "ref": [
+    "C 3"
+   ]
+  },
+  "osm-392259396": {
+   "ref": [
+    "SP178"
+   ]
+  },
+  "osm-392824627": {
+   "ad": [
+    "Pfalzauerstraße"
+   ],
+   "ref": [
+    "L2111"
+   ]
+  },
+  "osm-39287729": {
+   "ad": [
+    "Windigo Pass Road",
+    "Crescent Lake Highway"
+   ],
+   "ref": [
+    "NF 60"
+   ]
+  },
+  "osm-403425034": {
+   "ad": [
+    "Passo del Cason di Lanza",
+    "Passo del Cason di Lanza - Lanzenpass"
+   ]
+  },
+  "osm-4036480500": {
+   "ad": [
+    "Tufanbeyli - Tomarza Yolu"
+   ],
+   "ref": [
+    "38-30"
+   ]
+  },
+  "osm-40448496": {
+   "ad": [
+    "Dahlonega Creek Road"
+   ]
+  },
+  "osm-40778497": {
+   "ref": [
+    "I 90",
+    "US 191"
+   ]
+  },
+  "osm-409017080": {
+   "ad": [
+    "Via Valtaleggio"
+   ],
+   "ref": [
+    "SP64"
+   ]
+  },
+  "osm-4100669834": {
+   "ad": [
+    "Mather Memorial Parkway"
+   ],
+   "ref": [
+    "SR 410"
+   ]
+  },
+  "osm-4102373439": {
+   "ad": [
+    "Forest Road 54"
+   ]
+  },
+  "osm-410847826": {
+   "ref": [
+    "D 308"
+   ]
+  },
+  "osm-411747035": {
+   "ad": [
+    "Eisen Straße"
+   ],
+   "ref": [
+    "B115"
+   ]
+  },
+  "osm-411754071": {
+   "ref": [
+    "B117"
+   ]
+  },
+  "osm-417320570": {
+   "ad": [
+    "Pionierstraße",
+    "Römerstraße"
+   ],
+   "ref": [
+    "B99"
+   ]
+  },
+  "osm-420797276": {
+   "ad": [
+    "Gemärk - Cimabanche"
+   ],
+   "ref": [
+    "SS51"
+   ]
+  },
+  "osm-4230019180": {
+   "ad": [
+    "Strada Statale 28 del Colle di Nava"
+   ],
+   "ref": [
+    "SS28"
+   ]
+  },
+  "osm-423639577": {
+   "ad": [
+    "Route du Col des Planches"
+   ]
+  },
+  "osm-423649264": {
+   "ad": [
+    "Faschinastraße"
+   ],
+   "ref": [
+    "L193"
+   ]
+  },
+  "osm-424222468": {
+   "ad": [
+    "St. Antonstrasse"
+   ]
+  },
+  "osm-4254654273": {
+   "ref": [
+    "L355"
+   ]
+  },
+  "osm-4266367865": {
+   "ad": [
+    "Breitenauerstraße"
+   ],
+   "ref": [
+    "L104"
+   ]
+  },
+  "osm-4272733018": {
+   "ad": [
+    "State Highway 20"
+   ],
+   "ref": [
+    "SR 20"
+   ]
+  },
+  "osm-428627679": {
+   "ad": [
+    "Strada Provinciale del Colle delle Finestre"
+   ]
+  },
+  "osm-430103674": {
+   "ad": [
+    "Route du Grand Armet"
+   ],
+   "ref": [
+    "D 526"
+   ]
+  },
+  "osm-430921653": {
+   "ref": [
+    "LS/SP29"
+   ]
+  },
+  "osm-431552368": {
+   "ref": [
+    "SP154"
+   ]
+  },
+  "osm-4344505589": {
+   "ad": [
+    "Weinebenstraße"
+   ],
+   "ref": [
+    "L619"
+   ]
+  },
+  "osm-436161464": {
+   "ad": [
+    "Strada Provinciale 24 della Val Brembilla"
+   ],
+   "ref": [
+    "SP24"
+   ]
+  },
+  "osm-436385442": {
+   "ad": [
+    "Bernstrasse"
+   ],
+   "ref": [
+    "1"
+   ]
+  },
+  "osm-4365607876": {
+   "ad": [
+    "US 97"
+   ],
+   "ref": [
+    "US 97"
+   ]
+  },
+  "osm-437325927": {
+   "ad": [
+    "Route du Barrage",
+    "Route du Col du Pré"
+   ]
+  },
+  "osm-440832732": {
+   "ad": [
+    "Mount Hood Highway"
+   ],
+   "ref": [
+    "OR 35"
+   ]
+  },
+  "osm-4417563859": {
+   "ad": [
+    "route de La Colmiane"
+   ],
+   "ref": [
+    "M 2565"
+   ]
+  },
+  "osm-441984227": {
+   "ad": [
+    "Strada provinciale 44 del Piano del Tivano"
+   ],
+   "ref": [
+    "SP44"
+   ]
+  },
+  "osm-442880977": {
+   "ad": [
+    "Route de France",
+    "Tranchée Couverte de Montgenèvre"
+   ],
+   "ref": [
+    "N 94"
+   ]
+  },
+  "osm-443430844": {
+   "ad": [
+    "Col de l'Échelle"
+   ],
+   "ref": [
+    "D 1T"
+   ]
+  },
+  "osm-448751273": {
+   "ref": [
+    "B23"
+   ]
+  },
+  "osm-4506950832": {
+   "ref": [
+    "CO 62"
+   ]
+  },
+  "osm-451145130": {
+   "ref": [
+    "CA 88"
+   ]
+  },
+  "osm-452991780": {
+   "ad": [
+    "Route de la Bonette"
+   ],
+   "ref": [
+    "M 2205"
+   ]
+  },
+  "osm-456348735": {
+   "ad": [
+    "Via Milano"
+   ],
+   "ref": [
+    "SP532"
+   ]
+  },
+  "osm-456391856": {
+   "ad": [
+    "Route du Col du Noyer",
+    "Route du Col"
+   ],
+   "ref": [
+    "D 17"
+   ]
+  },
+  "osm-45658997": {
+   "ad": [
+    "Nez Perce National Historic Trail"
+   ],
+   "ref": [
+    "US 93",
+    "MT 43"
+   ]
+  },
+  "osm-45797840": {
+   "ad": [
+    "Magruder Corridor Road",
+    "Nez Perce Road"
+   ]
+  },
+  "osm-458872789": {
+   "ref": [
+    "D 228A"
+   ]
+  },
+  "osm-458903678": {
+   "ad": [
+    "Route du Col de Joly"
+   ]
+  },
+  "osm-4634946582": {
+   "ref": [
+    "SS301"
+   ]
+  },
+  "osm-4644273077": {
+   "ad": [
+    "Rue des Remues"
+   ],
+   "ref": [
+    "D 119"
+   ]
+  },
+  "osm-4677395837": {
+   "ad": [
+    "Main Park Road"
+   ]
+  },
+  "osm-46992450": {
+   "ad": [
+    "Northeast Stevens Pass Highway"
+   ],
+   "ref": [
+    "US 2"
+   ]
+  },
+  "osm-47098274": {
+   "ad": [
+    "State Highway 20",
+    "North Cascades Highway"
+   ],
+   "ref": [
+    "SR 20"
+   ]
+  },
+  "osm-4730440744": {
+   "ad": [
+    "Vorauerstraße"
+   ],
+   "ref": [
+    "L405"
+   ]
+  },
+  "osm-473562558": {
+   "ad": [
+    "Route de Saint-Marcellin"
+   ],
+   "ref": [
+    "D 518"
+   ]
+  },
+  "osm-473766332": {
+   "ad": [
+    "Route de la Joux Verte",
+    "Route d'Avoriaz"
+   ],
+   "ref": [
+    "D 338"
+   ]
+  },
+  "osm-477453727": {
+   "ad": [
+    "Town Mountain Road"
+   ],
+   "ref": [
+    "NC 694"
+   ]
+  },
+  "osm-477941306": {
+   "ad": [
+    "Colle San Carlo"
+   ],
+   "ref": [
+    "SR39"
+   ]
+  },
+  "osm-47975368": {
+   "ad": [
+    "State Highway 20"
+   ],
+   "ref": [
+    "SR 20"
+   ]
+  },
+  "osm-480928621": {
+   "ad": [
+    "Route du Cheval Blanc"
+   ],
+   "ref": [
+    "D 1006"
+   ]
+  },
+  "osm-482346253": {
+   "ad": [
+    "Strada Statale della Val Seriana"
+   ],
+   "ref": [
+    "SS671"
+   ]
+  },
+  "osm-485239200": {
+   "ad": [
+    "Route du Sanetsch"
+   ]
+  },
+  "osm-4863343040": {
+   "ad": [
+    "Gollerstraße"
+   ],
+   "ref": [
+    "L357"
+   ]
+  },
+  "osm-4871963094": {
+   "ref": [
+    "D 73"
+   ]
+  },
+  "osm-490027549": {
+   "ad": [
+    "Route du Monastère",
+    "Route du Col"
+   ],
+   "ref": [
+    "D 50",
+    "D 20"
+   ]
+  },
+  "osm-490070337": {
+   "ad": [
+    "Route du Col de Terramont"
+   ],
+   "ref": [
+    "D 22"
+   ]
+  },
+  "osm-490070809": {
+   "ad": [
+    "Route du Col du Feu",
+    "Route de Très le Mont"
+   ],
+   "ref": [
+    "D 36",
+    "C 4"
+   ]
+  },
+  "osm-4903816487": {
+   "ad": [
+    "Tufanbeyli - Develi Yolu"
+   ],
+   "ref": [
+    "38-32"
+   ]
+  },
+  "osm-492915578": {
+   "ad": [
+    "Route de Céreste"
+   ],
+   "ref": [
+    "D 33"
+   ]
+  },
+  "osm-49560247": {
+   "ad": [
+    "Yaqui Pass Road"
+   ],
+   "ref": [
+    "CR S3"
+   ]
+  },
+  "osm-5013921717": {
+   "ad": [
+    "Schöcklstraße"
+   ],
+   "ref": [
+    "L319"
+   ]
+  },
+  "osm-5020993901": {
+   "ad": [
+    "Route d'Evosges"
+   ],
+   "ref": [
+    "D 102"
+   ]
+  },
+  "osm-50310230": {
+   "ad": [
+    "Highway 20"
+   ],
+   "ref": [
+    "SR 20"
+   ]
+  },
+  "osm-506383315": {
+   "ad": [
+    "Route des Guérins"
+   ],
+   "ref": [
+    "Voie communale"
+   ]
+  },
+  "osm-50698581": {
+   "ad": [
+    "Mountain Loop Highway"
+   ],
+   "ref": [
+    "FS 20"
+   ]
+  },
+  "osm-5082234989": {
+   "ad": [
+    "Route des Valettes"
+   ]
+  },
+  "osm-508401093": {
+   "ref": [
+    "B182"
+   ]
+  },
+  "osm-5084120365": {
+   "ref": [
+    "SP465"
+   ]
+  },
+  "osm-5102486900": {
+   "ad": [
+    "Old Oregon Trail"
+   ]
+  },
+  "osm-5165677573": {
+   "ref": [
+    "D300"
+   ]
+  },
+  "osm-5167403913": {
+   "ad": [
+    "Kayseri-Sivas yolu"
+   ],
+   "ref": [
+    "D260"
+   ]
+  },
+  "osm-517148465": {
+   "ad": [
+    "Route de Bouvante le Haut",
+    "Route du Col de la Croix"
+   ],
+   "ref": [
+    "D 331",
+    "D 131"
+   ]
+  },
+  "osm-5221748669": {
+   "ad": [
+    "Route 58"
+   ],
+   "ref": [
+    "VT 58"
+   ]
+  },
+  "osm-5254587716": {
+   "ad": [
+    "Ibergereggstrasse"
+   ]
+  },
+  "osm-5254588463": {
+   "ad": [
+    "Satteleggstrasse"
+   ]
+  },
+  "osm-52618859": {
+   "ref": [
+    "414"
+   ]
+  },
+  "osm-52628513": {
+   "ref": [
+    "924"
+   ]
+  },
+  "osm-526860693": {
+   "ad": [
+    "Strada Mario Caudana",
+    "Strada Sciolze",
+    "Via Mario Caudana"
+   ]
+  },
+  "osm-527844068": {
+   "ad": [
+    "Malatya - Pütürge Yolu"
+   ],
+   "ref": [
+    "44-25"
+   ]
+  },
+  "osm-53058285": {
+   "ad": [
+    "Forest Road 4112",
+    "Forest Road 52"
+   ],
+   "ref": [
+    "NFR 4112"
+   ]
+  },
+  "osm-534820295": {
+   "ad": [
+    "Buchener Landesstraße"
+   ],
+   "ref": [
+    "L35"
+   ]
+  },
+  "osm-5373275217": {
+   "ad": [
+    "McKenzie Highway"
+   ],
+   "ref": [
+    "OR 242"
+   ]
+  },
+  "osm-5387490842": {
+   "ref": [
+    "L7071",
+    "L100",
+    "L7102"
+   ]
+  },
+  "osm-54863220": {
+   "ad": [
+    "Death Valley Road"
+   ],
+   "ref": [
+    "CA 127"
+   ]
+  },
+  "osm-5488484649": {
+   "ad": [
+    "Loiblpass Straße"
+   ],
+   "ref": [
+    "B91"
+   ]
+  },
+  "osm-553057085": {
+   "ad": [
+    "Strada Statale della Val di Scalve"
+   ],
+   "ref": [
+    "SS294"
+   ]
+  },
+  "osm-5538023628": {
+   "ref": [
+    "D 6085"
+   ]
+  },
+  "osm-5570679760": {
+   "ref": [
+    "29-26"
+   ]
+  },
+  "osm-565599948": {
+   "ad": [
+    "Chemin de la Petite Montagne"
+   ]
+  },
+  "osm-565646958": {
+   "ad": [
+    "Route du Granon"
+   ],
+   "ref": [
+    "D 234t"
+   ]
+  },
+  "osm-571595": {
+   "ref": [
+    "D 1075"
+   ]
+  },
+  "osm-572492198": {
+   "ad": [
+    "Kesselbergstraße"
+   ],
+   "ref": [
+    "B 11"
+   ]
+  },
+  "osm-5761708007": {
+   "ad": [
+    "Route du Pas de la Fosse"
+   ],
+   "ref": [
+    "D 285a",
+    "D 912"
+   ]
+  },
+  "osm-578298785": {
+   "ad": [
+    "Località Bocchetta di Campiglia",
+    "Strada degli Scarrubi"
+   ]
+  },
+  "osm-5798473967": {
+   "ad": [
+    "Route de la Colombière"
+   ],
+   "ref": [
+    "D 4"
+   ]
+  },
+  "osm-581226571": {
+   "ad": [
+    "Güterweg Kollmann",
+    "Hainfelder Straße"
+   ],
+   "ref": [
+    "B18"
+   ]
+  },
+  "osm-5835157550": {
+   "ref": [
+    "L135"
+   ]
+  },
+  "osm-58737875": {
+   "ref": [
+    "CA 36"
+   ]
+  },
+  "osm-590040143": {
+   "ref": [
+    "SP188"
+   ]
+  },
+  "osm-59639025": {
+   "ref": [
+    "B25"
+   ]
+  },
+  "osm-599901578": {
+   "ref": [
+    "I 25"
+   ]
+  },
+  "osm-6025568724": {
+   "ref": [
+    "B159"
+   ]
+  },
+  "osm-60274367": {
+   "ref": [
+    "L113"
+   ]
+  },
+  "osm-6031950947": {
+   "ad": [
+    "Tufanbeyli - Develi Yolu"
+   ],
+   "ref": [
+    "01-04",
+    "38-32"
+   ]
+  },
+  "osm-61100285": {
+   "ad": [
+    "Nigerstraße - Via Nigra"
+   ],
+   "ref": [
+    "LS/SP65"
+   ]
+  },
+  "osm-611140967": {
+   "ad": [
+    "Eski Artvin - Rize Yolu"
+   ]
+  },
+  "osm-614482546": {
+   "ref": [
+    "D 943"
+   ]
+  },
+  "osm-618684778": {
+   "ad": [
+    "Route de Cuvéry"
+   ],
+   "ref": [
+    "D 101"
+   ]
+  },
+  "osm-6210034593": {
+   "ref": [
+    "L390"
+   ]
+  },
+  "osm-6211984975": {
+   "ad": [
+    "Alan S. Hart Freeway"
+   ],
+   "ref": [
+    "I 80"
+   ]
+  },
+  "osm-6218968307": {
+   "ad": [
+    "U.S. Highway 24-285"
+   ],
+   "ref": [
+    "US 24",
+    "US 285"
+   ]
+  },
+  "osm-6248740915": {
+   "ad": [
+    "Bad Leonfeldner Straße"
+   ],
+   "ref": [
+    "B126"
+   ]
+  },
+  "osm-6321380517": {
+   "ad": [
+    "Route du Col du Chat"
+   ],
+   "ref": [
+    "D 914a"
+   ]
+  },
+  "osm-639517250": {
+   "ad": [
+    "Doğubayazıt - Ağrı Yolu"
+   ],
+   "ref": [
+    "D100"
+   ]
+  },
+  "osm-6473803342": {
+   "ref": [
+    "US 97"
+   ]
+  },
+  "osm-6501190121": {
+   "ad": [
+    "Hulfteggstrasse"
+   ],
+   "ref": [
+    "SG 40"
+   ]
+  },
+  "osm-6537224171": {
+   "ad": [
+    "Strada Provinciale 13 della Predaia \"diramazione Vervò\""
+   ],
+   "ref": [
+    "SP13dir"
+   ]
+  },
+  "osm-655301933": {
+   "ref": [
+    "D 9"
+   ]
+  },
+  "osm-6561537024": {
+   "ad": [
+    "Greimerstraße"
+   ],
+   "ref": [
+    "L512"
+   ]
+  },
+  "osm-6581466042": {
+   "ad": [
+    "Hinterburgerweg"
+   ]
+  },
+  "osm-660469426": {
+   "ad": [
+    "Route d'Hauteville"
+   ],
+   "ref": [
+    "D 8"
+   ]
+  },
+  "osm-670665278": {
+   "ref": [
+    "L138"
+   ]
+  },
+  "osm-6722119792": {
+   "ad": [
+    "Trail Ridge Road"
+   ],
+   "ref": [
+    "US 34"
+   ]
+  },
+  "osm-679416952": {
+   "ref": [
+    "US 12"
+   ]
+  },
+  "osm-680042675": {
+   "ad": [
+    "Nez Perce National Historic Trail"
+   ],
+   "ref": [
+    "US 12"
+   ]
+  },
+  "osm-690222827": {
+   "ad": [
+    "Strada Provinciale 79 del Brocon"
+   ],
+   "ref": [
+    "SP79"
+   ]
+  },
+  "osm-693227282": {
+   "ad": [
+    "Podlom",
+    "Tirosek"
+   ],
+   "ref": [
+    "225"
+   ]
+  },
+  "osm-6990521752": {
+   "ad": [
+    "Turracher Straße"
+   ],
+   "ref": [
+    "B95"
+   ]
+  },
+  "osm-702222488": {
+   "ad": [
+    "Dümbelek Boğazı"
+   ]
+  },
+  "osm-703114214": {
+   "ref": [
+    "B166"
+   ]
+  },
+  "osm-706965633": {
+   "ref": [
+    "D 5"
+   ]
+  },
+  "osm-7097584057": {
+   "ad": [
+    "Kars - Göle Yolu"
+   ],
+   "ref": [
+    "D 060"
+   ]
+  },
+  "osm-7097584059": {
+   "ad": [
+    "Ardahan - Ardanuç Yolu"
+   ],
+   "ref": [
+    "08-05"
+   ]
+  },
+  "osm-725631645": {
+   "ref": [
+    "SR646"
+   ]
+  },
+  "osm-727276447": {
+   "ad": [
+    "Via Militare"
+   ]
+  },
+  "osm-7277242982": {
+   "ad": [
+    "Route du Col des Champs"
+   ],
+   "ref": [
+    "D 2",
+    "D 78"
+   ]
+  },
+  "osm-732822659": {
+   "ad": [
+    "Località Campogrosso",
+    "Strada delle Siebe"
+   ]
+  },
+  "osm-734507001": {
+   "ad": [
+    "Route de Coursegoules"
+   ],
+   "ref": [
+    "M 2"
+   ]
+  },
+  "osm-7350908797": {
+   "ad": [
+    "Seestraße"
+   ],
+   "ref": [
+    "L227"
+   ]
+  },
+  "osm-736465048": {
+   "ad": [
+    "Route de Gourdon"
+   ],
+   "ref": [
+    "D 12"
+   ]
+  },
+  "osm-7450403972": {
+   "ad": [
+    "Rim of the World Scenic Byway"
+   ],
+   "ref": [
+    "CA 138"
+   ]
+  },
+  "osm-749458778": {
+   "ad": [
+    "Via del Valico",
+    "Via Valcava"
+   ],
+   "ref": [
+    "SP179",
+    "SP22"
+   ]
+  },
+  "osm-750513393": {
+   "ad": [
+    "Via Pramartino",
+    "Strada Pramartino"
+   ]
+  },
+  "osm-75646889": {
+   "ref": [
+    "SP127"
+   ]
+  },
+  "osm-75671252": {
+   "ad": [
+    "Strada Provinciale BS 345 delle Tre Valli",
+    "Strada statale del Passo di Crocedomini"
+   ],
+   "ref": [
+    "SPBS345",
+    "SPBS669"
+   ]
+  },
+  "osm-7602536180": {
+   "ad": [
+    "Corso Tre Novembre"
+   ],
+   "ref": [
+    "SS237"
+   ]
+  },
+  "osm-7602677413": {
+   "ad": [
+    "Steinbruchweg",
+    "Stallhofnerstraße"
+   ],
+   "ref": [
+    "L319",
+    "L317"
+   ]
+  },
+  "osm-76727600": {
+   "ref": [
+    "L117"
+   ]
+  },
+  "osm-768222349": {
+   "ad": [
+    "Breil"
+   ],
+   "ref": [
+    "D 2204"
+   ]
+  },
+  "osm-768750992": {
+   "ad": [
+    "Via San Boldo"
+   ],
+   "ref": [
+    "SP635"
+   ]
+  },
+  "osm-771167431": {
+   "ref": [
+    "203",
+    "SS54"
+   ]
+  },
+  "osm-771801282": {
+   "ad": [
+    "Strada Provinciale dei Francolini"
+   ],
+   "ref": [
+    "SP143"
+   ]
+  },
+  "osm-7732086805": {
+   "ad": [
+    "Pendleton-John Day Highway"
+   ],
+   "ref": [
+    "US 395"
+   ]
+  },
+  "osm-774087039": {
+   "ad": [
+    "Strada per Colle Tzecore"
+   ]
+  },
+  "osm-779109568": {
+   "ref": [
+    "18-51"
+   ]
+  },
+  "osm-779109767": {
+   "ref": [
+    "18-51"
+   ]
+  },
+  "osm-7819881829": {
+   "ad": [
+    "Erbstraße"
+   ],
+   "ref": [
+    "L705"
+   ]
+  },
+  "osm-7865137776": {
+   "ad": [
+    "Elmalı - Korkuteli Yolu"
+   ],
+   "ref": [
+    "D635"
+   ]
+  },
+  "osm-7871678430": {
+   "ad": [
+    "Route du Col de Porte"
+   ],
+   "ref": [
+    "D 512"
+   ]
+  },
+  "osm-7928541765": {
+   "ad": [
+    "Daylight Pass Road"
+   ]
+  },
+  "osm-795059948": {
+   "ad": [
+    "Altstätterstrasse"
+   ],
+   "ref": [
+    "AR 29"
+   ]
+  },
+  "osm-799496525": {
+   "ref": [
+    "D805"
+   ]
+  },
+  "osm-80070044": {
+   "ad": [
+    "Avenue des Jeux Olympiques"
+   ],
+   "ref": [
+    "D 218B"
+   ]
+  },
+  "osm-80071461": {
+   "ad": [
+    "Route du Cormet"
+   ],
+   "ref": [
+    "D 925",
+    "D 902"
+   ]
+  },
+  "osm-80115982": {
+   "ref": [
+    "SS301"
+   ]
+  },
+  "osm-80116747": {
+   "ad": [
+    "Forcola di Livigno"
+   ]
+  },
+  "osm-817301336": {
+   "ad": [
+    "Bucheneggstrasse"
+   ]
+  },
+  "osm-8259488001": {
+   "ad": [
+    "Tokat-Sivas yolu"
+   ],
+   "ref": [
+    "D850"
+   ]
+  },
+  "osm-8262059129": {
+   "ad": [
+    "Gerton Highway"
+   ],
+   "ref": [
+    "US 74A"
+   ]
+  },
+  "osm-82738917": {
+   "ad": [
+    "Route du Verdon"
+   ],
+   "ref": [
+    "D 71"
+   ]
+  },
+  "osm-83091946": {
+   "ad": [
+    "Route du Col de Portes"
+   ],
+   "ref": [
+    "D 99"
+   ]
+  },
+  "osm-83218210": {
+   "ad": [
+    "Route du Pillon"
+   ],
+   "ref": [
+    "142"
+   ]
+  },
+  "osm-83709600": {
+   "ref": [
+    "SR 65"
+   ]
+  },
+  "osm-83738326": {
+   "ad": [
+    "Dark Canyon Lake Road",
+    "Geyser Pass Road"
+   ],
+   "ref": [
+    "CR 126",
+    "NF 50129",
+    "FR 0071"
+   ]
+  },
+  "osm-8420147213": {
+   "ad": [
+    "Sivas-Malatya yolu"
+   ],
+   "ref": [
+    "D850"
+   ]
+  },
+  "osm-84214299": {
+   "ref": [
+    "US 40"
+   ]
+  },
+  "osm-851458394": {
+   "ad": [
+    "Località Sant'Antonio"
+   ],
+   "ref": [
+    "SP7"
+   ]
+  },
+  "osm-853678264": {
+   "ad": [
+    "Via Marie Therese Steiert",
+    "Via Adua",
+    "Strada provinciale 41 Vallassina"
+   ],
+   "ref": [
+    "SP41"
+   ]
+  },
+  "osm-8558707164": {
+   "ad": [
+    "Isabella Walker Pass Road"
+   ],
+   "ref": [
+    "CA 178"
+   ]
+  },
+  "osm-857588812": {
+   "ad": [
+    "Reschenstraße"
+   ],
+   "ref": [
+    "B180"
+   ]
+  },
+  "osm-858361284": {
+   "ad": [
+    "Route du Col de Grimone"
+   ],
+   "ref": [
+    "D 539"
+   ]
+  },
+  "osm-86296007": {
+   "ref": [
+    "CA 4"
+   ]
+  },
+  "osm-863221669": {
+   "ad": [
+    "Route du Col de la Berche"
+   ],
+   "ref": [
+    "D 8"
+   ]
+  },
+  "osm-872366358": {
+   "ad": [
+    "Sivas Caddesi"
+   ],
+   "ref": [
+    "D260"
+   ]
+  },
+  "osm-872767256": {
+   "ad": [
+    "Jochgrimm - Oclini"
+   ]
+  },
+  "osm-87372030": {
+   "ad": [
+    "Route 50"
+   ],
+   "ref": [
+    "US 50"
+   ]
+  },
+  "osm-87414473": {
+   "ad": [
+    "Luther Pass Road"
+   ],
+   "ref": [
+    "CA 89"
+   ]
+  },
+  "osm-87746490": {
+   "ad": [
+    "Alder Springs Road"
+   ],
+   "ref": [
+    "NF 7"
+   ]
+  },
+  "osm-878273300": {
+   "ref": [
+    "D300"
+   ]
+  },
+  "osm-880594340": {
+   "ad": [
+    "Via Campanella"
+   ],
+   "ref": [
+    "SP44"
+   ]
+  },
+  "osm-88352322": {
+   "ref": [
+    "CA 168"
+   ]
+  },
+  "osm-88376657": {
+   "ad": [
+    "Jubilee Pass Road"
+   ],
+   "ref": [
+    "CA 178"
+   ]
+  },
+  "osm-885658095": {
+   "ad": [
+    "Route de Carpentras"
+   ],
+   "ref": [
+    "D 1"
+   ]
+  },
+  "osm-886266065": {
+   "ad": [
+    "Ascherstraße"
+   ],
+   "ref": [
+    "L138"
+   ]
+  },
+  "osm-892166613": {
+   "ref": [
+    "SP216"
+   ]
+  },
+  "osm-8944755509": {
+   "ad": [
+    "Turracher Straße"
+   ],
+   "ref": [
+    "B95"
+   ]
+  },
+  "osm-89471958": {
+   "ad": [
+    "Virginia Lakes Road"
+   ],
+   "ref": [
+    "US 395"
+   ]
+  },
+  "osm-894784926": {
+   "ad": [
+    "Hocheggerstraße"
+   ],
+   "ref": [
+    "L514"
+   ]
+  },
+  "osm-89737487": {
+   "ref": [
+    "US 395"
+   ]
+  },
+  "osm-904387985": {
+   "ad": [
+    "Gailtalstraße"
+   ],
+   "ref": [
+    "B111"
+   ]
+  },
+  "osm-9068537353": {
+   "ad": [
+    "Purple Heart Highway"
+   ],
+   "ref": [
+    "I 11",
+    "US 93",
+    "US 95"
+   ]
+  },
+  "osm-910393208": {
+   "ref": [
+    "LS/SP162"
+   ]
+  },
+  "osm-912329832": {
+   "ad": [
+    "Ankara-Bolu yolu (Eski Azaphane Geçidi Otoyolu)"
+   ],
+   "ref": [
+    "D750"
+   ]
+  },
+  "osm-912726185": {
+   "ad": [
+    "Route de Sigoyer"
+   ],
+   "ref": [
+    "D 304"
+   ]
+  },
+  "osm-9165587510": {
+   "ad": [
+    "Ardahan - Erzurum Yolu"
+   ],
+   "ref": [
+    "D 060"
+   ]
+  },
+  "osm-9191116511": {
+   "ad": [
+    "Dwight D. Eisenhower Highway"
+   ],
+   "ref": [
+    "I 80"
+   ]
+  },
+  "osm-92345014": {
+   "ad": [
+    "Obdacher Straße",
+    "Harmar Weg"
+   ],
+   "ref": [
+    "B78"
+   ]
+  },
+  "osm-924622797": {
+   "ad": [
+    "Route du Col de Champ Laurent"
+   ],
+   "ref": [
+    "D 25"
+   ]
+  },
+  "osm-928715494": {
+   "ad": [
+    "Strada Statale 21 della Maddalena"
+   ],
+   "ref": [
+    "SS21",
+    "D 900"
+   ]
+  },
+  "osm-929248500": {
+   "ad": [
+    "Route des 46 lacets"
+   ]
+  },
+  "osm-94489273": {
+   "ad": [
+    "Sawyers Bar Road"
+   ],
+   "ref": [
+    "CR 1C01"
+   ]
+  },
+  "osm-945001634": {
+   "ad": [
+    "Route de la Forclaz",
+    "La Forclaz"
+   ],
+   "ref": [
+    "203"
+   ]
+  },
+  "osm-946522003": {
+   "ad": [
+    "Şabanözü - Orta yolu"
+   ],
+   "ref": [
+    "18-51"
+   ]
+  },
+  "osm-946522005": {
+   "ad": [
+    "Çubuk-Şabanözü Yolu"
+   ],
+   "ref": [
+    "06-10"
+   ]
+  },
+  "osm-946570946": {
+   "ad": [
+    "Daday - Azdavay yolu"
+   ],
+   "ref": [
+    "37-75"
+   ]
+  },
+  "osm-946578605": {
+   "ref": [
+    "37-01"
+   ]
+  },
+  "osm-946578775": {
+   "ref": [
+    "37-01"
+   ]
+  },
+  "osm-946825550": {
+   "ad": [
+    "Kastamonu-İnebolu yolu"
+   ],
+   "ref": [
+    "D765"
+   ]
+  },
+  "osm-954847585": {
+   "ad": [
+    "Oatman Road"
+   ],
+   "ref": [
+    "CR 10",
+    "US 66 Hist"
+   ]
+  },
+  "osm-9580692525": {
+   "ad": [
+    "Route du Col du Coq"
+   ],
+   "ref": [
+    "D 30E"
+   ]
+  },
+  "osm-960927305": {
+   "ad": [
+    "Route du Col des Fillys"
+   ],
+   "ref": [
+    "D 7"
+   ]
+  },
+  "osm-967527889": {
+   "ad": [
+    "Feistritzsattelstraße"
+   ],
+   "ref": [
+    "L407",
+    "L175"
+   ]
+  },
+  "osm-9702040492": {
+   "ad": [
+    "Brocks Gap Road"
+   ],
+   "ref": [
+    "VA 259"
+   ]
+  },
+  "osm-97470003": {
+   "ad": [
+    "Lassingrotte"
+   ],
+   "ref": [
+    "B28"
+   ]
+  },
+  "osm-975668439": {
+   "ad": [
+    "Scott Mountain Road"
+   ],
+   "ref": [
+    "CA 3"
+   ]
+  },
+  "osm-9758756054": {
+   "ad": [
+    "Route de Sospel",
+    "Route d'Erc"
+   ],
+   "ref": [
+    "D 54",
+    "D 2566"
+   ]
+  },
+  "osm-976012662": {
+   "ref": [
+    "SP17"
+   ]
+  },
+  "osm-976441273": {
+   "ad": [
+    "Dutch Creek Road",
+    "West Beaver Road",
+    "Siskiyou Summit Road"
+   ],
+   "ref": [
+    "FR 1065",
+    "FR 47N01",
+    "FR 40S01"
+   ]
+  },
+  "osm-976442703": {
+   "ad": [
+    "Cook and Green Pass Road",
+    "Seiad Creek Road"
+   ],
+   "ref": [
+    "FR 1055",
+    "FR 48N20"
+   ]
+  },
+  "osm-985822238": {
+   "ad": [
+    "Lolo Pass Road"
+   ],
+   "ref": [
+    "NF 18"
+   ]
+  },
+  "ovit": {
+   "ad": [
+    "Rize - Erzurum Yolu"
+   ]
+  },
+  "penser-joch": {
+   "ref": [
+    "SS508"
+   ]
+  },
+  "pordoi": {
+   "ad": [
+    "Strada del Pordoi - Strada Statale 48 delle Dolomiti"
+   ],
+   "ref": [
+    "SS48"
+   ]
+  },
+  "red-mountain": {
+   "ad": [
+    "Million Dollar Highway"
+   ],
+   "ref": [
+    "US 550"
+   ]
+  },
+  "rolle": {
+   "ref": [
+    "SS50"
+   ]
+  },
+  "sahara": {
+   "ad": [
+    "Ardahan - Artvin Yolu"
+   ],
+   "ref": [
+    "D 010"
+   ]
+  },
+  "san-bernardino": {
+   "ad": [
+    "Strada del Pass"
+   ],
+   "ref": [
+    "13"
+   ]
+  },
+  "san-pellegrino": {
+   "ref": [
+    "SS346"
+   ]
+  },
+  "sella": {
+   "ref": [
+    "SS242"
+   ]
+  },
+  "simplon": {
+   "ad": [
+    "Simplonstrasse"
+   ],
+   "ref": [
+    "9S"
+   ]
+  },
+  "soganli": {
+   "ad": [
+    "Of-Bayburt Yolu"
+   ],
+   "ref": [
+    "D915"
+   ]
+  },
+  "sonora": {
+   "ref": [
+    "CA 108"
+   ]
+  },
+  "splugen": {
+   "ad": [
+    "Splügenpassstrasse"
+   ],
+   "ref": [
+    "567"
+   ]
+  },
+  "staller-sattel": {
+   "ad": [
+    "Defereggental-Landesstraße",
+    "Staller-Sattel-Straße - Via Passo Stalle"
+   ],
+   "ref": [
+    "L25",
+    "LS/SP44"
+   ]
+  },
+  "stelvio": {
+   "ad": [
+    "Strada Statale 38 dello Stelvio",
+    "Stilfserjoch Staatsstraße - Strada Statale 38 dello Stelvio"
+   ],
+   "ref": [
+    "SS38"
+   ]
+  },
+  "susten": {
+   "ad": [
+    "Sustenstrasse"
+   ],
+   "ref": [
+    "11"
+   ]
+  },
+  "tahir": {
+   "ad": [
+    "Tahir Geçidi"
+   ]
+  },
+  "telegraphe": {
+   "ad": [
+    "Route du Télégraphe"
+   ],
+   "ref": [
+    "D 902"
+   ]
+  },
+  "tendurek": {
+   "ad": [
+    "Van-Iğdır yolu"
+   ],
+   "ref": [
+    "D 975"
+   ]
+  },
+  "teton": {
+   "ad": [
+    "West Highway 22"
+   ],
+   "ref": [
+    "WY 22"
+   ]
+  },
+  "timmelsjoch": {
+   "ad": [
+    "Timmelsjochstraße - Via Passo del Rombo"
+   ],
+   "ref": [
+    "SS44bis"
+   ]
+  },
+  "tioga": {
+   "ad": [
+    "Tioga Road"
+   ],
+   "ref": [
+    "CA 120"
+   ]
+  },
+  "tonale": {
+   "ad": [
+    "Via Case Sparse"
+   ],
+   "ref": [
+    "SS42"
+   ]
+  },
+  "turini": {
+   "ad": [
+    "Route du Camp d'Argent",
+    "Col de Turini"
+   ],
+   "ref": [
+    "D 68",
+    "D 70"
+   ]
+  },
+  "umbrail": {
+   "ad": [
+    "Via Pass Umbrail"
+   ],
+   "ref": [
+    "559",
+    "SS38 dir/B"
+   ]
+  },
+  "valparola": {
+   "ref": [
+    "SP24"
+   ]
+  },
+  "vars": {
+   "ad": [
+    "Route du Col de Vars"
+   ],
+   "ref": [
+    "D 902"
+   ]
+  },
+  "vrsic": {
+   "ad": [
+    "Vršiška cesta (Ruska cesta)",
+    "Ruska cesta"
+   ],
+   "ref": [
+    "206"
+   ]
+  },
+  "washington": {
+   "ad": [
+    "Highway 20",
+    "North Cascades Highway"
+   ],
+   "ref": [
+    "SR 20"
+   ]
+  },
+  "wolf-creek": {
+   "ref": [
+    "US 160"
+   ]
+  },
+  "zigana": {
+   "ad": [
+    "Erzurum-Trabzon Eski Tarihi Tolu"
+   ],
+   "ref": [
+    "29-75"
+   ]
+  }
+ }
+}
