@@ -1,0 +1,1540 @@
+{
+ "caykavak": {
+  "il": {
+   "ad": "Niğde",
+   "kus_km": 44,
+   "yol_km": 62,
+   "yon": 196
+  },
+  "ilce": {
+   "ad": "Ulukışla",
+   "kus_km": 7,
+   "yol_km": 9,
+   "yon": 45
+  }
+ },
+ "cetibeli": {
+  "il": {
+   "ad": "Muğla",
+   "kus_km": 23,
+   "yol_km": 35,
+   "yon": 187
+  },
+  "ilce": {
+   "ad": "Ula",
+   "kus_km": 13,
+   "yol_km": 24,
+   "yon": 216
+  }
+ },
+ "gulek": {
+  "il": {
+   "ad": "Mersin",
+   "kus_km": 56,
+   "yol_km": 89,
+   "yon": 14
+  },
+  "ilce": {
+   "ad": "Tarsus",
+   "kus_km": 42,
+   "yol_km": 59,
+   "yon": 347
+  }
+ },
+ "guzeldere": {
+  "il": {
+   "ad": "Van",
+   "kus_km": 57,
+   "yol_km": 80,
+   "yon": 128
+  },
+  "ilce": {
+   "ad": "Gürpınar",
+   "kus_km": 46,
+   "yol_km": 60,
+   "yon": 110
+  }
+ },
+ "ilgaz": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 35,
+   "yol_km": 41,
+   "yon": 184
+  }
+ },
+ "karabet": {
+  "il": {
+   "ad": "Van",
+   "kus_km": 59,
+   "yol_km": 93,
+   "yon": 229
+  },
+  "ilce": {
+   "ad": "Bahçesaray",
+   "kus_km": 8,
+   "yol_km": 16,
+   "yon": 67
+  }
+ },
+ "kizildag": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 121,
+   "yol_km": 158,
+   "yon": 84
+  },
+  "ilce": {
+   "ad": "İmranlı",
+   "kus_km": 27,
+   "yol_km": 53,
+   "yon": 94
+  }
+ },
+ "kolsuz": {
+  "il": {
+   "ad": "Niğde",
+   "kus_km": 37,
+   "yol_km": 42,
+   "yon": 200
+  },
+  "ilce": {
+   "ad": "Ulukışla",
+   "kus_km": 13,
+   "yol_km": 17,
+   "yon": 20
+  }
+ },
+ "kop": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 66,
+   "yol_km": 82,
+   "yon": 283
+  },
+  "ilce": {
+   "ad": "Aşkale",
+   "kus_km": 20,
+   "yol_km": 29,
+   "yon": 309
+  }
+ },
+ "osm-10229999427": {
+  "il": {
+   "ad": "Konya",
+   "kus_km": 13,
+   "yol_km": 17,
+   "yon": 277
+  },
+  "ilce": {
+   "ad": "Selçuklu",
+   "kus_km": 13,
+   "yol_km": 15,
+   "yon": 275
+  }
+ },
+ "osm-1041131280": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 35,
+   "yol_km": 50,
+   "yon": 298
+  },
+  "ilce": {
+   "ad": "Yıldızeli",
+   "kus_km": 6,
+   "yol_km": 6,
+   "yon": 46
+  }
+ },
+ "osm-1041131751": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 40,
+   "yol_km": 60,
+   "yon": 309
+  },
+  "ilce": {
+   "ad": "Yıldızeli",
+   "kus_km": 12,
+   "yol_km": 16,
+   "yon": 19
+  }
+ },
+ "osm-1074627016": {
+  "il": {
+   "ad": "Gümüşhane",
+   "kus_km": 67,
+   "yol_km": 104,
+   "yon": 169
+  },
+  "ilce": {
+   "ad": "Kelkit",
+   "kus_km": 32,
+   "yol_km": 45,
+   "yon": 149
+  }
+ },
+ "osm-1074628153": {
+  "il": {
+   "ad": "Erzincan",
+   "kus_km": 24,
+   "yol_km": 45,
+   "yon": 57
+  },
+  "ilce": {
+   "ad": "Çayırlı",
+   "kus_km": 27,
+   "yol_km": 33,
+   "yon": 285
+  }
+ },
+ "osm-1099522969": {
+  "il": {
+   "ad": "Siirt",
+   "kus_km": 33,
+   "yol_km": 67,
+   "yon": 90
+  },
+  "ilce": {
+   "ad": "Pervari",
+   "kus_km": 21,
+   "yol_km": 24,
+   "yon": 268
+  }
+ },
+ "osm-1103329420": {
+  "il": {
+   "ad": "Şırnak",
+   "kus_km": 46,
+   "yol_km": 72,
+   "yon": 95
+  },
+  "ilce": {
+   "ad": "Uludere",
+   "kus_km": 12,
+   "yol_km": 22,
+   "yon": 68
+  }
+ },
+ "osm-1108889451": {
+  "il": {
+   "ad": "Hakkâri",
+   "kus_km": 65,
+   "yol_km": 101,
+   "yon": 104
+  },
+  "ilce": {
+   "ad": "Şemdinli",
+   "kus_km": 18,
+   "yol_km": 27,
+   "yon": 323
+  }
+ },
+ "osm-1108889485": {
+  "il": {
+   "ad": "Hakkâri",
+   "kus_km": 74,
+   "yol_km": 120,
+   "yon": 110
+  },
+  "ilce": {
+   "ad": "Şemdinli",
+   "kus_km": 6,
+   "yol_km": 9,
+   "yon": 317
+  }
+ },
+ "osm-11594277812": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 87,
+   "yol_km": 102,
+   "yon": 87
+  },
+  "ilce": {
+   "ad": "Horasan",
+   "kus_km": 15,
+   "yol_km": 18,
+   "yon": 135
+  }
+ },
+ "osm-1170127430": {
+  "il": {
+   "ad": "Mersin",
+   "kus_km": 164,
+   "yol_km": 199,
+   "yon": 250
+  },
+  "ilce": {
+   "ad": "Anamur",
+   "kus_km": 23,
+   "yol_km": 45,
+   "yon": 20
+  }
+ },
+ "osm-11917402132": {
+  "il": {
+   "ad": "Konya",
+   "kus_km": 79,
+   "yol_km": 103,
+   "yon": 282
+  },
+  "ilce": {
+   "ad": "Doğanhisar",
+   "kus_km": 16,
+   "yol_km": 20,
+   "yon": 203
+  }
+ },
+ "osm-11917519589": {
+  "il": {
+   "ad": "Konya",
+   "kus_km": 79,
+   "yol_km": 125,
+   "yon": 200
+  },
+  "ilce": {
+   "ad": "Bozkır",
+   "kus_km": 6,
+   "yol_km": 6,
+   "yon": 292
+  }
+ },
+ "osm-1203608889": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 46,
+   "yol_km": 55,
+   "yon": 297
+  },
+  "ilce": {
+   "ad": "Kocasinan",
+   "kus_km": 46,
+   "yol_km": 58,
+   "yon": 294
+  }
+ },
+ "osm-1213392657": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 66,
+   "yol_km": 108,
+   "yon": 103
+  },
+  "ilce": {
+   "ad": "Zara",
+   "kus_km": 32,
+   "yol_km": 40,
+   "yon": 180
+  }
+ },
+ "osm-12408104262": {
+  "il": {
+   "ad": "Kars",
+   "kus_km": 36,
+   "yol_km": 41,
+   "yon": 202
+  },
+  "ilce": {
+   "ad": "Selim",
+   "kus_km": 21,
+   "yol_km": 26,
+   "yon": 144
+  }
+ },
+ "osm-1273238237": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 85,
+   "yol_km": 140,
+   "yon": 267
+  },
+  "ilce": {
+   "ad": "Elmalı",
+   "kus_km": 20,
+   "yol_km": 28,
+   "yon": 308
+  }
+ },
+ "osm-12944211812": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 36,
+   "yol_km": 46,
+   "yon": 330
+  },
+  "ilce": {
+   "ad": "Döşemealtı",
+   "kus_km": 19,
+   "yol_km": 29,
+   "yon": 331
+  }
+ },
+ "osm-13357137183": {
+  "il": {
+   "ad": "Kars",
+   "kus_km": 51,
+   "yol_km": 62,
+   "yon": 20
+  },
+  "ilce": {
+   "ad": "Arpaçay",
+   "kus_km": 21,
+   "yol_km": 24,
+   "yon": 354
+  }
+ },
+ "osm-13593201817": {
+  "il": {
+   "ad": "Bayburt",
+   "kus_km": 39,
+   "yol_km": 64,
+   "yon": 40
+  }
+ },
+ "osm-1378373401": {
+  "il": {
+   "ad": "Denizli",
+   "kus_km": 20,
+   "yol_km": 29,
+   "yon": 148
+  },
+  "ilce": {
+   "ad": "Tavas",
+   "kus_km": 14,
+   "yol_km": 16,
+   "yon": 66
+  }
+ },
+ "osm-1378890953": {
+  "il": {
+   "ad": "Batman",
+   "kus_km": 42,
+   "yol_km": 63,
+   "yon": 150
+  },
+  "ilce": {
+   "ad": "Gercüş",
+   "kus_km": 2,
+   "yol_km": 3,
+   "yon": 239
+  }
+ },
+ "osm-13990291471": {
+  "il": {
+   "ad": "Ağrı",
+   "kus_km": 58,
+   "yol_km": 69,
+   "yon": 288
+  },
+  "ilce": {
+   "ad": "Eleşkirt",
+   "kus_km": 25,
+   "yol_km": 34,
+   "yon": 291
+  }
+ },
+ "osm-146282344": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 48,
+   "yol_km": 55,
+   "yon": 166
+  },
+  "ilce": {
+   "ad": "Kangal",
+   "kus_km": 23,
+   "yol_km": 35,
+   "yon": 297
+  }
+ },
+ "osm-160358065": {
+  "il": {
+   "ad": "Ardahan",
+   "kus_km": 34,
+   "yol_km": 52,
+   "yon": 5
+  },
+  "ilce": {
+   "ad": "Damal",
+   "kus_km": 12,
+   "yol_km": 15,
+   "yon": 315
+  }
+ },
+ "osm-1629931363": {
+  "il": {
+   "ad": "Niğde",
+   "kus_km": 17,
+   "yol_km": 20,
+   "yon": 340
+  }
+ },
+ "osm-1788583963": {
+  "il": {
+   "ad": "Muş",
+   "kus_km": 39,
+   "yol_km": 49,
+   "yon": 308
+  }
+ },
+ "osm-1788583967": {
+  "il": {
+   "ad": "Bingöl",
+   "kus_km": 24,
+   "yol_km": 31,
+   "yon": 289
+  }
+ },
+ "osm-1823097056": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 87,
+   "yol_km": 125,
+   "yon": 103
+  },
+  "ilce": {
+   "ad": "Sarız",
+   "kus_km": 7,
+   "yol_km": 10,
+   "yon": 331
+  }
+ },
+ "osm-1828446570": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 104,
+   "yol_km": 157,
+   "yon": 185
+  },
+  "ilce": {
+   "ad": "Gürün",
+   "kus_km": 34,
+   "yol_km": 44,
+   "yon": 289
+  }
+ },
+ "osm-1836131744": {
+  "il": {
+   "ad": "Giresun",
+   "kus_km": 57,
+   "yol_km": 107,
+   "yon": 146
+  },
+  "ilce": {
+   "ad": "Alucra",
+   "kus_km": 19,
+   "yol_km": 25,
+   "yon": 358
+  }
+ },
+ "osm-1836756549": {
+  "il": {
+   "ad": "Gümüşhane",
+   "kus_km": 24,
+   "yol_km": 53,
+   "yon": 222
+  }
+ },
+ "osm-1838822338": {
+  "il": {
+   "ad": "Adana",
+   "kus_km": 91,
+   "yol_km": 134,
+   "yon": 15
+  },
+  "ilce": {
+   "ad": "Kozan",
+   "kus_km": 41,
+   "yol_km": 75,
+   "yon": 333
+  }
+ },
+ "osm-1865413674": {
+  "il": {
+   "ad": "Ağrı",
+   "kus_km": 38,
+   "yol_km": 46,
+   "yon": 39
+  }
+ },
+ "osm-1884299532": {
+  "il": {
+   "ad": "Adana",
+   "kus_km": 59,
+   "yol_km": 87,
+   "yon": 6
+  },
+  "ilce": {
+   "ad": "Aladağ",
+   "kus_km": 4,
+   "yol_km": 6,
+   "yon": 180
+  }
+ },
+ "osm-1970540961": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 47,
+   "yol_km": 76,
+   "yon": 330
+  },
+  "ilce": {
+   "ad": "Aziziye",
+   "kus_km": 37,
+   "yol_km": 61,
+   "yon": 345
+  }
+ },
+ "osm-197280375": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 74,
+   "yol_km": 136,
+   "yon": 240
+  },
+  "ilce": {
+   "ad": "Elmalı",
+   "kus_km": 22,
+   "yol_km": 27,
+   "yon": 164
+  }
+ },
+ "osm-2046700365": {
+  "il": {
+   "ad": "Gümüşhane",
+   "kus_km": 20,
+   "yol_km": 33,
+   "yon": 156
+  },
+  "ilce": {
+   "ad": "Köse",
+   "kus_km": 11,
+   "yol_km": 13,
+   "yon": 325
+  }
+ },
+ "osm-2049508445": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 58,
+   "yol_km": 106,
+   "yon": 140
+  },
+  "ilce": {
+   "ad": "Hınıs",
+   "kus_km": 16,
+   "yol_km": 19,
+   "yon": 1
+  }
+ },
+ "osm-2192392599": {
+  "il": {
+   "ad": "Ankara",
+   "kus_km": 84,
+   "yol_km": 113,
+   "yon": 338
+  },
+  "ilce": {
+   "ad": "Kızılcahamam",
+   "kus_km": 22,
+   "yol_km": 31,
+   "yon": 320
+  }
+ },
+ "osm-2397477763": {
+  "il": {
+   "ad": "Gaziantep",
+   "kus_km": 38,
+   "yol_km": 45,
+   "yon": 290
+  },
+  "ilce": {
+   "ad": "Nurdağı",
+   "kus_km": 21,
+   "yol_km": 24,
+   "yon": 90
+  }
+ },
+ "osm-2399750624": {
+  "il": {
+   "ad": "Karabük",
+   "kus_km": 20,
+   "yol_km": 27,
+   "yon": 19
+  },
+  "ilce": {
+   "ad": "Safranbolu",
+   "kus_km": 13,
+   "yol_km": 16,
+   "yon": 2
+  }
+ },
+ "osm-2425661008": {
+  "il": {
+   "ad": "İzmir",
+   "kus_km": 28,
+   "yol_km": 43,
+   "yon": 105
+  },
+  "ilce": {
+   "ad": "Kemalpaşa",
+   "kus_km": 9,
+   "yol_km": 10,
+   "yon": 165
+  }
+ },
+ "osm-2446149647": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 84,
+   "yol_km": 100,
+   "yon": 85
+  },
+  "ilce": {
+   "ad": "Horasan",
+   "kus_km": 11,
+   "yol_km": 16,
+   "yon": 134
+  }
+ },
+ "osm-2654237877": {
+  "il": {
+   "ad": "Isparta",
+   "kus_km": 32,
+   "yol_km": 46,
+   "yon": 311
+  },
+  "ilce": {
+   "ad": "Keçiborlu",
+   "kus_km": 2,
+   "yol_km": 4,
+   "yon": 286
+  }
+ },
+ "osm-27049382": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 106,
+   "yol_km": 163,
+   "yon": 241
+  },
+  "ilce": {
+   "ad": "Kaş",
+   "kus_km": 24,
+   "yol_km": 45,
+   "yon": 6
+  }
+ },
+ "osm-2906214635": {
+  "il": {
+   "ad": "Malatya",
+   "kus_km": 68,
+   "yol_km": 103,
+   "yon": 15
+  },
+  "ilce": {
+   "ad": "Arapgir",
+   "kus_km": 12,
+   "yol_km": 15,
+   "yon": 164
+  }
+ },
+ "osm-2914126244": {
+  "il": {
+   "ad": "Bayburt",
+   "kus_km": 28,
+   "yol_km": 42,
+   "yon": 339
+  },
+  "ilce": {
+   "ad": "Aydıntepe",
+   "kus_km": 12,
+   "yol_km": 16,
+   "yon": 342
+  }
+ },
+ "osm-3070377103": {
+  "il": {
+   "ad": "Yozgat",
+   "kus_km": 47,
+   "yol_km": 59,
+   "yon": 54
+  },
+  "ilce": {
+   "ad": "Sorgun",
+   "kus_km": 29,
+   "yol_km": 35,
+   "yon": 12
+  }
+ },
+ "osm-310597772": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 113,
+   "yol_km": 161,
+   "yon": 73
+  },
+  "ilce": {
+   "ad": "Akseki",
+   "kus_km": 19,
+   "yol_km": 36,
+   "yon": 41
+  }
+ },
+ "osm-313869791": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 123,
+   "yol_km": 175,
+   "yon": 242
+  },
+  "ilce": {
+   "ad": "Kaş",
+   "kus_km": 23,
+   "yol_km": 47,
+   "yon": 323
+  }
+ },
+ "osm-313891646": {
+  "il": {
+   "ad": "Muğla",
+   "kus_km": 86,
+   "yol_km": 148,
+   "yon": 122
+  },
+  "ilce": {
+   "ad": "Fethiye",
+   "kus_km": 21,
+   "yol_km": 30,
+   "yon": 17
+  }
+ },
+ "osm-313901398": {
+  "il": {
+   "ad": "Afyonkarahisar",
+   "kus_km": 58,
+   "yol_km": 73,
+   "yon": 170
+  },
+  "ilce": {
+   "ad": "Şuhut",
+   "kus_km": 33,
+   "yol_km": 45,
+   "yon": 164
+  }
+ },
+ "osm-3401587415": {
+  "il": {
+   "ad": "Aksaray",
+   "kus_km": 35,
+   "yol_km": 42,
+   "yon": 110
+  },
+  "ilce": {
+   "ad": "Güzelyurt",
+   "kus_km": 4,
+   "yol_km": 5,
+   "yon": 119
+  }
+ },
+ "osm-3718477915": {
+  "il": {
+   "ad": "Artvin",
+   "kus_km": 57,
+   "yol_km": 99,
+   "yon": 204
+  },
+  "ilce": {
+   "ad": "Yusufeli",
+   "kus_km": 10,
+   "yol_km": 28,
+   "yon": 169
+  }
+ },
+ "osm-3838403167": {
+  "il": {
+   "ad": "Artvin",
+   "kus_km": 26,
+   "yol_km": 58,
+   "yon": 4
+  },
+  "ilce": {
+   "ad": "Borçka",
+   "kus_km": 16,
+   "yol_km": 29,
+   "yon": 67
+  }
+ },
+ "osm-3944809217": {
+  "il": {
+   "ad": "Rize",
+   "kus_km": 49,
+   "yol_km": 114,
+   "yon": 111
+  },
+  "ilce": {
+   "ad": "Çamlıhemşin",
+   "kus_km": 21,
+   "yol_km": 44,
+   "yon": 165
+  }
+ },
+ "osm-4036480500": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 70,
+   "yol_km": 97,
+   "yon": 123
+  },
+  "ilce": {
+   "ad": "Tomarza",
+   "kus_km": 33,
+   "yol_km": 46,
+   "yon": 104
+  }
+ },
+ "osm-4903816487": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 72,
+   "yol_km": 94,
+   "yon": 148
+  },
+  "ilce": {
+   "ad": "Develi",
+   "kus_km": 45,
+   "yol_km": 52,
+   "yon": 122
+  }
+ },
+ "osm-5165677573": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 24,
+   "yol_km": 33,
+   "yon": 115
+  },
+  "ilce": {
+   "ad": "Talas",
+   "kus_km": 18,
+   "yol_km": 26,
+   "yon": 113
+  }
+ },
+ "osm-5167403913": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 66,
+   "yol_km": 69,
+   "yon": 49
+  },
+  "ilce": {
+   "ad": "Sarıoğlan",
+   "kus_km": 9,
+   "yol_km": 11,
+   "yon": 70
+  }
+ },
+ "osm-527844068": {
+  "il": {
+   "ad": "Malatya",
+   "kus_km": 26,
+   "yol_km": 35,
+   "yon": 115
+  },
+  "ilce": {
+   "ad": "Pütürge",
+   "kus_km": 25,
+   "yol_km": 37,
+   "yon": 284
+  }
+ },
+ "osm-5570679760": {
+  "il": {
+   "ad": "Gümüşhane",
+   "kus_km": 44,
+   "yol_km": 65,
+   "yon": 85
+  }
+ },
+ "osm-5728762298": {
+  "il": {
+   "ad": "Bayburt",
+   "kus_km": 32,
+   "yol_km": 51,
+   "yon": 26
+  }
+ },
+ "osm-599958163": {
+  "il": {
+   "ad": "Mardin",
+   "kus_km": 12,
+   "yol_km": 14,
+   "yon": 60
+  },
+  "ilce": {
+   "ad": "Yeşilli",
+   "kus_km": 4,
+   "yol_km": 4,
+   "yon": 40
+  }
+ },
+ "osm-6031950947": {
+  "il": {
+   "ad": "Adana",
+   "kus_km": 148,
+   "yol_km": 215,
+   "yon": 23
+  },
+  "ilce": {
+   "ad": "Tufanbeyli",
+   "kus_km": 21,
+   "yol_km": 30,
+   "yon": 253
+  }
+ },
+ "osm-611140967": {
+  "il": {
+   "ad": "Artvin",
+   "kus_km": 34,
+   "yol_km": 48,
+   "yon": 314
+  },
+  "ilce": {
+   "ad": "Borçka",
+   "kus_km": 12,
+   "yol_km": 18,
+   "yon": 288
+  }
+ },
+ "osm-6335944003": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 65,
+   "yol_km": 96,
+   "yon": 115
+  },
+  "ilce": {
+   "ad": "Tomarza",
+   "kus_km": 31,
+   "yol_km": 42,
+   "yon": 85
+  }
+ },
+ "osm-6345634818": {
+  "il": {
+   "ad": "Konya",
+   "kus_km": 31,
+   "yol_km": 41,
+   "yon": 274
+  },
+  "ilce": {
+   "ad": "Meram",
+   "kus_km": 31,
+   "yol_km": 41,
+   "yon": 275
+  }
+ },
+ "osm-639517250": {
+  "il": {
+   "ad": "Ağrı",
+   "kus_km": 56,
+   "yol_km": 59,
+   "yon": 103
+  },
+  "ilce": {
+   "ad": "Diyadin",
+   "kus_km": 8,
+   "yol_km": 14,
+   "yon": 14
+  }
+ },
+ "osm-6675808686": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 22,
+   "yol_km": 27,
+   "yon": 171
+  },
+  "ilce": {
+   "ad": "Melikgazi",
+   "kus_km": 21,
+   "yol_km": 28,
+   "yon": 175
+  }
+ },
+ "osm-702222488": {
+  "il": {
+   "ad": "Mersin",
+   "kus_km": 41,
+   "yol_km": 62,
+   "yon": 316
+  },
+  "ilce": {
+   "ad": "Toroslar",
+   "kus_km": 38,
+   "yol_km": 59,
+   "yon": 316
+  }
+ },
+ "osm-7097584057": {
+  "il": {
+   "ad": "Kars",
+   "kus_km": 24,
+   "yol_km": 42,
+   "yon": 330
+  },
+  "ilce": {
+   "ad": "Susuz",
+   "kus_km": 15,
+   "yol_km": 24,
+   "yon": 276
+  }
+ },
+ "osm-7097584059": {
+  "il": {
+   "ad": "Artvin",
+   "kus_km": 42,
+   "yol_km": 69,
+   "yon": 110
+  },
+  "ilce": {
+   "ad": "Ardanuç",
+   "kus_km": 21,
+   "yol_km": 32,
+   "yon": 112
+  }
+ },
+ "osm-779109568": {
+  "il": {
+   "ad": "Çankırı",
+   "kus_km": 48,
+   "yol_km": 75,
+   "yon": 278
+  },
+  "ilce": {
+   "ad": "Orta",
+   "kus_km": 6,
+   "yol_km": 7,
+   "yon": 309
+  }
+ },
+ "osm-779109767": {
+  "il": {
+   "ad": "Çankırı",
+   "kus_km": 53,
+   "yol_km": 86,
+   "yon": 283
+  },
+  "ilce": {
+   "ad": "Çerkeş",
+   "kus_km": 16,
+   "yol_km": 23,
+   "yon": 141
+  }
+ },
+ "osm-7865137776": {
+  "il": {
+   "ad": "Antalya",
+   "kus_km": 49,
+   "yol_km": 78,
+   "yon": 278
+  },
+  "ilce": {
+   "ad": "Korkuteli",
+   "kus_km": 14,
+   "yol_km": 18,
+   "yon": 194
+  }
+ },
+ "osm-799496525": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 65,
+   "yol_km": 85,
+   "yon": 214
+  },
+  "ilce": {
+   "ad": "Yeşilhisar",
+   "kus_km": 13,
+   "yol_km": 18,
+   "yon": 185
+  }
+ },
+ "osm-8259488001": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 48,
+   "yol_km": 81,
+   "yon": 299
+  },
+  "ilce": {
+   "ad": "Yıldızeli",
+   "kus_km": 12,
+   "yol_km": 36,
+   "yon": 329
+  }
+ },
+ "osm-8420144446": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 50,
+   "yol_km": 74,
+   "yon": 20
+  },
+  "ilce": {
+   "ad": "Felahiye",
+   "kus_km": 12,
+   "yol_km": 15,
+   "yon": 58
+  }
+ },
+ "osm-8420147213": {
+  "il": {
+   "ad": "Sivas",
+   "kus_km": 94,
+   "yol_km": 104,
+   "yon": 165
+  },
+  "ilce": {
+   "ad": "Gürün",
+   "kus_km": 24,
+   "yol_km": 31,
+   "yon": 5
+  }
+ },
+ "osm-8532143301": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 52,
+   "yol_km": 62,
+   "yon": 64
+  },
+  "ilce": {
+   "ad": "Bünyan",
+   "kus_km": 17,
+   "yol_km": 24,
+   "yon": 58
+  }
+ },
+ "osm-8592105123": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 64,
+   "yol_km": 94,
+   "yon": 201
+  },
+  "ilce": {
+   "ad": "Yeşilhisar",
+   "kus_km": 22,
+   "yol_km": 27,
+   "yon": 148
+  }
+ },
+ "osm-872366358": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 35,
+   "yol_km": 37,
+   "yon": 51
+  },
+  "ilce": {
+   "ad": "Bünyan",
+   "kus_km": 10,
+   "yol_km": 15,
+   "yon": 331
+  }
+ },
+ "osm-873449545": {
+  "il": {
+   "ad": "Giresun",
+   "kus_km": 51,
+   "yol_km": 86,
+   "yon": 179
+  },
+  "ilce": {
+   "ad": "Şebinkarahisar",
+   "kus_km": 19,
+   "yol_km": 27,
+   "yon": 353
+  }
+ },
+ "osm-8757660104": {
+  "il": {
+   "ad": "Hatay",
+   "kus_km": 32,
+   "yol_km": 45,
+   "yon": 11
+  },
+  "ilce": {
+   "ad": "Belen",
+   "kus_km": 3,
+   "yol_km": 4,
+   "yon": 113
+  }
+ },
+ "osm-878273300": {
+  "il": {
+   "ad": "Kayseri",
+   "kus_km": 117,
+   "yol_km": 137,
+   "yon": 81
+  },
+  "ilce": {
+   "ad": "Pınarbaşı",
+   "kus_km": 41,
+   "yol_km": 48,
+   "yon": 64
+  }
+ },
+ "osm-8818064536": {
+  "il": {
+   "ad": "Manisa",
+   "kus_km": 14,
+   "yol_km": 17,
+   "yon": 239
+  }
+ },
+ "osm-8931286771": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 61,
+   "yol_km": 76,
+   "yon": 36
+  },
+  "ilce": {
+   "ad": "Narman",
+   "kus_km": 15,
+   "yol_km": 21,
+   "yon": 272
+  }
+ },
+ "osm-912329832": {
+  "il": {
+   "ad": "Ankara",
+   "kus_km": 81,
+   "yol_km": 103,
+   "yon": 340
+  },
+  "ilce": {
+   "ad": "Kızılcahamam",
+   "kus_km": 19,
+   "yol_km": 21,
+   "yon": 326
+  }
+ },
+ "osm-9165587510": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 145,
+   "yol_km": 177,
+   "yon": 49
+  },
+  "ilce": {
+   "ad": "Şenkaya",
+   "kus_km": 29,
+   "yol_km": 40,
+   "yon": 40
+  }
+ },
+ "osm-9408727490": {
+  "il": {
+   "ad": "Erzurum",
+   "kus_km": 83,
+   "yol_km": 97,
+   "yon": 21
+  },
+  "ilce": {
+   "ad": "Uzundere",
+   "kus_km": 10,
+   "yol_km": 12,
+   "yon": 37
+  }
+ },
+ "osm-946522003": {
+  "il": {
+   "ad": "Çankırı",
+   "kus_km": 36,
+   "yol_km": 57,
+   "yon": 264
+  },
+  "ilce": {
+   "ad": "Orta",
+   "kus_km": 11,
+   "yol_km": 11,
+   "yon": 133
+  }
+ },
+ "osm-946522005": {
+  "il": {
+   "ad": "Ankara",
+   "kus_km": 41,
+   "yol_km": 48,
+   "yon": 31
+  },
+  "ilce": {
+   "ad": "Çubuk",
+   "kus_km": 7,
+   "yol_km": 7,
+   "yon": 90
+  }
+ },
+ "osm-946570946": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 37,
+   "yol_km": 50,
+   "yon": 299
+  },
+  "ilce": {
+   "ad": "Daday",
+   "kus_km": 9,
+   "yol_km": 16,
+   "yon": 318
+  }
+ },
+ "osm-946578605": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 49,
+   "yol_km": 62,
+   "yon": 27
+  }
+ },
+ "osm-946578775": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 54,
+   "yol_km": 71,
+   "yon": 27
+  },
+  "ilce": {
+   "ad": "Bozkurt",
+   "kus_km": 17,
+   "yol_km": 27,
+   "yon": 163
+  }
+ },
+ "osm-946825550": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 40,
+   "yol_km": 49,
+   "yon": 346
+  },
+  "ilce": {
+   "ad": "Küre",
+   "kus_km": 10,
+   "yol_km": 13,
+   "yon": 207
+  }
+ },
+ "osm-946825631": {
+  "il": {
+   "ad": "Kastamonu",
+   "kus_km": 22,
+   "yol_km": 25,
+   "yon": 0
+  }
+ },
+ "ovit": {
+  "il": {
+   "ad": "Rize",
+   "kus_km": 50,
+   "yol_km": 74,
+   "yon": 154
+  },
+  "ilce": {
+   "ad": "İkizdere",
+   "kus_km": 25,
+   "yol_km": 33,
+   "yon": 132
+  }
+ },
+ "sahara": {
+  "il": {
+   "ad": "Artvin",
+   "kus_km": 57,
+   "yol_km": 92,
+   "yon": 87
+  },
+  "ilce": {
+   "ad": "Şavşat",
+   "kus_km": 14,
+   "yol_km": 26,
+   "yon": 113
+  }
+ },
+ "sertavul": {
+  "il": {
+   "ad": "Mersin",
+   "kus_km": 122,
+   "yol_km": 197,
+   "yon": 277
+  },
+  "ilce": {
+   "ad": "Mut",
+   "kus_km": 34,
+   "yol_km": 41,
+   "yon": 333
+  }
+ },
+ "soganli": {
+  "il": {
+   "ad": "Bayburt",
+   "kus_km": 29,
+   "yol_km": 41,
+   "yon": 2
+  },
+  "ilce": {
+   "ad": "Aydıntepe",
+   "kus_km": 16,
+   "yol_km": 28,
+   "yon": 28
+  }
+ },
+ "tahir": {
+  "il": {
+   "ad": "Ağrı",
+   "kus_km": 50,
+   "yol_km": 57,
+   "yon": 287
+  },
+  "ilce": {
+   "ad": "Eleşkirt",
+   "kus_km": 17,
+   "yol_km": 21,
+   "yon": 290
+  }
+ },
+ "tendurek": {
+  "il": {
+   "ad": "Van",
+   "kus_km": 109,
+   "yol_km": 148,
+   "yon": 30
+  },
+  "ilce": {
+   "ad": "Çaldıran",
+   "kus_km": 26,
+   "yol_km": 41,
+   "yon": 24
+  }
+ },
+ "zigana": {
+  "il": {
+   "ad": "Gümüşhane",
+   "kus_km": 21,
+   "yol_km": 43,
+   "yon": 343
+  },
+  "ilce": {
+   "ad": "Torul",
+   "kus_km": 13,
+   "yol_km": 22,
+   "yon": 46
+  }
+ }
+}

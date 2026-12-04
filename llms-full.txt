@@ -1741,7 +1741,7 @@ Here you describe the ride instead of drawing it point by point: pick a start, h
 
 How it works in the app →
 
-Updated: 26 November 2026
+Updated: 5 December 2026
 
 ## Know where you're going? Plan A to B with stops
 
@@ -1832,6 +1832,10 @@ Leave the direction on Any direction, set a length and tap Generate round trip. 
 ### How do I plan a motorcycle route?
 
 Pick a start, set the direction, length and curve level, and tap Generate round trip; the planner draws three loops back to your start. If you have a destination, use the Stops tab to set a start, an end and the stops in between. Either way the route is calculated on real roads and can be sent to your phone.
+
+### Can I plan a motorcycle route with a regular maps app?
+
+For a ride from A to B a regular maps app often does the job: its route options let you avoid highways and tolls. Most of them do not look for curves on purpose, though, and they will not build a loop from where you are. That is what this planner is for: it picks twisty back roads and brings the loop back to your start.
 
 ### Can I plan from A to B, not only a loop?
 

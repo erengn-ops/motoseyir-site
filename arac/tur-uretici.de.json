@@ -6,7 +6,7 @@
   "eyebrow": "Ohne Anmeldung, im Browser",
   "lead": "Hier beschreibst du die Fahrt, statt sie Punkt für Punkt zu zeichnen: Du wählst Startpunkt, Fahrzeit und wie kurvig es sein soll, und der Routenplaner zeichnet auf echten Straßen bis zu drei Rundtouren, die dich zum Start zurückbringen. Steht das Ziel schon fest, öffnest du den Tab Stopps, trägst Start und Ziel ein und setzt bis zu 26 Stopps dazwischen. Kostenlos und ohne Anmeldung. Die Route schickst du per QR-Code aufs Handy und fährst sie in Motoseyir mit Sprachansagen.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-11-26",
+  "guncelleme": "2026-12-05",
   "ondalik": ",",
   "ui": {
     "ekmek": "Brotkrumen-Navigation",
@@ -427,6 +427,10 @@
     {
       "s": "Wie plane ich eine Motorradroute?",
       "c": "Wähle einen Start, stelle Richtung, Länge und Kurvigkeit ein und tippe auf Rundtour generieren; der Routenplaner zeichnet drei Runden zurück zum Start. Hast du ein Ziel, trägst du im Tab Stopps Start, Ziel und die Stopps dazwischen ein. In beiden Fällen wird die Route auf echten Straßen berechnet und lässt sich aufs Handy schicken."
+    },
+    {
+      "s": "Kann ich eine Motorradroute auch mit einer normalen Karten-App planen?",
+      "c": "Für eine Fahrt von A nach B reicht eine normale Karten-App oft: In den Routenoptionen kannst du Autobahnen und Mautstraßen meiden. Gezielt nach Kurven suchen solche Apps aber meist nicht, und eine Rundtour ab deinem Standort bauen sie nicht. Dafür ist dieser Planer da: Er nimmt kurvige Nebenstraßen und führt die Runde zum Start zurück."
     },
     {
       "s": "Geht auch A nach B statt nur Rundtour?",

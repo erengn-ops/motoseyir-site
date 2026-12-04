@@ -1952,10 +1952,50 @@ GECIT_YAKIN_KM = 120
 GECIT_GUNCELLEME = "2026-12-04"  # 4 Ara 2026: "Yol" satırı (OSM yol numarası/adı) bütün geçit sayfalarına eklendi; FR/IT/ES eşleri
 # TR geçit sayfalarının görünür ilk paragrafı ve "Kısaca" tablosu 8 Kas 2026'da gerçekten değişti (il/ilçe, motosikletle geçilir mi cevabı):
 # yalnız TR geçit sayfaları bu tarihi taşır; EN/DE geçit sayfaları ve TR liste sayfası metni değişmediği için 27 Eki'de kalır.
-GECIT_GUNCELLEME_TR = "2026-12-04"
+GECIT_GUNCELLEME_TR = "2026-12-05"  # 5 Ara 2026 sıra turu: TR geçitlerinde "Merkeze uzaklık" satırı + soru başlıklı SSS (FAQPage)
 GECIT_YER_TR = GECIT_DIZIN / "yer.tr.json"  # {id: {il, ilce, alt:[...]}}; üretici: gecit/yer.py (OpenStreetMap Nominatim + düğüm etiketleri)
 GECIT_YOL = GECIT_DIZIN / "yol.json"  # {yollar: {id: {ref:[...], ad:[...]}}}; üretici: gecit/yol.py (Overpass: geçit düğümünden geçen highway)
 _gecit_yol_onbellek: dict = {}
+GECIT_MERKEZ_TR = GECIT_DIZIN / "merkez.tr.json"  # {id: {ilce|il: {ad, yol_km, kus_km, yon}}}; üretici: gecit/merkez.py (OSM yerleşim + OSRM)
+_gecit_merkez_onbellek: dict = {}
+
+
+def gecit_merkez_bilgisi(g: dict) -> dict:
+    if not _gecit_merkez_onbellek:
+        _gecit_merkez_onbellek["v"] = json.loads(GECIT_MERKEZ_TR.read_text(encoding="utf-8")) if GECIT_MERKEZ_TR.exists() else {}
+    return _gecit_merkez_onbellek["v"].get(g["id"], {})
+
+
+def gecit_tr_sss(g: dict, m: dict, p: dict) -> tuple:
+    """TR geçidi (4 Ara 2026 sıra turu): Search Console'daki "<geçit> nerede / rakım / kaç km" sorgularına soru başlıklı cevap.
+    (merkez satırı ya da "", [(soru, cevap)]). Cevaplar sayfadaki veriden; veri yoksa soru çıkmaz."""
+    gm = m["gecit"]
+    mk = gecit_merkez_bilgisi(g)
+    parca = []
+    for tur in ("ilce", "il"):
+        x = mk.get(tur)
+        if x and x.get("yol_km"):
+            parca.append(gm["merkez_parca"].format(ad=x["ad"], km=_sayi(x["yol_km"], m)))
+    merkez = " · ".join(parca)
+    ad = p["ad"]
+    ilce = g.get("ilce") or ""
+    if ilce.endswith(" Merkez"):
+        yer = gm["sss_yer_merkez"].format(il=g["il"])
+    elif ilce:
+        yer = gm["sss_yer_ilce"].format(il=g["il"], ilce=ilce)
+    else:
+        yer = gm["sss_yer_il"].format(il=g["il"])
+    nerede = f"{ad}, {yer}"
+    if parca:
+        nerede += " " + gm["sss_uzaklik"].format(uzaklik=", ".join(parca))
+    yol_m = gecit_yol_metni(g, m)
+    if yol_m:
+        nerede += " " + gm["sss_yol"].format(yol=yol_m)
+    sss = [(gm["sss_nerede"].format(ad=ad), nerede),
+           (gm["sss_rakim"].format(ad=ad), f'{gm["sss_rakim_c"].format(ad=ad, rakim_tam=p["rakim_tam"])} {p["siralama"]}'.strip()),
+           (gm["sss_yuzey"].format(ad=ad), gm["sss_toprak_c" if g.get("toprak") else "sss_asfalt_c"]),
+           (gm["sss_kis"].format(ad=ad), p["kis"])]
+    return merkez, sss
 
 
 def gecit_yol_bilgisi(g: dict) -> dict:
@@ -2313,6 +2353,12 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
         satirlar.append((gm["b_il"], e(f'{g["il"]} / {g["ilce"]}' if g.get("ilce") else g["il"])))
     if g.get("alt"):
         satirlar.append((gm["b_alt"], e(", ".join(g["alt"]))))
+    sss = []
+    if kod == "tr" and il_var and "sss_nerede" in gm:
+        merkez, sss = gecit_tr_sss(g, m, p)
+        if merkez:
+            satirlar.append((gm["b_merkez"], e(merkez)))
+    p["sss"] = sss
     yol_m = gecit_yol_metni(g, m)
     if yol_m:
         satirlar.append((gm["b_yol"], e(yol_m)))
@@ -2321,7 +2367,11 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
                 (gm["b_kaynak"], " · ".join(kaynaklar))]
     parca.append(f'<section id="kisaca" class="rehber-bolum"><h2>{gm["bilgi_h2"]}</h2><dl class="gecit-bilgi">'
                  + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in satirlar)
-                 + f'</dl><p class="kucuk">{gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}</p></section>')
+                 + f'</dl><p class="kucuk">{gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}'
+                 + (f' {gm["merkez_not"]}' if sss and gecit_merkez_bilgisi(g) else "") + '</p></section>')
+    if sss:
+        parca.append(f'<section id="sss" class="rehber-bolum"><h2>{e(gm["sss_h2"].format(**p))}</h2>'
+                     + '<ul class="gecit-sss">' + "".join(f"<li><h3>{e(s)}</h3><p>{e(c)}</p></li>" for s, c in sss) + "</ul></section>")
     # tur
     parca.append(f'<section id="tur" class="rehber-bolum gecit-tur"><h2>{e(gm["tur_h2"].format(**p))}</h2><p>{e(gm["tur_p"].format(**p))}</p>'
                  f'<p><a class="btn btn-primary" href="{gecit_arac_baglanti(kod, g)}">{e(gm["tur_dugme"].format(**p))}</a></p></section>')
@@ -2452,7 +2502,8 @@ def gecit_index_govde(kod: str, m: dict, ui: dict, metin: dict) -> tuple:
     return "\n".join(parca), baslik, im["aciklama"].format(**p), im["h1"]
 
 
-def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekmek: list, g: dict = None, liste: list = None) -> str:
+def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekmek: list, g: dict = None, liste: list = None,
+                  sss: list = None) -> str:
     """Organization + WebSite + WebPage/CollectionPage + BreadcrumbList; geçitte TouristAttraction (GeoCoordinates), listede ItemList."""
     lang = dil_bilgisi(kod)["lang"]
     ana = f"{ALAN}/"
@@ -2483,6 +2534,9 @@ def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekme
         graf.append({"@type": "ItemList", "@id": f"{url}#liste", "numberOfItems": len(liste), "itemListElement": [
             {"@type": "ListItem", "position": i + 1, "url": f"{ALAN}{gecit_yol(kod, x)}", "name": x["gad"]} for i, x in enumerate(liste)]})
         sayfa["mainEntity"] = {"@id": f"{url}#liste"}
+    if sss:  # sayfada görünen soru başlıklı bölümün aynısı
+        graf.append({"@type": "FAQPage", "@id": f"{url}#sss", "inLanguage": lang, "mainEntity": [
+            {"@type": "Question", "name": s, "acceptedAnswer": {"@type": "Answer", "text": c}} for s, c in sss]})
     govde = json.dumps({"@context": "https://schema.org", "@graph": graf}, ensure_ascii=False, indent=1)
     return '<script type="application/ld+json">\n' + govde.replace("</", "<\\/") + "\n</script>"
 
@@ -2558,7 +2612,7 @@ def gecit_yaz() -> int:
             elif kod == "tr":
                 ekmek.append((m["ad"], gecit_kok(kod)))
             ekmek.append((nesne["gad"], yol))
-            ld = gecit_json_ld(kod, tur, url, baslik, aciklama, ekmek, g=nesne)
+            ld = gecit_json_ld(kod, tur, url, baslik, aciklama, ekmek, g=nesne, sss=p.get("sss"))
         elif tur == "hub":
             govde, baslik, aciklama, h1 = gecit_hub_govde(kod, nesne, m, ui, metin)
             if nesne["slug"]:

@@ -14,7 +14,7 @@ buradaki "Hedef sorgu" sütunu GERÇEK sorgularla güncellenir — önce Perform
 | 2026-10-25 | tr | `/rehber/` | motosiklet rehberi, motor rotaları | — (merkez) |
 | 2026-10-25 | tr | `/rehber/turkiye-motosiklet-rotalari/` | türkiye motosiklet rotaları, motor turu rotaları | uygulamanın `presetTours` verisi (durak, uzunluk), Vikipedi (Zigana) |
 | 2026-10-25 | tr | `/rehber/motor-turu-planlama/` | motor turu planlama, motor turu nasıl planlanır | uygulamanın kendi özellikleri (`dil/tr.json`: tur üret, en uygun sıra, grup) |
-| 2026-11-24 | tr | `/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/` | motosiklet navigasyon uygulaması, calimoto alternatifi | rakiplerin kendi App Store sayfası + sitesi, iTunes Lookup (puan), App Store IAP listesi (fiyat); ortak veri `veri/karsilastirma.json` |
+| 2026-11-24 | tr | `/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/` | motosiklet navigasyon uygulamaları karşılaştırma, calimoto alternatifi ("motosiklet navigasyon uygulaması"nın hedefi anasayfa, SIRA-TAKIP) | rakiplerin kendi App Store sayfası + sitesi, iTunes Lookup (puan), App Store IAP listesi (fiyat); ortak veri `veri/karsilastirma.json` |
 | 2026-10-25 | tr | `/rehber/koy-yolu-motosiklet-rotasi/` | köy yolu motosiklet rotası, köy yollarıyla motor turu | uygulamanın köy yolları modu, `veri-kaynaklari` (OpenStreetMap) |
 | 2026-10-25 | tr | `/rehber/turkiye-dag-gecitleri-motosiklet/` | türkiye dağ geçitleri motosiklet, zigana kop ovit geçidi | Vikipedi (Zigana, Kop, Sertavul, Gülek, D 975, Ovit Tüneli) + uygulamanın geçit verisi |
 | 2026-10-25 | en | `/en/guides/`, `/en/guides/motorcycle-route-planner/` | motorcycle route planner, how to plan a motorcycle trip | uygulamanın özellikleri |
@@ -42,25 +42,27 @@ Veri kaynağı sütunundaki "app" = `~/Claude/moto-rota/src/data/` (bkz. `REHBER
 
 | # | Dil | Grup / çalışma adı | Hedef sorgu | Veri / kaynak | Not |
 |---|---|---|---|---|---|
-| 7 | en+de+it | `dolomiten` — Dolomites by motorcycle | dolomites motorcycle, dolomiten motorrad | Alta Badia, IDM Südtirol, Arabba Fodom, it.wikipedia Sellaronda | it yazısıyla (`it-passi`) çakışmasın: o Stelvio+Gavia+Sellaronda |
-| 8 | fr | `fr-gps-moto` — GPS moto : comment choisir | gps moto, gps moto gratuit | özellikler sayfası (rakip adı yok; ölçüt listesi) | `SEO.md` FR: gps moto 104 gösterim |
-| 9 | tr | `istanbul-gunubirlik` — İstanbul çevresi günübirlik motor rotaları | istanbul motor rotaları, şile ağva motor | app: Şile–Ağva, Sapanca–Kartepe, Abant–Yedigöller | Bölgeye özgü yeni olgu için resmî kaynak (örn. belediye / milli park) gerek |
-| 10 | en+de+fr | `rumaenien` — Transfăgărășan and Transalpina | transfagarasan motorcycle, transalpina motorrad | app `avrupaEfsaneYollari` (Argeș İl Meclisi, Sibiu Turism, Gorj İl Meclisi, Novaci) | Kaynak sayfaları yeniden aç, kapanış/saat bilgisini doğrula |
+| 1 | de | `stilfser-joch-motorrad` — Stilfser Joch mit dem Motorrad | stilfser joch motorrad, stilfser joch motorrad schwierigkeitsgrad / anfänger / gesperrt (otomatik tamamlama) | EN Stelvio yazısının kaynakları: Bormio Turismo, IDM Südtirol, de.wikipedia Stilfser Joch; kapanış için Provinz Bozen / ANAS duyurusu | SIRA-TAKIP: DE Stelvio sayfası yok, üstte motorradundreisen/ADAC; en.: `/en/guides/stelvio-pass-motorcycle/` ile hreflang eşi yap |
+| 2 | de | `motorradtouren-alpen-routen` — Motorradtouren in den Alpen | motorradtouren (DACH 2.400/ay) | Alp ülke turizm kurulları + `/de/paesse/<land>/` | "Motorradtouren" ölçülmüş hacmi var, hiçbir sayfa hedeflemiyor (4 Ara) |
+| 3 | tr | `istanbul-gunubirlik` — İstanbul çevresi günübirlik motor rotaları | istanbul motor rotaları, şile ağva motor | app: Şile–Ağva, Sapanca–Kartepe, Abant–Yedigöller | Bölgeye özgü yeni olgu için resmî kaynak (örn. belediye / milli park) gerek |
+| 4 | en | `best-roads-colorado` — Best motorcycle roads in Colorado | best motorcycle rides colorado, motorcycle roads near me (ABD 1.600/ay) | CDOT, Colorado Tourism (colorado.com), NPS (Trail Ridge Road, Mount Evans/Blue Sky), `/en/passes/colorado/` verisi | "best motorcycle roads in <eyalet>" serisinin ilki (4 Ara: kuyrukta hiç yoktu); eyalet sırası `/en/passes/` liste sayfası en kalabalık eyaletler: Colorado, California, Washington |
+| 5 | en+de+it | `dolomiten` — Dolomites by motorcycle | dolomites motorcycle, dolomiten motorrad | Alta Badia, IDM Südtirol, Arabba Fodom, it.wikipedia Sellaronda | it yazısıyla (`it-passi`) çakışmasın: o Stelvio+Gavia+Sellaronda |
+| 6 | fr | `fr-gps-moto` — GPS moto : comment choisir | gps moto, gps moto gratuit | özellikler sayfası (rakip adı yok; ölçüt listesi) | `SEO.md` FR: gps moto 104 gösterim |
+| 7 | tr | `ege-akdeniz` — Ege ve Akdeniz sahil motor turu | likya D400 motor, datça motor rotası | app: Likya, Datça, Assos, Olympos; D400 için Karayolları sayfası | |
+| 8 | en+de+fr | `rumaenien` — Transfăgărășan and Transalpina | transfagarasan motorcycle, transalpina motorrad | app `avrupaEfsaneYollari` (Argeș İl Meclisi, Sibiu Turism, Gorj İl Meclisi, Novaci) | Kaynak sayfaları yeniden aç, kapanış/saat bilgisini doğrula |
+| 9 | en | `best-roads-california` — Best motorcycle roads in California | california motorcycle roads, pacific coast highway motorcycle | Caltrans (yol durumu, SR 1 kapanışları), NPS, Visit California | Highway 1 kapanışları sık değişir: tarih yazma, Caltrans'a bağlantı ver |
+| 10 | en+de+tr | `navi-vergleich` genişletme — TomTom Rider/MyRoute-app satırı | tomtom rider alternative, myroute-app | yalnız üreticinin kendi sayfası + App Store/Play sayfası | Rutin dokunmaz; elle, `veri/karsilastirma.json`'a kural gereği ölçütü açık |
 | 11 | en | `norwegen` — Trollstigen and the Atlantic Road | trollstigen motorcycle | app: Nasjonale turistveger, Fjord Norway | |
-| 12 | tr | `ege-akdeniz` — Ege ve Akdeniz sahil motor turu | likya D400 motor, datça motor rotası | app: Likya, Datça, Assos, Olympos; D400 için Karayolları sayfası | |
-| 13 | it | `it-navigatore-moto` — Navigatore moto | navigatore moto, percorsi moto | özellikler sayfası | |
-| 14 | es | `es-gps-moto` — GPS para moto | gps moto, navegador para moto | özellikler sayfası; ES arayüz dili yok → düğme adları İngilizce | |
-| 15 | tr | `motosiklet-yakit-hesabi` — rota yakıt hesabı | motosiklet yakıt hesabı | uygulama özellikleri | Ürün-özellik yazısı; SSS ağırlıklı |
-| 16 | es | `es-pirineos` — Pirineos en moto | pirineos moto | app: Pireneler listesi (94 geçit) + resmî kaynak | |
-| 17 | fr | `col-turini-route-des-grandes-alpes` ya da `tourmalet` ayrı yazı | col de turini moto, col du tourmalet moto | Côte d'Azur France, Tourmalet Pic du Midi (şu an `fr-cols` içinde kısa) | Ayrı sayfa yalnız yeterli olgu varsa |
-| 18 | tr | `grupla-motor-turu` — grupla motor turu | grup motor turu, motor grubu navigasyon | özellikler sayfası (grup, interkom) | |
-| 19 | nl, pl, cs … | `tur-planlama` çevirisi | motor gps, nawigacja motocyklowa | EN yazının uyarlaması + yerel Search Console sorgusu | Önce Search Console'da o dilin gösterimi var mı bak |
-| 20 | en | `best-roads-colorado` — Best motorcycle roads in Colorado | best motorcycle rides colorado, motorcycle roads near me (ABD 1.600/ay) | CDOT, Colorado Tourism (colorado.com), NPS (Trail Ridge Road, Mount Evans/Blue Sky), `/en/passes/colorado/` verisi | "best motorcycle roads in <eyalet>" serisinin ilki (4 Ara: kuyrukta hiç yoktu); eyalet sırası `/en/passes/` liste sayfası en kalabalık eyaletler: Colorado, California, Washington |
-| 21 | en | `best-roads-california` — Best motorcycle roads in California | california motorcycle roads, pacific coast highway motorcycle | Caltrans (yol durumu, SR 1 kapanışları), NPS, Visit California | Highway 1 kapanışları sık değişir: tarih yazma, Caltrans'a bağlantı ver |
-| 22 | de | `motorradtouren-alpen-routen` — Motorradtouren in den Alpen | motorradtouren (DACH 2.400/ay) | Alp ülke turizm kurulları + `/de/paesse/<land>/` | "Motorradtouren" ölçülmüş hacmi var, hiçbir sayfa hedeflemiyor (4 Ara) |
-| 23 | en+de+tr | `navi-vergleich` genişletme — TomTom Rider/MyRoute-app satırı | tomtom rider alternative, myroute-app | yalnız üreticinin kendi sayfası + App Store/Play sayfası | Rutin dokunmaz; elle, `veri/karsilastirma.json`'a kural gereği ölçütü açık |
+| 12 | it | `it-navigatore-moto` — Navigatore moto | navigatore moto, percorsi moto | özellikler sayfası | |
+| 13 | es | `es-gps-moto` — GPS para moto | gps moto, navegador para moto | özellikler sayfası; ES arayüz dili yok → düğme adları İngilizce | |
+| 14 | tr | `motosiklet-yakit-hesabi` — rota yakıt hesabı | motosiklet yakıt hesabı | uygulama özellikleri | Ürün-özellik yazısı; SSS ağırlıklı |
+| 15 | es | `es-pirineos` — Pirineos en moto | pirineos moto | app: Pireneler listesi (94 geçit) + resmî kaynak | |
+| 16 | fr | `col-turini-route-des-grandes-alpes` ya da `tourmalet` ayrı yazı | col de turini moto, col du tourmalet moto | Côte d'Azur France, Tourmalet Pic du Midi (şu an `fr-cols` içinde kısa) | Ayrı sayfa yalnız yeterli olgu varsa |
+| 17 | tr | `grupla-motor-turu` — grupla motor turu | grup motor turu, motor grubu navigasyon | özellikler sayfası (grup, interkom) | |
+| 18 | nl, pl, cs … | `tur-planlama` çevirisi | motor gps, nawigacja motocyklowa | EN yazının uyarlaması + yerel Search Console sorgusu | Önce Search Console'da o dilin gösterimi var mı bak |
 
 Sıra 27 Eki'de dillere DÖNÜŞÜMLÜ dizildi (kullanıcı: "dönüşümlü yap"): DE/EN aramaları ölçülmüş olarak daha büyük (DE "Motorrad Navi App" 1.300/ay, "Motorrad Routenplaner" 2.400/ay), TR araya serpiştirildi; geçit/Alp yazıları `/en/passes/`, `/de/paesse/`, `/gecitler/` sayfalarına iç bağlantı versin.
+5 Ara 2026 sıra turunda `SIRA-TAKIP.md` hedef sorgu tablosuna göre yeniden dizildi: önce ölçülmüş hacmi olup hiçbir sayfanın hedeflemediği sorgular (Stilfser Joch DE, Motorradtouren, İstanbul motosiklet rotaları, Colorado).
 Sıradaki konu seçilirken: (0) tablodaki sıra, (1) Search Console'da gösterimi olan dil/sorgu, (2) elde doğrulanmış kaynak, (3) aynı haftada aynı dilde iki yazı yok.
 
 ## Kurallar özeti (ayrıntı: `REHBER-EKLE.md`)

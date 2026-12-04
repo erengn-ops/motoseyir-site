@@ -28,7 +28,7 @@ Depo GitHub Pages: `main`'e push = canlı. Site üretilmiş: `icerik/*.json` + `
    bilinen eski hatalar hariç). Türkçe "yüklem sonda mı?" uyarılarını gözle değerlendir. Denetim temiz değilse
    PUSH YOK: dur, nedenini raporla.
 5. `REHBER-KUYRUK.md`: konuyu "Sırada"dan "Yayında"ya taşı (tarih, adres, hedef sorgu, kaynaklar).
-6. Commit: `git add icerik sitemap.xml sitemap-*.xml llms.txt llms-full.txt <üretilen dizinler> REHBER-KUYRUK.md` (`git add -A` KULLANMA); mesaj
+6. Commit: `git add icerik sitemap.xml sitemap-*.xml llms.txt llms-full.txt <üretilen dizinler> REHBER-KUYRUK.md SIRA-TAKIP.md` (`git add -A` KULLANMA); mesaj
    "Rehber: <TR ya da EN başlık>"; sonuna `Co-Authored-By: Claude <noreply@anthropic.com>`.
 7. Yayın: `git push origin HEAD:main`. Reddedilirse `git fetch origin && git rebase origin/main`, yeniden üret +
    denetle, sonra push. ZORLA PUSH YOK.
@@ -49,6 +49,10 @@ Depo GitHub Pages: `main`'e push = canlı. Site üretilmiş: `icerik/*.json` + `
   rehber yazısında böyle bir geçidi ayrıca öne çıkarma, yazıyı Vikipedi/resmî kaynağı olan geçitler üzerine kur.
 - Karşılaştırma sayfalarına (`navi-vergleich`, `veri/karsilastirma.json`) rutin dokunmaz; rakip verisi yalnız rakibin kendi sayfasından,
   elle yenilenir.
+- Her rehber `SIRA-TAKIP.md` tablosundaki bir sorguyu hedefler (5 Ara 2026 sıra turu). Konu seçerken o satırın "Hedef sayfa"
+  sütununa bak: sorgunun zaten bir hedef sayfası varsa aynı öbeği başlığa/H1'e koyan ikinci yazı açma, o sayfaya bağlantı ver.
+  Yazı yayına girince tablodaki satırın "Hedef sayfa"sını yazının adresiyle, "Yapılan"ı tarih + kısa notla doldur; tabloda
+  satırı olmayan konu yazılacaksa önce satırı ekle (sorgu, niyet, hedef sayfa, sonraki kontrol = yayından 2 hafta sonra).
 - IndexNow'a yeni yazının adresiyle birlikte ilgili rehber dizinini ve `https://motoseyir-app.com/sitemap-rehber.xml`'i gönder.
 
 ## Bitiş

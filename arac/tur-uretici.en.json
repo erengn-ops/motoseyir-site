@@ -6,7 +6,7 @@
   "eyebrow": "Loops or A to B, no account",
   "lead": "Here you describe the ride instead of drawing it point by point: pick a start, how long you want to ride and how twisty the roads should be, and the planner draws up to three loops on real roads that bring you back where you started. If you already know where you are headed, open Stops, set a start and an end and add up to 26 stops in between. It is free and needs no account. Send the route to your phone with a QR code and ride it in Motoseyir with voice guidance.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-11-26",
+  "guncelleme": "2026-12-05",
   "ondalik": ".",
   "ui": {
     "ekmek": "Breadcrumb",
@@ -427,6 +427,10 @@
     {
       "s": "How do I plan a motorcycle route?",
       "c": "Pick a start, set the direction, length and curve level, and tap Generate round trip; the planner draws three loops back to your start. If you have a destination, use the Stops tab to set a start, an end and the stops in between. Either way the route is calculated on real roads and can be sent to your phone."
+    },
+    {
+      "s": "Can I plan a motorcycle route with a regular maps app?",
+      "c": "For a ride from A to B a regular maps app often does the job: its route options let you avoid highways and tolls. Most of them do not look for curves on purpose, though, and they will not build a loop from where you are. That is what this planner is for: it picks twisty back roads and brings the loop back to your start."
     },
     {
       "s": "Can I plan from A to B, not only a loop?",
