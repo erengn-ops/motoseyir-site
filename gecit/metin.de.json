@@ -46,6 +46,13 @@
     ],
     "eyebrow": "Pass · {bolge}",
     "h1": "{ad} mit dem Motorrad",
+    "h1_rehber": "{ad}: Lage, Höhe und Pässe in der Nähe",
+    "baslik_rehber": [
+      "{ad} ({rakim}): Lage und Pässe in der Nähe – {bolge}",
+      "{ad} ({rakim}): Lage und Pässe in der Nähe",
+      "{ad}: Lage und Pässe in der Nähe"
+    ],
+    "rehber_bag": "Kehren, Schwierigkeit und Saison im Ratgeber:",
     "aciklama_bas": "{ad} {bolge_in} liegt auf {rakim_tam}{yuzey_kisa}{kis_kisa}.",
     "aciklama_kuyruk": [
       " Pässe in der Nähe, genaue Lage und eine Motorradrunde über den Pass in Motoseyir.",
@@ -88,17 +95,17 @@
     "siralama_ilk": "Nach Höhe liegt {ad} auf Platz 1 der {n} Pässe {bolge_in} auf der Motoseyir-Karte.",
     "foto_atif_genel": "Foto: Wikimedia Commons, {lisans}",
     "tur_ust": [
-      "Rundtour über {ad} planen – Motorrad-Routenplaner",
-      "{ad}: Motorradtour planen und Rundtour berechnen",
+      "Rundtour über {ad} planen – Motorrad Routenplaner",
+      "{ad}: Rundtour im Motorrad Routenplaner berechnen",
       "Motorradrunde über {ad} im Routenplaner zeichnen"
     ],
     "tur_ust_arac": [
-      "Motorrad-Routenplaner",
-      "Motorradtour planen",
-      "Rundtouren-Planer fürs Motorrad"
+      "Motorrad Routenplaner",
+      "Motorrad Routenplaner, kostenlos",
+      "Motorrad Routenplaner im Browser"
     ],
     "tur_alt": "{ad} in den Routenplaner laden und eine Rundtour berechnen",
-    "tur_hub": "Rundtour über diese Pässe mit dem Motorrad-Routenplaner planen",
+    "tur_hub": "Rundtour über diese Pässe im Motorrad Routenplaner planen",
     "b_yol": "Straße",
     "ref_ch": "Hauptstrasse {n}"
   },

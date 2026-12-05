@@ -3730,15 +3730,19 @@ Nein. Motoseyir läuft auf Android-Handys, die Anzeige im Fahrzeug gibt es aber 
 
 - Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
 
 - Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
 
 - Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
 
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 
@@ -3791,7 +3795,7 @@ Tourenplanung
 
 Die meisten Touren scheitern vor dem ersten Kilometer: zu weit für einen Tag, die falsche Straßenart, keine Idee, wo man anhält. Dieser Beitrag geht die drei Fragen der Reihe nach durch und zeigt, wo jeder Schritt in der Motoseyir-App sitzt. Soll die Strecke lieber gleich gezeichnet werden, nimm den kostenlosen Motorrad Routenplaner im Browser, für Rundtouren oder A nach B.
 
-Veröffentlicht: 25 Oktober 2026 · Aktualisiert: 26 November 2026
+Veröffentlicht: 25 Oktober 2026 · Aktualisiert: 5 Dezember 2026
 
 ## Halte zuerst fest, wofür die Tour da ist
 
@@ -3799,11 +3803,19 @@ Ein Nachmittag auf kurvigen Straßen und eine Passtour über drei Tage plant man
 
 Entscheide früh, ob du allein oder in der Gruppe fährst. In der Gruppe bestimmt der langsamste Fahrer das Tempo, die Pausen werden länger, und der Plan braucht Luft.
 
+## Reisezeit und Region festlegen
+
+Wohin es geht, hängt stark vom Monat ab. Die hohen Alpenpässe sind nur im Sommerhalbjahr befahrbar: Bormio Turismo nennt für das Stilfser Joch üblicherweise Ende Mai bis Anfang November, die Route des Grandes Alpes für den Col de l’Iseran Anfang Juni bis Ende Oktober, jeweils abhängig vom Schnee. Im Frühjahr und Spätherbst planst du deshalb besser im Mittelgebirge oder am Wasser und hebst dir die Pässe für Juli bis September auf.
+
+Für Ideen in den Bergen gibt es zwei Übersichten: Motorradtouren in den Alpen mit fertigen Runden und Strecken und die Alpenpässe mit Höhe, Saison und Maut.
+
 ## Leite die Tagesstrecke aus der Fahrzeit ab
 
 Mit Kilometern anzufangen kann täuschen: Dieselben hundert Kilometer dauern auf der Autobahn eine Stunde und auf einer Bergstraße drei. Verlässlicher ist es, zuerst zu entscheiden, wie viele Stunden du an dem Tag fahren möchtest, und die Strecke daraus zu ermitteln.
 
 Der Bildschirm Tour generieren in Motoseyir arbeitet so. Du wählst eine Tourlänge zwischen 30 und 300 km oder stattdessen eine Zeit, und die App rechnet die Stunden in Schritten von einer halben Stunde in eine Strecke um. Fahrzeit und Pausen sind getrennte Posten. Auch die Fahrtaufzeichnung trennt Bewegungszeit und echte Pausen, sodass die nächste Planung realistischer ausfällt.
+
+Plane die Pausen mit, statt sie dem Zufall zu überlassen: einen Tankstopp vor abgelegenen Strecken, eine Mittagspause und einen Halt vor dem längsten Pass des Tages. In der Gruppe dauern Pausen länger, weil mehr Leute tanken, essen und Fotos machen. Wer mit wenig Erfahrung in die Berge fährt, nimmt sich weniger Strecke vor und hat dafür Zeit für die Kehren.
 
 ## Wähle die Art der Straße
 
@@ -3825,11 +3837,32 @@ Bei einer Route mit mehreren Stopps ordnet die Schaltfläche Beste Reihenfolge (
 
 Im Tab Entdecken stehen Buchten, Campingplätze, Essensorte, Tankstellen und Pässe rund um die Tour, jeweils mit Bewertung und dem nächsten Stopp. Ein Tipp macht den Eintrag zum Stopp (Pro).
 
+## Maut, Vignette und Fahrverbote prüfen
+
+Führt die Tour über eine Grenze, lohnt ein Blick auf die Regeln des Landes. In Österreich und der Schweiz brauchst du auch mit dem Motorrad eine Vignette für Autobahnen und Schnellstraßen; einige Passstraßen kosten zusätzlich eigene Maut.
+
+| Land | Was gilt | Quelle |
+|---|---|---|
+| Österreich | Vignette 2026 für Motorräder: Jahr 42,70 €, 2 Monate 12,80 €, 10 Tage 5,10 €, 1 Tag 3,80 €. Online als Verbraucher gekauft, gilt eine digitale Jahres- oder 2-Monats-Vignette erst 18 Tage nach dem Kauf. Ab 2027 gibt es die Vignette nur noch digital. | oesterreich.gv.at |
+| Schweiz | Die Vignette kostet 40 Franken und gilt auch für Motorräder. Die Vignette 2027 gilt vom 1. Dezember 2026 bis 31. Januar 2028; die E-Vignette ist an das Kennzeichen gebunden. | ch.ch |
+| Tirol | Vom 15. April bis 31. Oktober dürfen Motorräder mit einem Standgeräusch über 95 dB(A) sechs Strecken im Außerfern und am Hahntennjoch nicht befahren, darunter die B 198 durchs Lechtal und die B 199 durchs Tannheimer Tal. | Land Tirol |
+| Passstraßen mit Maut | Großglockner-Hochalpenstraße und Timmelsjoch kosten eigene Maut, das Stilfser Joch ist laut Bormio Turismo gebührenfrei. | Betreiber; siehe Großglockner mit dem Motorrad |
+
+Stand der Preise: 2026 (Österreich) und Vignette 2027 (Schweiz). Die österreichischen Preise für 2027 standen bei Redaktionsschluss nicht auf oesterreich.gv.at; prüfe sie vor dem Kauf.
+
+Die Eintragung zum Standgeräusch findest du in den Fahrzeugpapieren. Liegt eine gesperrte Strecke auf deiner Route, plane eine andere Verbindung, bevor du losfährst.
+
 ## Sprit und Wetter
 
 Die Routenkarte zeigt den geschätzten Verbrauch schon vor der Abfahrt, in der Türkei in Litern, in den USA in Gallonen. Tippe auf den Verbrauchswert und gib den echten Wert deines Motorrads ein, dann passt sich die Schätzung an. Vor Berg- und abgelegenen Straßen lohnt es sich, den Tank zu füllen.
 
 Fürs Wetter prüft die App vier Punkte der Route. Wird zu der Zeit, zu der du dort ankommst, Regen erwartet, warnt Motoseyir vorher; bei trockenem Wetter erscheint nichts auf dem Bildschirm. Kommt eine Warnung, kann es sinnvoll sein, die Abfahrtszeit zu verschieben.
+
+## Mehrtägige Tour: Etappen und Unterkunft
+
+Bei einer Reise über mehrere Tage planst du zuerst die Etappen und dann die Nächte. Leg das Etappenende dorthin, wo es Unterkünfte gibt, und nicht mitten zwischen zwei Pässe. An bekannten Pässen lohnt es sich, im Hochsommer früh zu buchen.
+
+Im Motorrad Routenplaner stellst du bis zu 1000 km ein; ab etwa acht Stunden zeigt die Länge, wie viele Tage es sind, und in der App teilst du die Tour in Tage auf. In Motoseyir zeigt Entdecken mit „Hotel“ und dem Haken „Motorradfreundlich“ Hotels mit Motorradgarage oder -parkplatz auf der Karte.
 
 ## Wenn du in der Gruppe fährst
 
@@ -3839,7 +3872,15 @@ Während eine Gruppenroute gefahren wird, fragt die Gegensprechfunktion einmal n
 
 Willst du dir die Runde zuerst zeichnen lassen, baut der Tourengenerator aus deinem Startpunkt bis zu drei Rundtouren, und Touren in deiner Nähe zeigt legendäre Strecken und Pässe auf der Karte.
 
-## Fünf Kontrollen vor der Abfahrt
+## Route aufs Handy oder Navi bringen
+
+- Im Browser geplant: Die Tour geht per QR-Code oder Link in die Motoseyir-App und liegt dort unter „Meine Touren“.
+
+- Schon eine GPX-Datei: In Motoseyir importierst du sie; der Track landet im Tab Trails, mit Distanz, Gesamtanstieg und Höhenprofil.
+
+- Für ein Navi-Gerät oder Freunde: Eine Tour teilst du als Link, Video oder GPX-Datei; mit dem Code eines Freundes öffnest du seine Tour unter „Mit Code“.
+
+## Sechs Kontrollen vor der Abfahrt
 
 - Speichere die Tour auf dem Telefon. Ein Online-Konto ist nicht nötig, die Touren bleiben auf dem Gerät.
 
@@ -3850,6 +3891,8 @@ Willst du dir die Runde zuerst zeichnen lassen, baut der Tourengenerator aus dei
 - Lies die Wetterwarnung und verschiebe bei Bedarf die Abfahrt.
 
 - Fährst du mit Freunden, teile die Tour per Code; der Empfänger öffnet ihn unter Mit Code und hat die Tour auf dem eigenen Telefon.
+
+- Pack Regenkombi, eine warme Schicht für die Pässe, Ladekabel und Bordwerkzeug; oben am Pass kann es auch im Sommer kalt und nass sein.
 
 ## Zeichne die Tour in Motoseyir selbst
 
@@ -3881,21 +3924,33 @@ Nein. Motoseyir fragt weder nach Name noch nach E-Mail oder Telefonnummer. Route
 
 Bis zu 26 Stopps in einer einzigen Tour. Bei einer Route mit mehreren Stopps ordnet Beste Reihenfolge (Pro) die Stopps nach der kürzesten Gesamtstrecke neu.
 
+### Wie plane ich eine Motorradtour am PC?
+
+Im Motorrad Routenplaner im Browser: Start, Länge und Kurvigkeit wählen und eine Rundtour erzeugen lassen oder im Tab Stopps eine Route von A nach B mit bis zu 26 Stopps anlegen. Die Tour schickst du per QR-Code an die App. Ein Konto brauchst du nicht.
+
+### Brauche ich in Österreich und der Schweiz eine Vignette fürs Motorrad?
+
+Ja, für Autobahnen und Schnellstraßen. In Österreich kostete die Motorrad-Vignette 2026 zum Beispiel 5,10 € für 10 Tage, in der Schweiz kostet die Jahresvignette 40 Franken. Für reine Pass- und Landstraßen brauchst du keine, auf manchen Passstraßen zahlst du aber eigene Maut.
+
 ## Weitere Beiträge
 
 - Motorrad Navi App Vergleich: fünf Apps, Funktion für Funktion bewertet
 
 - Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
 
 - Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
 
 - Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
 
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 
@@ -3906,6 +3961,18 @@ Die Angaben stammen von den folgenden Seiten und aus den Daten von Motoseyir. Ö
 - Motoseyir-Funktionsseite (Tour generieren, Beste Reihenfolge, Gruppenfahrt)
 
 - Motoseyir-Anleitung (Tour aufbauen)
+
+- oesterreich.gv.at: Vignette für Kraftfahrzeuge bis 3,5 t (Preise 2026, 18-Tage-Regel)
+
+- ch.ch: Autobahnvignette (Preis, Gültigkeit 2027, E-Vignette)
+
+- Land Tirol: Fahrverbot für lärmintensive Motorräder
+
+- Bormio Turismo: Stilfser Joch (Saison, gebührenfrei)
+
+- Route des Grandes Alpes: Col de l’Iseran (Saison)
+
+- Motoseyir-Startseite (Version 1.3.0: motorradfreundliche Hotels; GPX-Import und -Export)
 
 
 ================================================================================
@@ -3918,7 +3985,7 @@ Pässe · Alpen
 
 Zehn bekannte Passstraßen der Alpen nebeneinander: wie hoch sie sind, in welchen Monaten sie üblicherweise offen sind, was ein Motorrad zahlt und worauf du auf der Straße achten solltest. Jede Zahl stammt vom Betreiber, von einer Tourismusorganisation oder aus einer Enzyklopädie und steht unter den Quellen.
 
-Veröffentlicht: 25 Oktober 2026 · Aktualisiert: 25 Oktober 2026
+Veröffentlicht: 25 Oktober 2026 · Aktualisiert: 5 Dezember 2026
 
 ## Zehn Alpenpässe auf einen Blick
 
@@ -3955,7 +4022,7 @@ Val d’Isère Tourisme nennt den Iseran den höchsten Straßenpass der Alpen; e
 
 ### Stilfser Joch (Italien)
 
-Das Stilfser Joch steigt laut Bormio Turismo auf 2.758 m. Es ist gebührenfrei und öffnet üblicherweise Ende Mai und schließt Anfang November, je nach Schnee. Auf der Prader Seite hat die Straße 48 Kehren auf 25 km, so IDM Südtirol; Bormio Turismo zählt auf der lombardischen Seite ab Bormio 41 Kehren. Die Wikipedia beschreibt es als höchsten befestigten Pass der Ostalpen.
+Das Stilfser Joch steigt laut Bormio Turismo auf 2.758 m. Es ist gebührenfrei und öffnet üblicherweise Ende Mai und schließt Anfang November, je nach Schnee. Auf der Prader Seite hat die Straße 48 Kehren auf 25 km, so IDM Südtirol; Bormio Turismo zählt auf der lombardischen Seite ab Bormio 41 Kehren. Die Wikipedia beschreibt es als höchsten befestigten Pass der Ostalpen. Kehren, Steigung und Tipps für Anfänger stehen im Beitrag Stilfser Joch mit dem Motorrad.
 
 ## Galibier und Gavia
 
@@ -3999,7 +4066,7 @@ Du möchtest eine Runde über einen dieser Pässe von deinem eigenen Start aus? 
 
 - Plane einen Tag Spielraum für das Wetter ein. Eine Vorhersage, die im Tal sauber aussieht, kann auf einem Pass in 2.500 m trotzdem Schnee bedeuten.
 
-Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn, üblicher Wintersperre und den Pässen in der Nähe: Alpenpässe nach Land.
+Fertige Runden über diese Pässe beschreibt der Beitrag Motorradtouren in den Alpen. Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn, üblicher Wintersperre und den Pässen in der Nähe: Alpenpässe nach Land.
 
 ## Wähle die Pässe, zeichne die Tour selbst
 
@@ -4037,15 +4104,19 @@ Auf manchen schon. 2026 kostet das Motorrad-Tagesticket auf der Großglockner-Ho
 
 - Motorradtour planen: so gehst du Schritt für Schritt vor
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
 
 - Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
 
 - Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
 
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 
@@ -4084,6 +4155,204 @@ Die Angaben stammen von den folgenden Seiten und aus den Daten von Motoseyir. Ö
 - Arabba Fodom Turismo: Verkehr auf den Dolomitenpässen
 
 - Stilfser Joch, Wikipedia (Englisch)
+
+
+================================================================================
+## Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung (Deutsch)
+URL: https://motoseyir-app.com/de/ratgeber/motorradtouren-alpen/
+
+Touren · Alpen
+
+# Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
+Sechs Motorradtouren in den Alpen, von der kurzen Runde um die Sellagruppe bis zur Route des Grandes Alpes vom Genfersee ans Mittelmeer. Zu jeder Tour stehen Länge, Pässe und Startort, so wie Tourismusorganisationen und Straßenbetreiber sie angeben, dazu die übliche Saison, Maut und Vignette und wie du daraus deine eigene Runde baust.
+
+Veröffentlicht: 5 Dezember 2026 · Aktualisiert: 5 Dezember 2026
+
+## Sechs Motorradtouren in den Alpen im Überblick
+
+Die Auswahl deckt vier Länder und drei Größen ab: Runden für einen halben Tag, Tagestouren über einen hohen Pass und eine Reise über mehrere Tage. Eine Rangliste ist das nicht; welche Tour die schönste ist, hängt davon ab, ob du Kehren, Aussicht oder Strecke suchst.
+
+| Tour | Land | Länge | Pässe | Start |
+|---|---|---|---|---|
+| Drei-Pässe-Runde | Schweiz | 120 km, Runde | Susten, Grimsel, Furka | Andermatt |
+| Stilfser Joch und Umbrail | Italien / Schweiz | 25 km Auffahrt ab Prad, 48 Kehren | Stilfser Joch, Umbrailpass | Prad am Stilfser Joch |
+| Sellaronda | Italien (Dolomiten) | 50,7 km, Runde | Grödner Joch, Sellajoch, Pordoijoch, Campolongo | Corvara |
+| Großglockner-Hochalpenstraße | Österreich | 48 km, 36 Kurven | Hochtor (2.504 m), Edelweiß-Spitze (2.571 m) | Bruck / Fusch oder Heiligenblut |
+| Timmelsjoch-Hochalpenstraße | Österreich / Italien | 11,9 km bis zur Passhöhe, 22,7 km hinunter nach Moos | Timmelsjoch (2.474 m) | Untergurgl im Ötztal |
+| Route des Grandes Alpes | Frankreich | rund 720 km | u. a. Iseran, Galibier, Izoard, Cayolle | Thonon-les-Bains am Genfersee |
+
+Quellen: Luzern Tourismus, IDM Südtirol, Alta Badia, Grossglockner Hochalpenstraßen AG, Timmelsjoch Hochalpenstraße, Provence-Alpes-Côte d’Azur Tourisme. Längen sind die Angaben dieser Stellen; deine Strecke hängt von Start und Ziel ab.
+
+## Schweiz: die Drei-Pässe-Runde ab Andermatt
+
+Luzern Tourismus führt die Runde mit 120,16 km ab Andermatt auf: über Göschenen und Wassen auf den Sustenpass, hinunter nach Innertkirchen, über den Grimselpass nach Gletsch und über den Furkapass zurück. Laut Luzern Tourismus sind alle drei Pässe im Winter gesperrt; Schweiz Tourismus nennt für den Furkapass üblicherweise Juni bis Oktober.
+
+Weil die Runde in Andermatt beginnt und endet, eignet sie sich gut als Tagestour von einem festen Quartier aus. Reihenfolge, Höhen und Stopps stehen im Beitrag Furka, Grimsel, Susten: die Drei-Pässe-Runde; alle Pässe des Landes unter Alpenpässe in der Schweiz.
+
+## Italien: Stilfser Joch und Umbrailpass
+
+IDM Südtirol beschreibt die Auffahrt von Prad über Gomagoi, Trafoi und Franzenshöhe mit 25 km und 48 Kehren und empfiehlt für die Abfahrt den Weg über den Umbrailpass und die Schweiz zurück nach Prad. Das Stilfser Joch ist laut Bormio Turismo gebührenfrei und üblicherweise von Ende Mai bis Anfang November offen, je nach Schnee.
+
+Die Kehren der Prader Seite sind eng und steil. Wie schwer das für Anfänger ist und welche Seite flacher ist, steht im Beitrag Stilfser Joch mit dem Motorrad.
+
+## Dolomiten: die Sellaronda
+
+Die Sellaronda umrundet die Sellagruppe über vier Pässe: Grödner Joch, Sellajoch, Pordoijoch und Campolongo. Alta Badia gibt sie mit 50,7 km und 1.674 m Anstieg an, gegen den Uhrzeigersinn ab Corvara. Für eine Tagestour ist sie kurz, du kannst also weitere Dolomitenpässe anhängen.
+
+Im Sommer ist das Pordoijoch laut IDM Südtirol zwischen 9 und 12 Uhr am vollsten. Arabba Fodom Turismo weist darauf hin, dass die Dolomitenpässe bei Wetterumschwung kurzfristig gesperrt werden können. Alle Pässe Italiens stehen unter Alpenpässe in Italien.
+
+## Österreich: Großglockner und Timmelsjoch
+
+### Großglockner-Hochalpenstraße
+
+Die Straße ist laut Betreiber 48 km lang und hat 36 Kurven. Das Hochtor liegt auf 2.504 m, die Stichstraße zur Edelweiß-Spitze führt über Kopfsteinpflaster auf 2.571 m. Für Motorradfahrer gibt es an den Kassen einen eigenen Durchlass, Biker-Points an der Edelweiß-Spitze und der Kaiser-Franz-Josefs-Höhe und Schließfächer für Helm und Ausrüstung. Die Straße kostet Maut und ist im Winter gesperrt; Tarife und Öffnungszeiten stehen im Beitrag Großglockner mit dem Motorrad.
+
+### Timmelsjoch-Hochalpenstraße
+
+Das Timmelsjoch verbindet auf 2.474 m das Ötztal mit dem Passeiertal in Südtirol: 11,9 km von Untergurgl zur Passhöhe, 22,7 km hinunter nach Moos in Passeier. Die Straße ist täglich von 7 bis 20 Uhr geöffnet und mautpflichtig.
+
+Liegt deine Anfahrt durch Tirol, prüfe die Lärm-Fahrverbote im Außerfern und am Hahntennjoch (Abschnitt Maut und Vignette unten). Alle Pässe des Landes: Alpenpässe in Österreich.
+
+## Frankreich: die Route des Grandes Alpes
+
+Die Route des Grandes Alpes führt laut Provence-Alpes-Côte d’Azur Tourisme auf knapp 720 km von Thonon-les-Bains am Genfersee bis nach Nizza, über Pässe wie Galibier, Izoard und Cayolle. Ihr höchster Pass ist der Col de l’Iseran: Die Route des Grandes Alpes gibt 2.764 m an, das Schild oben zeigt 2.770 m; befahrbar ist er üblicherweise von Anfang Juni bis Ende Oktober.
+
+Für die ganze Strecke brauchst du mehrere Tage. Teil sie in Etappen von Pass zu Pass und such die Quartiere vorher aus. Die französischen Pässe stehen unter Alpenpässe in Frankreich.
+
+## Wann sind die Alpen-Touren befahrbar?
+
+Die hohen Pässe öffnen nach der Schneeschmelze und schließen im Herbst. Die Angaben der Betreiber und Tourismusorganisationen sind ein übliches Fenster, kein festes Datum:
+
+- Stilfser Joch: Ende Mai bis Anfang November (Bormio Turismo).
+
+- Col de l’Iseran: Anfang Juni bis Ende Oktober (Route des Grandes Alpes).
+
+- Furkapass: Juni bis Oktober (Schweiz Tourismus).
+
+- Großglockner-Hochalpenstraße: bei Redaktionsschluss im Dezember 2026 meldete der Betreiber die Wintersperre bis Anfang Mai 2027.
+
+Im Juli und August sind die Pässe in der Regel offen, solange kein Unwetter dazwischenkommt. Wer im Juni oder ab Mitte September fährt, prüft am Morgen der Fahrt die Meldung des Betreibers. Höhe und übliche Öffnungsmonate von zehn Pässen nebeneinander stehen unter Alpenpässe mit dem Motorrad.
+
+## Maut, Vignette und Fahrverbote
+
+- Österreich: Für Autobahnen und Schnellstraßen brauchst du auch mit dem Motorrad eine Vignette; 2026 kostete die 10-Tages-Vignette für Motorräder 5,10 €. Ab 2027 gibt es sie nur noch digital (oesterreich.gv.at).
+
+- Schweiz: Die Vignette kostet 40 Franken und gilt auch für Motorräder; die Vignette 2027 ist vom 1. Dezember 2026 bis 31. Januar 2028 gültig (ch.ch).
+
+- Tirol: Vom 15. April bis 31. Oktober sind sechs Strecken im Außerfern und am Hahntennjoch für Motorräder mit einem Standgeräusch über 95 dB(A) gesperrt (Land Tirol).
+
+- Passstraßen: Großglockner und Timmelsjoch kosten eigene Maut, das Stilfser Joch nicht.
+
+Alle Preise, die 18-Tage-Regel für online gekaufte Vignetten in Österreich und die betroffenen Tiroler Straßen stehen im Beitrag Motorradtour planen.
+
+## Die eigene Motorradtour in den Alpen planen
+
+- Wähle ein Quartier, von dem aus mehrere Pässe erreichbar sind, etwa Andermatt, Bormio oder Corvara, und fahr von dort Tagestouren.
+
+- Plan die Tagesstrecke nach Stunden, nicht nach Kilometern: In Kehren kommst du viel langsamer voran als auf der Landstraße im Tal.
+
+- Leg die höchsten Pässe in den Hochsommer und halte für jeden Tag eine Ausweichroute bereit.
+
+- Prüf vor der Abfahrt Vignette, Passmaut und die Tiroler Fahrverbote.
+
+- Zeichne die Runde im Motorrad Routenplaner: Start setzen, „Über einen Pass“ einschalten, Länge oder Zeit wählen und die Tour per QR-Code aufs Handy schicken.
+
+Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn und üblicher Wintersperre: Alpenpässe nach Land.
+
+## Bau deine Alpen-Tour in Motoseyir
+
+In Motoseyir planst du die Tour selbst: Start und Ziel festlegen, die Pässe als Stopps setzen und die Reihenfolge ändern, bis sie passt. Unter Bergpässe siehst du Höhe und Sperrmonate jedes Passes, bevor du ihn hinzufügst, und eine Tour über mehrere Tage teilst du in Tage auf.
+
+- Wähle unter Bergpässe die Alpen als Region und sieh dir die Pässe auf der Karte an.
+
+- Nimm die Pässe, die du fahren willst, als Stopps in eine neue Tour, dazu Quartiere als Etappenziele.
+
+- Lass bei vielen Stopps Beste Reihenfolge (Pro) rechnen oder schieb sie von Hand zurecht.
+
+- Bei mehreren Tagen teilst du die Tour in Tage auf und startest jeden Tag einzeln.
+
+Für den Einstieg liegen Großglockner, Stilfser Joch, Furka–Grimsel–Susten, Sellaronda und Timmelsjoch im Tab Legendär als fertige Routen bereit.
+
+Im App Store ladenJetzt bei Google Play
+
+## Häufige Fragen
+
+### Welche Motorradtouren in den Alpen sind am bekanntesten?
+
+Zu den bekanntesten gehören die Drei-Pässe-Runde Susten, Grimsel und Furka ab Andermatt, das Stilfser Joch mit seinen 48 Kehren ab Prad, die Sellaronda in den Dolomiten, die Großglockner-Hochalpenstraße, das Timmelsjoch und die Route des Grandes Alpes in Frankreich.
+
+### Wann ist die beste Zeit für Motorradtouren in den Alpen?
+
+Für die hohen Pässe Juli bis September. Üblicherweise öffnen sie Ende Mai oder im Juni und schließen im Oktober oder Anfang November, je nach Schnee; prüfe am Tag der Fahrt die Meldung des Betreibers.
+
+### Wie lang ist die Route des Grandes Alpes?
+
+Rund 720 km von Thonon-les-Bains am Genfersee bis Nizza, laut Provence-Alpes-Côte d’Azur Tourisme. Für die ganze Strecke brauchst du mehrere Tage.
+
+### Brauche ich für eine Motorradtour in den Alpen eine Vignette?
+
+Fährst du in Österreich oder der Schweiz auf Autobahnen oder Schnellstraßen, ja, auch mit dem Motorrad. Auf Pass- und Landstraßen brauchst du keine, manche Passstraßen wie Großglockner und Timmelsjoch kosten aber eigene Maut.
+
+### Wie viele Kilometer am Tag schafft man in den Alpen?
+
+Das hängt von den Kehren ab, nicht von der Karte. Plan nach Stunden: Leg fest, wie lange du fahren willst, und lass den Routenplaner die Strecke daraus berechnen; Pausen, Tanken und Fotostopps kommen dazu.
+
+## Weitere Beiträge
+
+- Motorrad Navi App Vergleich: fünf Apps, Funktion für Funktion bewertet
+
+- Motorradtour planen: so gehst du Schritt für Schritt vor
+
+- Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
+
+- Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
+
+- Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
+
+- Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
+
+Alle Beiträge →
+
+Eigene Tour planen: Motorrad Routenplaner →
+
+Bergpässe in Zahlen
+
+## Quellen
+
+Die Angaben stammen von den folgenden Seiten und aus den Daten von Motoseyir. Öffnungs- und Schließtermine der Pässe ändern sich jedes Jahr mit dem Schnee; prüfe vor der Abfahrt die aktuelle Meldung des Betreibers oder der Straßenverwaltung.
+
+- Luzern Tourismus: The High Triple, Susten, Grimsel, Furka
+
+- Schweiz Tourismus: Furkapass
+
+- IDM Südtirol: Stilfser-Joch-Tour ab Prad
+
+- Bormio Turismo: Stilfser Joch
+
+- Alta Badia: Sellaronda
+
+- IDM Südtirol: Pordoijoch
+
+- Arabba Fodom Turismo: Verkehr auf den Dolomitenpässen
+
+- Grossglockner Hochalpenstraßen AG: mit dem Motorrad
+
+- Grossglockner Hochalpenstraßen AG: Preise und Öffnungszeiten
+
+- Timmelsjoch Hochalpenstraße: Straße
+
+- Provence-Alpes-Côte d’Azur Tourisme: Route des Grandes Alpes
+
+- Route des Grandes Alpes: Col de l’Iseran
+
+- oesterreich.gv.at: Vignette für Kraftfahrzeuge bis 3,5 t
+
+- ch.ch: Autobahnvignette
+
+- Land Tirol: Fahrverbot für lärmintensive Motorräder
 
 
 ================================================================================
@@ -4182,13 +4451,17 @@ Die Furka mit 2.429 m. Die Grimsel liegt auf 2.164 m, und die Sustenstraße erre
 
 - Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
 
 - Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
 
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 
@@ -4317,13 +4590,17 @@ Die Passliste zeigt die Sperrmonate, wo sie bekannt sind. Ob ein Pass in diesem 
 
 - Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
+
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
 
 - Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
 
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 
@@ -4334,6 +4611,157 @@ Die Angaben stammen von den folgenden Seiten und aus den Daten von Motoseyir. Ö
 - Motoseyir-Funktionsseite (Routenarten, Beste Reihenfolge, Gruppenfahrt, Wetter, Pässe)
 
 - Motoseyir-Anleitung (Route, Touren, Aufzeichnung, Abo)
+
+
+================================================================================
+## Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison (Deutsch)
+URL: https://motoseyir-app.com/de/ratgeber/stilfser-joch-motorrad/
+
+Pässe · Italien
+
+# Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
+
+Das Stilfser Joch ist mit 2.758 m der höchste befahrbare Pass Italiens, und die 48 nummerierten Kehren über Trafoi gehören zu den bekanntesten Motorradstrecken der Alpen. Hier steht, was Tourismusorganisationen und Enzyklopädie zu Höhe, Kehren und Steigung sagen, wie schwer die Auffahrt für Anfänger ist, welche Seite flacher ist und wann der Pass gesperrt ist.
+
+Veröffentlicht: 5 Dezember 2026 · Aktualisiert: 5 Dezember 2026
+
+## Das Stilfser Joch in Zahlen
+
+Bormio Turismo gibt die Passhöhe mit 2.758 m an und nennt das Stilfser Joch den höchsten Pass Italiens für Fahrzeuge und den zweithöchsten Europas. Die deutschsprachige Wikipedia nennt 2.757 m; höher ist in den Alpen nur der Col de l’Iseran. Die Tabelle zeigt beide Seiten nebeneinander. Wo zwei Quellen verschieden zählen, stehen beide Werte.
+
+|  | Ostrampe ab Prad (Südtirol) | Westrampe ab Bormio (Lombardei) |
+|---|---|---|
+| Kehren | 48, nummeriert (IDM Südtirol, Wikipedia) | 41 (Bormio Turismo); 34 Kehren und sechs Tunnel (Wikipedia) |
+| Länge | 25 km (IDM Südtirol); rund 27,5 km (Wikipedia) | rund 21,7 km (Wikipedia) |
+| Höhenunterschied | 1.838 m (IDM Südtirol); 1.972 m ab Prad auf 915 m (Wikipedia) | 1.536 m (Wikipedia) |
+| Steigung | im Schnitt 7,2 %, höchstens 15 % | im Schnitt 7 %, höchstens 12 % |
+| Besonderheit | Kehren dicht übereinander zwischen Trafoi und Franzenshöhe | sechs Tunnel mit zusammen knapp 700 m zwischen Bagni Vecchi und der Braulio-Schlucht |
+
+Quellen: IDM Südtirol, Bormio Turismo, Wikipedia (Stilfser Joch). Die Steigungswerte stammen aus der Wikipedia.
+
+Maut kostet das Stilfser Joch nicht: Bormio Turismo schreibt, die Straße sei frei zugänglich. Auf der Seite von Bormio sind Fahrzeuge über 3,30 m Höhe verboten; Motorräder nennt die Seite bei den Beschränkungen nicht.
+
+## Wie schwer ist das Stilfser Joch mit dem Motorrad?
+
+Eine offizielle Schwierigkeitsstufe für Motorräder vergibt keine der Quellen. Was die Auffahrt anspruchsvoll macht, lässt sich aber benennen: Auf der Prader Seite folgen die Kehren dicht aufeinander, die Steigung erreicht laut Wikipedia bis zu 15 %, und oben bist du auf über 2.700 m, wo das Wetter schnell umschlägt. Dazu kommt Verkehr: Die Wikipedia beschreibt die Straße in der kurzen Saison als stark befahren, vor allem von Ausflüglern, und am Berg sind viele Radfahrer unterwegs.
+
+### Ist das Stilfser Joch für Anfänger geeignet?
+
+Wer sein Motorrad sicher im Schritttempo wenden kann und schon ein paar enge Bergstraßen gefahren ist, kommt hinauf. Wer gerade den Führerschein hat, fährt vorher besser einige flachere Pässe. Schwierig sind vor allem die Kehren mit Gegenverkehr: Dort musst du langsam, mit Blick zum Kurvenausgang und ohne Bremsen in der Schräglage durchkommen.
+
+- Fahr die Prader Seite zuerst bergauf. Bergab kommen Bremsen und Gewichtsverlagerung in den Kehren dazu.
+
+- Nimm die Kehren weit außen, sieh zum Ausgang und lass dich nicht von Fahrzeugen hinter dir drängen.
+
+- Starte früh, damit du nicht unter Zeitdruck in die Kehren gehst und oben Zeit für eine Pause bleibt.
+
+- Rechne mit Radfahrern, Wohnmobilen und Bussen in den Kehren und überhole nur, wo du weit sehen kannst.
+
+- Nimm eine warme Schicht mit: Auf der Passhöhe ist es auch im Sommer deutlich kälter als im Tal.
+
+### Welche Seite ist leichter?
+
+Gemessen an den Zahlen ist die Westrampe ab Bormio etwas flacher: höchstens 12 % statt 15 % und weniger Kehren. Dafür hat sie sechs Tunnel. Die Prader Seite ist die mit der berühmten Kehrentreppe. Eine naheliegende Wahl ist daher: von Prad hinauf und über Bormio oder den Umbrailpass hinunter.
+
+## Saison, Sperrungen und der Radtag
+
+Das Stilfser Joch ist nur im Sommer offen. Bormio Turismo nennt als übliches Fenster Ende Mai bis Anfang November, an anderer Stelle Mitte oder Ende Mai bis Ende Oktober oder Anfang November, je nach Schnee; die genauen Termine werden jedes Jahr neu festgelegt. Laut Wikipedia öffnet die Bormio-Seite oft etwas früher. Bei Redaktionsschluss im Dezember 2026 zeigte die Seite von Bormio Turismo die Straße als gesperrt bis zum Frühjahr 2027.
+
+Einmal im Jahr gehört der Pass den Radfahrern: Beim Radtag Stilfserjoch, meist am letzten Samstag im August oder am ersten Samstag im September, ist die Straße von Trafoi bis Bormio vom Morgen bis zum späten Nachmittag für Motorfahrzeuge gesperrt, seit 2007 auch die Straße von Santa Maria zum Umbrailpass. Sieh vor der Planung nach, auf welchen Tag er in deinem Jahr fällt.
+
+Für den Tag selbst: Die Verkehrsmeldezentrale der Provinz Bozen meldet Sperrungen auf der Südtiroler Seite, Bormio Turismo zeigt den Status der lombardischen Seite. Zu Schneeketten und Winterreifen in der Provinz Sondrio widersprechen sich zwei Antworten auf der Seite von Bormio Turismo; für Fahrten im Oktober frag besser bei der Gemeinde oder der Provinz nach.
+
+## Die Runde: Stilfser Joch, Umbrailpass und zurück nach Prad
+
+IDM Südtirol empfiehlt für die Abfahrt den Weg über den Umbrailpass und die Schweiz zurück nach Prad. Der Umbrailpass zweigt laut Wikipedia auf 2.503 m von der Westrampe ab und führt hinunter nach Santa Maria im Val Müstair. So entsteht eine Runde: von Prad über die 48 Kehren hinauf, über den Umbrail in die Schweiz und durch das Münstertal zurück in den Vinschgau.
+
+Von Bormio aus liegt der Gaviapass nah; Bormio ist ein naheliegender Standort, wenn du beide Pässe an einem Wochenende fahren willst. Einen Vergleich mit Iseran, Großglockner und weiteren hohen Straßen findest du unter Alpenpässe mit dem Motorrad, weitere Runden unter Motorradtouren in den Alpen.
+
+## Die Fahrt über das Stilfser Joch planen
+
+- Wähle die Richtung: Prad hinauf und Bormio oder Umbrail hinunter, oder umgekehrt.
+
+- Leg den Startort fest: Prad oder Trafoi auf der Südtiroler Seite, Bormio auf der lombardischen.
+
+- Halte eine Ausweichroute bereit, falls der Pass an dem Morgen gesperrt ist.
+
+- Prüfe am Tag der Fahrt die Verkehrsmeldungen und das Datum des Radtags.
+
+- Plan die Runde im Motorrad Routenplaner mit „Über einen Pass“ oder trag Prad, Stilfser Joch und Umbrailpass im Tab Stopps ein.
+
+Lage, Höhe und die Pässe in der Nähe stehen auch auf der Passseite zum Stilfser Joch.
+
+## Zeichne deine Runde über das Stilfser Joch
+
+In Motoseyir legst du Start und Ziel fest, setzt Stilfser Joch und Umbrailpass als Stopps und bestimmst die Reihenfolge selbst. Einen Punkt ohne Namen, etwa einen Parkplatz an einer Kehre, fügst du mit langem Druck auf die Karte hinzu. Die Stopps gehen in deiner Reihenfolge an die Navigation.
+
+- Such unter Bergpässe nach dem Stilfser Joch; Höhe und Sperrmonate stehen direkt am Eintrag.
+
+- Leg Prad als Start und Ziel fest und setz Stilfser Joch und Umbrailpass dazwischen.
+
+- Zieh die Stopps in die Richtung, in der du die Kehren fahren willst.
+
+- Mit Starten führt dich die Navigation von Stopp zu Stopp.
+
+Wer nicht selbst zeichnen will, findet das Stilfser Joch im Tab Legendär als fertige Route und kopiert sie mit einem Tipp in die eigenen Touren.
+
+Im App Store ladenJetzt bei Google Play
+
+## Häufige Fragen
+
+### Wie viele Kehren hat das Stilfser Joch?
+
+Auf der Ostrampe ab Prad sind es 48 nummerierte Kehren auf 25 km (IDM Südtirol). Auf der Seite von Bormio zählt Bormio Turismo 41 Kehren, die Wikipedia 34 Kehren und sechs Tunnel.
+
+### Ist das Stilfser Joch für Motorrad-Anfänger geeignet?
+
+Mit etwas Erfahrung auf Bergstraßen ja. Die Prader Seite hat enge Kehren und bis zu 15 % Steigung, dazu Verkehr und Radfahrer. Fahr sie zuerst bergauf und üb vorher langsames Wenden und enge Kurven.
+
+### Welche Seite des Stilfser Jochs ist leichter?
+
+Nach den Zahlen der Wikipedia die Westrampe ab Bormio: höchstens 12 % Steigung statt 15 % und weniger Kehren, dafür sechs Tunnel.
+
+### Kostet das Stilfser Joch Maut?
+
+Nein. Bormio Turismo schreibt, die Straße sei frei zugänglich.
+
+### Wann ist das Stilfser Joch gesperrt?
+
+Im Winter. Üblicherweise ist es laut Bormio Turismo von Ende Mai bis Anfang November offen, je nach Schnee. Dazu kommt der Radtag Ende August oder Anfang September, an dem die Straße für Motorfahrzeuge gesperrt ist.
+
+## Weitere Beiträge
+
+- Motorrad Navi App Vergleich: fünf Apps, Funktion für Funktion bewertet
+
+- Motorradtour planen: so gehst du Schritt für Schritt vor
+
+- Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
+
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
+- Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
+
+- Motorrad Navi: Worauf du bei Navigation und App achten solltest
+
+- Großglockner Hochalpenstraße mit dem Motorrad: Maut, Öffnungszeiten und Saison
+
+Alle Beiträge →
+
+Eigene Tour planen: Motorrad Routenplaner →
+
+Bergpässe in Zahlen
+
+## Quellen
+
+Die Angaben stammen von den folgenden Seiten und aus den Daten von Motoseyir. Öffnungs- und Schließtermine der Pässe ändern sich jedes Jahr mit dem Schnee; prüfe vor der Abfahrt die aktuelle Meldung des Betreibers oder der Straßenverwaltung.
+
+- Bormio Turismo: Stilfser Joch, Seite Bormio (Höhe, Kehren, Saison, Beschränkungen)
+
+- IDM Südtirol: Stilfser-Joch-Tour ab Prad (25 km, 48 Kehren, Abfahrt über den Umbrail)
+
+- Autonome Provinz Bozen: Verkehrsmeldezentrale
+
+- Stilfser Joch, Wikipedia (Steigung, Länge, Tunnel, Radtag, Umbrail)
 
 
 ================================================================================
@@ -4467,13 +4895,17 @@ Der Betreiber nennt 48 km mit 36 Kehren. Das Hochtor liegt auf 2.504 m, die Edel
 
 - Alpenpässe mit dem Motorrad: Höhe, Saison und Maut
 
+- Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung
+
 - Furka, Grimsel und Susten: die Schweizer Drei-Pässe-Runde mit dem Motorrad
 
 - Motorrad Navi: Worauf du bei Navigation und App achten solltest
 
+- Stilfser Joch mit dem Motorrad: Kehren, Schwierigkeit und Saison
+
 Alle Beiträge →
 
-Eigene Tour planen: Motorrad-Routenplaner →
+Eigene Tour planen: Motorrad Routenplaner →
 
 Bergpässe in Zahlen
 

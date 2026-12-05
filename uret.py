@@ -55,6 +55,14 @@ STATIK_GUNCELLEME = {
     "nasil-yapilir.html": "2026-11-22",  # 22 Kas: abo4 — Pro'yla 5 dk CoRider tadımı
     "corider.html": "2026-11-22",        # 22 Kas: Pro'da 5 dk tadım, sonrası paket (1.2.2'den beri)
 }
+# Tek dilde metin değişince yalnız o dilin tarihi ilerler (5 Ara 2026: DE anasayfa "Motorrad Navi App" SSS'si).
+STATIK_DIL_GUNCELLEME = {("de", "index.html"): "2026-12-05"}
+
+
+def statik_tarih(dosya: str, kod: str) -> str:
+    return STATIK_DIL_GUNCELLEME.get((kod, dosya), STATIK_GUNCELLEME[dosya])
+
+
 ELLE_GUNCELLEME = {  # elle tutulan sayfalar (gizlilik, impressum): son içerik commit'i
     "/gizlilik/": "2026-11-24", "/gizlilik/en/": "2026-11-24", "/gizlilik/de/": "2026-11-24",  # 24 Kas: yol uyarıları, paylaşılan bağlantı, sesle yanıt
     "/impressum/": "2026-10-21", "/impressum/en/": "2026-10-21",
@@ -540,7 +548,7 @@ def sitemap() -> str:
         for d in DILLER:
             parca.append("  <url>")
             parca.append(f'    <loc>{ALAN}{sayfa_yolu(d["kod"], dosya)}</loc>')
-            parca.append(f"    <lastmod>{STATIK_GUNCELLEME[dosya]}</lastmod>")
+            parca.append(f"    <lastmod>{statik_tarih(dosya, d['kod'])}</lastmod>")
             parca.append(f"    <changefreq>{sik}</changefreq>")
             parca.append(f"    <priority>{oncelik}</priority>")
             parca.extend(alt)
@@ -753,7 +761,7 @@ def json_ld(dosya: str, v: dict, kod: str) -> str:
     sayfa = {"@type": "WebPage", "@id": f"{url}#sayfa", "url": url, "name": duz(v[ba]), "description": duz(v[ac]),
              "inLanguage": lang, "isPartOf": {"@id": f"{ALAN}/#website"}, "about": {"@id": f"{ALAN}/#uygulama"},
              "primaryImageOfPage": {"@type": "ImageObject", "url": SOSYAL_GORSEL, "width": 1200, "height": 630},
-             "dateModified": STATIK_GUNCELLEME[dosya]}
+             "dateModified": statik_tarih(dosya, kod)}
     graf = [org, site, sayfa]
     if dosya != "index.html":
         ad = SEO_AD[dosya]
@@ -2298,6 +2306,22 @@ def _gecit_yapi(kod: str, g: dict, m: dict, ui: dict) -> dict:
     return p
 
 
+# Geçit kimliği → o geçide ayrılmış rehber yazısının grubu (5 Ara 2026, SIRA-TAKIP: "stilfser joch motorrad" tek hedef = rehber yazısı).
+# Yazı o dilde varsa geçit sayfası başlık/H1'de `baslik_rehber`/`h1_rehber` kullanır ve lead altında yazıya öbekli bağlantı verir.
+GECIT_REHBER = {"stelvio": "stelvio"}
+
+
+def gecit_rehber_baglantisi(kod: str, g: dict, gm: dict) -> str:
+    grup = GECIT_REHBER.get(g["id"])
+    if not grup or "rehber_bag" not in gm:
+        return ""
+    _, makale = rehber_veri()
+    if kod not in makale.get(grup, {}):
+        return ""
+    y = makale[grup][kod]
+    return f'<p class="gecit-tur-ust">{gm["rehber_bag"]} <a href="{rehber_yol(kod, grup)}">{_html.escape(duz(y["h1"]))}</a></p>'
+
+
 def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     """(gövde html, başlık, açıklama, h1)."""
     v = gecit_veri()[kod]
@@ -2307,11 +2331,14 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ad = g["gad"]
     il_var = "gecilir" in p
     baslik = _baslik_sec([b.format(**p) for b in gm["baslik_il" if il_var else "baslik"]])
+    rehber_bag = gecit_rehber_baglantisi(kod, g, gm)
+    if rehber_bag and "baslik_rehber" in gm:  # 5 Ara 2026: ayrıntılı rehberi olan geçitte "<geçit> mit dem Motorrad" öbeği rehberde kalır
+        baslik = _baslik_sec([b.format(**p) for b in gm["baslik_rehber"]])
     if il_var:
         aciklama = _aciklama_sec(gm["aciklama_bas_il"].format(**p), gm["aciklama_kuyruk_il"], 155)
     else:
         aciklama = _aciklama_sec(gm["aciklama_bas"].format(**p), gm["aciklama_kuyruk"])
-    h1 = gm["h1"].format(**p)
+    h1 = (gm["h1_rehber"] if rehber_bag and "h1_rehber" in gm else gm["h1"]).format(**p)
     e = _html.escape
     # sayfa yolu
     ek = [f'<a href="{sayfa_yolu(kod, "index.html")}">{metin["nav_anasayfa"]}</a>']
@@ -2325,7 +2352,7 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ekmek = f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}">' + ' <span aria-hidden="true">›</span> '.join(ek) + "</nav>"
     parca = ['<section class="section rehber-ust"><div class="wrap">', ekmek,
              f'<span class="eyebrow">{e(gm["eyebrow"].format(**p))}</span>', f"<h1>{e(h1)}</h1>",
-             f'<p class="section-lead">{e(gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>', gecit_ust_tur(kod, g, m, p), "</div></section>",
+             f'<p class="section-lead">{e(gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>', gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
              '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
     # fotoğraf
     foto = KOK / "m" / "gecit" / f'{g["id"]}.webp'
@@ -3286,6 +3313,9 @@ def main() -> None:
             degerler = {**metin_d, **ortak}
             if sablon_metni is hareketli:
                 degerler["yenilikler_liste"] = yenilikler_html(degerler)
+                # 5 Ara 2026 (DE sıra turu): faq_q7… isteğe bağlı ek sorular; yalnız o dilde varsa görünür, FAQPage sorular() ile aynı anahtarlardan
+                degerler["faq_ek"] = "".join(f'<li><h3>{degerler[f"faq_q{i}"]}</h3><p>{degerler[f"faq_a{i}"]}</p></li>'
+                                             for i in range(7, 30) if degerler.get(f"faq_q{i}"))
             degerler["seo_head"] = seo_head(dosya, degerler)
             degerler["json_ld"] = json_ld(dosya, degerler, kod)
             html = doldur(sablon_metni, degerler, f"{kod}/{dosya}")

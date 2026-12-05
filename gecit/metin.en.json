@@ -59,6 +59,13 @@
     ],
     "eyebrow": "Mountain pass · {bolge}",
     "h1": "{ad} by motorcycle",
+    "h1_rehber": "{ad}: location, elevation and nearby passes",
+    "baslik_rehber": [
+      "{ad} ({rakim}): Location and Nearby Passes – {bolge}",
+      "{ad} ({rakim}): Location and Nearby Passes",
+      "{ad}: Location and Nearby Passes"
+    ],
+    "rehber_bag": "Hairpins, season and how to ride it, in our guide:",
     "aciklama_bas": "{ad} in {bolge} tops out at {rakim_tam}{yuzey_kisa}{kis_kisa}.",
     "aciklama_kuyruk": [
       " See the passes nearby and plan a motorcycle loop over it in Motoseyir.",

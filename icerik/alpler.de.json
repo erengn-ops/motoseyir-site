@@ -7,7 +7,7 @@
   "eyebrow": "Pässe · Alpen",
   "lead": "Zehn bekannte Passstraßen der Alpen nebeneinander: wie hoch sie sind, in welchen Monaten sie üblicherweise offen sind, was ein Motorrad zahlt und worauf du auf der Straße achten solltest. Jede Zahl stammt vom Betreiber, von einer Tourismusorganisation oder aus einer Enzyklopädie und steht unter den Quellen.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-10-25",
+  "guncelleme": "2026-12-05",
   "ozet": "Zehn Passstraßen im Vergleich: Höhe, übliche Öffnungsmonate, Maut und Fahrhinweise zu Iseran, Stilfser Joch, Galibier, Gavia, Großglockner und weiteren.",
   "bolumler": [
     {
@@ -50,7 +50,7 @@
         {"h3": "Col de l’Iseran (Frankreich)"},
         {"p": "Val d’Isère Tourisme nennt den Iseran den höchsten Straßenpass der Alpen; er ist der höchste Punkt der Route des Grandes Alpes. Der Routenverband gibt die Höhe mit 2.764 m an und weist darauf hin, dass das Schild am Gipfel 2.770 m zeigt. Üblicherweise ist der Pass von Anfang Juni bis Ende Oktober befahrbar. Die Route in Motoseyirs Liste Legendär führt von der Tarentaise über Val d’Isère in die Maurienne, rund 79,5 km."},
         {"h3": "Stilfser Joch (Italien)"},
-        {"p": "Das Stilfser Joch steigt laut Bormio Turismo auf 2.758 m. Es ist gebührenfrei und öffnet üblicherweise Ende Mai und schließt Anfang November, je nach Schnee. Auf der Prader Seite hat die Straße 48 Kehren auf 25 km, so IDM Südtirol; Bormio Turismo zählt auf der lombardischen Seite ab Bormio 41 Kehren. Die Wikipedia beschreibt es als höchsten befestigten Pass der Ostalpen."}
+        {"p": "Das Stilfser Joch steigt laut Bormio Turismo auf 2.758 m. Es ist gebührenfrei und öffnet üblicherweise Ende Mai und schließt Anfang November, je nach Schnee. Auf der Prader Seite hat die Straße 48 Kehren auf 25 km, so IDM Südtirol; Bormio Turismo zählt auf der lombardischen Seite ab Bormio 41 Kehren. Die Wikipedia beschreibt es als höchsten befestigten Pass der Ostalpen. Kehren, Steigung und Tipps für Anfänger stehen im Beitrag <a href=\"{@stelvio}\">Stilfser Joch mit dem Motorrad</a>."}
       ]
     },
     {
@@ -99,7 +99,7 @@
           "Galibier und Iseran liegen beide an der Route des Grandes Alpes; der Iseran ist der höhere.",
           "Plane einen Tag Spielraum für das Wetter ein. Eine Vorhersage, die im Tal sauber aussieht, kann auf einem Pass in 2.500 m trotzdem Schnee bedeuten."
         ]},
-        {"p": "Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn, üblicher Wintersperre und den Pässen in der Nähe: <a href=\"{@gecitler}\">Alpenpässe nach Land</a>."}
+        {"p": "Fertige Runden über diese Pässe beschreibt der Beitrag <a href=\"{@motorradtouren-alpen}\">Motorradtouren in den Alpen</a>. Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn, üblicher Wintersperre und den Pässen in der Nähe: <a href=\"{@gecitler}\">Alpenpässe nach Land</a>."}
       ]
     }
   ],

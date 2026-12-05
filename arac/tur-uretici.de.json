@@ -1,16 +1,16 @@
 {
   "dizin": "motorrad-rundtour-planen",
   "baslik": "Motorrad Routenplaner kostenlos: Rundtour oder A nach B",
-  "aciklama": "Die Wochenendtour nicht mehr stundenlang zusammenklicken: Start, Länge und Kurven wählen, drei Rundtouren erhalten oder A nach B mit Stopps. Ohne Konto.",
+  "aciklama": "Motorrad Routenplaner kostenlos im Browser: Start, Länge und Kurven wählen, drei Rundtouren erhalten oder A nach B mit bis zu 26 Stopps planen. Ohne Konto.",
   "h1": "Motorrad Routenplaner, kostenlos",
   "eyebrow": "Ohne Anmeldung, im Browser",
-  "lead": "Hier beschreibst du die Fahrt, statt sie Punkt für Punkt zu zeichnen: Du wählst Startpunkt, Fahrzeit und wie kurvig es sein soll, und der Routenplaner zeichnet auf echten Straßen bis zu drei Rundtouren, die dich zum Start zurückbringen. Steht das Ziel schon fest, öffnest du den Tab Stopps, trägst Start und Ziel ein und setzt bis zu 26 Stopps dazwischen. Kostenlos und ohne Anmeldung. Die Route schickst du per QR-Code aufs Handy und fährst sie in Motoseyir mit Sprachansagen.",
+  "lead": "In diesem Motorrad Routenplaner beschreibst du die Fahrt, statt sie Punkt für Punkt zu zeichnen: Du wählst Startpunkt, Fahrzeit und wie kurvig es sein soll, und der Routenplaner zeichnet auf echten Straßen bis zu drei Rundtouren, die dich zum Start zurückbringen. Steht das Ziel schon fest, öffnest du den Tab Stopps, trägst Start und Ziel ein und setzt bis zu 26 Stopps dazwischen. Kostenlos und ohne Anmeldung. Die Route schickst du per QR-Code aufs Handy und fährst sie in Motoseyir mit Sprachansagen.",
   "yayin": "2026-10-25",
   "guncelleme": "2026-12-05",
   "ondalik": ",",
   "ui": {
     "ekmek": "Brotkrumen-Navigation",
-    "ekmek_son": "Tourengenerator",
+    "ekmek_son": "Motorrad Routenplaner",
     "arac_baslik": "Tourengenerator",
     "harita_etiket": "Karte. Tippe darauf, um den Start deiner Rundtour zu setzen.",
     "harita_ipucu": "Tippe auf die Karte, um den Start zu setzen, oder suche einen Ort.",
@@ -312,6 +312,73 @@
       ]
     },
     {
+      "id": "funktionen",
+      "h2": "Was der Motorrad Routenplaner kann und was die App übernimmt",
+      "icerik": [
+        {
+          "p": "Ein Routenplaner für Motorräder soll vor allem drei Dinge können: kurvige Straßen finden, eine Runde zurück zum Start bauen und die Route ohne Umweg aufs Handy bringen. Die Tabelle zeigt, was davon auf dieser Seite geht und was die Motoseyir-App übernimmt."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Funktionen im Browser und in der App",
+            "baslik": [
+              "Funktion",
+              "Im Browser (diese Seite)",
+              "In der Motoseyir-App"
+            ],
+            "satirlar": [
+              [
+                "Rundtour ab deinem Start",
+                "Ja, drei Vorschläge, kostenlos",
+                "Tourengenerator (Pro)"
+              ],
+              [
+                "Route von A nach B mit Stopps",
+                "Ja, bis zu 26 Stopps",
+                "Ja, bis zu 26 Stopps; Beste Reihenfolge (Pro)"
+              ],
+              [
+                "Kurvige Straßen",
+                "Entspannt, Kurvig oder Sehr kurvig; Routenmodus Standard, Landstraßen oder Küste",
+                "Standard, dazu Nebenstraßen und Küste (Pro)"
+              ],
+              [
+                "Autobahn und Maut meiden",
+                "Ja, auch Schotter ausschließen",
+                "Nebenstraßen-Modus meidet Autobahn und Mautstraßen (Pro)"
+              ],
+              [
+                "Wetter",
+                "Vorhersage für jeden Stopp zur Ankunftszeit",
+                "Regenwarnung entlang der Route"
+              ],
+              [
+                "GPX",
+                "Nein, die Tour geht per Code an die App",
+                "Tour als GPX-Datei teilen, GPX-Datei importieren"
+              ],
+              [
+                "Abbiegehinweise mit Sprachansagen",
+                "Nein",
+                "Ja, in Europa, der Türkei und den USA kostenlos"
+              ],
+              [
+                "Offline-Karten",
+                "Nein",
+                "Ja (Pro)"
+              ],
+              [
+                "Konto nötig",
+                "Nein",
+                "Nein"
+              ]
+            ],
+            "not": "Pro ist das Abo der Motoseyir-App. Was ohne Pro geht, steht in der Antwort auf die Frage zur kostenlosen Navigation weiter unten."
+          }
+        }
+      ]
+    },
+    {
       "id": "welcher-weg",
       "h2": "Welcher Weg passt zu deiner Tour?",
       "icerik": [
@@ -417,7 +484,7 @@
   ],
   "sss": [
     {
-      "s": "Ist der Tourengenerator kostenlos?",
+      "s": "Ist dieser Motorrad Routenplaner kostenlos?",
       "c": "Ja. Rundtouren erzeugen und ansehen kannst du auf dieser Seite kostenlos und ohne Konto. Die Motoseyir-App lädst du kostenlos; einige Funktionen wie der Modus „Nebenstraßen“ gehören zu Motoseyir Pro, und der kostenlose Tarif speichert eine Tour."
     },
     {
@@ -435,6 +502,18 @@
     {
       "s": "Geht auch A nach B statt nur Rundtour?",
       "c": "Ja. Im Tab Stopps können Start und Ziel verschiedene Orte sein, mit bis zu 26 Stopps dazwischen. Als Routenmodus wählst du Standard, Landstraßen oder Küste."
+    },
+    {
+      "s": "Kann ich die Route als GPX exportieren?",
+      "c": "Auf dieser Seite nicht: Sie schickt die Tour per Code an die App. In Motoseyir kannst du eine Tour als Link, Video oder GPX-Datei teilen und eine GPX-Route importieren, die du schon hast."
+    },
+    {
+      "s": "Berücksichtigt der Routenplaner Wetter und Sperrungen?",
+      "c": "Das Wetter ja: Im Tab Stopps bekommt jeder Stopp die Vorhersage für die Uhrzeit, zu der du dort ankommst (Daten von MET Norway). Liegt ein Pass auf der Runde, zeigt die Karte die Monate, in denen er meist gesperrt ist; aktuelle Sperrungen kennt der Planer nicht. Prüfe vor der Fahrt die Meldung des Betreibers oder der Straßenverwaltung, gerade bei Alpenpässen."
+    },
+    {
+      "s": "Funktioniert der Routenplaner auch auf dem Handy?",
+      "c": "Ja, die Seite läuft im Browser des Handys, ohne Installation. Unter deiner Tour tippst du dort auf „In Motoseyir öffnen“ und fährst sie in der App."
     },
     {
       "s": "Ist die Navigation in Motoseyir kostenlos?",
@@ -493,7 +572,9 @@
   "ilgili": [
     "tur-planlama",
     "alpler",
-    "uc-gecit"
+    "uc-gecit",
+    "motorradtouren-alpen",
+    "stelvio"
   ],
   "kaynaklar_baslik": "Daten und Quellen",
   "kaynaklar": [

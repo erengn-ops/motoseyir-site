@@ -161,16 +161,19 @@ def cevap_ciftleri_corider(src: str):
     return cikti
 
 
+SATIR_ICI = re.compile(r"</?(?:a|strong|em|i|b)(?:\s[^>]*)?>")  # satır içi etiket boşluk bırakmaz ("bağlantı</a>." ↔ "bağlantı.")
+
+
 def cevap_ciftleri_anasayfa(src: str):
     bolum = re.search(r'<section[^>]*id="sss".*?</section>', src, flags=re.S)
     if not bolum:
         return []
-    return [(_temiz(re.sub(r"<[^>]+>", "", q)), _temiz(re.sub(r"<[^>]+>", " ", a)))
+    return [(_temiz(re.sub(r"<[^>]+>", "", q)), _temiz(re.sub(r"<[^>]+>", " ", SATIR_ICI.sub("", a))))
             for q, a in re.findall(r"<li><h3>(.*?)</h3><p>(.*?)</p></li>", bolum.group(0), flags=re.S)]
 
 
 def ld_duz(s: str) -> str:
-    return _temiz(re.sub(r"<[^>]+>", " ", s))
+    return _temiz(re.sub(r"<[^>]+>", " ", SATIR_ICI.sub("", s)))
 
 
 def main() -> int:

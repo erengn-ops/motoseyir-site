@@ -1,14 +1,14 @@
 {
   "slug": "motorradtour-planen",
   "sira": 1,
-  "baslik": "Motorradtour planen: Schritt für Schritt zur Route",
-  "aciklama": "Motorradtour planen, ohne dass das Navi dich auf die Autobahn schickt: Tagesstrecke, Straßenart, Stopps, Tanken und Wetter, dann die Route selbst bauen.",
+  "baslik": "Motorradtour planen: Tipps und Schritte bis zur Route",
+  "aciklama": "Motorradtour planen: Tagesstrecke, Straßenart, Stopps und Pausen, Maut und Vignette, Sperrungen und Wetter, dann die Route im Routenplaner selbst bauen.",
   "h1": "Motorradtour planen: so gehst du Schritt für Schritt vor",
   "eyebrow": "Tourenplanung",
   "lead": "Die meisten Touren scheitern vor dem ersten Kilometer: zu weit für einen Tag, die falsche Straßenart, keine Idee, wo man anhält. Dieser Beitrag geht die drei Fragen der Reihe nach durch und zeigt, wo jeder Schritt in der Motoseyir-App sitzt. Soll die Strecke lieber gleich gezeichnet werden, nimm den <a href=\"/de/motorrad-rundtour-planen/\">kostenlosen Motorrad Routenplaner</a> im Browser, für Rundtouren oder A nach B.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-11-26",
-  "ozet": "Tagesstrecke, Straßenart, Stopps, Sprit und Wetter: die Schritte, mit denen du eine Motorradtour vor der Abfahrt aufbaust.",
+  "guncelleme": "2026-12-05",
+  "ozet": "Tagesstrecke, Straßenart, Stopps, Maut und Vignette, Sperrungen, Sprit und Wetter: die Schritte, mit denen du eine Motorradtour vor der Abfahrt aufbaust.",
   "bolumler": [
     {
       "id": "ziel",
@@ -23,6 +23,18 @@
       ]
     },
     {
+      "id": "saison",
+      "h2": "Reisezeit und Region festlegen",
+      "icerik": [
+        {
+          "p": "Wohin es geht, hängt stark vom Monat ab. Die hohen Alpenpässe sind nur im Sommerhalbjahr befahrbar: Bormio Turismo nennt für das Stilfser Joch üblicherweise Ende Mai bis Anfang November, die Route des Grandes Alpes für den Col de l’Iseran Anfang Juni bis Ende Oktober, jeweils abhängig vom Schnee. Im Frühjahr und Spätherbst planst du deshalb besser im Mittelgebirge oder am Wasser und hebst dir die Pässe für Juli bis September auf."
+        },
+        {
+          "p": "Für Ideen in den Bergen gibt es zwei Übersichten: <a href=\"{@motorradtouren-alpen}\">Motorradtouren in den Alpen</a> mit fertigen Runden und Strecken und die <a href=\"{@alpler}\">Alpenpässe mit Höhe, Saison und Maut</a>."
+        }
+      ]
+    },
+    {
       "id": "strecke",
       "h2": "Leite die Tagesstrecke aus der Fahrzeit ab",
       "icerik": [
@@ -31,6 +43,9 @@
         },
         {
           "p": "Der Bildschirm Tour generieren in Motoseyir arbeitet so. Du wählst eine Tourlänge zwischen 30 und 300 km oder stattdessen eine Zeit, und die App rechnet die Stunden in Schritten von einer halben Stunde in eine Strecke um. Fahrzeit und Pausen sind getrennte Posten. Auch die Fahrtaufzeichnung trennt Bewegungszeit und echte Pausen, sodass die nächste Planung realistischer ausfällt."
+        },
+        {
+          "p": "Plane die Pausen mit, statt sie dem Zufall zu überlassen: einen Tankstopp vor abgelegenen Strecken, eine Mittagspause und einen Halt vor dem längsten Pass des Tages. In der Gruppe dauern Pausen länger, weil mehr Leute tanken, essen und Fotos machen. Wer mit wenig Erfahrung in die Berge fährt, nimmt sich weniger Strecke vor und hat dafür Zeit für die Kehren."
         }
       ]
     },
@@ -69,6 +84,51 @@
       ]
     },
     {
+      "id": "maut",
+      "h2": "Maut, Vignette und Fahrverbote prüfen",
+      "icerik": [
+        {
+          "p": "Führt die Tour über eine Grenze, lohnt ein Blick auf die Regeln des Landes. In Österreich und der Schweiz brauchst du auch mit dem Motorrad eine Vignette für Autobahnen und Schnellstraßen; einige Passstraßen kosten zusätzlich eigene Maut."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Vignette und Fahrverbote für Motorräder",
+            "baslik": [
+              "Land",
+              "Was gilt",
+              "Quelle"
+            ],
+            "satirlar": [
+              [
+                "Österreich",
+                "Vignette 2026 für Motorräder: Jahr 42,70 €, 2 Monate 12,80 €, 10 Tage 5,10 €, 1 Tag 3,80 €. Online als Verbraucher gekauft, gilt eine digitale Jahres- oder 2-Monats-Vignette erst 18 Tage nach dem Kauf. Ab 2027 gibt es die Vignette nur noch digital.",
+                "oesterreich.gv.at"
+              ],
+              [
+                "Schweiz",
+                "Die Vignette kostet 40 Franken und gilt auch für Motorräder. Die Vignette 2027 gilt vom 1. Dezember 2026 bis 31. Januar 2028; die E-Vignette ist an das Kennzeichen gebunden.",
+                "ch.ch"
+              ],
+              [
+                "Tirol",
+                "Vom 15. April bis 31. Oktober dürfen Motorräder mit einem Standgeräusch über 95 dB(A) sechs Strecken im Außerfern und am Hahntennjoch nicht befahren, darunter die B 198 durchs Lechtal und die B 199 durchs Tannheimer Tal.",
+                "Land Tirol"
+              ],
+              [
+                "Passstraßen mit Maut",
+                "Großglockner-Hochalpenstraße und Timmelsjoch kosten eigene Maut, das Stilfser Joch ist laut Bormio Turismo gebührenfrei.",
+                "Betreiber; siehe <a href=\"{@grossglockner}\">Großglockner mit dem Motorrad</a>"
+              ]
+            ],
+            "not": "Stand der Preise: 2026 (Österreich) und Vignette 2027 (Schweiz). Die österreichischen Preise für 2027 standen bei Redaktionsschluss nicht auf oesterreich.gv.at; prüfe sie vor dem Kauf."
+          }
+        },
+        {
+          "p": "Die Eintragung zum Standgeräusch findest du in den Fahrzeugpapieren. Liegt eine gesperrte Strecke auf deiner Route, plane eine andere Verbindung, bevor du losfährst."
+        }
+      ]
+    },
+    {
       "id": "sprit-wetter",
       "h2": "Sprit und Wetter",
       "icerik": [
@@ -77,6 +137,18 @@
         },
         {
           "p": "Fürs Wetter prüft die App vier Punkte der Route. Wird zu der Zeit, zu der du dort ankommst, Regen erwartet, warnt Motoseyir vorher; bei trockenem Wetter erscheint nichts auf dem Bildschirm. Kommt eine Warnung, kann es sinnvoll sein, die Abfahrtszeit zu verschieben."
+        }
+      ]
+    },
+    {
+      "id": "mehrtaegig",
+      "h2": "Mehrtägige Tour: Etappen und Unterkunft",
+      "icerik": [
+        {
+          "p": "Bei einer Reise über mehrere Tage planst du zuerst die Etappen und dann die Nächte. Leg das Etappenende dorthin, wo es Unterkünfte gibt, und nicht mitten zwischen zwei Pässe. An bekannten Pässen lohnt es sich, im Hochsommer früh zu buchen."
+        },
+        {
+          "p": "Im <a href=\"{@arac}\">Motorrad Routenplaner</a> stellst du bis zu 1000 km ein; ab etwa acht Stunden zeigt die Länge, wie viele Tage es sind, und in der App teilst du die Tour in Tage auf. In Motoseyir zeigt Entdecken mit „Hotel“ und dem Haken „Motorradfreundlich“ Hotels mit Motorradgarage oder -parkplatz auf der Karte."
         }
       ]
     },
@@ -96,8 +168,21 @@
       ]
     },
     {
+      "id": "gpx",
+      "h2": "Route aufs Handy oder Navi bringen",
+      "icerik": [
+        {
+          "liste": [
+            "Im Browser geplant: Die Tour geht per QR-Code oder Link in die Motoseyir-App und liegt dort unter „Meine Touren“.",
+            "Schon eine GPX-Datei: In Motoseyir importierst du sie; der Track landet im Tab Trails, mit Distanz, Gesamtanstieg und Höhenprofil.",
+            "Für ein Navi-Gerät oder Freunde: Eine Tour teilst du als Link, Video oder GPX-Datei; mit dem Code eines Freundes öffnest du seine Tour unter „Mit Code“."
+          ]
+        }
+      ]
+    },
+    {
       "id": "checks",
-      "h2": "Fünf Kontrollen vor der Abfahrt",
+      "h2": "Sechs Kontrollen vor der Abfahrt",
       "icerik": [
         {
           "adimlar": [
@@ -105,7 +190,8 @@
             "Prüfe auf der Routenkarte die Spritschätzung für die längste Etappe.",
             "Liegt ein hoher Pass auf der Route, finde heraus, in welchen Monaten er gesperrt ist. Die Passliste der App zeigt die Sperrmonate, wo sie bekannt sind.",
             "Lies die Wetterwarnung und verschiebe bei Bedarf die Abfahrt.",
-            "Fährst du mit Freunden, teile die Tour per Code; der Empfänger öffnet ihn unter Mit Code und hat die Tour auf dem eigenen Telefon."
+            "Fährst du mit Freunden, teile die Tour per Code; der Empfänger öffnet ihn unter Mit Code und hat die Tour auf dem eigenen Telefon.",
+            "Pack Regenkombi, eine warme Schicht für die Pässe, Ladekabel und Bordwerkzeug; oben am Pass kann es auch im Sommer kalt und nass sein."
           ]
         }
       ]
@@ -123,6 +209,14 @@
     {
       "s": "Wie viele Stopps passen in eine Tour?",
       "c": "Bis zu 26 Stopps in einer einzigen Tour. Bei einer Route mit mehreren Stopps ordnet Beste Reihenfolge (Pro) die Stopps nach der kürzesten Gesamtstrecke neu."
+    },
+    {
+      "s": "Wie plane ich eine Motorradtour am PC?",
+      "c": "Im <a href=\"{@arac}\">Motorrad Routenplaner im Browser</a>: Start, Länge und Kurvigkeit wählen und eine Rundtour erzeugen lassen oder im Tab Stopps eine Route von A nach B mit bis zu 26 Stopps anlegen. Die Tour schickst du per QR-Code an die App. Ein Konto brauchst du nicht."
+    },
+    {
+      "s": "Brauche ich in Österreich und der Schweiz eine Vignette fürs Motorrad?",
+      "c": "Ja, für Autobahnen und Schnellstraßen. In Österreich kostete die Motorrad-Vignette 2026 zum Beispiel 5,10 € für 10 Tage, in der Schweiz kostet die Jahresvignette 40 Franken. Für reine Pass- und Landstraßen brauchst du keine, auf manchen Passstraßen zahlst du aber eigene Maut."
     }
   ],
   "kaynaklar": [
@@ -133,6 +227,30 @@
     {
       "ad": "Motoseyir-Anleitung (Tour aufbauen)",
       "url": "https://motoseyir-app.com/de/nasil-yapilir.html"
+    },
+    {
+      "ad": "oesterreich.gv.at: Vignette für Kraftfahrzeuge bis 3,5 t (Preise 2026, 18-Tage-Regel)",
+      "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3,5-t"
+    },
+    {
+      "ad": "ch.ch: Autobahnvignette (Preis, Gültigkeit 2027, E-Vignette)",
+      "url": "https://www.ch.ch/de/autobahnvignette"
+    },
+    {
+      "ad": "Land Tirol: Fahrverbot für lärmintensive Motorräder",
+      "url": "https://tirol.gv.at/verkehr/verkehrs-und-seilbahnrecht/motorrad-fahrverbot"
+    },
+    {
+      "ad": "Bormio Turismo: Stilfser Joch (Saison, gebührenfrei)",
+      "url": "https://www.bormio.eu/en/pois/stelvio-pass-bormio-mountainside"
+    },
+    {
+      "ad": "Route des Grandes Alpes: Col de l’Iseran (Saison)",
+      "url": "https://www.routedesgrandesalpes.com/grands-cols/iseran"
+    },
+    {
+      "ad": "Motoseyir-Startseite (Version 1.3.0: motorradfreundliche Hotels; GPX-Import und -Export)",
+      "url": "https://motoseyir-app.com/de/"
     }
   ],
   "urun": {

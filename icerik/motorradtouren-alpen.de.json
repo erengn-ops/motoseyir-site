@@ -1,0 +1,303 @@
+{
+  "slug": "motorradtouren-alpen",
+  "sira": 3,
+  "baslik": "Motorradtouren in den Alpen: sechs Routen mit Pässen",
+  "aciklama": "Motorradtouren in den Alpen: sechs bekannte Routen in der Schweiz, Italien, Österreich und Frankreich mit Länge, Pässen, Startort, Saison, Maut und Vignette.",
+  "h1": "Motorradtouren in den Alpen: sechs Routen, ihre Pässe und die Planung",
+  "eyebrow": "Touren · Alpen",
+  "lead": "Sechs Motorradtouren in den Alpen, von der kurzen Runde um die Sellagruppe bis zur Route des Grandes Alpes vom Genfersee ans Mittelmeer. Zu jeder Tour stehen Länge, Pässe und Startort, so wie Tourismusorganisationen und Straßenbetreiber sie angeben, dazu die übliche Saison, Maut und Vignette und wie du daraus deine eigene Runde baust.",
+  "yayin": "2026-12-05",
+  "guncelleme": "2026-12-05",
+  "ozet": "Drei-Pässe-Runde, Stilfser Joch, Sellaronda, Großglockner, Timmelsjoch und Route des Grandes Alpes: Länge, Pässe, Startort und Saison im Vergleich.",
+  "bolumler": [
+    {
+      "id": "ueberblick",
+      "h2": "Sechs Motorradtouren in den Alpen im Überblick",
+      "icerik": [
+        {
+          "p": "Die Auswahl deckt vier Länder und drei Größen ab: Runden für einen halben Tag, Tagestouren über einen hohen Pass und eine Reise über mehrere Tage. Eine Rangliste ist das nicht; welche Tour die schönste ist, hängt davon ab, ob du Kehren, Aussicht oder Strecke suchst."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Sechs Alpen-Touren für Motorradfahrer",
+            "baslik": [
+              "Tour",
+              "Land",
+              "Länge",
+              "Pässe",
+              "Start"
+            ],
+            "satirlar": [
+              [
+                "Drei-Pässe-Runde",
+                "Schweiz",
+                "120 km, Runde",
+                "Susten, Grimsel, Furka",
+                "Andermatt"
+              ],
+              [
+                "Stilfser Joch und Umbrail",
+                "Italien / Schweiz",
+                "25 km Auffahrt ab Prad, 48 Kehren",
+                "Stilfser Joch, Umbrailpass",
+                "Prad am Stilfser Joch"
+              ],
+              [
+                "Sellaronda",
+                "Italien (Dolomiten)",
+                "50,7 km, Runde",
+                "Grödner Joch, Sellajoch, Pordoijoch, Campolongo",
+                "Corvara"
+              ],
+              [
+                "Großglockner-Hochalpenstraße",
+                "Österreich",
+                "48 km, 36 Kurven",
+                "Hochtor (2.504 m), Edelweiß-Spitze (2.571 m)",
+                "Bruck / Fusch oder Heiligenblut"
+              ],
+              [
+                "Timmelsjoch-Hochalpenstraße",
+                "Österreich / Italien",
+                "11,9 km bis zur Passhöhe, 22,7 km hinunter nach Moos",
+                "Timmelsjoch (2.474 m)",
+                "Untergurgl im Ötztal"
+              ],
+              [
+                "Route des Grandes Alpes",
+                "Frankreich",
+                "rund 720 km",
+                "u. a. Iseran, Galibier, Izoard, Cayolle",
+                "Thonon-les-Bains am Genfersee"
+              ]
+            ],
+            "not": "Quellen: Luzern Tourismus, IDM Südtirol, Alta Badia, Grossglockner Hochalpenstraßen AG, Timmelsjoch Hochalpenstraße, Provence-Alpes-Côte d’Azur Tourisme. Längen sind die Angaben dieser Stellen; deine Strecke hängt von Start und Ziel ab."
+          }
+        }
+      ]
+    },
+    {
+      "id": "schweiz",
+      "h2": "Schweiz: die Drei-Pässe-Runde ab Andermatt",
+      "icerik": [
+        {
+          "p": "Luzern Tourismus führt die Runde mit 120,16 km ab Andermatt auf: über Göschenen und Wassen auf den Sustenpass, hinunter nach Innertkirchen, über den Grimselpass nach Gletsch und über den Furkapass zurück. Laut Luzern Tourismus sind alle drei Pässe im Winter gesperrt; Schweiz Tourismus nennt für den Furkapass üblicherweise Juni bis Oktober."
+        },
+        {
+          "p": "Weil die Runde in Andermatt beginnt und endet, eignet sie sich gut als Tagestour von einem festen Quartier aus. Reihenfolge, Höhen und Stopps stehen im Beitrag <a href=\"{@uc-gecit}\">Furka, Grimsel, Susten: die Drei-Pässe-Runde</a>; alle Pässe des Landes unter <a href=\"/de/paesse/schweiz/\">Alpenpässe in der Schweiz</a>."
+        }
+      ]
+    },
+    {
+      "id": "stilfser-joch",
+      "h2": "Italien: Stilfser Joch und Umbrailpass",
+      "icerik": [
+        {
+          "p": "IDM Südtirol beschreibt die Auffahrt von Prad über Gomagoi, Trafoi und Franzenshöhe mit 25 km und 48 Kehren und empfiehlt für die Abfahrt den Weg über den Umbrailpass und die Schweiz zurück nach Prad. Das Stilfser Joch ist laut Bormio Turismo gebührenfrei und üblicherweise von Ende Mai bis Anfang November offen, je nach Schnee."
+        },
+        {
+          "p": "Die Kehren der Prader Seite sind eng und steil. Wie schwer das für Anfänger ist und welche Seite flacher ist, steht im Beitrag <a href=\"{@stelvio}\">Stilfser Joch mit dem Motorrad</a>."
+        }
+      ]
+    },
+    {
+      "id": "dolomiten",
+      "h2": "Dolomiten: die Sellaronda",
+      "icerik": [
+        {
+          "p": "Die Sellaronda umrundet die Sellagruppe über vier Pässe: Grödner Joch, Sellajoch, Pordoijoch und Campolongo. Alta Badia gibt sie mit 50,7 km und 1.674 m Anstieg an, gegen den Uhrzeigersinn ab Corvara. Für eine Tagestour ist sie kurz, du kannst also weitere Dolomitenpässe anhängen."
+        },
+        {
+          "p": "Im Sommer ist das Pordoijoch laut IDM Südtirol zwischen 9 und 12 Uhr am vollsten. Arabba Fodom Turismo weist darauf hin, dass die Dolomitenpässe bei Wetterumschwung kurzfristig gesperrt werden können. Alle Pässe Italiens stehen unter <a href=\"/de/paesse/italien/\">Alpenpässe in Italien</a>."
+        }
+      ]
+    },
+    {
+      "id": "oesterreich",
+      "h2": "Österreich: Großglockner und Timmelsjoch",
+      "icerik": [
+        {
+          "h3": "Großglockner-Hochalpenstraße"
+        },
+        {
+          "p": "Die Straße ist laut Betreiber 48 km lang und hat 36 Kurven. Das Hochtor liegt auf 2.504 m, die Stichstraße zur Edelweiß-Spitze führt über Kopfsteinpflaster auf 2.571 m. Für Motorradfahrer gibt es an den Kassen einen eigenen Durchlass, Biker-Points an der Edelweiß-Spitze und der Kaiser-Franz-Josefs-Höhe und Schließfächer für Helm und Ausrüstung. Die Straße kostet Maut und ist im Winter gesperrt; Tarife und Öffnungszeiten stehen im Beitrag <a href=\"{@grossglockner}\">Großglockner mit dem Motorrad</a>."
+        },
+        {
+          "h3": "Timmelsjoch-Hochalpenstraße"
+        },
+        {
+          "p": "Das Timmelsjoch verbindet auf 2.474 m das Ötztal mit dem Passeiertal in Südtirol: 11,9 km von Untergurgl zur Passhöhe, 22,7 km hinunter nach Moos in Passeier. Die Straße ist täglich von 7 bis 20 Uhr geöffnet und mautpflichtig."
+        },
+        {
+          "p": "Liegt deine Anfahrt durch Tirol, prüfe die Lärm-Fahrverbote im Außerfern und am Hahntennjoch (Abschnitt Maut und Vignette unten). Alle Pässe des Landes: <a href=\"/de/paesse/oesterreich/\">Alpenpässe in Österreich</a>."
+        }
+      ]
+    },
+    {
+      "id": "frankreich",
+      "h2": "Frankreich: die Route des Grandes Alpes",
+      "icerik": [
+        {
+          "p": "Die Route des Grandes Alpes führt laut Provence-Alpes-Côte d’Azur Tourisme auf knapp 720 km von Thonon-les-Bains am Genfersee bis nach Nizza, über Pässe wie Galibier, Izoard und Cayolle. Ihr höchster Pass ist der Col de l’Iseran: Die Route des Grandes Alpes gibt 2.764 m an, das Schild oben zeigt 2.770 m; befahrbar ist er üblicherweise von Anfang Juni bis Ende Oktober."
+        },
+        {
+          "p": "Für die ganze Strecke brauchst du mehrere Tage. Teil sie in Etappen von Pass zu Pass und such die Quartiere vorher aus. Die französischen Pässe stehen unter <a href=\"/de/paesse/frankreich/\">Alpenpässe in Frankreich</a>."
+        }
+      ]
+    },
+    {
+      "id": "saison",
+      "h2": "Wann sind die Alpen-Touren befahrbar?",
+      "icerik": [
+        {
+          "p": "Die hohen Pässe öffnen nach der Schneeschmelze und schließen im Herbst. Die Angaben der Betreiber und Tourismusorganisationen sind ein übliches Fenster, kein festes Datum:"
+        },
+        {
+          "liste": [
+            "Stilfser Joch: Ende Mai bis Anfang November (Bormio Turismo).",
+            "Col de l’Iseran: Anfang Juni bis Ende Oktober (Route des Grandes Alpes).",
+            "Furkapass: Juni bis Oktober (Schweiz Tourismus).",
+            "Großglockner-Hochalpenstraße: bei Redaktionsschluss im Dezember 2026 meldete der Betreiber die Wintersperre bis Anfang Mai 2027."
+          ]
+        },
+        {
+          "p": "Im Juli und August sind die Pässe in der Regel offen, solange kein Unwetter dazwischenkommt. Wer im Juni oder ab Mitte September fährt, prüft am Morgen der Fahrt die Meldung des Betreibers. Höhe und übliche Öffnungsmonate von zehn Pässen nebeneinander stehen unter <a href=\"{@alpler}\">Alpenpässe mit dem Motorrad</a>."
+        }
+      ]
+    },
+    {
+      "id": "maut",
+      "h2": "Maut, Vignette und Fahrverbote",
+      "icerik": [
+        {
+          "liste": [
+            "Österreich: Für Autobahnen und Schnellstraßen brauchst du auch mit dem Motorrad eine Vignette; 2026 kostete die 10-Tages-Vignette für Motorräder 5,10 €. Ab 2027 gibt es sie nur noch digital (oesterreich.gv.at).",
+            "Schweiz: Die Vignette kostet 40 Franken und gilt auch für Motorräder; die Vignette 2027 ist vom 1. Dezember 2026 bis 31. Januar 2028 gültig (ch.ch).",
+            "Tirol: Vom 15. April bis 31. Oktober sind sechs Strecken im Außerfern und am Hahntennjoch für Motorräder mit einem Standgeräusch über 95 dB(A) gesperrt (Land Tirol).",
+            "Passstraßen: Großglockner und Timmelsjoch kosten eigene Maut, das Stilfser Joch nicht."
+          ]
+        },
+        {
+          "p": "Alle Preise, die 18-Tage-Regel für online gekaufte Vignetten in Österreich und die betroffenen Tiroler Straßen stehen im Beitrag <a href=\"{@tur-planlama}#maut\">Motorradtour planen</a>."
+        }
+      ]
+    },
+    {
+      "id": "eigene-tour",
+      "h2": "Die eigene Motorradtour in den Alpen planen",
+      "icerik": [
+        {
+          "adimlar": [
+            "Wähle ein Quartier, von dem aus mehrere Pässe erreichbar sind, etwa Andermatt, Bormio oder Corvara, und fahr von dort Tagestouren.",
+            "Plan die Tagesstrecke nach Stunden, nicht nach Kilometern: In Kehren kommst du viel langsamer voran als auf der Landstraße im Tal.",
+            "Leg die höchsten Pässe in den Hochsommer und halte für jeden Tag eine Ausweichroute bereit.",
+            "Prüf vor der Abfahrt Vignette, Passmaut und die Tiroler Fahrverbote.",
+            "Zeichne die Runde im <a href=\"{@arac}\">Motorrad Routenplaner</a>: Start setzen, „Über einen Pass“ einschalten, Länge oder Zeit wählen und die Tour per QR-Code aufs Handy schicken."
+          ]
+        },
+        {
+          "p": "Jeder Alpenpass auf der Motoseyir-Karte hat eine eigene Seite mit Höhe, Fahrbahn und üblicher Wintersperre: <a href=\"{@gecitler}\">Alpenpässe nach Land</a>."
+        }
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "Welche Motorradtouren in den Alpen sind am bekanntesten?",
+      "c": "Zu den bekanntesten gehören die Drei-Pässe-Runde Susten, Grimsel und Furka ab Andermatt, das Stilfser Joch mit seinen 48 Kehren ab Prad, die Sellaronda in den Dolomiten, die Großglockner-Hochalpenstraße, das Timmelsjoch und die Route des Grandes Alpes in Frankreich."
+    },
+    {
+      "s": "Wann ist die beste Zeit für Motorradtouren in den Alpen?",
+      "c": "Für die hohen Pässe Juli bis September. Üblicherweise öffnen sie Ende Mai oder im Juni und schließen im Oktober oder Anfang November, je nach Schnee; prüfe am Tag der Fahrt die Meldung des Betreibers."
+    },
+    {
+      "s": "Wie lang ist die Route des Grandes Alpes?",
+      "c": "Rund 720 km von Thonon-les-Bains am Genfersee bis Nizza, laut Provence-Alpes-Côte d’Azur Tourisme. Für die ganze Strecke brauchst du mehrere Tage."
+    },
+    {
+      "s": "Brauche ich für eine Motorradtour in den Alpen eine Vignette?",
+      "c": "Fährst du in Österreich oder der Schweiz auf Autobahnen oder Schnellstraßen, ja, auch mit dem Motorrad. Auf Pass- und Landstraßen brauchst du keine, manche Passstraßen wie Großglockner und Timmelsjoch kosten aber eigene Maut."
+    },
+    {
+      "s": "Wie viele Kilometer am Tag schafft man in den Alpen?",
+      "c": "Das hängt von den Kehren ab, nicht von der Karte. Plan nach Stunden: Leg fest, wie lange du fahren willst, und lass den Routenplaner die Strecke daraus berechnen; Pausen, Tanken und Fotostopps kommen dazu."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Luzern Tourismus: The High Triple, Susten, Grimsel, Furka",
+      "url": "https://www.luzern.com/de/tour/the-high-triple-susten-grimsel-furka"
+    },
+    {
+      "ad": "Schweiz Tourismus: Furkapass",
+      "url": "https://www.myswitzerland.com/en/experiences/furka-pass/"
+    },
+    {
+      "ad": "IDM Südtirol: Stilfser-Joch-Tour ab Prad",
+      "url": "https://www.suedtirol.info/en/en/experiences-and-events/plp-experiences/experiences-south-tyrol/pdp-experience.smgpoie5a44a21ea25eb190b69ada46443f3c2.stelvio-tour.prato--prad"
+    },
+    {
+      "ad": "Bormio Turismo: Stilfser Joch",
+      "url": "https://www.bormio.eu/en/pois/stelvio-pass-bormio-mountainside"
+    },
+    {
+      "ad": "Alta Badia: Sellaronda",
+      "url": "https://www.altabadia.org/en/bike/cycling-tours-dolomites/detail/oa/sellaronda-road-bike-tour"
+    },
+    {
+      "ad": "IDM Südtirol: Pordoijoch",
+      "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/pordoijoch-pass"
+    },
+    {
+      "ad": "Arabba Fodom Turismo: Verkehr auf den Dolomitenpässen",
+      "url": "https://www.arabba.it/en/info-events/infrastructure-useful-information/traffic-mountain-passes/80-0.html"
+    },
+    {
+      "ad": "Grossglockner Hochalpenstraßen AG: mit dem Motorrad",
+      "url": "https://www.grossglockner.at/en/the-high-alpine-road/motorcycle"
+    },
+    {
+      "ad": "Grossglockner Hochalpenstraßen AG: Preise und Öffnungszeiten",
+      "url": "https://www.grossglockner.at/en/for-your-visit/prices-opening-times"
+    },
+    {
+      "ad": "Timmelsjoch Hochalpenstraße: Straße",
+      "url": "https://www.timmelsjoch.com/de/timmelsjoch-hochalpenstrasse/"
+    },
+    {
+      "ad": "Provence-Alpes-Côte d’Azur Tourisme: Route des Grandes Alpes",
+      "url": "https://provence-alpes-cotedazur.com/alpes/que-faire/circuits/route-des-grandes-alpes/"
+    },
+    {
+      "ad": "Route des Grandes Alpes: Col de l’Iseran",
+      "url": "https://www.routedesgrandesalpes.com/grands-cols/iseran"
+    },
+    {
+      "ad": "oesterreich.gv.at: Vignette für Kraftfahrzeuge bis 3,5 t",
+      "url": "https://www.oesterreich.gv.at/de/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3,5-t"
+    },
+    {
+      "ad": "ch.ch: Autobahnvignette",
+      "url": "https://www.ch.ch/de/autobahnvignette"
+    },
+    {
+      "ad": "Land Tirol: Fahrverbot für lärmintensive Motorräder",
+      "url": "https://tirol.gv.at/verkehr/verkehrs-und-seilbahnrecht/motorrad-fahrverbot"
+    }
+  ],
+  "urun": {
+    "h2": "Bau deine Alpen-Tour in Motoseyir",
+    "p": [
+      "In Motoseyir planst du die Tour selbst: Start und Ziel festlegen, die Pässe als Stopps setzen und die Reihenfolge ändern, bis sie passt. Unter Bergpässe siehst du Höhe und Sperrmonate jedes Passes, bevor du ihn hinzufügst, und eine Tour über mehrere Tage teilst du in Tage auf."
+    ],
+    "adimlar": [
+      "Wähle unter Bergpässe die Alpen als Region und sieh dir die Pässe auf der Karte an.",
+      "Nimm die Pässe, die du fahren willst, als Stopps in eine neue Tour, dazu Quartiere als Etappenziele.",
+      "Lass bei vielen Stopps Beste Reihenfolge (Pro) rechnen oder schieb sie von Hand zurecht.",
+      "Bei mehreren Tagen teilst du die Tour in Tage auf und startest jeden Tag einzeln."
+    ],
+    "ikincil": "Für den Einstieg liegen Großglockner, Stilfser Joch, Furka–Grimsel–Susten, Sellaronda und Timmelsjoch im Tab Legendär als fertige Routen bereit.",
+    "gorsel": "tur",
+    "gorsel_alt": "Der Bildschirm Tour generieren in Motoseyir: Richtungskreis, Tourlänge und Kurvigkeit"
+  }
+}
