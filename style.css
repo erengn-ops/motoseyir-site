@@ -545,34 +545,102 @@ a:hover { text-decoration-thickness: 2px; }
 .rehber-kart p { color: var(--text-2); font-size: .97rem; margin: 0 0 .7rem; }
 .rehber-kart-oku { font-weight: 700; margin: 0 !important; }
 
-/* Geçit sayfaları (27 Eki 2026, uret.py › GEÇİT SAYFALARI): fotoğraf + atıf, "kısaca" tanım listesi, yakındaki geçitler. */
-.gecit-foto { margin: 0 0 2.2rem; }
-.gecit-foto img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); background: var(--surface); }
-.gecit-foto figcaption { font-size: .8rem; color: var(--text-muted); margin-top: .45rem; overflow-wrap: anywhere; }
-.gecit-foto figcaption a { color: inherit; }
-.gecit-bilgi { display: grid; grid-template-columns: minmax(7.5rem, max-content) 1fr; gap: .55rem 1.2rem; margin: 0 0 1rem;
-  background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.1rem 1.2rem; }
-.gecit-bilgi dt { font-weight: 700; color: var(--text); }
-.gecit-bilgi dd { margin: 0; color: var(--text-2); overflow-wrap: anywhere; }
-@media (max-width: 520px) {
-  .gecit-bilgi { grid-template-columns: 1fr; gap: .15rem; }
-  .gecit-bilgi dd { margin-bottom: .6rem; }
+/* ---------- Geçit sayfaları (27 Eki 2026; 8 Ara 2026 yeni dile taşındı) ----------
+   uret.py › GEÇİT SAYFALARI. Yeni görsel dil = karşılaştırma sayfaları (24 Kas: .karsi-ust zemini, 16 px kart + petrol gölge,
+   büyük harfli petrol etiket, petrol degrade çağrı kutusu) + anasayfanın satır listeleri (m/a.css .liste/.pinler: ince çizgili
+   satır, kalın ad, altında soluk bilgi). Yeni renk/yarıçap yok; kabuk.css değişkenleri. Liste/dizin sayfaları da aynı sınıfları kullanır. */
+.gecit-ust { background: linear-gradient(180deg, var(--vurgu-acik) 0%, var(--zemin) 100%); }
+.gecit-ust .section-lead { margin-bottom: 1.4rem; }
+
+/* Sürücü kartı: giriş paragrafının hemen altında; harita + uygulamada olan dört şey + ekran + tek düğme. */
+.surucu { max-width: 780px; margin: 0 0 1.2rem; padding: .9rem; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px;
+  box-shadow: 0 10px 24px -20px rgba(14,110,115,.45); }
+.surucu-etiket { margin: .1rem .25rem .7rem; font-weight: 800; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--vurgu); }
+.surucu-ic { display: grid; grid-template-columns: minmax(0, 1fr) 84px; grid-template-areas: "harita harita" "liste ekran" "cta cta"; gap: .9rem .9rem; }
+.surucu-harita { grid-area: harita; position: relative; aspect-ratio: 2 / 1; border-radius: 12px; overflow: hidden;
+  background: radial-gradient(circle at 50% 46%, #f1efeb 0 18%, transparent 19%), linear-gradient(160deg, #e9e6e1, #dcd8d1); }
+.surucu-harita .maplibregl-canvas { opacity: 0; transition: opacity .45s ease; }
+.surucu-harita.hazir .maplibregl-canvas { opacity: 1; }
+.surucu-harita .maplibregl-ctrl-attrib { font: 500 10px/1.4 var(--sans); background: rgba(255,255,255,.82); }
+.surucu-harita .maplibregl-ctrl-attrib a { color: var(--yazi-2); }
+.surucu-pin { position: absolute; left: 50%; top: 50%; z-index: 3; width: 34px; height: 34px; transform: translate(-50%, -94%);
+  filter: drop-shadow(0 3px 4px rgba(22,34,31,.35)); pointer-events: none; }
+.surucu-pin svg { display: block; width: 100%; height: 100%; }
+.surucu-liste { grid-area: liste; list-style: none; padding: 0; margin: 0; display: grid; gap: .5rem; min-width: 0; }
+.surucu-liste li { position: relative; margin: 0; padding-left: 1.45rem; font-size: .9rem; line-height: 1.45; color: var(--yazi-2); }
+.surucu-liste li::before { content: ""; position: absolute; left: 0; top: .2em; width: 1rem; height: 1rem; border-radius: 50%; background: var(--vurgu)
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 8.3l2.6 2.5L12 5.4' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 80% no-repeat; }
+.surucu-ekran { grid-area: ekran; display: block; width: 84px; height: auto; border-radius: 14px; border: 3px solid #0d1211; background: #0d1211;
+  box-shadow: 0 14px 24px -16px rgba(22,34,31,.6); }
+.surucu-cta { grid-area: cta; margin: 0; }
+.surucu-cta .btn { width: 100%; justify-content: center; }
+@media (min-width: 760px) {
+  .surucu { padding: 1rem; }
+  .surucu-ic { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr) 96px; grid-template-areas: "harita liste ekran" "harita cta ekran"; gap: .6rem 1.2rem; }
+  .surucu-harita { aspect-ratio: auto; height: 100%; min-height: 240px; }
+  .surucu-ekran { width: 96px; }
+  .surucu-cta .btn { width: auto; }
 }
-.gecit-yakin { list-style: none; padding: 0 !important; display: grid; gap: .5rem; }
-.gecit-yakin li { margin: 0; }
-.gecit-yakin a { font-weight: 700; }
-.gecit-yakin-bilgi { color: var(--text-muted); font-size: .92rem; white-space: nowrap; }
+
+.gecit-tur-ust { margin: 1rem 0 0; font-size: 1.02rem; }
+.gecit-tur-ust .gecit-tur-ok { font-weight: 700; }
+
+/* Fotoğraf */
+.gecit-foto { margin: 0 0 2.4rem; }
+.gecit-foto img { display: block; width: 100%; height: auto; border-radius: 16px; border: 1px solid var(--cizgi); background: var(--yuzey);
+  box-shadow: 0 18px 34px -28px rgba(14,60,62,.55); }
+.gecit-foto figcaption { font-size: .8rem; color: var(--yazi-3); margin-top: .5rem; overflow-wrap: anywhere; }
+.gecit-foto figcaption a { color: inherit; }
+
+/* "Kısaca" tanım listesi: kart içinde çizgili satırlar; rakım büyük rakamla (anasayfanın sayı satırı gibi). */
+.gecit-bilgi { margin: 0 0 1rem; padding: .25rem 1.2rem; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px;
+  box-shadow: 0 10px 24px -20px rgba(14,110,115,.45); }
+.gecit-bilgi > div { display: grid; grid-template-columns: minmax(7.5rem, 32%) minmax(0, 1fr); gap: .3rem 1.2rem; align-items: baseline;
+  padding: .85rem 0; border-bottom: 1px solid var(--yuksek); }
+.gecit-bilgi > div:last-child { border-bottom: 0; }
+.gecit-bilgi dt { font-size: .74rem; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--yazi-3); }
+.gecit-bilgi dd { margin: 0; color: var(--yazi); font-weight: 500; overflow-wrap: anywhere; }
+.gecit-bilgi > div:first-child dd { font-size: 1.45rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; color: var(--vurgu);
+  font-variant-numeric: tabular-nums; }
+@media (max-width: 520px) {
+  .gecit-bilgi > div { grid-template-columns: 1fr; }
+}
+
+/* Soru-cevap: madde imli liste değil, kart listesi (karşılaştırma sayfasındaki SSS gibi). */
+.rehber-bolum .gecit-sss { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; gap: .8rem; }
+.gecit-sss li { margin: 0; padding: 1.05rem 1.2rem; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px; }
+.rehber-bolum .gecit-sss h3 { margin: 0 0 .4rem; font-size: 1.04rem; line-height: 1.35; color: var(--yazi); }
+.gecit-sss p { margin: 0; font-size: .97rem; }
+
+/* Tur bölümü: beyaz kart, petrol düğme. */
+.rehber-bolum.gecit-tur { padding: 1.4rem 1.3rem; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 16px; }
+.gecit-tur p:last-child { margin-bottom: 0; }
+
+/* Yakındaki geçitler ve dizin listeleri: anasayfanın satır listesi (kalın ad, altında soluk bilgi, ince çizgi); genişte iki sütun. */
+.rehber-bolum .gecit-yakin { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; column-gap: 2.5rem; border-top: 1px solid var(--cizgi); }
+.gecit-yakin li { margin: 0; padding: .8rem 0; border-bottom: 1px solid var(--cizgi); color: var(--yazi-2); }
+.gecit-yakin a { font-weight: 700; color: var(--yazi); text-decoration: none; }
+.gecit-yakin a:hover { color: var(--vurgu); text-decoration: underline; }
+.gecit-yakin-bilgi { display: block; margin-top: .15rem; color: var(--yazi-3); font-size: .9rem; }
+@media (min-width: 700px) { .rehber-bolum .gecit-yakin { grid-template-columns: 1fr 1fr; border-top: 0; } .gecit-yakin li { border-top: 1px solid var(--cizgi); border-bottom: 0; } }
+
+/* Tablo (liste sayfaları) */
+.gecit-tablo { border-radius: 16px; box-shadow: 0 10px 24px -20px rgba(14,110,115,.45); }
 .gecit-tablo table { min-width: 0; }
 @media (max-width: 520px) {
   .gecit-tablo table { font-size: .84rem; }
   .gecit-tablo th, .gecit-tablo td { padding: .5rem .35rem; }
   .gecit-tablo thead th { letter-spacing: .02em; font-size: .66rem; }
   .gecit-tablo td { white-space: nowrap; }
-  .gecit-yakin-bilgi { white-space: normal; }
 }
 
-.gecit-tur-ust { margin: 1rem 0 0; font-size: 1.02rem; }
-.gecit-tur-ust .gecit-tur-ok { font-weight: 700; }
+/* Uygulama bölümü: karşılaştırma sayfasındaki petrol degrade çağrı kutusu. */
+.rehber-urun.gecit-uyg { display: block; padding: 1.8rem 1.5rem; border: 0; border-radius: 22px; color: #fff;
+  background: radial-gradient(120% 90% at 100% 0%, #14878D 0%, var(--vurgu) 45%, var(--vurgu-koyu) 100%); box-shadow: 0 24px 40px -28px rgba(14,110,115,.8); }
+.gecit-uyg h2 { color: #fff; font-size: clamp(1.4rem, 3.2vw, 1.9rem); line-height: 1.15; }
+.rehber-urun.gecit-uyg p { color: rgba(255,255,255,.9); max-width: 56ch; }
+.gecit-uyg .magaza-dugmeleri { margin: 1.2rem 0 0; }
+@media (min-width: 820px) { .rehber-urun.gecit-uyg { padding: 2.2rem 2.4rem; } }
 
 /* ---------- Karşılaştırma sayfaları + rehber dizinindeki öne çıkan kart (24 Kas 2026) ----------
    uret.py r_karsi / r_kartlar / r_karsi_cta / r_hub_one_cikan işaretlemesi. Saf CSS; palet kabuk.css değişkenleri + durum renkleri

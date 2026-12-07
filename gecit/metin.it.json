@@ -42,6 +42,7 @@
   "toprak_kisa": "Sterrato",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "In moto", "dugme": "Apri in Motoseyir", "harita": "Mappa: {ad}", "ekran_alt": "Schermata dei passi nell’app Motoseyir", "maddeler": ["Se il percorso passa da un passo che questo mese può essere chiuso, Motoseyir te lo dice prima della partenza.", "Se sul percorso è prevista pioggia, l’app te lo segnala. Percorso, navigazione e questi avvisi sono gratuiti in Turchia, in Europa e negli Stati Uniti.", "Genera un giro salta i passi che possono essere chiusi.", "I passi che attraversi vengono spuntati da soli nel diario dei giri."]},
     "baslik": [
       "{ad} ({rakim}) in moto – passo, {bolge}",
       "{ad} ({rakim}) in moto",

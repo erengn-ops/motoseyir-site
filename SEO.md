@@ -312,3 +312,27 @@ farklıysa SSS'de anılır; hiçbiri uyuşmuyorsa listelenen değer + 3DEP notu 
 sayım yerleşimi), OSRM yol mesafesi, "between" yalnız A→B rotası geçidin 800 m yakınından geçiyorsa. Elle ekler (`abd-ek.json`): eyalet yol durumu sayfaları,
 Disautel/Desautel yazımı, Monida (I-15, eyalet sınırı), Sherwin (US-395), Boreas (Forest Road 33). Uygulamanın geçit listesi değişince: `node gecit/veri.mjs`,
 `python3 gecit/eyalet.py`, `python3 gecit/abd.py`, `python3 uret.py`.
+
+## 11. 8 Aralık 2026: geçit sayfalarında sürücü kartı + yeni tasarım dili
+
+**Ne:** bütün geçit sayfalarında (EN ABD + Alpler, DE/FR/IT/ES Alpler, TR; 3.139 sayfa) giriş paragrafının hemen altında "sürücü kartı":
+küçük harita (sitenin kendi karo ucu + web tur aracının MapLibre'si, kart ekrana yaklaşınca ve sayfa yüklendikten sonra; veri tasarrufu/2G'de
+hiç yüklenmez; atıf köşede), uygulamanın gerçek "Dağ geçitleri" ekranı (`m/gecit-kart-{en,tr}.webp`, 240 px), uygulamada olan dört şey
+(kapalı geçit uyarısı, rotada yağmur uyarısı + rota/navigasyonun TR/Avrupa/ABD'de ücretsiz olduğu, Tur üret kapalı geçidi atlar, geçilen geçit
+işaretlenir; hepsi moto-rota kodundan doğrulandı) ve tek düğme. Dipteki "… in the Motoseyir app" bölümünden aynı paragraf (`uyg_p2`) çıktı;
+orada kısa tekrar + iki mağaza düğmesi kaldı. Title, H1, meta, JSON-LD, H2/H3 metinleri, iç bağlantılar değişmedi (betikle 3.139 sayfada eski/yeni karşılaştırıldı).
+Kod: `uret.py` › `gecit_kart`, `m/gecit-harita.js`, metin `gecit/metin.<kod>.json` › `gecit.kart`, stil `style.css` › "Geçit sayfaları".
+
+**Kampanya:** kart düğmesi `https://apps.apple.com/app/id6792549131?pt=128439797&ct=seo-gecit-kart&mt=8`; Android'de (`data-play`, `m/z.js`)
+Play `referrer=utm_source%3Dseo-gecit-kart`. Dipteki ve liste sayfalarındaki düğmeler `ct=seo-gecit` kaldı.
+
+**Nasıl ölçülür:** App Store Connect › Uygulama Analizi › Kaynaklar › Kampanyalar: `seo-gecit-kart` (kart) ile `seo-gecit` (dip) yan yana;
+sayfa görüntüleme → indirme oranı. Play Console › Edinme raporu › UTM kaynağı `seo-gecit-kart`. Site sayacı (`m/z.js`) mağaza tıklamasını
+sayfa yoluyla `magaza` olarak yazar (hangi düğme olduğunu ayırmaz; ayrım ASC/Play kampanyasından). Kartın öncesi için karşılaştırma: aynı iki kampanyada 8 Ara öncesi yalnız `seo-gecit` vardı.
+
+**Bilerek konmayanlar:** canlı zirve havası (uygulamanın kaynağı MET Norway; şartları tarayıcıdan doğrudan çağrıyı istemiyor, önbellekli vekilimiz yok),
+viraj etiketi (geçit yolunun kıvrımlılığına dair veri yok), derin bağlantı (uygulamada evrensel bağlantı yok; düğme mağazaya gider).
+
+**Tasarım dili:** geçit, liste ve dizin sayfaları karşılaştırma sayfalarının (24 Kas) bileşenlerine taşındı: açık petrol degrade üst bölüm,
+16 px kart + petrol gölge, büyük harfli petrol etiket, kart SSS, anasayfanın çizgili satır listesi (yakın geçitler, eyalet/ülke listeleri),
+petrol degrade uygulama kutusu. Yeni renk/yarıçap yok.

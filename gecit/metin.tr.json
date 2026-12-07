@@ -26,6 +26,7 @@
   "toprak_kisa": "Toprak",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "Motosikletle", "dugme": "Motoseyir'de aç", "harita": "Harita: {ad}", "ekran_alt": "Motoseyir uygulamasında Dağ geçitleri ekranı", "maddeler": ["Rotan bu ay kapalı olabilecek bir geçitten geçiyorsa Motoseyir yola çıkmadan uyarır.", "Rota üzerinde yağmur bekleniyorsa uygulama bunu gösterir. Rota, navigasyon ve bu uyarılar Türkiye, Avrupa ve ABD'de ücretsiz.", "Tur üret, kapalı olabilecek geçitleri atlar.", "Geçtiğin geçitler sürüş kaydında kendiliğinden işaretlenir."]},
     "baslik": [
       "{ad} ({rakim}): Motosikletle Geçit Bilgisi",
       "{ad} ({rakim}) Motosiklet Rotası",

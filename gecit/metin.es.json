@@ -42,6 +42,7 @@
   "toprak_kisa": "Sin asfaltar",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "En moto", "dugme": "Abrir en Motoseyir", "harita": "Mapa: {ad}", "ekran_alt": "Pantalla de puertos en la app Motoseyir", "maddeler": ["Si tu ruta pasa por un puerto que este mes puede estar cerrado, Motoseyir te avisa antes de salir.", "Si se espera lluvia en tu ruta, la app te lo indica. La ruta, la navegación y estos avisos son gratis en Turquía, Europa y Estados Unidos.", "Generate a tour evita los puertos que pueden estar cerrados.", "Los puertos que cruzas se marcan solos en tu diario de rutas."]},
     "baslik": [
       "{ad} ({rakim}) en moto – puerto, {bolge}",
       "{ad} ({rakim}) en moto",

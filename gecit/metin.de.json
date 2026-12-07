@@ -39,6 +39,7 @@
   "toprak_kisa": "Unbefestigt",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "Mit dem Motorrad", "dugme": "In Motoseyir öffnen", "harita": "Karte: {ad}", "ekran_alt": "Passliste in der Motoseyir-App", "maddeler": ["Führt deine Route über einen Pass, der in diesem Monat gesperrt sein kann, warnt dich Motoseyir vor der Abfahrt.", "Ist auf deiner Strecke Regen angesagt, zeigt die App das an. Route, Navigation und diese Hinweise sind in der Türkei, in Europa und in den USA kostenlos.", "„Tour erstellen“ lässt Pässe aus, die gesperrt sein können.", "Pässe, die du fährst, werden im Fahrtenbuch automatisch abgehakt."]},
     "baslik": [
       "{ad} ({rakim}) mit dem Motorrad – {bolge}",
       "{ad} ({rakim}) mit dem Motorrad",

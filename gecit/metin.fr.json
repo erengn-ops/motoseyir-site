@@ -42,6 +42,7 @@
   "toprak_kisa": "Non revêtu",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "À moto", "dugme": "Ouvrir dans Motoseyir", "harita": "Carte : {ad}", "ekran_alt": "Écran des cols dans l’application Motoseyir", "maddeler": ["Si ton itinéraire passe par un col qui peut être fermé ce mois-ci, Motoseyir te prévient avant le départ.", "Si de la pluie est prévue sur ton itinéraire, l’application te le signale. Itinéraire, navigation et ces alertes sont gratuits en Turquie, en Europe et aux États-Unis.", "Générer un circuit évite les cols qui peuvent être fermés.", "Les cols que tu franchis sont cochés automatiquement dans ton carnet de route."]},
     "baslik": [
       "{ad} ({rakim}) à moto – col, {bolge}",
       "{ad} ({rakim}) à moto",

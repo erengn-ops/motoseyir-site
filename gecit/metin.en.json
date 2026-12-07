@@ -52,6 +52,7 @@
   "toprak_kisa": "Unpaved",
   "bilinmiyor": "—",
   "gecit": {
+    "kart": {"etiket": "On a motorcycle", "dugme": "Open in Motoseyir", "harita": "Map: {ad}", "ekran_alt": "Mountain passes screen in the Motoseyir app", "maddeler": ["Motoseyir warns you before you set off if your route crosses a pass that may be closed this month.", "If rain is forecast along your route, the app shows it. Routes, navigation and these warnings are free in Türkiye, Europe and the US.", "Generate a tour leaves out passes that may be closed.", "Passes you ride over are ticked off in your ride log."]},
     "baslik": [
       "{ad} ({rakim}) – Motorcycle Pass, {bolge}",
       "{ad} ({rakim}) by Motorcycle",

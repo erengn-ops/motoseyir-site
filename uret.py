@@ -2266,6 +2266,36 @@ def gecit_ust_tur(kod: str, g: dict, m: dict, p: dict) -> str:
             f' · <a href="{gecit_arac_yol(kod)}">{e(_gecit_varyant(gm["tur_ust_arac"], g, 1))}</a></p>')
 
 
+# SÜRÜCÜ KARTI (8 Ara 2026): geçit sayfasının giriş paragrafının hemen altında, motorcuya konuşan kart — küçük harita (sitenin kendi
+# karo ucu + MapLibre, görünür olunca tembel; m/gecit-harita.js), uygulamanın gerçek geçit ekranı, uygulamada GERÇEKTEN olan dört şey
+# (kapalı geçit uyarısı: moto-rota utils/kisGecitUyarisi; yağmur uyarısı: components/RouteWeatherWarning, kapısız; Tur üret kapalı
+# geçidi atlar: utils/gecitliTur; geçilen geçit işaretlenir: utils/rozetler) ve tek ana düğme. Düğme App Store'a `ct=seo-gecit-kart`
+# ile gider (alttaki bölüm `seo-gecit` kalır: ikisi ayrı ölçülür); Android'de m/z.js `data-play`'e çevirir. Uygulamada evrensel
+# bağlantı yok (app.json'da associatedDomains yok), o yüzden mağaza. Canlı hava YOK: uygulamanın kaynağı MET Norway, şartları
+# "tarayıcı ve mobil uygulamalar API'ye doğrudan bağlanmamalı" diyor, kendi önbellekli vekilimiz yok. Viraj satırı YOK: depoda ve
+# uygulamada geçit yolunun kıvrımlılığına dair veri yok.
+GECIT_KART_ETIKET = "seo-gecit-kart"
+GECIT_KART_MAGAZA = f"https://apps.apple.com/app/id{UYGULAMA_ID}?pt={SAGLAYICI}&amp;ct={GECIT_KART_ETIKET}&amp;mt=8"
+GECIT_PIN_SVG = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C7.6 2 4 5.5 4 9.9c0 5.4 6.6 11.3 7.3 11.9a1 1 0 0 0 1.4 0C13.4 21.2 20 15.3 20 9.9 '
+                 '20 5.5 16.4 2 12 2z" fill="#0E6E73" stroke="#fff" stroke-width="1.6"/><path d="M7.6 13.2 10.4 8.6l1.6 2.4 1.2-1.7 3.2 3.9z" fill="#fff"/></svg>')
+
+
+def gecit_kart(kod: str, g: dict, m: dict) -> str:
+    km = m["gecit"]["kart"]
+    e = _html.escape
+    ekran = f"/m/gecit-kart-{'tr' if kod == 'tr' else 'en'}.webp"
+    madde = "".join(f"<li>{e(x)}</li>" for x in km["maddeler"])
+    return (f'<div class="surucu">'
+            f'<p class="surucu-etiket">{e(km["etiket"])}</p>'
+            f'<div class="surucu-ic">'
+            f'<div class="surucu-harita" role="img" aria-label="{e(km["harita"].format(ad=g["gad"]), quote=True)}" '
+            f'data-lat="{g["lat"]:.5f}" data-lon="{g["lon"]:.5f}" data-dil="{kod}"><span class="surucu-pin">{GECIT_PIN_SVG}</span></div>'
+            f'<ul class="surucu-liste">{madde}</ul>'
+            f'<img class="surucu-ekran" src="{ekran}" alt="{e(km["ekran_alt"], quote=True)}" width="240" height="523" loading="lazy" decoding="async">'
+            f'<p class="surucu-cta"><a class="btn" href="{GECIT_KART_MAGAZA}" data-play="{play_esi(GECIT_KART_MAGAZA, kod)}">{e(km["dugme"])}</a></p>'
+            f'</div></div>')
+
+
 def gecit_footer(kod: str) -> str:
     if kod not in GECIT_KAPSAM:
         return ""
@@ -2550,9 +2580,10 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
         ek.append(f'<a href="{gecit_kok(kod)}">{m["ad"]}</a>')
     ek.append(f'<span aria-current="page">{e(ad)}</span>')
     ekmek = f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}">' + ' <span aria-hidden="true">›</span> '.join(ek) + "</nav>"
-    parca = ['<section class="section rehber-ust"><div class="wrap">', ekmek,
+    parca = ['<section class="section rehber-ust gecit-ust"><div class="wrap">', ekmek,
              f'<span class="eyebrow">{e(ab["eyebrow"] if ab else gm["eyebrow"].format(**p))}</span>', f"<h1>{e(h1)}</h1>",
-             f'<p class="section-lead">{e(ab["lead"] if ab else gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>', gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
+             f'<p class="section-lead">{e(ab["lead"] if ab else gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>',
+             gecit_kart(kod, g, m), gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
              '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
     # fotoğraf
     foto = KOK / "m" / "gecit" / f'{g["id"]}.webp'
@@ -2599,7 +2630,7 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
                 (gm["b_konum"], f'<a href="{osm}" rel="noopener">{g["lat"]:.4f}, {g["lon"]:.4f}</a>'),
                 (gm["b_kaynak"], " · ".join(kaynaklar))]
     parca.append(f'<section id="kisaca" class="rehber-bolum"><h2>{gm["bilgi_h2"]}</h2><dl class="gecit-bilgi">'
-                 + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in satirlar)
+                 + "".join(f"<div><dt>{a}</dt><dd>{b}</dd></div>" for a, b in satirlar)
                  + f'</dl><p class="kucuk">{m["abd"]["not"] if ab else gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}'
                  + (f' {gm["merkez_not"]}' if sss and gecit_merkez_bilgisi(g) else "") + '</p></section>')
     if sss:
@@ -2625,9 +2656,10 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
         parca.append(f'<section id="yakin" class="rehber-bolum"><h2>{e(gm["yakin_h2"].format(**p))}</h2><ul class="gecit-yakin">'
                      + "".join(ogeler) + "</ul></section>")
     # uygulama
-    parca.append(f'<section class="rehber-urun" aria-labelledby="urun-h2"><div><h2 id="urun-h2">{e(gm["uyg_h2"].format(**p))}</h2>'
-                 f'<p>{e(gm["uyg_p1"].format(**p))}</p><p>{e(gm["uyg_p2"].format(**p))}</p>'
-                 f'<p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-primary")}</p></div></section>')
+    # 8 Ara 2026: kapalı geçit / Tur üret / işaretleme paragrafı (uyg_p2) sürücü kartına taşındı; burada yalnız kısa tekrar + mağaza (ct=seo-gecit)
+    parca.append(f'<section class="rehber-urun gecit-uyg" aria-labelledby="urun-h2"><div><h2 id="urun-h2">{e(gm["uyg_h2"].format(**p))}</h2>'
+                 f'<p>{e(gm["uyg_p1"].format(**p))}</p>'
+                 f'<p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-light")}</p></div></section>')
     # alt bağlantılar + veri notu
     alt = []
     if h0["sayfa"] and h0["slug"]:
@@ -2636,6 +2668,7 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     parca.append(f'<section class="rehber-bolum"><p><a href="{gecit_arac_baglanti(kod, g)}">{e(gm["tur_alt"].format(**p))}</a></p>'
                  f'<p>{" · ".join(dict.fromkeys(alt))}</p><p class="kucuk">{gm["veri_not"]}</p></section>')
     parca.append("</div></div></section>")
+    parca.append('<script defer src="/m/gecit-harita.js"></script>')  # sürücü kartının haritası (görünür olunca)
     return "\n".join(parca), baslik, aciklama, h1, p
 
 
@@ -2684,13 +2717,13 @@ def gecit_hub_govde(kod: str, h: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ek.append(f'<span aria-current="page">{e(bolge)}</span>' if h["slug"] else f'<span aria-current="page">{m["ad"]}</span>')
     ekmek = f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}">' + ' <span aria-hidden="true">›</span> '.join(ek) + "</nav>"
     govde = "\n".join([
-        '<section class="section rehber-ust"><div class="wrap">', ekmek, f'<span class="eyebrow">{e(hm["eyebrow"])}</span>',
+        '<section class="section rehber-ust gecit-ust"><div class="wrap">', ekmek, f'<span class="eyebrow">{e(hm["eyebrow"])}</span>',
         f"<h1>{e(h1)}</h1>", f'<p class="section-lead">{e(lead)}</p>',
         f'<p class="gecit-tur-ust"><a class="gecit-tur-ok" href="{gecit_arac_yol(kod)}">{e(m["gecit"]["tur_hub"])}</a></p>', "</div></section>",
         '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">',
         gecit_tablo(kod, gecitler, m, ui),
-        f'<section class="rehber-urun" aria-labelledby="urun-h2"><div><h2 id="urun-h2">Motoseyir</h2>'
-        f'<p>{e(m["gecit"]["uyg_p2"])}</p><p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-primary")}</p></div></section>',
+        f'<section class="rehber-urun gecit-uyg" aria-labelledby="urun-h2"><div><h2 id="urun-h2">Motoseyir</h2>'
+        f'<p>{e(m["gecit"]["uyg_p2"])}</p><p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-light")}</p></div></section>',
         (f'<p><a href="{gecit_kok(kod)}">{m["gecit"]["index_baglanti"]}</a></p>' if h["slug"] else (f'<p>{ozel_baglanti("veri", kod)}</p>' if kod in OZEL_DILLER else "")),
         f'<p class="kucuk">{m["gecit"]["veri_not"]}</p>',
         "</div></div></section>"])
@@ -2705,7 +2738,7 @@ def gecit_index_govde(kod: str, m: dict, ui: dict, metin: dict) -> tuple:
     n_abd = sum(1 for g in v["gecitler"] if g["bolge"] == "abd")
     n_alp = sum(1 for g in v["gecitler"] if g["bolge"] == "alp")
     p = {"n_abd": n_abd, "n_alp": n_alp}
-    parca = ['<section class="section rehber-ust"><div class="wrap">',
+    parca = ['<section class="section rehber-ust gecit-ust"><div class="wrap">',
              f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}"><a href="{sayfa_yolu(kod, "index.html")}">{metin["nav_anasayfa"]}</a>'
              f' <span aria-hidden="true">›</span> <span aria-current="page">{m["ad"]}</span></nav>',
              f'<span class="eyebrow">{e(im["eyebrow"])}</span>', f'<h1>{e(im["h1"])}</h1>', f'<p class="section-lead">{e(im["lead"])}</p>',
@@ -2727,8 +2760,8 @@ def gecit_index_govde(kod: str, m: dict, ui: dict, metin: dict) -> tuple:
                 f'<li>{e(h["ad"])}: ' + ", ".join(f'<a href="{gecit_yol(kod, g)}">{e(g["gad"])}</a>' for g in h["gecitler"]) + "</li>" for h in tek) + "</ul>")
         en_yuksek = [g for g in v["gecitler"] if g["bolge"] == bolge][:10]
         parca.append(f'<h3>{im["en_yuksek_h2"]}</h3>' + gecit_tablo(kod, en_yuksek, m, ui) + "</section>")
-    parca.append(f'<section class="rehber-urun" aria-labelledby="urun-h2"><div><h2 id="urun-h2">Motoseyir</h2>'
-                 f'<p>{e(m["gecit"]["uyg_p2"])}</p><p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-primary")}</p></div></section>')
+    parca.append(f'<section class="rehber-urun gecit-uyg" aria-labelledby="urun-h2"><div><h2 id="urun-h2">Motoseyir</h2>'
+                 f'<p>{e(m["gecit"]["uyg_p2"])}</p><p class="magaza-dugmeleri">{magaza_dugmeleri(gecit_magaza(kod), kod, metin, "btn btn-light")}</p></div></section>')
     if kod in OZEL_DILLER:
         parca.append(f'<p>{ozel_baglanti("veri", kod)}</p>')
     parca.append(f'<p class="kucuk">{m["gecit"]["veri_not"]}</p>')
@@ -2899,6 +2932,9 @@ def gecit_yaz() -> int:
             "arac_footer": arac_footer(kod),
         }
         html = varliklari_surumle(doldur(sablon, degerler, f"{kod}{yol}"))
+        # 8 Ara 2026: geçit sayfasının yeni işaretlemesi (sürücü kartı) yeni style.css ister; GitHub Pages 10 dk önbellek veriyor →
+        # yalnız geçit sayfalarında style.css adresine içerik özeti (öteki sayfalar değişmesin diye genel kurala eklenmedi)
+        html = html.replace('href="/style.css"', f'href="/style.css?v={_hashlib.md5((KOK / "style.css").read_bytes()).hexdigest()[:8]}"')
         hedef = KOK / yol.strip("/") / "index.html"
         hedef.parent.mkdir(parents=True, exist_ok=True)
         hedef.write_text(html, encoding="utf-8")
