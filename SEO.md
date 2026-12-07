@@ -295,3 +295,20 @@ EN/DE/TR'deydi. NL, PL, CS, SK, HU, RO, HR, EL'de yalnız dört ürün sayfası 
 rehber/araç sayfası yok (Search Console'da bu dillerde gösterim yok; önce veri). Karşılaştırma sayfaları 24 Kas'ta yazıldı, yeniden yazılmadı;
 TomTom Rider / MyRoute-app satırı kuyrukta (#23). Ana sayfa H1'i marka sesinde (Bölüm 3); "Motoseyir nedir" cevabı SSS'nin ilk sorusu ve
 llms.txt'nin ilk paragrafı. Geçit sayfalarının şablon metni (çeşitlendirilmiş çapa/açıklama) değişmedi.
+
+## 10. 8 Aralık 2026: ABD geçit sayfaları (sıra turu)
+
+Search Console (ABD, 8 Kas–5 Ara): geçit sorgularında 8–15. sıra, 1.848 gösterimde 8 tık; niyet "rakım kaç / nerede / … motorcycle route".
+Bütün ABD geçitlerinde (EN, 295 sayfa) şablon değişti; kaynak `uret.py` › `gecit_abd_parca`, metin `gecit/metin.en.json` › `abd`:
+- İlk cümle doğrudan cevap: "<Pass> is a mountain pass in <County>, <State>, at X ft (Y m) on <yol> between <A> and <B>." Fit önce (ABD), Avrupa geçitlerinin EN sayfaları metre önce kaldı.
+- Başlık "<Pass> (<State>): Elevation, Location & Road" (aynı eyalette aynı ad varsa ilçeyle); açıklama ilk cümleyle başlar, rakım arama sonucunda görünür.
+- Kısaca tablosu: ilçe, en yakın kasabalar (mil), yol numarası ABD yazımıyla (I-90, US-395, SH-12, SR-20, County Road / Forest Road).
+- SSS + FAQPage: rakım (kaynak + USGS 3DEP denetimi), nerede (ilçe, yol, kasabalara mil + yön, koordinat), kışın açık mı (yalnız kapanış verisi ya da Interstate varsa; eyaletin yol durumu sayfasına bağlantı), asfalt mı, motosiklet (yalnız elle yazılan üç sayfa).
+- Guanella / Boreas / Loveland: başlık "… Motorcycle Route", kaynaklı motosiklet bölümü (`gecit/abd-ek.json`).
+
+**Veri:** `gecit/abd.py` → `gecit/abd.json` (ham önbellek `gecit/abd-ham.json`, git dışı). İlçe: Nüfus Bürosu ters kodlayıcısı. Rakım: Vikipedi bilgi kutusu ve
+OSM değeri, USGS 3DEP (epqs.nationalmap.gov) ile geçit noktasında karşılaştırılır; 120 ft içinde uyuşanlardan 3DEP'e en yakını gösterilir, öteki kaynak ≥ 20 ft
+farklıysa SSS'de anılır; hiçbiri uyuşmuyorsa listelenen değer + 3DEP notu (11 geçit, `kontrol`). Kasabalar: USGS GNIS tüzel kasaba (+ 16 km içindeki
+sayım yerleşimi), OSRM yol mesafesi, "between" yalnız A→B rotası geçidin 800 m yakınından geçiyorsa. Elle ekler (`abd-ek.json`): eyalet yol durumu sayfaları,
+Disautel/Desautel yazımı, Monida (I-15, eyalet sınırı), Sherwin (US-395), Boreas (Forest Road 33). Uygulamanın geçit listesi değişince: `node gecit/veri.mjs`,
+`python3 gecit/eyalet.py`, `python3 gecit/abd.py`, `python3 uret.py`.

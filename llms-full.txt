@@ -2242,14 +2242,14 @@ These passes have a page on this site with location, surface, closing months and
 
 | # | Pass | Country | Elevation |
 |---|---|---|---|
-| 1 | Cottonwood Pass | United States | 3,696 m |
+| 1 | Cottonwood Pass | United States | 3,694 m |
 | 2 | Independence Pass | United States | 3,689 m |
-| 3 | Cumberland Pass | United States | 3,662 m |
+| 3 | Cumberland Pass | United States | 3,668 m |
 | 4 | Loveland Pass | United States | 3,655 m |
 | 5 | Hagerman Pass | United States | 3,635 m |
 | 6 | Iceberg Pass | United States | 3,605 m |
 | 7 | Fall River Pass | United States | 3,595 m |
-| 8 | Ptarmigan Pass | United States | 3,589 m |
+| 8 | Ptarmigan Pass | United States | 3,586 m |
 | 9 | Rollins Pass | United States | 3,559 m |
 | 10 | Guanella Pass | United States | 3,557 m |
 
@@ -7805,14 +7805,14 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 
 | Pass | Region | Elevation (m) | Usually closed | Road | URL |
 |---|---|---|---|---|---|
-| Cottonwood Pass | Colorado | 3696 | Nov–May | CR 306, CR 209 | https://motoseyir-app.com/en/passes/cottonwood-pass/ |
+| Cottonwood Pass | Colorado | 3694 | Nov–May | CR 306, CR 209 | https://motoseyir-app.com/en/passes/cottonwood-pass/ |
 | Independence Pass | Colorado | 3689 | Nov–May | CO 82 | https://motoseyir-app.com/en/passes/independence-pass/ |
-| Cumberland Pass | Colorado | 3662 |  | FR 765 | https://motoseyir-app.com/en/passes/cumberland-pass/ |
+| Cumberland Pass | Colorado | 3668 |  | FR 765 | https://motoseyir-app.com/en/passes/cumberland-pass/ |
 | Loveland Pass | Colorado | 3655 |  | US 6 | https://motoseyir-app.com/en/passes/loveland-pass/ |
 | Hagerman Pass | Colorado | 3635 |  | CR 4, FR 105.1, FR 105 | https://motoseyir-app.com/en/passes/hagerman-pass/ |
 | Iceberg Pass | Colorado | 3605 | Oct–May | US 34 | https://motoseyir-app.com/en/passes/iceberg-pass/ |
 | Fall River Pass | Colorado | 3595 | Oct–May | US 34 | https://motoseyir-app.com/en/passes/fall-river-pass/ |
-| Ptarmigan Pass | Colorado | 3589 |  | FR 702 | https://motoseyir-app.com/en/passes/ptarmigan-pass/ |
+| Ptarmigan Pass | Colorado | 3586 |  | FR 702 | https://motoseyir-app.com/en/passes/ptarmigan-pass/ |
 | Rollins Pass | Colorado | 3559 |  | CR 80, FR 149 | https://motoseyir-app.com/en/passes/rollins-pass/ |
 | Guanella Pass | Colorado | 3557 | Dec–May | CR 381 | https://motoseyir-app.com/en/passes/guanella-pass/ |
 | Hoosier Pass | Colorado | 3517 |  | CO 9 | https://motoseyir-app.com/en/passes/hoosier-pass/ |
@@ -7822,33 +7822,33 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Berthoud Pass | Colorado | 3449 |  | US 40 | https://motoseyir-app.com/en/passes/berthoud-pass/ |
 | Monarch Pass | Colorado | 3448 |  | US 50 | https://motoseyir-app.com/en/passes/monarch-pass/ |
 | Cordova Pass | Colorado | 3430 | Nov–Apr | CR 364, FR 46, CR 46 | https://motoseyir-app.com/en/passes/cordova-pass/ |
-| Shrine Pass | Colorado | 3380 |  | CR 293, FR 709.1 | https://motoseyir-app.com/en/passes/shrine-pass/ |
+| Shrine Pass | Colorado | 3381 |  | CR 293, FR 709.1 | https://motoseyir-app.com/en/passes/shrine-pass/ |
 | Red Mountain Pass | Colorado | 3358 |  | US 550 | https://motoseyir-app.com/en/passes/red-mountain-pass/ |
 | Beartooth Pass | Wyoming | 3337 | Oct–May | US 212, FSR 154 | https://motoseyir-app.com/en/passes/beartooth-pass/ |
 | Molas Pass | Colorado | 3325 |  | US 550 | https://motoseyir-app.com/en/passes/molas-pass/ |
-| Spring Creek Pass | Colorado | 3319 |  | CO 149 | https://motoseyir-app.com/en/passes/spring-creek-pass/ |
+| Spring Creek Pass | Colorado | 3322 |  | CO 149 | https://motoseyir-app.com/en/passes/spring-creek-pass/ |
 | Wolf Creek Pass | Colorado | 3309 |  | US 160 | https://motoseyir-app.com/en/passes/wolf-creek-pass/ |
 | Snowy Range Pass | Wyoming | 3306 | Nov–May | WY 130 | https://motoseyir-app.com/en/passes/snowy-range-pass/ |
 | Marshall Pass | Colorado | 3305 |  | CR XX32, FR 200, FR 243 | https://motoseyir-app.com/en/passes/marshall-pass/ |
 | Milner Pass | Colorado | 3279 | Oct–May | US 34 | https://motoseyir-app.com/en/passes/milner-pass/ |
 | Bald Mountain Pass | Utah | 3266 | Nov–May | SR 150 | https://motoseyir-app.com/en/passes/bald-mountain-pass/ |
 | Schofield Pass | Colorado | 3263 |  | FR 317, FR 314.1 | https://motoseyir-app.com/en/passes/schofield-pass/ |
-| Vail Pass | Colorado | 3251 |  |  | https://motoseyir-app.com/en/passes/vail-pass/ |
-| Coal Bank Pass | Colorado | 3249 |  | US 550 | https://motoseyir-app.com/en/passes/coal-bank-pass/ |
+| Vail Pass | Colorado | 3250 |  |  | https://motoseyir-app.com/en/passes/vail-pass/ |
+| Coal Bank Pass | Colorado | 3243 |  | US 550 | https://motoseyir-app.com/en/passes/coal-bank-pass/ |
 | Geyser Pass | Utah | 3212 |  | CR 126, NF 50129, FR 0071 | https://motoseyir-app.com/en/passes/geyser-pass/ |
 | Los Pinos Pass | Colorado | 3205 |  | CR KK14, FR 788 | https://motoseyir-app.com/en/passes/los-pinos-pass/ |
 | Tennessee Pass | Colorado | 3177 |  | US 24 | https://motoseyir-app.com/en/passes/tennessee-pass/ |
 | Ripple Creek Pass | Colorado | 3153 |  | CR 8 | https://motoseyir-app.com/en/passes/ripple-creek-pass/ |
 | Buffalo Pass | Colorado | 3139 |  | CR 38, FR 60 | https://motoseyir-app.com/en/passes/buffalo-pass/ |
 | Cameron Pass | Colorado | 3132 |  | CO 14 | https://motoseyir-app.com/en/passes/cameron-pass/ |
-| La Manga Pass | Colorado | 3118 |  | CO 17 | https://motoseyir-app.com/en/passes/la-manga-pass/ |
-| Lizard Head Pass | Colorado | 3115 |  | CO 145 | https://motoseyir-app.com/en/passes/lizard-head-pass/ |
+| La Manga Pass | Colorado | 3121 |  | CO 17 | https://motoseyir-app.com/en/passes/la-manga-pass/ |
+| Lizard Head Pass | Colorado | 3116 |  | CO 145 | https://motoseyir-app.com/en/passes/lizard-head-pass/ |
 | Tenderfoot Pass | Colorado | 3109 |  | CO 67 | https://motoseyir-app.com/en/passes/tenderfoot-pass/ |
 | Carnero Pass | Colorado | 3099 |  | CR 41G, FR 41G | https://motoseyir-app.com/en/passes/carnero-pass/ |
 | North Pass | Colorado | 3093 |  | CO 114 | https://motoseyir-app.com/en/passes/north-pass/ |
+| Cochetopa Pass | Colorado | 3068 |  |  | https://motoseyir-app.com/en/passes/cochetopa-pass/ |
 | Ohio Pass | Colorado | 3068 |  | FR 730 | https://motoseyir-app.com/en/passes/ohio-pass/ |
-| Red Hill Pass | Colorado | 3064 |  | US 285 | https://motoseyir-app.com/en/passes/red-hill-pass-colorado/ |
-| Cochetopa Pass | Colorado | 3055 |  |  | https://motoseyir-app.com/en/passes/cochetopa-pass/ |
+| Red Hill Pass | Colorado | 3057 |  | US 285 | https://motoseyir-app.com/en/passes/red-hill-pass-colorado/ |
 | Kebler Pass | Colorado | 3050 | Dec–May | CR 12 | https://motoseyir-app.com/en/passes/kebler-pass/ |
 | Kenosha Pass | Colorado | 3048 |  |  | https://motoseyir-app.com/en/passes/kenosha-pass/ |
 | Tioga Pass | California | 3031 | Nov–May | CA 120 | https://motoseyir-app.com/en/passes/tioga-pass/ |
@@ -7864,8 +7864,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Old Rabbit Ears Pass | Colorado | 2918 |  | CR 199, FR 315.1 | https://motoseyir-app.com/en/passes/old-rabbit-ears-pass/ |
 | Wilkerson Pass | Colorado | 2898 |  | US 24 | https://motoseyir-app.com/en/passes/wilkerson-pass/ |
 | Currant Creek Pass | Colorado | 2890 |  | CO 9 | https://motoseyir-app.com/en/passes/currant-creek-pass/ |
-| Pass Creek Pass | Colorado | 2865 |  |  | https://motoseyir-app.com/en/passes/pass-creek-pass/ |
-| La Veta Pass | Colorado | 2859 |  | US 160 | https://motoseyir-app.com/en/passes/la-veta-pass/ |
+| La Veta Pass | Colorado | 2869 |  | US 160 | https://motoseyir-app.com/en/passes/la-veta-pass/ |
+| Pass Creek Pass | Colorado | 2859 |  |  | https://motoseyir-app.com/en/passes/pass-creek-pass/ |
 | Trout Creek Pass | Colorado | 2849 |  | US 24, US 285 | https://motoseyir-app.com/en/passes/trout-creek-pass/ |
 | Union Pass | Wyoming | 2808 |  |  | https://motoseyir-app.com/en/passes/union-pass/ |
 | Sherman Pass | California | 2804 | Dec–May | FR 22S05 | https://motoseyir-app.com/en/passes/sherman-pass-california/ |
@@ -7878,12 +7878,12 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Stelvio Pass (Passo dello Stelvio) | Italy | 2758 | Nov–Apr | SS38 | https://motoseyir-app.com/en/passes/stelvio-pass/ |
 | Poncha Pass | Colorado | 2746 |  | US 285 | https://motoseyir-app.com/en/passes/poncha-pass/ |
 | Col Agnel | France, Italy | 2744 | Oct–Jun | D 205t, SP251 | https://motoseyir-app.com/en/passes/col-agnel/ |
-| Dallas Divide | Colorado | 2744 |  | CO 62 | https://motoseyir-app.com/en/passes/dallas-divide/ |
+| Dallas Divide | Colorado | 2738 |  | CO 62 | https://motoseyir-app.com/en/passes/dallas-divide/ |
 | Mount Rose Summit | Nevada | 2716 |  | SR 431 | https://motoseyir-app.com/en/passes/mount-rose-summit/ |
 | Col de la Bonette | France | 2715 | Oct–May | M 64, M 2205 | https://motoseyir-app.com/en/passes/col-de-la-bonette/ |
 | Dunraven Pass | Wyoming | 2700 | Oct–May |  | https://motoseyir-app.com/en/passes/dunraven-pass/ |
 | Muddy Pass | Colorado | 2674 |  | US 40 | https://motoseyir-app.com/en/passes/muddy-pass/ |
-| McClure Pass | Colorado | 2670 |  | CO 133 | https://motoseyir-app.com/en/passes/mcclure-pass/ |
+| McClure Pass | Colorado | 2669 |  | CO 133 | https://motoseyir-app.com/en/passes/mcclure-pass/ |
 | Ebbetts Pass | California | 2662 | Dec–May | CA 4 | https://motoseyir-app.com/en/passes/ebbetts-pass/ |
 | Narbona Pass | New Mexico | 2658 |  | NM 134 | https://motoseyir-app.com/en/passes/narbona-pass/ |
 | Galena Summit | Idaho | 2654 |  | ID 75 | https://motoseyir-app.com/en/passes/galena-summit/ |
@@ -7892,12 +7892,12 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Promontory Divide | Colorado | 2615 |  | CO 69 | https://motoseyir-app.com/en/passes/promontory-divide/ |
 | Carson Pass | California | 2613 |  | CA 88 | https://motoseyir-app.com/en/passes/carson-pass/ |
 | Colle del Nivolet | Italy | 2612 |  |  | https://motoseyir-app.com/en/passes/colle-del-nivolet/ |
-| Sylvan Pass | Wyoming | 2600 | Nov–Apr |  | https://motoseyir-app.com/en/passes/sylvan-pass/ |
+| Sylvan Pass | Wyoming | 2598 | Nov–Apr |  | https://motoseyir-app.com/en/passes/sylvan-pass/ |
 | Onyx Summit | California | 2573 |  | CA 38 | https://motoseyir-app.com/en/passes/onyx-summit/ |
-| Teton Pass | Wyoming | 2571 |  | WY 22 | https://motoseyir-app.com/en/passes/teton-pass/ |
+| Teton Pass | Wyoming | 2570 |  | WY 22 | https://motoseyir-app.com/en/passes/teton-pass/ |
 | Monitor Pass | California | 2534 | Dec–May | CA 89 | https://motoseyir-app.com/en/passes/monitor-pass/ |
-| Craig Pass | Wyoming | 2522 |  |  | https://motoseyir-app.com/en/passes/craig-pass/ |
 | Douglas Pass | Colorado | 2520 |  | CR 256, CO 139 | https://motoseyir-app.com/en/passes/douglas-pass/ |
+| Craig Pass | Wyoming | 2518 |  |  | https://motoseyir-app.com/en/passes/craig-pass/ |
 | Col de Raspaillon | France | 2513 | Oct–May | M 2205 | https://motoseyir-app.com/en/passes/col-de-raspaillon/ |
 | Hochtor (Großglockner) | Austria | 2504 | Nov–Apr |  | https://motoseyir-app.com/en/passes/hochtor-grossglockner/ |
 | Umbrailpass | Switzerland, Italy | 2501 | Nov–Apr | 559, SS38 dir/B | https://motoseyir-app.com/en/passes/umbrailpass/ |
@@ -7940,7 +7940,7 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Big Mountain Pass | Utah | 2262 |  | SR 65 | https://motoseyir-app.com/en/passes/big-mountain-pass/ |
 | Col du Sanetsch | Switzerland | 2252 |  |  | https://motoseyir-app.com/en/passes/col-du-sanetsch/ |
 | Kings Hill Pass | Montana | 2251 |  |  | https://motoseyir-app.com/en/passes/kings-hill-pass/ |
-| Echo Summit | California | 2248 |  | US 50 | https://motoseyir-app.com/en/passes/echo-summit/ |
+| Echo Summit | California | 2250 |  | US 50 | https://motoseyir-app.com/en/passes/echo-summit/ |
 | Lemhi Pass | Idaho | 2247 |  |  | https://motoseyir-app.com/en/passes/lemhi-pass/ |
 | Col d'Allos | France | 2244 | Nov–Apr | D 908 | https://motoseyir-app.com/en/passes/col-dallos/ |
 | Passo Pordoi | Italy | 2239 |  | SS48 | https://motoseyir-app.com/en/passes/passo-pordoi/ |
@@ -7951,10 +7951,10 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Sustenpass | Switzerland | 2224 | Nov–May | 11 | https://motoseyir-app.com/en/passes/sustenpass/ |
 | Warm Lake Summit | Idaho | 2224 |  |  | https://motoseyir-app.com/en/passes/warm-lake-summit/ |
 | Passo Sella | Italy | 2218 |  | SS242 | https://motoseyir-app.com/en/passes/passo-sella/ |
+| Campbell Pass | New Mexico | 2216 |  |  | https://motoseyir-app.com/en/passes/campbell-pass/ |
 | Chief Joseph Pass | Montana | 2214 |  | MT 43 | https://motoseyir-app.com/en/passes/chief-joseph-pass/ |
 | Penser Joch | Italy | 2211 | Nov–May | SS508 | https://motoseyir-app.com/en/passes/penser-joch/ |
 | Passo Eira | Italy | 2208 |  | SS301 | https://motoseyir-app.com/en/passes/passo-eira/ |
-| Campbell Pass | New Mexico | 2204 |  |  | https://motoseyir-app.com/en/passes/campbell-pass/ |
 | Jëuf da Duron | Italy | 2204 |  | 4B | https://motoseyir-app.com/en/passes/jeuf-da-duron/ |
 | Donner Pass | California | 2203 |  | I 80 | https://motoseyir-app.com/en/passes/donner-pass/ |
 | Little St Bernard Pass (Col du Petit-Saint-Bernard) | France, Italy | 2188 | Nov–May | D 1090 | https://motoseyir-app.com/en/passes/little-st-bernard-pass/ |
@@ -7993,13 +7993,13 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | O'Neil Pass | South Dakota | 2046 |  | US 85 | https://motoseyir-app.com/en/passes/oneil-pass/ |
 | Oberalppass | Switzerland | 2044 | Dec–Mar | 19 | https://motoseyir-app.com/en/passes/oberalppass/ |
 | Bielerhöhe | Austria | 2037 | Nov–May |  | https://motoseyir-app.com/en/passes/bielerhohe/ |
+| Islip Saddle | California | 2036 |  | CA 2, FH 61 | https://motoseyir-app.com/en/passes/islip-saddle/ |
 | Colle del Sestriere | Italy | 2035 |  | SP23 | https://motoseyir-app.com/en/passes/colle-del-sestriere/ |
 | Passo Valles | Italy | 2032 |  | SP 81 | https://motoseyir-app.com/en/passes/passo-valles/ |
-| Logan Pass | Montana | 2025 | Oct–Jun |  | https://motoseyir-app.com/en/passes/logan-pass/ |
+| Logan Pass | Montana | 2026 | Oct–Jun |  | https://motoseyir-app.com/en/passes/logan-pass/ |
 | Schiestelscharte | Austria | 2024 | Nov–Apr |  | https://motoseyir-app.com/en/passes/schiestelscharte/ |
-| Islip Saddle | California | 2021 |  | CA 2, FH 61 | https://motoseyir-app.com/en/passes/islip-saddle/ |
 | Kühtaisattel | Austria | 2017 |  | L13 | https://motoseyir-app.com/en/passes/kuhtaisattel/ |
-| Nez Perce Pass | Idaho | 2007 |  |  | https://motoseyir-app.com/en/passes/nez-perce-pass/ |
+| Nez Perce Pass | Idaho | 2008 |  |  | https://motoseyir-app.com/en/passes/nez-perce-pass/ |
 | Simplonpass | Switzerland | 2006 |  | 9S | https://motoseyir-app.com/en/passes/simplonpass/ |
 | Vincent Gap | California | 2006 |  | CA 2, FH 61 | https://motoseyir-app.com/en/passes/vincent-gap/ |
 | Col de Sarenne | France | 1999 |  |  | https://motoseyir-app.com/en/passes/col-de-sarenne/ |
@@ -8030,8 +8030,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Furggu | Switzerland | 1872 |  |  | https://motoseyir-app.com/en/passes/furggu/ |
 | Col de Tende / Colle di Tenda | France, Italy | 1871 |  |  | https://motoseyir-app.com/en/passes/col-de-tende-colle-di-tenda/ |
 | Fandango Pass | California | 1870 |  |  | https://motoseyir-app.com/en/passes/fandango-pass/ |
+| Mores Creek Summit | Idaho | 1865 |  | ID 21 | https://motoseyir-app.com/en/passes/mores-creek-summit/ |
 | Emigrant Pass | Nevada | 1864 |  | I 80 | https://motoseyir-app.com/en/passes/emigrant-pass/ |
-| Mores Creek Summit | Idaho | 1864 |  | ID 21 | https://motoseyir-app.com/en/passes/mores-creek-summit/ |
 | Kofeljoch - Passo Eores | Italy | 1863 | Nov–Apr | LS/SP29 | https://motoseyir-app.com/en/passes/kofeljoch-passo-eores/ |
 | Marsh Pass | Arizona | 1860 |  |  | https://motoseyir-app.com/en/passes/marsh-pass/ |
 | Passo del Mortirolo | Italy | 1852 | Nov–Apr | SS42 dir/A | https://motoseyir-app.com/en/passes/passo-del-mortirolo/ |
@@ -8075,8 +8075,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Passo Campo Carlo Magno | Italy | 1682 |  | SS239 | https://motoseyir-app.com/en/passes/passo-campo-carlo-magno/ |
 | Col d'Andrion | France | 1680 |  | M 332 | https://motoseyir-app.com/en/passes/col-dandrion/ |
 | Col de la Couillole | France | 1678 |  | M 30 | https://motoseyir-app.com/en/passes/col-de-la-couillole/ |
-| Mountain Springs Pass | Nevada | 1677 |  |  | https://motoseyir-app.com/en/passes/mountain-springs-pass/ |
 | Hochtannbergpass | Austria | 1676 |  | L200 | https://motoseyir-app.com/en/passes/hochtannbergpass/ |
+| Mountain Springs Pass | Nevada | 1675 |  |  | https://motoseyir-app.com/en/passes/mountain-springs-pass/ |
 | Washington Pass | Washington | 1669 | Nov–May | SR 20 | https://motoseyir-app.com/en/passes/washington-pass/ |
 | Weinebene | Austria | 1668 |  | L619 | https://motoseyir-app.com/en/passes/weinebene/ |
 | Col du Noyer | France | 1664 | Oct–May | D 17 | https://motoseyir-app.com/en/passes/col-du-noyer/ |
@@ -8098,6 +8098,7 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Wards Fork Gap | California | 1633 |  | FR 1065, FR 47N01, FR 40S01 | https://motoseyir-app.com/en/passes/wards-fork-gap/ |
 | Wolfgangpass | Switzerland | 1630 |  | 28 | https://motoseyir-app.com/en/passes/wolfgangpass/ |
 | Colletta delle Salse | Italy | 1623 |  | SP154 | https://motoseyir-app.com/en/passes/colletta-delle-salse/ |
+| McKenzie Pass | Oregon | 1623 | Nov–Jun | OR 242 | https://motoseyir-app.com/en/passes/mckenzie-pass/ |
 | Col de la Ramaz | France | 1619 |  | D 308 | https://motoseyir-app.com/en/passes/col-de-la-ramaz/ |
 | Hochrindl | Austria | 1617 |  | L65 | https://motoseyir-app.com/en/passes/hochrindl/ |
 | Passo Brocon | Italy | 1616 |  | SP79 | https://motoseyir-app.com/en/passes/passo-brocon/ |
@@ -8114,14 +8115,13 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Lolo Pass | Idaho | 1595 |  | US 12 | https://motoseyir-app.com/en/passes/lolo-pass-idaho/ |
 | Beckwourth Pass | California | 1591 |  | CA 70 | https://motoseyir-app.com/en/passes/beckwourth-pass/ |
 | Marias Pass | Montana | 1590 |  |  | https://motoseyir-app.com/en/passes/marias-pass/ |
-| McKenzie Pass | Oregon | 1589 | Nov–Jun | OR 242 | https://motoseyir-app.com/en/passes/mckenzie-pass/ |
 | Col de Moissière | France | 1573 |  | D 213 | https://motoseyir-app.com/en/passes/col-de-moissiere/ |
 | Les Agites | Switzerland | 1569 | Nov–May |  | https://motoseyir-app.com/en/passes/les-agites/ |
 | Col du Télégraphe | France | 1566 |  | D 902 | https://motoseyir-app.com/en/passes/col-du-telegraphe/ |
 | Willamette Pass | Oregon | 1564 |  | OR 58 | https://motoseyir-app.com/en/passes/willamette-pass/ |
 | Polls Gap | North Carolina | 1563 |  |  | https://motoseyir-app.com/en/passes/polls-gap/ |
-| Apache Pass | Arizona | 1560 |  |  | https://motoseyir-app.com/en/passes/apache-pass/ |
 | Pillerhöhe | Austria | 1559 |  | L63 | https://motoseyir-app.com/en/passes/pillerhohe/ |
+| Apache Pass | Arizona | 1558 |  |  | https://motoseyir-app.com/en/passes/apache-pass/ |
 | Blue Mountain Summit | Oregon | 1556 |  |  | https://motoseyir-app.com/en/passes/blue-mountain-summit/ |
 | Passo del Cason di Lanza | Italy | 1555 |  |  | https://motoseyir-app.com/en/passes/passo-del-cason-di-lanza/ |
 | Gaberl | Austria | 1551 |  | B77 | https://motoseyir-app.com/en/passes/gaberl/ |
@@ -8151,7 +8151,7 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col de Champex | Switzerland | 1498 |  |  | https://motoseyir-app.com/en/passes/col-de-champex/ |
 | Col du Grand Colombier | France | 1498 | Oct–Apr | D 120 | https://motoseyir-app.com/en/passes/col-du-grand-colombier/ |
 | Bocchetta di Lenno | Italy | 1497 |  |  | https://motoseyir-app.com/en/passes/bocchetta-di-lenno/ |
-| Mill Creek Summit | California | 1493 |  | CR N3, FH 59 | https://motoseyir-app.com/en/passes/mill-creek-summit/ |
+| Mill Creek Summit | California | 1497 |  | CR N3, FH 59 | https://motoseyir-app.com/en/passes/mill-creek-summit/ |
 | Col des Aravis | France | 1487 |  | D 909 | https://motoseyir-app.com/en/passes/col-des-aravis/ |
 | Faschinajoch | Austria | 1486 |  | L193 | https://motoseyir-app.com/en/passes/faschinajoch/ |
 | Mont du Chat | France | 1486 | Oct–May | D 42 | https://motoseyir-app.com/en/passes/mont-du-chat/ |
@@ -8169,8 +8169,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col des Mosses | Switzerland | 1445 |  | 11 | https://motoseyir-app.com/en/passes/col-des-mosses/ |
 | Cook and Green Pass | California | 1444 |  | FR 1055, FR 48N20 | https://motoseyir-app.com/en/passes/cook-and-green-pass/ |
 | Aldape Summit | Idaho | 1443 |  | NF 275 | https://motoseyir-app.com/en/passes/aldape-summit/ |
+| Ochoco Pass | Oregon | 1442 |  | US 26 | https://motoseyir-app.com/en/passes/ochoco-pass/ |
 | Col de Bleine | France | 1439 |  | D 5 | https://motoseyir-app.com/en/passes/col-de-bleine/ |
-| Ochoco Pass | Oregon | 1439 |  | US 26 | https://motoseyir-app.com/en/passes/ochoco-pass/ |
 | Panidersattel - Passo Pinei | Italy | 1437 |  | LS/SP64 | https://motoseyir-app.com/en/passes/panidersattel-passo-pinei/ |
 | Lookout Pass | Idaho | 1436 |  |  | https://motoseyir-app.com/en/passes/lookout-pass/ |
 | Col du Coq | France | 1434 | Nov–Apr | D 30E | https://motoseyir-app.com/en/passes/col-du-coq/ |
@@ -8184,8 +8184,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col de Serre la Faye | France | 1420 |  |  | https://motoseyir-app.com/en/passes/col-de-serre-la-faye/ |
 | Hebalm | Austria | 1420 |  | L606 | https://motoseyir-app.com/en/passes/hebalm/ |
 | Colle di San Zeno | Italy | 1418 |  |  | https://motoseyir-app.com/en/passes/colle-di-san-zeno/ |
-| Eldorado Pass | Oregon | 1415 |  | US 26 | https://motoseyir-app.com/en/passes/eldorado-pass/ |
 | Col des Planches | Switzerland | 1410 |  |  | https://motoseyir-app.com/en/passes/col-des-planches/ |
+| Eldorado Pass | Oregon | 1409 |  | US 26 | https://motoseyir-app.com/en/passes/eldorado-pass/ |
 | Ibergeregg | Switzerland | 1406 |  |  | https://motoseyir-app.com/en/passes/ibergeregg/ |
 | Passo del Baremone | Italy | 1406 |  |  | https://motoseyir-app.com/en/passes/passo-del-baremone/ |
 | Riedbergpass | Germany | 1406 |  | OA 9 | https://motoseyir-app.com/en/passes/riedbergpass/ |
@@ -8230,8 +8230,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col des Guérins | France | 1315 |  | Voie communale | https://motoseyir-app.com/en/passes/col-des-guerins/ |
 | Luschasattel | Austria | 1315 |  | L130 | https://motoseyir-app.com/en/passes/luschasattel/ |
 | Siskiyou Summit | Oregon | 1314 |  | I 5 | https://motoseyir-app.com/en/passes/siskiyou-summit/ |
+| Wauconda Pass | Washington | 1314 |  | SR 20 | https://motoseyir-app.com/en/passes/wauconda-pass/ |
 | Col de la Bataille | France | 1313 | Dec–Apr | D 199 | https://motoseyir-app.com/en/passes/col-de-la-bataille/ |
-| Wauconda Pass | Washington | 1313 |  | SR 20 | https://motoseyir-app.com/en/passes/wauconda-pass/ |
 | Colle del Lis | Italy | 1311 |  |  | https://motoseyir-app.com/en/passes/colle-del-lis/ |
 | Col de la Biche | France | 1310 | Oct–Apr | D 123 | https://motoseyir-app.com/en/passes/col-de-la-biche/ |
 | Redington Pass | Arizona | 1310 |  | FR 371 | https://motoseyir-app.com/en/passes/redington-pass/ |
@@ -8253,10 +8253,10 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Mitchell Pass | Nebraska | 1273 |  |  | https://motoseyir-app.com/en/passes/mitchell-pass/ |
 | Pass Thurn | Austria | 1273 |  | B161 | https://motoseyir-app.com/en/passes/pass-thurn/ |
 | Col de Manse | France | 1272 |  | D 944 | https://motoseyir-app.com/en/passes/col-de-manse/ |
-| Tejon Pass | California | 1268 |  |  | https://motoseyir-app.com/en/passes/tejon-pass/ |
 | Barlow Pass | Oregon | 1267 |  | NF 3531 | https://motoseyir-app.com/en/passes/barlow-pass-oregon/ |
 | Colle di Zambla | Italy | 1264 |  | SP27, SP46 | https://motoseyir-app.com/en/passes/colle-di-zambla/ |
 | Colle San Bernardo di Mendatica | Italy | 1263 |  | SP100 | https://motoseyir-app.com/en/passes/colle-san-bernardo-di-mendatica/ |
+| Tejon Pass | California | 1263 |  |  | https://motoseyir-app.com/en/passes/tejon-pass/ |
 | Col Luitel | France | 1262 |  | C 1 | https://motoseyir-app.com/en/passes/col-luitel/ |
 | Col de la Charmette | France | 1261 |  | D 105 | https://motoseyir-app.com/en/passes/col-de-la-charmette/ |
 | Passo Culmine di San Pietro | Italy | 1258 |  | SP64 | https://motoseyir-app.com/en/passes/passo-culmine-di-san-pietro/ |
@@ -8369,7 +8369,6 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Schönenbachpass | Austria | 1048 |  |  | https://motoseyir-app.com/en/passes/schonenbachpass/ |
 | Sausteigpass | Austria | 1047 |  | L24 | https://motoseyir-app.com/en/passes/sausteigpass/ |
 | Whipsaw Saddle | Idaho | 1045 |  |  | https://motoseyir-app.com/en/passes/whipsaw-saddle/ |
-| Fourth of July Summit | Idaho | 1044 |  |  | https://motoseyir-app.com/en/passes/fourth-of-july-summit/ |
 | Passo Santel | Italy | 1040 |  | SP64 | https://motoseyir-app.com/en/passes/passo-santel/ |
 | Wasserscheide Eschach/Iller | Germany | 1039 |  | OA 20 | https://motoseyir-app.com/en/passes/wasserscheide-eschach-iller-germany/ |
 | Buck Creek Gap | North Carolina | 1037 |  | NC 80 | https://motoseyir-app.com/en/passes/buck-creek-gap/ |
@@ -8441,6 +8440,7 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Stoss | Switzerland | 943 |  | 448 | https://motoseyir-app.com/en/passes/stoss/ |
 | Achenpass | Germany | 941 |  | B 307 | https://motoseyir-app.com/en/passes/achenpass/ |
 | Schloffereck | Austria | 941 |  | L405, L406 | https://motoseyir-app.com/en/passes/schloffereck/ |
+| Fourth of July Summit | Idaho | 939 |  |  | https://motoseyir-app.com/en/passes/fourth-of-july-summit/ |
 | Colle di Nava | Italy | 934 |  | SS28 | https://motoseyir-app.com/en/passes/colle-di-nava/ |
 | Fishers Gap | Virginia | 934 |  |  | https://motoseyir-app.com/en/passes/fishers-gap/ |
 | Biberegg | Switzerland | 932 |  | 8 | https://motoseyir-app.com/en/passes/biberegg/ |
@@ -8514,9 +8514,9 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Passo Del Ballino | Italy | 750 |  | SS421 | https://motoseyir-app.com/en/passes/passo-del-ballino/ |
 | Thornton Gap | Virginia | 750 |  |  | https://motoseyir-app.com/en/passes/thornton-gap/ |
 | Passo dell'Ampola | Italy | 747 |  | SS240 | https://motoseyir-app.com/en/passes/passo-dellampola/ |
-| Lincoln Gap | Vermont | 746 | Nov–May |  | https://motoseyir-app.com/en/passes/lincoln-gap/ |
 | Col des Fosses | France | 745 |  | D 41 | https://motoseyir-app.com/en/passes/col-des-fosses/ |
 | Ascher | Austria | 739 |  | L138 | https://motoseyir-app.com/en/passes/ascher/ |
+| Lincoln Gap | Vermont | 739 | Nov–May |  | https://motoseyir-app.com/en/passes/lincoln-gap/ |
 | Leber | Austria | 735 |  |  | https://motoseyir-app.com/en/passes/leber/ |
 | Passo del Cavallo | Italy | 730 |  |  | https://motoseyir-app.com/en/passes/passo-del-cavallo/ |
 | Passo del Cimirlo | Italy | 730 |  |  | https://motoseyir-app.com/en/passes/passo-del-cimirlo/ |
@@ -8524,11 +8524,11 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col de Castillon | France | 728 |  | D 54, D 2566 | https://motoseyir-app.com/en/passes/col-de-castillon/ |
 | Col de Grêle | France | 728 |  | D 304 | https://motoseyir-app.com/en/passes/col-de-grele/ |
 | Sella di Balisio | Italy | 728 |  | SP62 | https://motoseyir-app.com/en/passes/sella-di-balisio/ |
+| Appalachian Gap | Vermont | 724 |  | VT 17 | https://motoseyir-app.com/en/passes/appalachian-gap/ |
 | Col de la Croix | France | 722 |  | D 331, D 131 | https://motoseyir-app.com/en/passes/col-de-la-croix-france/ |
-| Railroad Pass | Nevada | 721 |  | I 11, US 93, US 95 | https://motoseyir-app.com/en/passes/railroad-pass/ |
 | Swift Run Gap | Virginia | 721 |  |  | https://motoseyir-app.com/en/passes/swift-run-gap/ |
-| Appalachian Gap | Vermont | 720 |  | VT 17 | https://motoseyir-app.com/en/passes/appalachian-gap/ |
 | Barlow Pass | Washington | 720 |  | FS 20 | https://motoseyir-app.com/en/passes/barlow-pass-washington/ |
+| Railroad Pass | Nevada | 719 |  | I 11, US 93, US 95 | https://motoseyir-app.com/en/passes/railroad-pass/ |
 | Wenzelangersattel | Austria | 712 |  | L104 | https://motoseyir-app.com/en/passes/wenzelangersattel/ |
 | Wasserscheide Rhein/Donau | Germany | 709 |  | A 96 | https://motoseyir-app.com/en/passes/wasserscheide-rhein-donau/ |
 | Griffner Berg | Austria | 708 |  | B70 | https://motoseyir-app.com/en/passes/griffner-berg/ |
@@ -8536,17 +8536,16 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Col de la Mallebranche | France | 702 |  | D 2 | https://motoseyir-app.com/en/passes/col-de-la-mallebranche/ |
 | Col de l'Aire Deï Masco | France | 696 |  | D 33 | https://motoseyir-app.com/en/passes/col-de-laire-dei-masco/ |
 | Koppenpass | Austria | 690 |  | L547 | https://motoseyir-app.com/en/passes/koppenpass/ |
-| Panoche Pass | California | 690 |  | CR J1 | https://motoseyir-app.com/en/passes/panoche-pass/ |
 | Unterer Hauenstein | Switzerland | 690 |  | 2 | https://motoseyir-app.com/en/passes/unterer-hauenstein/ |
 | Moarigrabensattel | Austria | 687 |  | L5217 | https://motoseyir-app.com/en/passes/moarigrabensattel/ |
 | Mendlingpass | Austria | 686 |  | B25 | https://motoseyir-app.com/en/passes/mendlingpass/ |
+| Panoche Pass | California | 686 |  | CR J1 | https://motoseyir-app.com/en/passes/panoche-pass/ |
 | Marblinger Höhe | Austria | 683 |  | L37 | https://motoseyir-app.com/en/passes/marblinger-hohe/ |
 | Ziehberg | Austria | 683 |  | L553 | https://motoseyir-app.com/en/passes/ziehberg/ |
 | Passo dei Tre Termini | Italy | 681 |  | SP48 | https://motoseyir-app.com/en/passes/passo-dei-tre-termini/ |
 | Grünbacher Sattel | Austria | 678 |  | B26 | https://motoseyir-app.com/en/passes/grunbacher-sattel/ |
 | San Marcos Pass | California | 678 |  | CA 154 | https://motoseyir-app.com/en/passes/san-marcos-pass/ |
 | Stony Clove Notch | New York | 677 |  | NY 214 | https://motoseyir-app.com/en/passes/stony-clove-notch/ |
-| Smuggler's Notch | Vermont | 675 | Nov–May | VT 108 | https://motoseyir-app.com/en/passes/smugglers-notch/ |
 | Benkerjoch | Switzerland | 674 |  |  | https://motoseyir-app.com/en/passes/benkerjoch/ |
 | Erbsattel | Austria | 671 |  | L705 | https://motoseyir-app.com/en/passes/erbsattel/ |
 | Passo Xon | Italy | 671 |  | SP246 | https://motoseyir-app.com/en/passes/passo-xon/ |
@@ -8554,10 +8553,11 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Heitersbergpass | Switzerland | 664 |  |  | https://motoseyir-app.com/en/passes/heitersbergpass/ |
 | Hals | Austria | 662 |  | L138 | https://motoseyir-app.com/en/passes/hals/ |
 | Radlpass / Radeljski prelaz | Austria, Slovenia | 661 |  | B76, 434 | https://motoseyir-app.com/en/passes/radlpass-radeljski-prelaz/ |
-| Sherburne Pass | Vermont | 660 |  | US 4 | https://motoseyir-app.com/en/passes/sherburne-pass/ |
+| Smuggler's Notch | Vermont | 660 | Nov–May | VT 108 | https://motoseyir-app.com/en/passes/smugglers-notch/ |
 | Kozjak | Slovenia | 658 |  | 414 | https://motoseyir-app.com/en/passes/kozjak/ |
+| Sherburne Pass | Vermont | 655 |  | US 4 | https://motoseyir-app.com/en/passes/sherburne-pass/ |
+| Middlebury Gap | Vermont | 653 |  | VT 125 | https://motoseyir-app.com/en/passes/middlebury-gap/ |
 | Brandon Gap | Vermont | 650 |  | VT 73 | https://motoseyir-app.com/en/passes/brandon-gap/ |
-| Middlebury Gap | Vermont | 650 |  | VT 125 | https://motoseyir-app.com/en/passes/middlebury-gap/ |
 | Triunfo Pass | California | 641 |  |  | https://motoseyir-app.com/en/passes/triunfo-pass/ |
 | Col de Montessuit | France | 640 |  | C 3 | https://motoseyir-app.com/en/passes/col-de-montessuit/ |
 | Col du Chat | France | 638 |  | D 914a | https://motoseyir-app.com/en/passes/col-du-chat/ |
@@ -8571,8 +8571,8 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | In der Luft | Austria | 628 |  | L103 | https://motoseyir-app.com/en/passes/in-der-luft/ |
 | Col de Châteauneuf | France | 627 |  | D 815 | https://motoseyir-app.com/en/passes/col-de-chateauneuf/ |
 | Col de Murs | France | 627 |  | D 4 | https://motoseyir-app.com/en/passes/col-de-murs/ |
-| Pinkham Notch | New Hampshire | 621 |  |  | https://motoseyir-app.com/en/passes/pinkham-notch/ |
 | Staffelegg | Switzerland | 621 |  | K 474, 24 | https://motoseyir-app.com/en/passes/staffelegg/ |
+| Pinkham Notch | New Hampshire | 619 |  |  | https://motoseyir-app.com/en/passes/pinkham-notch/ |
 | Colletta di Cumiana | Italy | 618 |  |  | https://motoseyir-app.com/en/passes/colletta-di-cumiana/ |
 | Davenport Gap | Tennessee | 618 |  |  | https://motoseyir-app.com/en/passes/davenport-gap/ |
 | Bööler Passhöchi | Switzerland | 611 |  | 285 | https://motoseyir-app.com/en/passes/booler-passhochi/ |
@@ -8585,9 +8585,10 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Ochsenheide | Austria | 582 |  | L4061 | https://motoseyir-app.com/en/passes/ochsenheide/ |
 | Gerichtsberg | Austria | 581 |  | B18 | https://motoseyir-app.com/en/passes/gerichtsberg/ |
 | Rockfish Gap | Virginia | 580 |  |  | https://motoseyir-app.com/en/passes/rockfish-gap/ |
+| Crawford Notch | New Hampshire | 579 |  | US 302 | https://motoseyir-app.com/en/passes/crawford-notch/ |
 | Deep Notch | New York | 579 |  | NY 42 | https://motoseyir-app.com/en/passes/deep-notch/ |
+| Kinsman Notch | New Hampshire | 570 |  | NH 112 | https://motoseyir-app.com/en/passes/kinsman-notch/ |
 | Bözbergpass | Switzerland | 569 |  | 3 | https://motoseyir-app.com/en/passes/bozbergpass/ |
-| Kinsman Notch | New Hampshire | 568 |  | NH 112 | https://motoseyir-app.com/en/passes/kinsman-notch/ |
 | Weißenbacher Sattel | Austria | 566 |  | B153 | https://motoseyir-app.com/en/passes/weissenbacher-sattel/ |
 | Forsthof | Austria | 564 |  | L110 | https://motoseyir-app.com/en/passes/forsthof/ |
 | Allison Gap | Virginia | 562 |  |  | https://motoseyir-app.com/en/passes/allison-gap/ |
@@ -8597,7 +8598,7 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Pass Lueg | Austria | 553 |  | B159 | https://motoseyir-app.com/en/passes/pass-lueg/ |
 | Mutschellenpass | Switzerland | 551 |  | 1 | https://motoseyir-app.com/en/passes/mutschellenpass/ |
 | New Market Gap | Virginia | 551 |  |  | https://motoseyir-app.com/en/passes/new-market-gap/ |
-| Patchen Pass | California | 548 |  | CA 17 | https://motoseyir-app.com/en/passes/patchen-pass/ |
+| Patchen Pass | California | 551 |  | CA 17 | https://motoseyir-app.com/en/passes/patchen-pass/ |
 | Hazens Notch | Vermont | 546 | Nov–Apr | VT 58 | https://motoseyir-app.com/en/passes/hazens-notch/ |
 | Buffalo Gap | Virginia | 543 |  | VA 42 | https://motoseyir-app.com/en/passes/buffalo-gap/ |
 | Wetterlucke | Austria | 543 |  | L5232 | https://motoseyir-app.com/en/passes/wetterlucke/ |
@@ -8627,7 +8628,6 @@ Elevation in metres from the pass's OpenStreetMap entry or source page; 'closed'
 | Riederberg | Austria | 384 |  | B1 | https://motoseyir-app.com/en/passes/riederberg/ |
 | Kreiter Sattel | Italy | 382 |  | LS/SP162 | https://motoseyir-app.com/en/passes/kreiter-sattel/ |
 | Kaiserhöhe | Austria | 379 |  | L2259, L124 | https://motoseyir-app.com/en/passes/kaiserhohe/ |
-| Crawford Notch | New Hampshire | 374 |  | US 302 | https://motoseyir-app.com/en/passes/crawford-notch/ |
 | Forcella Mostaccin | Italy | 372 |  | SP1 | https://motoseyir-app.com/en/passes/forcella-mostaccin/ |
 | Eisenberger Sattel | Austria | 350 |  | L390 | https://motoseyir-app.com/en/passes/eisenberger-sattel/ |
 | Goshen Pass | Virginia | 350 |  | VA 39 | https://motoseyir-app.com/en/passes/goshen-pass/ |

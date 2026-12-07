@@ -2034,8 +2034,11 @@ def gecit_yol_metni(g: dict, m: dict) -> str:
     return " · ".join(parca)
 
 
-def gecit_tarih(kod: str, tur: str) -> str:
+def gecit_tarih(kod: str, tur: str, nesne=None) -> str:
     # 4 Ara 2026: geçit sayfaları (Yol satırı) ve liste sayfaları (yeni dil eşleri, hreflang) aynı gün değişti
+    # 7 Ara 2026: ABD geçit sayfaları (ilk cümle, ilçe, kasaba, SSS) ve ABD eyalet listeleri (doğrulanmış rakım)
+    if kod == "en" and nesne is not None and (nesne.get("bolge") == "abd" or str(nesne.get("id", "")).startswith("abd-")):
+        return GECIT_GUNCELLEME_ABD
     return GECIT_GUNCELLEME_TR if (kod == "tr" and tur == "gecit") else GECIT_GUNCELLEME
 # Kalkan geçit sayfalarının adresi → yeni adres (GitHub Pages'te sunucu yönlendirmesi yok: canonical + anında meta yenileme,
 # noindex; Google bunu kalıcı yönlendirme sayar). 28 Eki 2026: etiketi kopyalanmış üç ABD düğümü uygulamadan elendi
@@ -2077,6 +2080,10 @@ def gecit_veri() -> dict:
             if g["bolge"] == "abd":
                 e = eyalet[g["id"]]
                 g["hublar"] = [("abd-" + _ascii_slug(e["ad"]), e["ad"])]
+                g["st"] = e["kod"]
+                a = gecit_abd_veri().get(g["id"], {})
+                if a.get("ft"):  # 7 Ara 2026: Vikipedi/OSM + USGS 3DEP ile doğrulanmış rakım (gecit/abd.py); sıra ve şema da bunu kullanır
+                    g["rakimM"], g["ft"] = a["m"], a["ft"]
             elif g["bolge"] == "alp":
                 g["hublar"] = [("alp-" + u, m["ulkeler"][u]) for u in g["ulkeler"] if u in m["ulkeler"]]
             else:
@@ -2158,7 +2165,7 @@ def _sayi(n, m: dict) -> str:
 def gecit_rakim(g: dict, kod: str, m: dict, tam: bool = False) -> str:
     metre = f'{_sayi(g["rakimM"], m)} m'
     if g["bolge"] == "abd":
-        ft = f'{_sayi(g["rakimM"] * 3.28084, m)} ft'
+        ft = f'{_sayi(g.get("ft") or g["rakimM"] * 3.28084, m)} ft'
         return f"{ft} ({metre})" if tam else ft
     if kod == "en" and tam:
         return f'{metre} ({_sayi(g["rakimM"] * 3.28084, m)} ft)'
@@ -2322,6 +2329,196 @@ def gecit_rehber_baglantisi(kod: str, g: dict, gm: dict) -> str:
     return f'<p class="gecit-tur-ust">{gm["rehber_bag"]} <a href="{rehber_yol(kod, grup)}">{_html.escape(duz(y["h1"]))}</a></p>'
 
 
+# ---------------------------------------------------------------------------------------------------------------------
+# ABD geçitleri (7 Ara 2026 sıra turu). Search Console (8 Kas–5 Ara, ABD): "<pass>", "<pass> elevation", "where is <pass>",
+# "<pass> motorcycle route"; sayfalar 8–15. sırada, tık yok. Üstteki Vikipedi/peakbagger sayfaları ilk cümlede rakım + karayolu +
+# ilçe veriyor; bizde ilçe, kasaba, karayolunun düzgün adı ve soru başlıkları yoktu. Bütün ABD geçitlerine (EN) şablon düzeyinde:
+# ilk cümle doğrudan cevap (fit önce, metre parantezde), ilçe ve en yakın iki kasaba (mil), "Elevation/Where/Winter/Paved" SSS
+# (+ FAQPage), başlık "<Pass> (<State>): Elevation, Location & Road". Veri: gecit/abd.json (gecit/abd.py), elle doğrulanan ekler
+# gecit/abd-ek.json (yazım varyantı, motosiklet paragrafı + kaynak, eyalet yol durumu sayfası). Verisi olmayan cümle/soru çıkmaz.
+# ---------------------------------------------------------------------------------------------------------------------
+GECIT_GUNCELLEME_ABD = "2026-12-08"
+GECIT_ABD = GECIT_DIZIN / "abd.json"
+GECIT_ABD_EK = GECIT_DIZIN / "abd-ek.json"
+_gecit_abd_onbellek: dict = {}
+ABD_EYALET_ONEK = {"CO": "SH", "ID": "SH", "WA": "SR", "CA": "SR", "UT": "SR", "AZ": "SR", "NV": "SR"}
+ABD_EYALET_AD = {"AZ": "Arizona", "CA": "California", "CO": "Colorado", "GA": "Georgia", "ID": "Idaho", "KY": "Kentucky", "ME": "Maine",
+                 "MT": "Montana", "NC": "North Carolina", "NE": "Nebraska", "NH": "New Hampshire", "NM": "New Mexico", "NV": "Nevada",
+                 "NY": "New York", "OR": "Oregon", "SD": "South Dakota", "TN": "Tennessee", "TX": "Texas", "UT": "Utah", "VA": "Virginia",
+                 "VT": "Vermont", "WA": "Washington", "WY": "Wyoming", "OK": "Oklahoma", "KS": "Kansas", "ND": "North Dakota",
+                 "MN": "Minnesota", "WV": "West Virginia", "PA": "Pennsylvania", "MA": "Massachusetts", "SC": "South Carolina", "AL": "Alabama",
+                 "AR": "Arkansas", "MO": "Missouri", "OH": "Ohio", "MD": "Maryland", "NJ": "New Jersey", "CT": "Connecticut"}
+ABD_KASABA_MIL = 50  # daha uzak kasaba "en yakın kasaba" diye yazılmaz (Sherman Pass → Porterville 83 mi gibi)
+ABD_KASABA_SAPMA_M = 500  # geçit noktası yola bundan uzaksa (OSRM oturtma) kasaba mesafesi yazılmaz
+
+
+def gecit_abd_veri() -> dict:
+    if not _gecit_abd_onbellek:
+        _gecit_abd_onbellek["v"] = json.loads(GECIT_ABD.read_text(encoding="utf-8")) if GECIT_ABD.exists() else {}
+        _gecit_abd_onbellek["ek"] = json.loads(GECIT_ABD_EK.read_text(encoding="utf-8")) if GECIT_ABD_EK.exists() else {"dot": {}, "gecit": {}}
+    return _gecit_abd_onbellek["v"]
+
+
+def gecit_abd_ek() -> dict:
+    gecit_abd_veri()
+    return _gecit_abd_onbellek["ek"]
+
+
+def abd_ref(ref: str, st: str) -> str:
+    """OSM ref → ABD yazımı: 'I 90' → I-90, 'US 395' → US-395, 'CO 12' → SH-12, 'CR 381' → County Road 381, 'FR 33' → Forest Road 33."""
+    x = re.fullmatch(r"(I|US|[A-Z]{2}|SR|SH|CR|FR|NFR|FH)\s*-?\s*([0-9A-Z]+)", ref.strip())
+    if not x:
+        return ref
+    on, n = x.groups()
+    if on in ("I", "US"):
+        return f"{on}-{n}"
+    if on == "CR":
+        return f"County Road {n}"
+    if on in ("FR", "NFR"):
+        return f"Forest Road {n}"
+    if on == "FH":
+        return f"Forest Highway {n}"
+    if on in ("SR", "SH"):
+        return f"{on}-{n}"
+    if on == st or on in ABD_EYALET_AD:
+        return f"{ABD_EYALET_ONEK.get(on, on)}-{n}"
+    return ref
+
+
+def abd_wiki_ref(metin: str, st: str) -> list:
+    """Vikipedi bilgi kutusu 'traversed' alanından numara (OSM'de yol yoksa): Interstate 15 → I-15, U.S. Route 395 → US-395."""
+    cikti = []
+    for x in re.finditer(r"(Interstate|I-|U\.?S\.?\s*(?:Route|Highway)|US|State (?:Route|Highway)|SR|SH)\s*-?\s*(\d+)", metin):
+        on, n = x.groups()
+        if on.startswith("Interstate") or on == "I-":
+            r = f"I-{n}"
+        elif on.startswith("U"):
+            r = f"US-{n}"
+        else:
+            r = f"{ABD_EYALET_ONEK.get(st, 'SR')}-{n}"
+        if r not in cikti:
+            cikti.append(r)
+    return cikti[:2]
+
+
+def abd_yol(g: dict) -> tuple:
+    """(cümle içi yol, ['I-90', 'US-191']) — OSM ref'leri; yoksa Vikipedi 'traversed'. Yalnız CR/FR varsa yolun adıyla birlikte."""
+    st = g["st"]
+    y = gecit_yol_bilgisi(g)
+    refler = [abd_ref(r, st) for r in y.get("ref", [])]
+    if not refler:
+        refler = abd_wiki_ref(gecit_abd_veri().get(g["id"], {}).get("wiki_traversed", ""), st)
+    refler = list(dict.fromkeys(refler))[:2]
+    ad = next((a for a in y.get("ad", []) if re.search(r"(Road|Highway|Byway|Drive|Trail)$", a) and not re.match(r"(State |US |U\.S\. )?(Highway|Route) \d", a)), None)
+    if refler and all(r.startswith(("County Road", "Forest Road", "Forest Highway")) for r in refler) and ad:
+        return f"{ad} ({' / '.join(refler)})", refler
+    if refler:
+        return " and ".join(refler), refler
+    return (ad or ""), refler
+
+
+def _mil(n: int, am: dict) -> str:
+    if n < 1:
+        return am["mil_alti"]
+    return am["mil_bir"] if n == 1 else am["mil"].format(n=n)
+
+
+def abd_kasaba_adi(k: dict, st: str) -> str:
+    return k["ad"] if (k.get("st") == st or not k.get("st")) else f'{k["ad"]}, {ABD_EYALET_AD.get(k["st"], k["st"])}'
+
+
+def gecit_abd_parca(g: dict, m: dict, ui: dict, p: dict) -> dict | None:
+    """ABD geçidi (EN): ilk cümle, mesafe cümlesi, başlık, H1, açıklama, satırlar, SSS. Doğrulanmış rakımı yoksa None (eski şablon)."""
+    a = gecit_abd_veri().get(g["id"])
+    if not a or not a.get("ft") or "abd" not in m:
+        return None
+    am, e = m["abd"], _html.escape
+    ek = gecit_abd_ek()
+    gek = ek["gecit"].get(g["id"], {})
+    st = g["st"]
+    eyalet = ABD_EYALET_AD.get(st, p["bolge"])
+    ad = g["gad"]
+    ft, mt = _sayi(a["ft"], m), _sayi(a["m"], m)
+    yol_c, refler = abd_yol(g)
+    if gek.get("yol"):  # elle doğrulanmış yol (OSM düğümü yola bağlı değil ya da numara karışık): ["cümle", ["I-15"]]
+        yol_c, refler = gek["yol"][0], gek["yol"][1]
+    ilce = a.get("ilce")
+    yer = gek.get("yer") or (am["yer"].format(ilce=ilce, eyalet=eyalet) if ilce else f"in {eyalet}")
+    kasaba = [k for k in a.get("kasaba", []) if k.get("st") in ABD_EYALET_AD and k["mi"] <= ABD_KASABA_MIL] \
+        if (a.get("yol_sapma_m") or 0) <= ABD_KASABA_SAPMA_M else []
+    arada = a.get("arada") and len(kasaba) == 2
+    kad = [abd_kasaba_adi(k, st) for k in kasaba]
+    varyant = am["varyant"].format(v=gek["varyant"]) if gek.get("varyant") else ""
+    yol_p = am["yol"].format(yol=yol_c) if yol_c else ""
+
+    def ilk_cumle(yol_var=True, arada_var=True):
+        return am["ilk"].format(ad=ad, varyant=varyant, yer=yer, ft=ft, m=mt, yol=yol_p if yol_var else "",
+                                arada=am["arada"].format(a=kad[0], b=kad[1]) if (arada and arada_var) else "")
+    ilk = ilk_cumle()
+    mesafe = ""
+    if len(kasaba) == 2:
+        mesafe = am["mesafe_arada" if arada else "mesafe_iki"].format(a=kad[0], b=kad[1], mi1=_mil(kasaba[0]["mi"], am), mi2=_mil(kasaba[1]["mi"], am))
+    elif len(kasaba) == 1:
+        mesafe = am["mesafe_bir"].format(a=kad[0], mi1=_mil(kasaba[0]["mi"], am))
+    lead = " ".join(x for x in (ilk, mesafe, p["siralama"], am["lead_son"]) if x)
+    q = {"ad": ad, "eyalet": eyalet, "st": st, "ilce": ilce or eyalet}
+    ayni = sum(1 for x in gecit_veri()["en"]["gecitler"] if x["bolge"] == "abd" and x["gad"] == ad and x.get("st") == st)
+    baslik = _baslik_sec(gek.get("baslik") or [b.format(**q) for b in (am["baslik_ilce"] if ayni > 1 else am["baslik"])])
+    h1 = gek.get("h1") or am["h1"].format(**q)
+    baslar = [ilk_cumle(), ilk_cumle(arada_var=False), ilk_cumle(False, False),
+              am["ilk_kisa"].format(ad=ad, eyalet=eyalet, ft=ft, m=mt)]
+    aday = [_aciklama_sec(b, am["aciklama_kuyruk"]) for b in baslar]
+    aciklama = next((x for x in aday if 140 <= len(x) <= 160), None) or max((x for x in aday if len(x) <= 160), key=len, default=aday[-1])
+    # Kısaca satırları
+    satirlar = [(am["b_ilce"], e(gek.get("yer_satir") or (f"{ilce}, {eyalet}" if ilce else eyalet)))]
+    if kasaba:
+        satirlar.append((am["b_kasaba"], e(" · ".join(am["kasaba_satir"].format(a=kad[i], mi=_mil(k["mi"], am)) for i, k in enumerate(kasaba)))))
+    # SSS (görünür metin ile FAQPage aynı; bağlantı yalnız görünürde, metni aynı)
+    sss = []
+    fark = abs(a["ft"] - a["dem_ft"]) if a.get("dem_ft") is not None else None
+    kaynak = ""
+    if a.get("kontrol") and fark is not None:
+        kaynak = am["c_rakim_kontrol"].format(kaynak=am["kaynak_ad"][a["rakim_kaynak"]], dem=_sayi(a["dem_ft"], m))
+    elif fark is not None:
+        kaynak = am["c_rakim_wiki" if a["rakim_kaynak"] == "wikipedia" else "c_rakim_osm"].format(fark=max(1, round(fark)))
+        if a.get("diger"):
+            kaynak += " " + am["c_rakim_diger"].format(kaynak=am["kaynak_ad"][a["diger"]["kaynak"]], ft=_sayi(a["diger"]["ft"], m))
+    sss.append((am["s_rakim"].format(ad=ad), " ".join(x for x in (am["c_rakim"].format(ad=ad, ft=ft, m=mt, siralama=p["siralama"]).strip(), kaynak) if x), None))
+    yon_uzun = am["yon_uzun"]
+    nerede = am["c_nerede"].format(ad=ad, yer=yer, yol=("," + yol_p) if yol_p else "")
+    if kasaba:
+        ogeler = [am["c_nerede_oge"].format(mi=_mil(k["mi"], am), yon=yon_uzun[int((((k["yon"] + 180) % 360) + 22.5) // 45) % 8], a=kad[i])
+                  for i, k in enumerate(kasaba)]
+        nerede += am["c_nerede_kasaba"].format(liste=" and ".join(ogeler))
+    nerede += am["c_nerede_konum"].format(lat=f'{g["lat"]:.4f}', lon=f'{g["lon"]:.4f}')
+    sss.append((am["s_nerede"].format(ad=ad), nerede, None))
+    dot = gek.get("dot") or ek["dot"].get(st)
+    if dot:
+        bag = f'<a href="{e(dot[1], quote=True)}" rel="noopener">{e(dot[0])}</a>'
+        kis = None
+        if g.get("kapaliAylar"):
+            a1, a2 = g["kapaliAylar"]
+            kis = am["c_kis_kapali"].format(ad=ad, ay1=ui["aylar"][a1 - 1], ay2=ui["aylar"][a2 - 1], dot="{dot}")
+        elif refler and refler[0].startswith("I-"):
+            kis = am["c_kis_interstate"].format(yol=refler[0], dot="{dot}")
+        if kis:
+            sss.append((am["s_kis"].format(ad=ad), kis.replace("{dot}", dot[0]), e(kis).replace("{dot}", bag)))
+    kap = am["c_toprak" if g.get("toprak") else "c_asfalt"].format(ad=ad, yol=(refler[0] if refler else yol_c) or am["yol_yok"])
+    if gek.get("kaplama_ek"):
+        kap += " " + gek["kaplama_ek"]
+    sss.append((am["s_kaplama"].format(ad=ad), kap, None))
+    if gek.get("moto_c"):
+        sss.append((am["s_moto"].format(ad=ad), gek["moto_c"], None))
+    surus = ""
+    if gek.get("surus"):
+        kay = " · ".join(f'<a href="{e(u, quote=True)}" rel="noopener">{e(t)}</a>' for t, u in gek.get("kaynak", []))
+        surus = (f'<section id="motosiklet" class="rehber-bolum"><h2>{e(am["surus_h2"].format(ad=ad))}</h2>'
+                 + "".join(f"<p>{e(x)}</p>" for x in gek["surus"])
+                 + (f'<p class="kucuk">{am["kaynak_h"]} {kay}</p>' if kay else "") + "</section>")
+    return {"lead": lead, "baslik": baslik, "h1": h1, "aciklama": aciklama, "satirlar": satirlar, "sss": sss, "surus": surus,
+            "eyebrow": am["eyebrow"].format(yer_kisa=f"{ilce}, {eyalet}" if ilce else eyalet), "yol": yol_c}
+
+
 def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     """(gövde html, başlık, açıklama, h1)."""
     v = gecit_veri()[kod]
@@ -2339,6 +2536,9 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     else:
         aciklama = _aciklama_sec(gm["aciklama_bas"].format(**p), gm["aciklama_kuyruk"])
     h1 = (gm["h1_rehber"] if rehber_bag and "h1_rehber" in gm else gm["h1"]).format(**p)
+    ab = gecit_abd_parca(g, m, ui, p) if (kod == "en" and g["bolge"] == "abd") else None
+    if ab:
+        baslik, aciklama, h1 = ab["baslik"], ab["aciklama"], ab["h1"]
     e = _html.escape
     # sayfa yolu
     ek = [f'<a href="{sayfa_yolu(kod, "index.html")}">{metin["nav_anasayfa"]}</a>']
@@ -2351,8 +2551,8 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ek.append(f'<span aria-current="page">{e(ad)}</span>')
     ekmek = f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}">' + ' <span aria-hidden="true">›</span> '.join(ek) + "</nav>"
     parca = ['<section class="section rehber-ust"><div class="wrap">', ekmek,
-             f'<span class="eyebrow">{e(gm["eyebrow"].format(**p))}</span>', f"<h1>{e(h1)}</h1>",
-             f'<p class="section-lead">{e(gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>', gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
+             f'<span class="eyebrow">{e(ab["eyebrow"] if ab else gm["eyebrow"].format(**p))}</span>', f"<h1>{e(h1)}</h1>",
+             f'<p class="section-lead">{e(ab["lead"] if ab else gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>', gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
              '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
     # fotoğraf
     foto = KOK / "m" / "gecit" / f'{g["id"]}.webp'
@@ -2376,6 +2576,8 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     if "openstreetmap.org" not in g["kaynak"]:
         kaynaklar.append(f'<a href="{osm}" rel="noopener">OpenStreetMap</a>')
     satirlar = [(gm["b_rakim"], e(p["rakim_tam"])), (gm["b_yer"], yer)]
+    if ab:
+        satirlar = [(gm["b_rakim"], e(p["rakim_tam"]))] + ab["satirlar"]
     if il_var:
         satirlar.append((gm["b_il"], e(f'{g["il"]} / {g["ilce"]}' if g.get("ilce") else g["il"])))
     if g.get("alt"):
@@ -2385,8 +2587,12 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
         merkez, sss = gecit_tr_sss(g, m, p)
         if merkez:
             satirlar.append((gm["b_merkez"], e(merkez)))
+    sss_html = None
+    if ab:
+        sss = [(s, c) for s, c, _ in ab["sss"]]
+        sss_html = [(e(s), h or e(c)) for s, c, h in ab["sss"]]
     p["sss"] = sss
-    yol_m = gecit_yol_metni(g, m)
+    yol_m = ab["yol"] if (ab and ab["yol"]) else gecit_yol_metni(g, m)
     if yol_m:
         satirlar.append((gm["b_yol"], e(yol_m)))
     satirlar += [(gm["b_yuzey"], yuzey), (gm["b_kis"], e(p["kis"])),
@@ -2394,11 +2600,13 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
                 (gm["b_kaynak"], " · ".join(kaynaklar))]
     parca.append(f'<section id="kisaca" class="rehber-bolum"><h2>{gm["bilgi_h2"]}</h2><dl class="gecit-bilgi">'
                  + "".join(f"<dt>{a}</dt><dd>{b}</dd>" for a, b in satirlar)
-                 + f'</dl><p class="kucuk">{gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}'
+                 + f'</dl><p class="kucuk">{m["abd"]["not"] if ab else gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}'
                  + (f' {gm["merkez_not"]}' if sss and gecit_merkez_bilgisi(g) else "") + '</p></section>')
     if sss:
-        parca.append(f'<section id="sss" class="rehber-bolum"><h2>{e(gm["sss_h2"].format(**p))}</h2>'
-                     + '<ul class="gecit-sss">' + "".join(f"<li><h3>{e(s)}</h3><p>{e(c)}</p></li>" for s, c in sss) + "</ul></section>")
+        parca.append(f'<section id="sss" class="rehber-bolum"><h2>{e((m["abd"]["sss_h2"] if ab else gm["sss_h2"]).format(**p))}</h2>'
+                     + '<ul class="gecit-sss">' + "".join(f"<li><h3>{s}</h3><p>{c}</p></li>" for s, c in (sss_html or [(e(s), e(c)) for s, c in sss])) + "</ul></section>")
+    if ab and ab["surus"]:
+        parca.append(ab["surus"])
     # tur
     parca.append(f'<section id="tur" class="rehber-bolum gecit-tur"><h2>{e(gm["tur_h2"].format(**p))}</h2><p>{e(gm["tur_p"].format(**p))}</p>'
                  f'<p><a class="btn btn-primary" href="{gecit_arac_baglanti(kod, g)}">{e(gm["tur_dugme"].format(**p))}</a></p></section>')
@@ -2530,7 +2738,7 @@ def gecit_index_govde(kod: str, m: dict, ui: dict, metin: dict) -> tuple:
 
 
 def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekmek: list, g: dict = None, liste: list = None,
-                  sss: list = None) -> str:
+                  sss: list = None, nesne_liste: dict = None) -> str:
     """Organization + WebSite + WebPage/CollectionPage + BreadcrumbList; geçitte TouristAttraction (GeoCoordinates), listede ItemList."""
     lang = dil_bilgisi(kod)["lang"]
     ana = f"{ALAN}/"
@@ -2539,7 +2747,7 @@ def gecit_json_ld(kod: str, tur: str, url: str, baslik: str, aciklama: str, ekme
             "publisher": {"@id": f"{ALAN}/#organization"}}
     sayfa = {"@type": "WebPage" if tur == "gecit" else "CollectionPage", "@id": f"{url}#sayfa", "url": url, "name": baslik,
              "description": aciklama, "inLanguage": lang, "isPartOf": {"@id": f"{ALAN}/#website"},
-             "dateModified": gecit_tarih(kod, tur), "breadcrumb": {"@id": f"{url}#ekmek"}}
+             "dateModified": gecit_tarih(kod, tur, g or nesne_liste), "breadcrumb": {"@id": f"{url}#ekmek"}}
     graf = [org, site, sayfa, {"@type": "BreadcrumbList", "@id": f"{url}#ekmek", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": ad, "item": f"{ALAN}{yol}"} for i, (ad, yol) in enumerate(ekmek)]}]
     if g:
@@ -2608,7 +2816,7 @@ def gecit_sitemap() -> list:
         if tur == "gecit" and not gecit_dizinlenir(nesne):
             continue
         alt = gecit_alternatifler(kod, tur, nesne)
-        satir = ["  <url>", f"    <loc>{ALAN}{yol}</loc>", f"    <lastmod>{gecit_tarih(kod, tur)}</lastmod>",
+        satir = ["  <url>", f"    <loc>{ALAN}{yol}</loc>", f"    <lastmod>{gecit_tarih(kod, tur, nesne)}</lastmod>",
                  "    <changefreq>monthly</changefreq>", f'    <priority>{"0.6" if tur != "gecit" else "0.5"}</priority>']
         if alt:
             satir += [f'    <xhtml:link rel="alternate" hreflang="{k}" href="{ALAN}{y}"/>' for k, y in alt]
@@ -2647,7 +2855,7 @@ def gecit_yaz() -> int:
                 ekmek.append((gecit_bolge_adi(kod, nesne, m)[0], yol))
             else:
                 ekmek.append((m["ad"], yol))
-            ld = gecit_json_ld(kod, tur, url, baslik, aciklama, ekmek, liste=nesne["gecitler"])
+            ld = gecit_json_ld(kod, tur, url, baslik, aciklama, ekmek, liste=nesne["gecitler"], nesne_liste=nesne)
         else:
             govde, baslik, aciklama, h1 = gecit_index_govde(kod, m, ui, metin)
             ekmek.append((m["ad"], yol))

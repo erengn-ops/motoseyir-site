@@ -1,0 +1,201 @@
+{
+ "_not": "ABD geçitleri için elle doğrulanmış ekler (7 Ara 2026). dot: eyaletin yol durumu sayfası (açıldığı 7 Ara'da denetlendi). gecit: kimlik → varyant (arama yazımı), yer (ilk cümledeki 'in X County, State' yerine), baslik/h1 (motosiklet rota sorgusu), surus (paragraflar + kaynak), moto_c (SSS cevabı), kaplama_ek. yol: [cümledeki yol, [numaralar]] OSM düğümü yola bağlı değilse ya da numaralar karışıksa (kaynak _kaynak alanında).",
+ "dot": {
+  "AZ": [
+   "AZ511",
+   "https://www.az511.gov/"
+  ],
+  "CA": [
+   "Caltrans QuickMap",
+   "https://quickmap.dot.ca.gov/"
+  ],
+  "CO": [
+   "CDOT's COtrip",
+   "https://www.cotrip.org/"
+  ],
+  "GA": [
+   "Georgia 511",
+   "https://511ga.org/"
+  ],
+  "ID": [
+   "Idaho 511",
+   "https://511.idaho.gov/"
+  ],
+  "KY": [
+   "GoKY",
+   "https://goky.ky.gov/"
+  ],
+  "ME": [
+   "New England 511",
+   "https://newengland511.org/"
+  ],
+  "MT": [
+   "MDT Travel Info",
+   "https://www.mdt.mt.gov/travinfo/"
+  ],
+  "NC": [
+   "DriveNC",
+   "https://drivenc.gov/"
+  ],
+  "NE": [
+   "Nebraska 511",
+   "https://511.nebraska.gov/"
+  ],
+  "NH": [
+   "New England 511",
+   "https://newengland511.org/"
+  ],
+  "NM": [
+   "NMRoads",
+   "https://www.nmroads.com/"
+  ],
+  "NV": [
+   "NVroads",
+   "https://www.nvroads.com/"
+  ],
+  "NY": [
+   "511NY",
+   "https://511ny.org/"
+  ],
+  "OR": [
+   "ODOT TripCheck",
+   "https://www.tripcheck.com/"
+  ],
+  "SD": [
+   "SD511",
+   "https://www.sd511.org/"
+  ],
+  "TN": [
+   "TDOT SmartWay",
+   "https://smartway.tn.gov/"
+  ],
+  "TX": [
+   "DriveTexas",
+   "https://drivetexas.org/"
+  ],
+  "UT": [
+   "UDOT Traffic",
+   "https://udottraffic.utah.gov/"
+  ],
+  "VA": [
+   "Virginia 511",
+   "https://511.vdot.virginia.gov/"
+  ],
+  "VT": [
+   "New England 511",
+   "https://newengland511.org/"
+  ],
+  "WA": [
+   "WSDOT mountain pass reports",
+   "https://wsdot.com/travel/real-time/mountainpasses"
+  ],
+  "WY": [
+   "WYDOT road conditions",
+   "https://www.wyoroad.info/"
+  ]
+ },
+ "gecit": {
+  "osm-10196810129": {
+   "varyant": "Desautel Pass"
+  },
+  "loveland": {
+   "baslik": [
+    "Loveland Pass Motorcycle Route: Elevation & Road",
+    "Loveland Pass (Colorado): Elevation, Location & Road"
+   ],
+   "h1": "Loveland Pass motorcycle route: elevation, road and season",
+   "surus": [
+    "US-6 over Loveland Pass is paved and climbs the Continental Divide with hairpin turns on both sides and a steady grade of about 6.7%. It is the old route over the divide that I-70 now bypasses through the Eisenhower Tunnel, about 800 ft below the summit. Trucks carrying hazardous materials, and loads too tall for the tunnel, still have to cross the pass, so expect them on the climb.",
+    "It is the highest Colorado pass that regularly stays open through snowy winters, but blizzards close it and lesser storms bring chain restrictions. On a motorcycle, plan it for the snow-free months and check COtrip on the day.",
+    "There is no fuel on the pass. Georgetown, at I-70 exit 228, has filling stations on the east side of the climb."
+   ],
+   "moto_c": "It is a paved US highway with hairpin turns on both sides and a steady grade of about 6.7%, open most of the year. Expect hazmat trucks, which are not allowed in the Eisenhower Tunnel, and check COtrip for chain rules and closures.",
+   "kaynak": [
+    [
+     "Wikipedia: Loveland Pass",
+     "https://en.wikipedia.org/wiki/Loveland_Pass"
+    ],
+    [
+     "CDOT COtrip",
+     "https://www.cotrip.org/"
+    ]
+   ]
+  },
+  "osm-10151331208": {
+   "baslik": [
+    "Guanella Pass Motorcycle Route: Elevation & Road",
+    "Guanella Pass (Colorado): Elevation, Location & Road"
+   ],
+   "h1": "Guanella Pass motorcycle route: elevation, road and season",
+   "surus": [
+    "Guanella Pass Road links I-70 at Georgetown with US-285 at Grant: about 11 miles on Clear Creek County Road 381 from Georgetown up to the summit, then 13.5 miles down Park County Road 62 to Grant. The whole route is paved.",
+    "The road is not maintained in winter. It closes on or about November 26, at Naylor Lake on the Clear Creek County side and at Burning Bear Campground on the Park County side, and reopens over Memorial Day weekend.",
+    "There is no fuel on the pass. Georgetown, at I-70 exit 228, has filling stations at the start of the climb. The summit parking area is also the trailhead for Mount Bierstadt."
+   ],
+   "moto_c": "It is paved end to end, about 24 miles from Georgetown on I-70 to Grant on US-285, and open from Memorial Day weekend until late November. There is no fuel on the pass; fill up in Georgetown.",
+   "kaynak": [
+    [
+     "Wikipedia: Guanella Pass",
+     "https://en.wikipedia.org/wiki/Guanella_Pass"
+    ],
+    [
+     "CDOT: Guanella Pass Scenic Byway",
+     "https://www.codot.gov/travel/coloradobyways/north-central/guanella-pass"
+    ]
+   ],
+   "dot": [
+    "CDOT's Guanella Pass Scenic Byway page",
+    "https://www.codot.gov/travel/coloradobyways/north-central/guanella-pass"
+   ]
+  },
+  "osm-178112890": {
+   "baslik": [
+    "Boreas Pass Motorcycle Route: Elevation & Road",
+    "Boreas Pass (Colorado): Elevation, Location & Road"
+   ],
+   "h1": "Boreas Pass motorcycle route: elevation, road and season",
+   "surus": [
+    "Boreas Pass Road (Forest Service Road 33) crosses the Continental Divide between Como, off US-285 in South Park, and Breckenridge. It follows the old grade of the Denver, South Park and Pacific narrow-gauge railroad, so the climb is gentle, approaching 4% in many places.",
+    "It is a gravel road, not paved. Two-wheel-drive cars manage it in good weather; on a motorcycle, ride it as a gravel road, slowly on street tires and not after rain.",
+    "The road is closed to vehicles in winter, when cross-country skiers use it. There is no fuel on the pass; fill up in Breckenridge before you head south."
+   ],
+   "moto_c": "It is a gravel road over the Continental Divide on an old railroad grade, open in summer and closed in winter. It suits a bike you are happy to ride on gravel; on street tires, take it slowly in dry weather.",
+   "kaplama_ek": "It is Forest Service Road 33, a gravel road that two-wheel-drive cars manage in good weather.",
+   "kaynak": [
+    [
+     "Wikipedia: Boreas Pass",
+     "https://en.wikipedia.org/wiki/Boreas_Pass"
+    ],
+    [
+     "Colorado Trail Explorer: Boreas Pass Road",
+     "https://trails.colorado.gov/roads/boreas-pass-6560"
+    ]
+   ],
+   "yol": [
+    "Boreas Pass Road (Forest Road 33)",
+    [
+     "Forest Road 33"
+    ]
+   ]
+  },
+  "osm-10154339894": {
+   "yol": [
+    "I-15",
+    [
+     "I-15"
+    ]
+   ],
+   "yer": "on the Idaho–Montana state line, in Clark County, Idaho",
+   "_kaynak": "Wikipedia Monida Pass: I-15, Beaverhead County MT / Clark County ID"
+  },
+  "osm-4515968093": {
+   "yol": [
+    "US-395",
+    [
+     "US-395"
+    ]
+   ],
+   "_kaynak": "Wikipedia Sherwin Summit: 'a mountain pass on U.S. Highway 395'"
+  }
+ }
+}

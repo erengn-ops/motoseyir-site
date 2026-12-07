@@ -1,0 +1,7238 @@
+{
+ "beartooth": {
+  "arada": false,
+  "dem_ft": 10951,
+  "ft": 10948,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Red Lodge",
+    "mi": 31,
+    "st": "MT",
+    "yon": 35
+   }
+  ],
+  "m": 3337,
+  "osm_m": 3337,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10947,
+  "wiki_location": "Wyoming, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "dead-indian": {
+  "arada": false,
+  "dem_ft": 8062,
+  "ft": 8071,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Cody",
+    "mi": 32,
+    "st": "WY",
+    "yon": 134
+   }
+  ],
+  "m": 2460,
+  "osm_m": 2460,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8071,
+  "wiki_location": "Park County, Wyoming, United States",
+  "wiki_traversed": "Wyoming Highway 296",
+  "yol_sapma_m": 0
+ },
+ "deals-gap": {
+  "arada": false,
+  "dem_ft": 1956,
+  "ft": 1988,
+  "ilce": "Blount County",
+  "kasaba": [
+   {
+    "ad": "Fontana Dam",
+    "mi": 10,
+    "st": "NC",
+    "yon": 118
+   }
+  ],
+  "m": 606,
+  "osm_m": 606,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1988,
+  "wiki_location": "North Carolina Tennessee United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 5
+ },
+ "independence": {
+  "arada": true,
+  "dem_ft": 12102,
+  "ft": 12103,
+  "ilce": "Pitkin County",
+  "kasaba": [
+   {
+    "ad": "Aspen",
+    "mi": 21,
+    "st": "CO",
+    "yon": 292
+   },
+   {
+    "ad": "Leadville",
+    "mi": 39,
+    "st": "CO",
+    "yon": 56
+   }
+  ],
+  "m": 3689,
+  "osm_m": 3689,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 12095,
+  "wiki_location": "Lake and Pitkin counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "logan": {
+  "arada": false,
+  "dem_ft": 6653,
+  "ft": 6646,
+  "ilce": "Glacier County",
+  "kasaba": [
+   {
+    "ad": "Columbia Falls",
+    "mi": 49,
+    "st": "MT",
+    "yon": 224
+   }
+  ],
+  "m": 2026,
+  "osm_m": 2025,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6646,
+  "wiki_location": "Flathead / Glacier counties, Montana, United States",
+  "wiki_traversed": "Going-to-the-Sun Road",
+  "yol_sapma_m": 5
+ },
+ "loveland": {
+  "arada": false,
+  "dem_ft": 11991,
+  "ft": 11991,
+  "ilce": "Clear Creek County",
+  "kasaba": [
+   {
+    "ad": "Keystone",
+    "mi": 10,
+    "st": "CO",
+    "yon": 227
+   },
+   {
+    "ad": "Silver Plume",
+    "mi": 14,
+    "st": "CO",
+    "yon": 75
+   }
+  ],
+  "m": 3655,
+  "osm_m": 3655,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11990,
+  "wiki_location": "Clear Creek / Summit counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "milner": {
+  "arada": true,
+  "dem_ft": 10745,
+  "ft": 10758,
+  "ilce": "Larimer County",
+  "kasaba": [
+   {
+    "ad": "Grand Lake",
+    "mi": 19,
+    "st": "CO",
+    "yon": 182
+   },
+   {
+    "ad": "Fort Collins",
+    "mi": 68,
+    "st": "CO",
+    "yon": 79
+   }
+  ],
+  "m": 3279,
+  "osm_m": 3279,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10759,
+  "wiki_location": "Grand / Larimer counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "monarch": {
+  "arada": true,
+  "dem_ft": 11307,
+  "ft": 11312,
+  "ilce": "Gunnison County",
+  "kasaba": [
+   {
+    "ad": "Garfield",
+    "mi": 6,
+    "st": "CO",
+    "yon": 29
+   },
+   {
+    "ad": "Gunnison",
+    "mi": 42,
+    "st": "CO",
+    "yon": 276
+   }
+  ],
+  "m": 3448,
+  "osm_m": 3448,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11312,
+  "wiki_location": "Chaffee / Gunnison counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "newfound-gap": {
+  "arada": true,
+  "dem_ft": 5044,
+  "ft": 5048,
+  "ilce": "Sevier County",
+  "kasaba": [
+   {
+    "ad": "Gatlinburg",
+    "mi": 18,
+    "st": "TN",
+    "yon": 337
+   },
+   {
+    "ad": "Yellowhill Community",
+    "mi": 18,
+    "st": "NC",
+    "yon": 141
+   }
+  ],
+  "m": 1539,
+  "osm_m": 1539,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5048,
+  "wiki_location": "North Carolina Tennessee United States",
+  "wiki_traversed": "Newfound Gap Road Appalachian Trail",
+  "yol_sapma_m": 4
+ },
+ "osm-10012017511": {
+  "arada": false,
+  "dem_ft": 4550,
+  "ft": 4554,
+  "ilce": "Graham County",
+  "kasaba": [
+   {
+    "ad": "Pima",
+    "mi": 43,
+    "st": "AZ",
+    "yon": 70
+   }
+  ],
+  "m": 1388,
+  "osm_m": 1388,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10049465632": {
+  "arada": true,
+  "dem_ft": 3237,
+  "ft": 3209,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Acton",
+    "mi": 7,
+    "st": "CA",
+    "yon": 271
+   },
+   {
+    "ad": "Littlerock",
+    "mi": 9,
+    "st": "CA",
+    "yon": 78
+   }
+  ],
+  "m": 978,
+  "osm_m": 978,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3209,
+  "wiki_location": "Los Angeles County, California, U.S.",
+  "wiki_traversed": "(Antelope Valley Freeway) Metrolink: ''CHSR (future)'' Union Pacific Railroad",
+  "yol_sapma_m": 0
+ },
+ "osm-10127591373": {
+  "arada": false,
+  "dem_ft": 5112,
+  "ft": 5110,
+  "ilce": "Cochise County",
+  "kasaba": [
+   {
+    "ad": "Willcox",
+    "mi": 29,
+    "st": "AZ",
+    "yon": 287
+   }
+  ],
+  "m": 1558,
+  "osm_m": 1560,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5110,
+  "wiki_location": "Cochise County, Arizona, United States",
+  "wiki_traversed": "Apache Pass Road",
+  "yol_sapma_m": 0
+ },
+ "osm-10127648990": {
+  "arada": true,
+  "dem_ft": 1834,
+  "ft": 1834,
+  "ilce": "La Paz County",
+  "kasaba": [
+   {
+    "ad": "Salome",
+    "mi": 6,
+    "st": "AZ",
+    "yon": 73
+   },
+   {
+    "ad": "Vicksburg",
+    "mi": 11,
+    "st": "AZ",
+    "yon": 261
+   }
+  ],
+  "m": 559,
+  "osm_m": 559,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10127908975": {
+  "arada": true,
+  "dem_ft": 6213,
+  "ft": 6102,
+  "ilce": "Navajo County",
+  "kasaba": [
+   {
+    "ad": "Kayenta Chapter",
+    "mi": 9,
+    "st": "AZ",
+    "yon": 69
+   },
+   {
+    "ad": "Shonto Chapter",
+    "mi": 22,
+    "st": "AZ",
+    "yon": 275
+   }
+  ],
+  "m": 1860,
+  "osm_m": 1860,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10127919922": {
+  "arada": true,
+  "dem_ft": 3214,
+  "ft": 3218,
+  "ilce": "Gila County",
+  "kasaba": [
+   {
+    "ad": "Claypool",
+    "mi": 4,
+    "st": "AZ",
+    "yon": 189
+   },
+   {
+    "ad": "Wheatfields",
+    "mi": 6,
+    "st": "AZ",
+    "yon": 345
+   }
+  ],
+  "m": 981,
+  "osm_m": 981,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3218,
+  "wiki_location": "",
+  "wiki_traversed": "Bixby Road",
+  "yol_sapma_m": 0
+ },
+ "osm-10127941079": {
+  "arada": false,
+  "dem_ft": 4304,
+  "ft": 4298,
+  "ilce": "Pima County",
+  "kasaba": [
+   {
+    "ad": "Tanque Verde",
+    "mi": 13,
+    "st": "AZ",
+    "yon": 248
+   }
+  ],
+  "m": 1310,
+  "osm_m": 1310,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4298,
+  "wiki_location": "(eastern)-Sonoran Desert Madrean Sky Islands Pima County, Arizona, United States",
+  "wiki_traversed": "| location = (eastern)-Sonoran Desert Madrean Sky Islands Pima County, Arizona, United States",
+  "yol_sapma_m": 1
+ },
+ "osm-10127984234": {
+  "arada": false,
+  "dem_ft": 10306,
+  "diger": {
+   "ft": 10180,
+   "kaynak": "wikipedia"
+  },
+  "ft": 10299,
+  "ilce": "Routt County",
+  "kasaba": [
+   {
+    "ad": "Steamboat Springs",
+    "mi": 15,
+    "st": "CO",
+    "yon": 250
+   }
+  ],
+  "m": 3139,
+  "osm_m": 3139,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10180,
+  "wiki_location": "Jackson / Routt counties, Colorado, U.S.",
+  "wiki_traversed": "Unimproved road",
+  "yol_sapma_m": 0
+ },
+ "osm-10128034275": {
+  "arada": true,
+  "dem_ft": 9073,
+  "ft": 9085,
+  "ilce": "Custer County",
+  "kasaba": [
+   {
+    "ad": "Silver Cliff",
+    "mi": 7,
+    "st": "CO",
+    "yon": 248
+   },
+   {
+    "ad": "Florence",
+    "mi": 26,
+    "st": "CO",
+    "yon": 31
+   }
+  ],
+  "m": 2769,
+  "osm_m": 2769,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9085,
+  "wiki_location": "Custer County, Colorado, United States",
+  "wiki_traversed": "State Highway 96",
+  "yol_sapma_m": 0
+ },
+ "osm-10128084743": {
+  "arada": true,
+  "dem_ft": 9419,
+  "diger": {
+   "ft": 9380,
+   "kaynak": "osm"
+  },
+  "ft": 9413,
+  "ilce": "Huerfano County",
+  "kasaba": [
+   {
+    "ad": "La Veta",
+    "mi": 14,
+    "st": "CO",
+    "yon": 127
+   },
+   {
+    "ad": "Blanca",
+    "mi": 25,
+    "st": "CO",
+    "yon": 235
+   }
+  ],
+  "m": 2869,
+  "osm_m": 2859,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9413,
+  "wiki_location": "Costilla / Huerfano counties, Colorado, United States",
+  "wiki_traversed": ", Rio Grande Scenic Railroad",
+  "yol_sapma_m": 0
+ },
+ "osm-10128117373": {
+  "arada": false,
+  "dem_ft": 10348,
+  "ft": 10344,
+  "ilce": "Rio Blanco County",
+  "kasaba": [
+   {
+    "ad": "Oak Creek",
+    "mi": 38,
+    "st": "CO",
+    "yon": 58
+   }
+  ],
+  "m": 3153,
+  "osm_m": 3153,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10357,
+  "wiki_location": "Rio Blanco County, Colorado",
+  "wiki_traversed": "Rio Blanco County Road 8 (unpaved road)",
+  "yol_sapma_m": 0
+ },
+ "osm-10128130659": {
+  "arada": true,
+  "dem_ft": 10213,
+  "ft": 10200,
+  "ilce": "Teller County",
+  "kasaba": [
+   {
+    "ad": "Cripple Creek",
+    "mi": 3,
+    "st": "CO",
+    "yon": 235
+   },
+   {
+    "ad": "Midland",
+    "mi": 9,
+    "st": "CO",
+    "yon": 359
+   }
+  ],
+  "m": 3109,
+  "osm_m": 3109,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10200,
+  "wiki_location": "Teller County, Colorado United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10128131320": {
+  "arada": true,
+  "dem_ft": 9135,
+  "ft": 9131,
+  "ilce": "Larimer County",
+  "kasaba": [
+   {
+    "ad": "Estes Park",
+    "mi": 7,
+    "st": "CO",
+    "yon": 21
+   },
+   {
+    "ad": "Allenspark",
+    "mi": 7,
+    "st": "CO",
+    "yon": 162
+   }
+  ],
+  "m": 2783,
+  "osm_m": 2783,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9150,
+  "wiki_location": "Larimer County, Colorado, USA",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10147402846": {
+  "arada": true,
+  "dem_ft": 9483,
+  "ft": 9482,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Guffey",
+    "mi": 13,
+    "st": "CO",
+    "yon": 128
+   },
+   {
+    "ad": "Fairplay",
+    "mi": 35,
+    "st": "CO",
+    "yon": 324
+   }
+  ],
+  "m": 2890,
+  "osm_m": 2890,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9485,
+  "wiki_location": "Park County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10151331208": {
+  "arada": false,
+  "dem_ft": 11669,
+  "ft": 11669,
+  "ilce": "Clear Creek County",
+  "kasaba": [
+   {
+    "ad": "Georgetown",
+    "mi": 12,
+    "st": "CO",
+    "yon": 6
+   }
+  ],
+  "m": 3557,
+  "osm_m": 3557,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11669,
+  "wiki_location": "Clear Creek County, Colorado, U.S.",
+  "wiki_traversed": "Guanella Pass Scenic Byway",
+  "yol_sapma_m": 0
+ },
+ "osm-10151375335": {
+  "arada": false,
+  "dem_ft": 10008,
+  "ft": 10000,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Fairplay",
+    "mi": 21,
+    "st": "CO",
+    "yon": 225
+   },
+   {
+    "ad": "Georgetown",
+    "mi": 32,
+    "st": "CO",
+    "yon": 9
+   }
+  ],
+  "m": 3048,
+  "osm_m": 3048,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9984,
+  "wiki_location": "Park County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10151377988": {
+  "arada": true,
+  "dem_ft": 10239,
+  "ft": 10240,
+  "ilce": "Conejos County",
+  "kasaba": [
+   {
+    "ad": "Chama",
+    "mi": 21,
+    "st": "NM",
+    "yon": 219
+   },
+   {
+    "ad": "Antonito",
+    "mi": 28,
+    "st": "CO",
+    "yon": 90
+   }
+  ],
+  "m": 3121,
+  "osm_m": 3118,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10240,
+  "wiki_location": "Conejos County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10151380014": {
+  "arada": true,
+  "dem_ft": 11751,
+  "ft": 11765,
+  "ilce": "Summit County",
+  "kasaba": [
+   {
+    "ad": "Copper Mountain",
+    "mi": 0,
+    "st": "CO",
+    "yon": 58
+   },
+   {
+    "ad": "Red Cliff",
+    "mi": 13,
+    "st": "CO",
+    "yon": 280
+   }
+  ],
+  "m": 3586,
+  "osm_m": 3589,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11765,
+  "wiki_location": "Eagle / Summit counties, Colorado, United States",
+  "wiki_traversed": "Unpaved road",
+  "yol_sapma_m": 0
+ },
+ "osm-10151502459": {
+  "arada": true,
+  "dem_ft": 10603,
+  "ft": 10662,
+  "ilce": "Summit County",
+  "kasaba": [
+   {
+    "ad": "Frisco",
+    "mi": 12,
+    "st": "CO",
+    "yon": 63
+   },
+   {
+    "ad": "Vail",
+    "mi": 17,
+    "st": "CO",
+    "yon": 311
+   }
+  ],
+  "m": 3250,
+  "osm_m": 3251,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10662,
+  "wiki_location": "Eagle and Summit counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10151518729": {
+  "arada": false,
+  "dem_ft": 11092,
+  "ft": 11094,
+  "ilce": "Eagle County",
+  "kasaba": [
+   {
+    "ad": "Red Cliff",
+    "mi": 9,
+    "st": "CO",
+    "yon": 250
+   },
+   {
+    "ad": "Frisco",
+    "mi": 15,
+    "st": "CO",
+    "yon": 74
+   }
+  ],
+  "m": 3381,
+  "osm_m": 3380,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11094,
+  "wiki_location": "Eagle / Summit counties, Colorado, U.S.",
+  "wiki_traversed": "Unpaved road",
+  "yol_sapma_m": 0
+ },
+ "osm-10151564056": {
+  "arada": true,
+  "dem_ft": 9176,
+  "ft": 9165,
+  "ilce": "Teller County",
+  "kasaba": [
+   {
+    "ad": "Divide",
+    "mi": 1,
+    "st": "CO",
+    "yon": 315
+   },
+   {
+    "ad": "Midland",
+    "mi": 9,
+    "st": "CO",
+    "yon": 180
+   }
+  ],
+  "m": 2793,
+  "osm_m": 2793,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9165,
+  "wiki_location": "Teller County, Colorado United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-10154197254": {
+  "arada": true,
+  "dem_ft": 9510,
+  "ft": 9508,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Woodland Park",
+    "mi": 32,
+    "st": "CO",
+    "yon": 95
+   },
+   {
+    "ad": "Fairplay",
+    "mi": 34,
+    "st": "CO",
+    "yon": 297
+   }
+  ],
+  "m": 2898,
+  "osm_m": 2898,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9507,
+  "wiki_location": "Park County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10154261590": {
+  "arada": true,
+  "dem_ft": 7768,
+  "ft": 7782,
+  "ilce": "Archuleta County",
+  "kasaba": [
+   {
+    "ad": "Bayfield",
+    "mi": 12,
+    "st": "CO",
+    "yon": 260
+   },
+   {
+    "ad": "Pagosa Springs",
+    "mi": 29,
+    "st": "CO",
+    "yon": 90
+   }
+  ],
+  "m": 2372,
+  "osm_m": 2372,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7785,
+  "wiki_location": "Archuleta County, Colorado, USA",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10154264141": {
+  "arada": false,
+  "dem_ft": 3140,
+  "ft": 3143,
+  "ilce": "Union County",
+  "kasaba": [
+   {
+    "ad": "Helen",
+    "mi": 11,
+    "st": "GA",
+    "yon": 104
+   },
+   {
+    "ad": "Blairsville",
+    "mi": 15,
+    "st": "GA",
+    "yon": 329
+   }
+  ],
+  "m": 958,
+  "osm_m": 958,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10154339894": {
+  "arada": true,
+  "dem_ft": 6826,
+  "ft": 6870,
+  "ilce": "Clark County",
+  "kasaba": [
+   {
+    "ad": "Spencer",
+    "mi": 15,
+    "st": "ID",
+    "yon": 156
+   },
+   {
+    "ad": "Lima",
+    "mi": 16,
+    "st": "MT",
+    "yon": 291
+   }
+  ],
+  "m": 2094,
+  "osm_m": 2094,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6870,
+  "wiki_location": "Beaverhead County, Montana / Clark County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10154349842": {
+  "arada": false,
+  "dem_ft": 6841,
+  "ft": 6844,
+  "ilce": "Fremont County",
+  "kasaba": [
+   {
+    "ad": "Island Park",
+    "mi": 21,
+    "st": "ID",
+    "yon": 160
+   }
+  ],
+  "m": 2086,
+  "osm_m": 2086,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 6844,
+  "wiki_location": "Fremont County, Idaho&nbsp;– Madison County, Montana, United States",
+  "wiki_traversed": ",",
+  "yol_sapma_m": 0
+ },
+ "osm-10154368873": {
+  "arada": true,
+  "dem_ft": 4214,
+  "ft": 4245,
+  "ilce": "Idaho County",
+  "kasaba": [
+   {
+    "ad": "White Bird",
+    "mi": 8,
+    "st": "ID",
+    "yon": 209
+   },
+   {
+    "ad": "Grangeville",
+    "mi": 9,
+    "st": "ID",
+    "yon": 43
+   }
+  ],
+  "m": 1294,
+  "osm_m": 1294,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4245,
+  "wiki_location": "Idaho County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10156892938": {
+  "arada": false,
+  "dem_ft": 6138,
+  "ft": 6135,
+  "ilce": "Modoc County",
+  "kasaba": [
+   {
+    "ad": "Fort Bidwell",
+    "mi": 10,
+    "st": "CA",
+    "yon": 29
+   }
+  ],
+  "m": 1870,
+  "osm_m": 1870,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 6135,
+  "wiki_location": "Modoc County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10156952015": {
+  "arada": true,
+  "dem_ft": 4322,
+  "ft": 4331,
+  "ilce": "Shasta County",
+  "kasaba": [
+   {
+    "ad": "Burney",
+    "mi": 7,
+    "st": "CA",
+    "yon": 70
+   },
+   {
+    "ad": "Montgomery Creek",
+    "mi": 11,
+    "st": "CA",
+    "yon": 265
+   }
+  ],
+  "m": 1320,
+  "osm_m": 1320,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10156961598": {
+  "arada": false,
+  "dem_ft": 7284,
+  "ft": 7316,
+  "ilce": "San Bernardino County",
+  "kasaba": [
+   {
+    "ad": "Banning",
+    "mi": 13,
+    "st": "CA",
+    "yon": 211
+   },
+   {
+    "ad": "Desert Hot Springs",
+    "mi": 36,
+    "st": "CA",
+    "yon": 109
+   }
+  ],
+  "m": 2230,
+  "osm_m": 2230,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10157006491": {
+  "arada": true,
+  "dem_ft": 4057,
+  "ft": 4055,
+  "ilce": "San Diego County",
+  "kasaba": [
+   {
+    "ad": "Pine Valley",
+    "mi": 11,
+    "st": "CA",
+    "yon": 11
+   },
+   {
+    "ad": "La Mesa",
+    "mi": 42,
+    "st": "CA",
+    "yon": 264
+   }
+  ],
+  "m": 1236,
+  "osm_m": 1236,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4055,
+  "wiki_location": "San Diego County, California",
+  "wiki_traversed": "| location = San Diego County, California",
+  "yol_sapma_m": 0
+ },
+ "osm-10157029202": {
+  "arada": false,
+  "dem_ft": 2120,
+  "ft": 2250,
+  "ilce": "San Benito County",
+  "kasaba": [
+   {
+    "ad": "Real De Las Aguilas",
+    "mi": 14,
+    "st": "CA",
+    "yon": 331
+   }
+  ],
+  "kontrol": true,
+  "m": 686,
+  "osm_m": 690,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2250,
+  "wiki_location": "San Benito County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10157029671": {
+  "arada": false,
+  "dem_ft": 4914,
+  "ft": 4910,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Acton",
+    "mi": 15,
+    "st": "CA",
+    "yon": 322
+   },
+   {
+    "ad": "La Cañada Flintridge",
+    "mi": 24,
+    "st": "CA",
+    "yon": 208
+   }
+  ],
+  "m": 1497,
+  "osm_m": 1493,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4910,
+  "wiki_location": "Los Angeles County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10157067314": {
+  "arada": true,
+  "dem_ft": 8447,
+  "ft": 8443,
+  "ilce": "San Bernardino County",
+  "kasaba": [
+   {
+    "ad": "Big Bear City",
+    "mi": 10,
+    "st": "CA",
+    "yon": 324
+   },
+   {
+    "ad": "Beaumont",
+    "mi": 50,
+    "st": "CA",
+    "yon": 217
+   }
+  ],
+  "m": 2573,
+  "osm_m": 2573,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8443,
+  "wiki_location": "San Bernardino County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10157070974": {
+  "arada": false,
+  "dem_ft": 4827,
+  "ft": 4823,
+  "ilce": "Kern County",
+  "kasaba": [
+   {
+    "ad": "Mountain Meadows",
+    "mi": 7,
+    "st": "CA",
+    "yon": 313
+   },
+   {
+    "ad": "Lancaster",
+    "mi": 34,
+    "st": "CA",
+    "yon": 153
+   }
+  ],
+  "m": 1470,
+  "osm_m": 1470,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4820,
+  "wiki_location": "Tehachapi, California, United States",
+  "wiki_traversed": "Tehachapi Willow Springs Road",
+  "yol_sapma_m": 0
+ },
+ "osm-10157087697": {
+  "arada": false,
+  "dem_ft": 1907,
+  "ft": 1923,
+  "ilce": "Riverside County",
+  "kasaba": [
+   {
+    "ad": "Moreno Valley",
+    "mi": 9,
+    "st": "CA",
+    "yon": 143
+   },
+   {
+    "ad": "Riverside",
+    "mi": 12,
+    "st": "CA",
+    "yon": 244
+   }
+  ],
+  "m": 586,
+  "osm_m": 586,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10157142907": {
+  "arada": true,
+  "dem_ft": 2161,
+  "ft": 2224,
+  "ilce": "Santa Barbara County",
+  "kasaba": [
+   {
+    "ad": "Eastern Goleta Valley",
+    "mi": 8,
+    "st": "CA",
+    "yon": 141
+   },
+   {
+    "ad": "Tequepis",
+    "mi": 11,
+    "st": "CA",
+    "yon": 309
+   }
+  ],
+  "m": 678,
+  "osm_m": 678,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 2225,
+  "wiki_location": "Santa Barbara County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10157150713": {
+  "arada": true,
+  "dem_ft": 3781,
+  "ft": 3771,
+  "ilce": "Kern County",
+  "kasaba": [
+   {
+    "ad": "Mojave",
+    "mi": 14,
+    "st": "CA",
+    "yon": 140
+   },
+   {
+    "ad": "Mountain Meadows",
+    "mi": 24,
+    "st": "CA",
+    "yon": 267
+   }
+  ],
+  "m": 1149,
+  "osm_m": 1149,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3771,
+  "wiki_location": "Kern County, California",
+  "wiki_traversed": "Union Pacific Railroad Future California High-Speed Rail",
+  "yol_sapma_m": 0
+ },
+ "osm-10157153506": {
+  "arada": true,
+  "dem_ft": 3291,
+  "ft": 3294,
+  "ilce": "San Diego County",
+  "kasaba": [
+   {
+    "ad": "Oak Grove",
+    "mi": 5,
+    "st": "CA",
+    "yon": 307
+   },
+   {
+    "ad": "Valle De San Jose",
+    "mi": 10,
+    "st": "CA",
+    "yon": 166
+   }
+  ],
+  "m": 1004,
+  "osm_m": 1004,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10157171548": {
+  "arada": false,
+  "dem_ft": 9115,
+  "ft": 9199,
+  "ilce": "Tulare County",
+  "kasaba": [
+   {
+    "ad": "Porterville",
+    "mi": 83,
+    "st": "CA",
+    "yon": 279
+   }
+  ],
+  "m": 2804,
+  "osm_m": 2804,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9200,
+  "wiki_location": "Tulare County, California, U.S.",
+  "wiki_traversed": "Sherman Pass Road (Forest Route 22S05)",
+  "yol_sapma_m": 0
+ },
+ "osm-10157212938": {
+  "arada": false,
+  "dem_ft": 2067,
+  "ft": 2103,
+  "ilce": "Ventura County",
+  "kasaba": [
+   {
+    "ad": "Westlake Village",
+    "mi": 12,
+    "st": "CA",
+    "yon": 78
+   },
+   {
+    "ad": "Rio De Santa Clara",
+    "mi": 20,
+    "st": "CA",
+    "yon": 283
+   }
+  ],
+  "m": 641,
+  "osm_m": 641,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Yerba Buena Road, Ventura County, California",
+  "wiki_traversed": "| location =Yerba Buena Road, Ventura County, California",
+  "yol_sapma_m": 0
+ },
+ "osm-10157218787": {
+  "arada": true,
+  "dem_ft": 1535,
+  "ft": 1542,
+  "ilce": "Oxford County",
+  "kasaba": [
+   {
+    "ad": "Grafton Township",
+    "mi": 8,
+    "st": "ME",
+    "yon": 314
+   },
+   {
+    "ad": "Milton",
+    "mi": 24,
+    "st": "ME",
+    "yon": 119
+   }
+  ],
+  "m": 470,
+  "osm_m": 470,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1542,
+  "wiki_location": "North Oxford, Oxford County, Maine, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10157234309": {
+  "arada": true,
+  "dem_ft": 8915,
+  "ft": 8911,
+  "ilce": "Washoe County",
+  "kasaba": [
+   {
+    "ad": "Incline Village",
+    "mi": 8,
+    "st": "NV",
+    "yon": 224
+   },
+   {
+    "ad": "Washoe Valley",
+    "mi": 26,
+    "st": "NV",
+    "yon": 104
+   }
+  ],
+  "m": 2716,
+  "osm_m": 2716,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8911,
+  "wiki_location": "Washoe County, Nevada, United States",
+  "wiki_traversed": "20px Nevada State Route 431",
+  "yol_sapma_m": 0
+ },
+ "osm-10157235172": {
+  "arada": false,
+  "dem_ft": 1419,
+  "ft": 1411,
+  "ilce": "Oxford County",
+  "kasaba": [
+   {
+    "ad": "Batchelders Grant Township",
+    "mi": 3,
+    "st": "ME",
+    "yon": 11
+   }
+  ],
+  "m": 430,
+  "osm_m": 430,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1410,
+  "wiki_location": "Oxford County, Maine, United States",
+  "wiki_traversed": "20px ME 113",
+  "yol_sapma_m": 0
+ },
+ "osm-10157272116": {
+  "arada": true,
+  "dem_ft": 7144,
+  "ft": 7146,
+  "ilce": "Douglas County",
+  "kasaba": [
+   {
+    "ad": "Logan Creek",
+    "mi": 5,
+    "st": "NV",
+    "yon": 211
+   },
+   {
+    "ad": "Indian Hills",
+    "mi": 12,
+    "st": "NV",
+    "yon": 101
+   }
+  ],
+  "m": 2178,
+  "osm_m": 2178,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7146,
+  "wiki_location": "Douglas County, Nevada",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-10157285670": {
+  "arada": false,
+  "dem_ft": 1762,
+  "diger": {
+   "ft": 1227,
+   "kaynak": "osm"
+  },
+  "ft": 1900,
+  "ilce": "Carroll County",
+  "kasaba": [
+   {
+    "ad": "Berlin",
+    "mi": 43,
+    "st": "NH",
+    "yon": 22
+   }
+  ],
+  "kontrol": true,
+  "m": 579,
+  "osm_m": 374,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1900,
+  "wiki_location": "Carroll / Coos counties, New Hampshire, U.S.",
+  "wiki_traversed": "20px U.S. Route 302",
+  "yol_sapma_m": 0
+ },
+ "osm-10157331256": {
+  "arada": true,
+  "dem_ft": 1872,
+  "ft": 1870,
+  "ilce": "Grafton County",
+  "kasaba": [
+   {
+    "ad": "North Woodstock",
+    "mi": 7,
+    "st": "NH",
+    "yon": 92
+   },
+   {
+    "ad": "Newbury",
+    "mi": 20,
+    "st": "VT",
+    "yon": 282
+   }
+  ],
+  "m": 570,
+  "osm_m": 568,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1870,
+  "wiki_location": "Woodstock, Grafton County, New Hampshire, United States",
+  "wiki_traversed": "20px NH Rte. 112",
+  "yol_sapma_m": 0
+ },
+ "osm-10157331983": {
+  "arada": false,
+  "dem_ft": 2854,
+  "ft": 2854,
+  "ilce": "Grafton County",
+  "kasaba": [
+   {
+    "ad": "Lincoln",
+    "mi": 13,
+    "st": "NH",
+    "yon": 284
+   }
+  ],
+  "m": 870,
+  "osm_m": 870,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10168423186": {
+  "arada": false,
+  "dem_ft": 2023,
+  "ft": 2032,
+  "ilce": "Coos County",
+  "kasaba": [
+   {
+    "ad": "Gorham",
+    "mi": 12,
+    "st": "NH",
+    "yon": 17
+   }
+  ],
+  "m": 619,
+  "osm_m": 621,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2032,
+  "wiki_location": "Pinkham's Grant, Coos County, New Hampshire, United States",
+  "wiki_traversed": "20px NH Route 16",
+  "yol_sapma_m": 0
+ },
+ "osm-10168468874": {
+  "arada": true,
+  "dem_ft": 9810,
+  "ft": 9810,
+  "ilce": "Taos County",
+  "kasaba": [
+   {
+    "ad": "Red River",
+    "mi": 4,
+    "st": "NM",
+    "yon": 275
+   },
+   {
+    "ad": "Eagle Nest",
+    "mi": 14,
+    "st": "NM",
+    "yon": 155
+   }
+  ],
+  "m": 2990,
+  "osm_m": 2990,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168487659": {
+  "arada": true,
+  "dem_ft": 9104,
+  "ft": 9108,
+  "ilce": "Taos County",
+  "kasaba": [
+   {
+    "ad": "Angel Fire",
+    "mi": 12,
+    "st": "NM",
+    "yon": 122
+   },
+   {
+    "ad": "Fernando De Taos Grant",
+    "mi": 17,
+    "st": "NM",
+    "yon": 260
+   }
+  ],
+  "m": 2776,
+  "osm_m": 2776,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168493437": {
+  "arada": true,
+  "dem_ft": 7538,
+  "ft": 7500,
+  "ilce": "Santa Fe County",
+  "kasaba": [
+   {
+    "ad": "Valencia",
+    "mi": 1,
+    "st": "NM",
+    "yon": 217
+   },
+   {
+    "ad": "Pecos",
+    "mi": 9,
+    "st": "NM",
+    "yon": 101
+   }
+  ],
+  "m": 2286,
+  "osm_m": 2286,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7500,
+  "wiki_location": "Santa Fe County, New Mexico, United States",
+  "wiki_traversed": "Burlington Northern Santa Fe Railway",
+  "yol_sapma_m": 0
+ },
+ "osm-10168494990": {
+  "arada": true,
+  "dem_ft": 7256,
+  "diger": {
+   "ft": 7231,
+   "kaynak": "osm"
+  },
+  "ft": 7270,
+  "ilce": "McKinley County",
+  "kasaba": [
+   {
+    "ad": "Continental Divide",
+    "mi": 8,
+    "st": "NM",
+    "yon": 284
+   },
+   {
+    "ad": "Thoreau",
+    "mi": 9,
+    "st": "NM",
+    "yon": 82
+   }
+  ],
+  "m": 2216,
+  "osm_m": 2204,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7270,
+  "wiki_location": "McKinley County, New Mexico, US",
+  "wiki_traversed": ", BNSF Railway",
+  "yol_sapma_m": 0
+ },
+ "osm-10168515437": {
+  "arada": true,
+  "dem_ft": 8720,
+  "ft": 8720,
+  "ilce": "San Juan County",
+  "kasaba": [
+   {
+    "ad": "Crystal",
+    "mi": 11,
+    "st": "NM",
+    "yon": 237
+   },
+   {
+    "ad": "Sheep Springs Chapter",
+    "mi": 17,
+    "st": "NM",
+    "yon": 48
+   }
+  ],
+  "m": 2658,
+  "osm_m": 2658,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8721,
+  "wiki_location": "San Juan County, New Mexico",
+  "wiki_traversed": "<!-- (East to West) -->",
+  "yol_sapma_m": 0
+ },
+ "osm-10168550477": {
+  "arada": false,
+  "dem_ft": 4356,
+  "ft": 4360,
+  "ilce": "Hidalgo County",
+  "kasaba": [
+   {
+    "ad": "Lordsburg",
+    "mi": 20,
+    "st": "NM",
+    "yon": 65
+   }
+  ],
+  "m": 1329,
+  "osm_m": 1329,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168553724": {
+  "arada": true,
+  "dem_ft": 6325,
+  "ft": 6890,
+  "ilce": "Bernalillo County",
+  "kasaba": [
+   {
+    "ad": "Carnuel",
+    "mi": 6,
+    "st": "NM",
+    "yon": 250
+   },
+   {
+    "ad": "Tijeras",
+    "mi": 12,
+    "st": "NM",
+    "yon": 51
+   }
+  ],
+  "kontrol": true,
+  "m": 2100,
+  "osm_m": 2100,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168555541": {
+  "arada": true,
+  "dem_ft": 1901,
+  "ft": 1900,
+  "ilce": "Greene County",
+  "kasaba": [
+   {
+    "ad": "West Kill",
+    "mi": 2,
+    "st": "NY",
+    "yon": 29
+   },
+   {
+    "ad": "Pine Hill",
+    "mi": 11,
+    "st": "NY",
+    "yon": 216
+   }
+  ],
+  "m": 579,
+  "osm_m": 579,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1900,
+  "wiki_location": "Lexington, New York, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168614835": {
+  "arada": true,
+  "dem_ft": 2078,
+  "ft": 2220,
+  "ilce": "Greene County",
+  "kasaba": [
+   {
+    "ad": "Hunter",
+    "mi": 5,
+    "st": "NY",
+    "yon": 347
+   },
+   {
+    "ad": "Phoenicia",
+    "mi": 10,
+    "st": "NY",
+    "yon": 224
+   }
+  ],
+  "kontrol": true,
+  "m": 677,
+  "osm_m": 677,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2220,
+  "wiki_location": "Town of Hunter, Greene County, New York, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168648213": {
+  "arada": false,
+  "dem_ft": 3348,
+  "ft": 3402,
+  "ilce": "Yancey County",
+  "kasaba": [
+   {
+    "ad": "Marion",
+    "mi": 18,
+    "st": "NC",
+    "yon": 125
+   },
+   {
+    "ad": "Burnsville",
+    "mi": 19,
+    "st": "NC",
+    "yon": 324
+   }
+  ],
+  "m": 1037,
+  "osm_m": 1037,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3402,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10168655073": {
+  "arada": true,
+  "dem_ft": 3342,
+  "ft": 3317,
+  "ilce": "Haywood County",
+  "kasaba": [
+   {
+    "ad": "Waynesville",
+    "mi": 10,
+    "st": "NC",
+    "yon": 45
+   },
+   {
+    "ad": "Sylva",
+    "mi": 11,
+    "st": "NC",
+    "yon": 242
+   }
+  ],
+  "m": 1011,
+  "osm_m": 1011,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3316,
+  "wiki_location": "",
+  "wiki_traversed": "Blue Ridge Parkway",
+  "yol_sapma_m": 0
+ },
+ "osm-10168661516": {
+  "arada": false,
+  "dem_ft": 3167,
+  "ft": 3107,
+  "ilce": "Buncombe County",
+  "kasaba": [
+   {
+    "ad": "Weaverville",
+    "mi": 8,
+    "st": "NC",
+    "yon": 291
+   },
+   {
+    "ad": "Swannanoa",
+    "mi": 14,
+    "st": "NC",
+    "yon": 130
+   }
+  ],
+  "m": 947,
+  "osm_m": 947,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3107,
+  "wiki_location": "",
+  "wiki_traversed": "Blue Ridge Parkway",
+  "yol_sapma_m": 0
+ },
+ "osm-10168799959": {
+  "arada": true,
+  "dem_ft": 4203,
+  "ft": 4199,
+  "ilce": "Macon County",
+  "kasaba": [
+   {
+    "ad": "Cashiers",
+    "mi": 5,
+    "st": "NC",
+    "yon": 61
+   },
+   {
+    "ad": "Highlands",
+    "mi": 6,
+    "st": "NC",
+    "yon": 227
+   }
+  ],
+  "m": 1280,
+  "osm_m": 1280,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4199,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10169126768": {
+  "arada": true,
+  "dem_ft": 5102,
+  "ft": 5105,
+  "ilce": "Baker County",
+  "kasaba": [
+   {
+    "ad": "Unity",
+    "mi": 12,
+    "st": "OR",
+    "yon": 130
+   },
+   {
+    "ad": "Greenhorn",
+    "mi": 24,
+    "st": "OR",
+    "yon": 327
+   }
+  ],
+  "m": 1556,
+  "osm_m": 1556,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5105,
+  "wiki_location": "Baker County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10169152497": {
+  "arada": true,
+  "dem_ft": 5078,
+  "ft": 5072,
+  "ilce": "Klamath County",
+  "kasaba": [
+   {
+    "ad": "Beatty",
+    "mi": 10,
+    "st": "OR",
+    "yon": 47
+   },
+   {
+    "ad": "Bonanza",
+    "mi": 12,
+    "st": "OR",
+    "yon": 182
+   }
+  ],
+  "m": 1546,
+  "osm_m": 1546,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10169200987": {
+  "arada": true,
+  "dem_ft": 2894,
+  "ft": 2887,
+  "ilce": "Malheur County",
+  "kasaba": [
+   {
+    "ad": "Vale",
+    "mi": 7,
+    "st": "OR",
+    "yon": 326
+   },
+   {
+    "ad": "Adrian",
+    "mi": 16,
+    "st": "OR",
+    "yon": 155
+   }
+  ],
+  "m": 880,
+  "osm_m": 880,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10171412843": {
+  "arada": false,
+  "dem_ft": 5297,
+  "ft": 5299,
+  "ilce": "Lake County",
+  "kasaba": [
+   {
+    "ad": "Lakeview",
+    "mi": 14,
+    "st": "OR",
+    "yon": 90
+   }
+  ],
+  "m": 1615,
+  "osm_m": 1615,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5306,
+  "wiki_location": "Lake County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10171433368": {
+  "arada": false,
+  "dem_ft": 4622,
+  "ft": 4623,
+  "ilce": "Malheur County",
+  "kasaba": [
+   {
+    "ad": "Unity",
+    "mi": 12,
+    "st": "OR",
+    "yon": 327
+   }
+  ],
+  "m": 1409,
+  "osm_m": 1415,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4623,
+  "wiki_location": "Malheur County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10171490550": {
+  "arada": true,
+  "dem_ft": 4703,
+  "ft": 4701,
+  "ilce": "Klamath County",
+  "kasaba": [
+   {
+    "ad": "Dorris",
+    "mi": 26,
+    "st": "CA",
+    "yon": 137
+   },
+   {
+    "ad": "Ashland",
+    "mi": 39,
+    "st": "OR",
+    "yon": 280
+   }
+  ],
+  "m": 1433,
+  "osm_m": 1433,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4705,
+  "wiki_location": "Klamath County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10171490983": {
+  "arada": false,
+  "dem_ft": 4995,
+  "diger": {
+   "ft": 5033,
+   "kaynak": "wikipedia"
+  },
+  "ft": 5003,
+  "ilce": "Lake County",
+  "kasaba": [
+   {
+    "ad": "Paisley",
+    "mi": 47,
+    "st": "OR",
+    "yon": 254
+   }
+  ],
+  "m": 1525,
+  "osm_m": 1525,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5033,
+  "wiki_location": "Lake County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10175680859": {
+  "arada": false,
+  "dem_ft": 6985,
+  "ft": 7037,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Jacksonville",
+    "mi": 34,
+    "st": "OR",
+    "yon": 348
+   }
+  ],
+  "m": 2145,
+  "osm_m": 2145,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10175705648": {
+  "arada": false,
+  "dem_ft": 4818,
+  "ft": 4829,
+  "ilce": "Lake County",
+  "kasaba": [
+   {
+    "ad": "Paisley",
+    "mi": 35,
+    "st": "OR",
+    "yon": 152
+   }
+  ],
+  "m": 1472,
+  "osm_m": 1472,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4830,
+  "wiki_location": "Lake County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10175893821": {
+  "arada": true,
+  "dem_ft": 5133,
+  "ft": 5131,
+  "ilce": "Klamath County",
+  "kasaba": [
+   {
+    "ad": "Crescent Lake",
+    "mi": 9,
+    "st": "OR",
+    "yon": 142
+   },
+   {
+    "ad": "Oakridge",
+    "mi": 27,
+    "st": "OR",
+    "yon": 296
+   }
+  ],
+  "m": 1564,
+  "osm_m": 1564,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5128,
+  "wiki_location": "Klamath / Lane counties, Oregon, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-10185910647": {
+  "arada": true,
+  "dem_ft": 6661,
+  "ft": 6713,
+  "ilce": "Lawrence County",
+  "kasaba": [
+   {
+    "ad": "Lead",
+    "mi": 21,
+    "st": "SD",
+    "yon": 50
+   },
+   {
+    "ad": "Newcastle",
+    "mi": 32,
+    "st": "WY",
+    "yon": 203
+   }
+  ],
+  "m": 2046,
+  "osm_m": 2046,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-10185919832": {
+  "arada": true,
+  "dem_ft": 1751,
+  "ft": 1745,
+  "ilce": "Bandera County",
+  "kasaba": [
+   {
+    "ad": "Center Point",
+    "mi": 8,
+    "st": "TX",
+    "yon": 36
+   },
+   {
+    "ad": "Bandera",
+    "mi": 11,
+    "st": "TX",
+    "yon": 168
+   }
+  ],
+  "m": 532,
+  "osm_m": 532,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10185919833": {
+  "arada": false,
+  "dem_ft": 1804,
+  "ft": 1834,
+  "ilce": "Val Verde County",
+  "kasaba": [
+   {
+    "ad": "Del Rio",
+    "mi": 42,
+    "st": "TX",
+    "yon": 151
+   }
+  ],
+  "m": 559,
+  "osm_m": 559,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10185928070": {
+  "arada": false,
+  "dem_ft": 5427,
+  "ft": 5424,
+  "ilce": "Culberson County",
+  "kasaba": [
+   {
+    "ad": "Dell City",
+    "mi": 41,
+    "st": "TX",
+    "yon": 283
+   }
+  ],
+  "m": 1653,
+  "osm_m": 1653,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5424,
+  "wiki_location": "Culberson County, Texas, United States",
+  "wiki_traversed": ",",
+  "yol_sapma_m": 1
+ },
+ "osm-10188385134": {
+  "arada": true,
+  "dem_ft": 4537,
+  "ft": 4554,
+  "ilce": "Jeff Davis County",
+  "kasaba": [
+   {
+    "ad": "Balmorhea",
+    "mi": 23,
+    "st": "TX",
+    "yon": 6
+   },
+   {
+    "ad": "Marfa",
+    "mi": 34,
+    "st": "TX",
+    "yon": 207
+   }
+  ],
+  "m": 1388,
+  "osm_m": 1388,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10188390574": {
+  "arada": false,
+  "dem_ft": 10618,
+  "ft": 10715,
+  "ilce": "Duchesne County",
+  "kasaba": [
+   {
+    "ad": "Francis",
+    "mi": 32,
+    "st": "UT",
+    "yon": 255
+   }
+  ],
+  "m": 3266,
+  "osm_m": 3266,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10715,
+  "wiki_location": "Duchesne County, Utah United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10188411259": {
+  "arada": true,
+  "dem_ft": 7472,
+  "ft": 7477,
+  "ilce": "Wasatch County",
+  "kasaba": [
+   {
+    "ad": "Helper",
+    "mi": 23,
+    "st": "UT",
+    "yon": 146
+   },
+   {
+    "ad": "Spanish Fork",
+    "mi": 37,
+    "st": "UT",
+    "yon": 294
+   }
+  ],
+  "m": 2279,
+  "osm_m": 2279,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7477,
+  "wiki_location": "Wasatch County, Utah United States",
+  "wiki_traversed": "Central Corridor",
+  "yol_sapma_m": 0
+ },
+ "osm-10188420110": {
+  "arada": true,
+  "dem_ft": 2146,
+  "ft": 2150,
+  "ilce": "Rutland County",
+  "kasaba": [
+   {
+    "ad": "Killington Village",
+    "mi": 5,
+    "st": "VT",
+    "yon": 124
+   },
+   {
+    "ad": "Chittenden",
+    "mi": 9,
+    "st": "VT",
+    "yon": 295
+   }
+  ],
+  "m": 655,
+  "osm_m": 660,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2150,
+  "wiki_location": "Killington, Rutland County, Vermont, United States",
+  "wiki_traversed": "25px U.S. Route 4",
+  "yol_sapma_m": 1
+ },
+ "osm-10188462166": {
+  "arada": true,
+  "dem_ft": 1157,
+  "diger": {
+   "ft": 1350,
+   "kaynak": "wikipedia"
+  },
+  "ft": 1148,
+  "ilce": "Rockbridge County",
+  "kasaba": [
+   {
+    "ad": "Goshen",
+    "mi": 9,
+    "st": "VA",
+    "yon": 323
+   },
+   {
+    "ad": "Fairfield",
+    "mi": 11,
+    "st": "VA",
+    "yon": 109
+   }
+  ],
+  "m": 350,
+  "osm_m": 350,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1350,
+  "wiki_location": "Rockbridge County, Virginia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10188553479": {
+  "arada": true,
+  "dem_ft": 2284,
+  "ft": 2460,
+  "ilce": "Page County",
+  "kasaba": [
+   {
+    "ad": "Sperryville",
+    "mi": 7,
+    "st": "VA",
+    "yon": 95
+   },
+   {
+    "ad": "Luray",
+    "mi": 11,
+    "st": "VA",
+    "yon": 271
+   }
+  ],
+  "kontrol": true,
+  "m": 750,
+  "osm_m": 750,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2460,
+  "wiki_location": "Page / Rappahannock counties, Virginia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10188559022": {
+  "arada": false,
+  "dem_ft": 3069,
+  "ft": 3064,
+  "ilce": "Madison County",
+  "kasaba": [
+   {
+    "ad": "Elkton",
+    "mi": 23,
+    "st": "VA",
+    "yon": 233
+   },
+   {
+    "ad": "Luray",
+    "mi": 29,
+    "st": "VA",
+    "yon": 341
+   }
+  ],
+  "m": 934,
+  "osm_m": 934,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3064,
+  "wiki_location": "Madison / Page counties, Virginia, United States",
+  "wiki_traversed": "| location = Madison / Page counties, Virginia, United States",
+  "yol_sapma_m": 0
+ },
+ "osm-10188655481": {
+  "arada": true,
+  "dem_ft": 1894,
+  "ft": 1903,
+  "ilce": "Augusta County",
+  "kasaba": [
+   {
+    "ad": "Crozet",
+    "mi": 11,
+    "st": "VA",
+    "yon": 76
+   },
+   {
+    "ad": "Lyndhurst",
+    "mi": 23,
+    "st": "VA",
+    "yon": 253
+   }
+  ],
+  "m": 580,
+  "osm_m": 580,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1903,
+  "wiki_location": "Border of Augusta and Nelson counties, Virginia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10196810129": {
+  "arada": true,
+  "dem_ft": 3230,
+  "ft": 3251,
+  "ilce": "Okanogan County",
+  "kasaba": [
+   {
+    "ad": "Disautel",
+    "mi": 10,
+    "st": "WA",
+    "yon": 318
+   },
+   {
+    "ad": "Nespelem Community",
+    "mi": 10,
+    "st": "WA",
+    "yon": 128
+   }
+  ],
+  "m": 991,
+  "osm_m": 991,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3252,
+  "wiki_location": "Okanogan County, Washington, United States",
+  "wiki_traversed": "State Route 155",
+  "yol_sapma_m": 0
+ },
+ "osm-10199777090": {
+  "arada": true,
+  "dem_ft": 7394,
+  "ft": 7385,
+  "ilce": "Cascade County",
+  "kasaba": [
+   {
+    "ad": "Neihart",
+    "mi": 9,
+    "st": "MT",
+    "yon": 342
+   },
+   {
+    "ad": "White Sulphur Springs",
+    "mi": 32,
+    "st": "MT",
+    "yon": 206
+   }
+  ],
+  "m": 2251,
+  "osm_m": 2251,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7385,
+  "wiki_location": "Meagher / Cascade counties, Montana, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-10217262152": {
+  "arada": false,
+  "dem_ft": 7560,
+  "diger": {
+   "ft": 7412,
+   "kaynak": "wikipedia"
+  },
+  "ft": 7559,
+  "ilce": "Fremont County",
+  "kasaba": [
+   {
+    "ad": "Lander",
+    "mi": 45,
+    "st": "WY",
+    "yon": 14
+   }
+  ],
+  "m": 2304,
+  "osm_m": 2304,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7412,
+  "wiki_location": "Fremont County, Wyoming United States",
+  "wiki_traversed": "Oregon Trail, California Trail, and Mormon Trail, Wyoming Highway 28",
+  "yol_sapma_m": 0
+ },
+ "osm-10218018016": {
+  "arada": false,
+  "dem_ft": 9197,
+  "ft": 9212,
+  "ilce": "Fremont County",
+  "kasaba": [
+   {
+    "ad": "Dubois",
+    "mi": 21,
+    "st": "WY",
+    "yon": 73
+   }
+  ],
+  "m": 2808,
+  "osm_m": 2808,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9212,
+  "wiki_location": "Fremont County, Wyoming, US",
+  "wiki_traversed": "Prehistoric",
+  "yol_sapma_m": 1
+ },
+ "osm-1100436904": {
+  "arada": true,
+  "dem_ft": 4145,
+  "ft": 4144,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Frazier Park",
+    "mi": 6,
+    "st": "CA",
+    "yon": 278
+   },
+   {
+    "ad": "La Liebre",
+    "mi": 22,
+    "st": "CA",
+    "yon": 79
+   }
+  ],
+  "m": 1263,
+  "osm_m": 1268,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4144,
+  "wiki_location": "Los Angeles and Kern counties, California",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-110480963": {
+  "arada": false,
+  "dem_ft": 4682,
+  "ft": 4675,
+  "ilce": "Pierce County",
+  "kasaba": [
+   {
+    "ad": "Enumclaw",
+    "mi": 42,
+    "st": "WA",
+    "yon": 317
+   }
+  ],
+  "m": 1425,
+  "osm_m": 1425,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4675,
+  "wiki_location": "Pierce County, Washington, United States",
+  "wiki_traversed": "State Route 410",
+  "yol_sapma_m": 0
+ },
+ "osm-1108624652": {
+  "arada": true,
+  "dem_ft": 10903,
+  "ft": 10898,
+  "ilce": "Hinsdale County",
+  "kasaba": [
+   {
+    "ad": "Lake City",
+    "mi": 18,
+    "st": "CO",
+    "yon": 307
+   },
+   {
+    "ad": "the City of Creede",
+    "mi": 33,
+    "st": "CO",
+    "yon": 116
+   }
+  ],
+  "m": 3322,
+  "osm_m": 3319,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10898,
+  "wiki_location": "Hinsdale County, Colorado, U.S.",
+  "wiki_traversed": "SH 149",
+  "yol_sapma_m": 0
+ },
+ "osm-1116386810": {
+  "arada": false,
+  "dem_ft": 10853,
+  "ft": 10843,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Poncha Springs",
+    "mi": 19,
+    "st": "CO",
+    "yon": 44
+   }
+  ],
+  "m": 3305,
+  "osm_m": 3305,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10842,
+  "wiki_location": "Colorado, USA",
+  "wiki_traversed": "| location = Colorado, USA",
+  "yol_sapma_m": 0
+ },
+ "osm-11286231687": {
+  "arada": true,
+  "dem_ft": 5600,
+  "ft": 5587,
+  "ilce": "Fresno County",
+  "kasaba": [
+   {
+    "ad": "Wilsonia",
+    "mi": 5,
+    "st": "CA",
+    "yon": 68
+   },
+   {
+    "ad": "Orange Cove",
+    "mi": 30,
+    "st": "CA",
+    "yon": 249
+   }
+  ],
+  "m": 1703,
+  "osm_m": 1703,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-11358446096": {
+  "arada": true,
+  "dem_ft": 4790,
+  "ft": 4785,
+  "ilce": "Bannock County",
+  "kasaba": [
+   {
+    "ad": "Downey",
+    "mi": 7,
+    "st": "ID",
+    "yon": 323
+   },
+   {
+    "ad": "Oxford",
+    "mi": 7,
+    "st": "ID",
+    "yon": 166
+   }
+  ],
+  "m": 1458,
+  "osm_m": 1458,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4785,
+  "wiki_location": "Bannock County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-11484332570": {
+  "arada": false,
+  "dem_ft": 7143,
+  "ft": 7152,
+  "ilce": "Fremont County",
+  "kasaba": [
+   {
+    "ad": "Island Park",
+    "mi": 27,
+    "st": "ID",
+    "yon": 128
+   }
+  ],
+  "m": 2180,
+  "osm_m": 2180,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7152,
+  "wiki_location": "Beaverhead County, Montana / Fremont County, Idaho, U.S.",
+  "wiki_traversed": "}}",
+  "yol_sapma_m": 0
+ },
+ "osm-1151403471": {
+  "arada": true,
+  "dem_ft": 10430,
+  "ft": 10424,
+  "ilce": "Eagle County",
+  "kasaba": [
+   {
+    "ad": "Leadville",
+    "mi": 10,
+    "st": "CO",
+    "yon": 172
+   },
+   {
+    "ad": "Red Cliff",
+    "mi": 13,
+    "st": "CO",
+    "yon": 342
+   }
+  ],
+  "m": 3177,
+  "osm_m": 3177,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10424,
+  "wiki_location": "Eagle / Lake counties, Colorado, U.S.",
+  "wiki_traversed": "Union Pacific Railroad (Out of service)",
+  "yol_sapma_m": 0
+ },
+ "osm-1153557554": {
+  "arada": false,
+  "dem_ft": 11675,
+  "ft": 11677,
+  "ilce": "Grand County",
+  "kasaba": [
+   {
+    "ad": "Fraser",
+    "mi": 17,
+    "st": "CO",
+    "yon": 268
+   }
+  ],
+  "m": 3559,
+  "osm_m": 3559,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11677,
+  "wiki_location": "Boulder, Gilpin, and Grand counties, Colorado, U.S.",
+  "wiki_traversed": "* Paleoindians and Native American game drive complexes",
+  "yol_sapma_m": 0
+ },
+ "osm-11838887785": {
+  "arada": false,
+  "dem_ft": 5223,
+  "ft": 5217,
+  "ilce": "Glacier County",
+  "kasaba": [
+   {
+    "ad": "Snowslip",
+    "mi": 6,
+    "st": "MT",
+    "yon": 229
+   }
+  ],
+  "m": 1590,
+  "osm_m": 1590,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5213,
+  "wiki_location": "Glacier County, Montana, U.S.",
+  "wiki_traversed": ", BNSF Railway, and Amtrak ''Empire Builder''",
+  "yol_sapma_m": 4
+ },
+ "osm-1209890492": {
+  "arada": false,
+  "dem_ft": 8255,
+  "ft": 8262,
+  "ilce": "Teton County",
+  "kasaba": [
+   {
+    "ad": "West Yellowstone",
+    "mi": 38,
+    "st": "MT",
+    "yon": 309
+   }
+  ],
+  "m": 2518,
+  "osm_m": 2522,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8262,
+  "wiki_location": "Teton County, Wyoming, United States",
+  "wiki_traversed": "U.S. Route 191",
+  "yol_sapma_m": 2
+ },
+ "osm-12121199948": {
+  "arada": false,
+  "dem_ft": 4960,
+  "ft": 4957,
+  "ilce": "Inyo County",
+  "kasaba": [],
+  "m": 1511,
+  "osm_m": 1511,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": null
+ },
+ "osm-123064732": {
+  "arada": false,
+  "dem_ft": 6593,
+  "ft": 6581,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Wrightwood",
+    "mi": 10,
+    "st": "CA",
+    "yon": 104
+   }
+  ],
+  "m": 2006,
+  "osm_m": 2006,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-12449827202": {
+  "arada": true,
+  "dem_ft": 3101,
+  "ft": 3120,
+  "ilce": "Union County",
+  "kasaba": [
+   {
+    "ad": "Blairsville",
+    "mi": 13,
+    "st": "GA",
+    "yon": 348
+   },
+   {
+    "ad": "Cleveland",
+    "mi": 19,
+    "st": "GA",
+    "yon": 134
+   }
+  ],
+  "m": 951,
+  "osm_m": 951,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Union and Lumpkin counties, Georgia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-1248919282": {
+  "arada": false,
+  "dem_ft": 8525,
+  "ft": 8524,
+  "ilce": "Park County",
+  "kasaba": [],
+  "m": 2598,
+  "osm_m": 2600,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8524,
+  "wiki_location": "Park County, Wyoming, United States",
+  "wiki_traversed": "| location = Park County, Wyoming, United States",
+  "yol_sapma_m": null
+ },
+ "osm-12618669871": {
+  "arada": true,
+  "dem_ft": 7718,
+  "ft": 7723,
+  "ilce": "White Pine County",
+  "kasaba": [
+   {
+    "ad": "Ely",
+    "mi": 22,
+    "st": "NV",
+    "yon": 320
+   },
+   {
+    "ad": "Baker Township",
+    "mi": 35,
+    "st": "NV",
+    "yon": 73
+   }
+  ],
+  "m": 2354,
+  "osm_m": 2354,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-127025215": {
+  "arada": true,
+  "dem_ft": 8706,
+  "ft": 8707,
+  "ilce": "Blaine County",
+  "kasaba": [
+   {
+    "ad": "Ketchum",
+    "mi": 30,
+    "st": "ID",
+    "yon": 127
+   },
+   {
+    "ad": "Stanley",
+    "mi": 32,
+    "st": "ID",
+    "yon": 335
+   }
+  ],
+  "m": 2654,
+  "osm_m": 2654,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8701,
+  "wiki_location": "Blaine County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-127294714": {
+  "arada": true,
+  "dem_ft": 4245,
+  "ft": 4242,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Avimor",
+    "mi": 6,
+    "st": "ID",
+    "yon": 185
+   },
+   {
+    "ad": "Horseshoe Bend",
+    "mi": 7,
+    "st": "ID",
+    "yon": 22
+   }
+  ],
+  "m": 1293,
+  "osm_m": 1293,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4242,
+  "wiki_location": "Boise County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-128638394": {
+  "arada": true,
+  "dem_ft": 7165,
+  "ft": 7162,
+  "ilce": "Custer County",
+  "kasaba": [
+   {
+    "ad": "Challis",
+    "mi": 24,
+    "st": "ID",
+    "yon": 326
+   },
+   {
+    "ad": "Mackay",
+    "mi": 30,
+    "st": "ID",
+    "yon": 141
+   }
+  ],
+  "m": 2183,
+  "osm_m": 2183,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7161,
+  "wiki_location": "Custer County, Idaho, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-130324807": {
+  "arada": false,
+  "dem_ft": 7681,
+  "ft": 7684,
+  "ilce": "Beaverhead County",
+  "kasaba": [
+   {
+    "ad": "Leadore",
+    "mi": 14,
+    "st": "ID",
+    "yon": 205
+   }
+  ],
+  "m": 2342,
+  "osm_m": 2342,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7684,
+  "wiki_location": "Lemhi County, Idaho / Beaverhead County, Montana, United States",
+  "wiki_traversed": ",",
+  "yol_sapma_m": 0
+ },
+ "osm-1334790141": {
+  "arada": false,
+  "dem_ft": 8275,
+  "diger": {
+   "ft": 8205,
+   "kaynak": "wikipedia"
+  },
+  "ft": 8268,
+  "ilce": "Garfield County",
+  "kasaba": [
+   {
+    "ad": "Fruita",
+    "mi": 40,
+    "st": "CO",
+    "yon": 173
+   }
+  ],
+  "m": 2520,
+  "osm_m": 2520,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8205,
+  "wiki_location": "Garfield County, Colorado, United States",
+  "wiki_traversed": "State Highway 139",
+  "yol_sapma_m": 0
+ },
+ "osm-13455791093": {
+  "arada": true,
+  "dem_ft": 4252,
+  "diger": {
+   "ft": 3777,
+   "kaynak": "wikipedia"
+  },
+  "ft": 4259,
+  "ilce": "San Bernardino County",
+  "kasaba": [
+   {
+    "ad": "Oak Hills",
+    "mi": 14,
+    "st": "CA",
+    "yon": 54
+   },
+   {
+    "ad": "Rialto",
+    "mi": 22,
+    "st": "CA",
+    "yon": 167
+   }
+  ],
+  "m": 1298,
+  "osm_m": 1298,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3777,
+  "wiki_location": "San Bernardino County, California, United States",
+  "wiki_traversed": "''(from 1926-1979)''<!-- DO NOT CHANGE IT TO \"1926-PRESENT\". US 66 WAS TRUNCATED TO KINGMAN, ARIZONA IN 1979. --> ''(until 1974)'' ''(until 1979)'' Union Pacific Railroad/BNSF Railway/Amtrak ''(indirectly)''",
+  "yol_sapma_m": 0
+ },
+ "osm-139349436": {
+  "arada": false,
+  "dem_ft": 5594,
+  "ft": 5614,
+  "ilce": "Lincoln County",
+  "kasaba": [
+   {
+    "ad": "Alamo Township",
+    "mi": 9,
+    "st": "NV",
+    "yon": 82
+   }
+  ],
+  "m": 1711,
+  "osm_m": 1711,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Crystal Springs",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-141031760": {
+  "arada": true,
+  "dem_ft": 5659,
+  "diger": {
+   "ft": 6710,
+   "kaynak": "wikipedia"
+  },
+  "ft": 5636,
+  "ilce": "Nevada County",
+  "kasaba": [
+   {
+    "ad": "Kingvale",
+    "mi": 10,
+    "st": "CA",
+    "yon": 91
+   },
+   {
+    "ad": "Colfax",
+    "mi": 27,
+    "st": "CA",
+    "yon": 230
+   }
+  ],
+  "m": 1718,
+  "osm_m": 1718,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 6710,
+  "wiki_location": "Sierra County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-142367453": {
+  "arada": false,
+  "dem_ft": 4987,
+  "ft": 4977,
+  "ilce": "Hidalgo County",
+  "kasaba": [],
+  "m": 1517,
+  "osm_m": 1517,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": null
+ },
+ "osm-1448592327": {
+  "arada": false,
+  "dem_ft": 10029,
+  "diger": {
+   "ft": 10052,
+   "kaynak": "osm"
+  },
+  "ft": 10031,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Fairplay",
+    "mi": 4,
+    "st": "CO",
+    "yon": 219
+   },
+   {
+    "ad": "Blue River",
+    "mi": 22,
+    "st": "CO",
+    "yon": 341
+   }
+  ],
+  "m": 3057,
+  "osm_m": 3064,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10031,
+  "wiki_location": "Park County, Colorado, United States",
+  "wiki_traversed": "U.S. Highway 285",
+  "yol_sapma_m": 0
+ },
+ "osm-150955112": {
+  "arada": false,
+  "dem_ft": 3420,
+  "ft": 3428,
+  "ilce": "Idaho County",
+  "kasaba": [
+   {
+    "ad": "White Bird",
+    "mi": 9,
+    "st": "ID",
+    "yon": 131
+   },
+   {
+    "ad": "Cottonwood",
+    "mi": 38,
+    "st": "ID",
+    "yon": 360
+   }
+  ],
+  "m": 1045,
+  "osm_m": 1045,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-154303511": {
+  "arada": true,
+  "dem_ft": 1848,
+  "ft": 1844,
+  "ilce": "Smyth County",
+  "kasaba": [
+   {
+    "ad": "Saltville",
+    "mi": 3,
+    "st": "VA",
+    "yon": 141
+   },
+   {
+    "ad": "Lebanon",
+    "mi": 25,
+    "st": "VA",
+    "yon": 271
+   }
+  ],
+  "m": 562,
+  "osm_m": 562,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-156494494": {
+  "arada": true,
+  "dem_ft": 10853,
+  "ft": 10846,
+  "ilce": "Albany County",
+  "kasaba": [
+   {
+    "ad": "Centennial",
+    "mi": 13,
+    "st": "WY",
+    "yon": 109
+   },
+   {
+    "ad": "Saratoga",
+    "mi": 36,
+    "st": "WY",
+    "yon": 286
+   }
+  ],
+  "m": 3306,
+  "osm_m": 3306,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-157611966": {
+  "arada": true,
+  "dem_ft": 1767,
+  "diger": {
+   "ft": 5843,
+   "kaynak": "wikipedia"
+  },
+  "ft": 1781,
+  "ilce": "Augusta County",
+  "kasaba": [
+   {
+    "ad": "Churchville",
+    "mi": 6,
+    "st": "VA",
+    "yon": 58
+   },
+   {
+    "ad": "Craigsville",
+    "mi": 12,
+    "st": "VA",
+    "yon": 227
+   }
+  ],
+  "m": 543,
+  "osm_m": 543,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5843,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-1636962720": {
+  "arada": true,
+  "dem_ft": 4654,
+  "ft": 4710,
+  "ilce": "Shoshone County",
+  "kasaba": [
+   {
+    "ad": "Mullan",
+    "mi": 5,
+    "st": "ID",
+    "yon": 280
+   },
+   {
+    "ad": "Saltese",
+    "mi": 21,
+    "st": "MT",
+    "yon": 110
+   }
+  ],
+  "m": 1436,
+  "osm_m": 1436,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4710,
+  "wiki_location": "Shoshone County, Idaho / Mineral County, Montana, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-1646631936": {
+  "arada": false,
+  "dem_ft": 7050,
+  "ft": 7037,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Stanley",
+    "mi": 25,
+    "st": "ID",
+    "yon": 113
+   }
+  ],
+  "m": 2145,
+  "osm_m": 2145,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7037,
+  "wiki_location": "Boise County / Custer County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-1647528956": {
+  "arada": true,
+  "dem_ft": 7268,
+  "ft": 7264,
+  "ilce": "Beaverhead County",
+  "kasaba": [
+   {
+    "ad": "Darby",
+    "mi": 32,
+    "st": "MT",
+    "yon": 333
+   },
+   {
+    "ad": "Salmon",
+    "mi": 48,
+    "st": "ID",
+    "yon": 176
+   }
+  ],
+  "m": 2214,
+  "osm_m": 2214,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7251,
+  "wiki_location": "Lemhi County, Idaho / Beaverhead County, Montana, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-169336336": {
+  "arada": false,
+  "dem_ft": 4083,
+  "ft": 4075,
+  "ilce": "Avery County",
+  "kasaba": [
+   {
+    "ad": "Linville",
+    "mi": 4,
+    "st": "NC",
+    "yon": 253
+   },
+   {
+    "ad": "Seven Devils",
+    "mi": 10,
+    "st": "NC",
+    "yon": 8
+   }
+  ],
+  "m": 1242,
+  "osm_m": 1242,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4075,
+  "wiki_location": "",
+  "wiki_traversed": "Blue Ridge Parkway",
+  "yol_sapma_m": 0
+ },
+ "osm-175602687": {
+  "arada": false,
+  "dem_ft": 3166,
+  "ft": 3169,
+  "ilce": "Pima County",
+  "kasaba": [
+   {
+    "ad": "Tucson Estates",
+    "mi": 7,
+    "st": "AZ",
+    "yon": 194
+   },
+   {
+    "ad": "Flowing Wells",
+    "mi": 11,
+    "st": "AZ",
+    "yon": 51
+   }
+  ],
+  "m": 966,
+  "osm_m": 966,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3169,
+  "wiki_location": "",
+  "wiki_traversed": "Gates Pass Road",
+  "yol_sapma_m": 0
+ },
+ "osm-176412755": {
+  "arada": true,
+  "dem_ft": 9015,
+  "ft": 9010,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Poncha Springs",
+    "mi": 11,
+    "st": "CO",
+    "yon": 351
+   },
+   {
+    "ad": "Bonanza",
+    "mi": 29,
+    "st": "CO",
+    "yon": 199
+   }
+  ],
+  "m": 2746,
+  "osm_m": 2746,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9010,
+  "wiki_location": "Chaffee / Saguache counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-176584320": {
+  "arada": true,
+  "dem_ft": 9790,
+  "ft": 9843,
+  "ilce": "Clear Creek County",
+  "kasaba": [
+   {
+    "ad": "Blue Valley",
+    "mi": 2,
+    "st": "CO",
+    "yon": 319
+   },
+   {
+    "ad": "Upper Witter Gulch",
+    "mi": 4,
+    "st": "CO",
+    "yon": 117
+   }
+  ],
+  "m": 3000,
+  "osm_m": 3000,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 1
+ },
+ "osm-176641915": {
+  "arada": true,
+  "dem_ft": 8581,
+  "ft": 8579,
+  "ilce": "Custer County",
+  "kasaba": [
+   {
+    "ad": "Westcliffe",
+    "mi": 16,
+    "st": "CO",
+    "yon": 331
+   },
+   {
+    "ad": "Vigil and Saint Vrain",
+    "mi": 38,
+    "st": "CO",
+    "yon": 120
+   }
+  ],
+  "m": 2615,
+  "osm_m": 2615,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8579,
+  "wiki_location": "Custer and Huerfano counties, Colorado",
+  "wiki_traversed": "Colorado State Highway 69",
+  "yol_sapma_m": 1
+ },
+ "osm-177131456": {
+  "arada": false,
+  "dem_ft": 12026,
+  "ft": 12034,
+  "ilce": "Gunnison County",
+  "kasaba": [
+   {
+    "ad": "Pitkin",
+    "mi": 11,
+    "st": "CO",
+    "yon": 197
+   }
+  ],
+  "m": 3668,
+  "osm_m": 3662,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 12034,
+  "wiki_location": "Gunnison County, Colorado, U.S.",
+  "wiki_traversed": "Forest Road 765",
+  "yol_sapma_m": 0
+ },
+ "osm-177153229": {
+  "arada": true,
+  "dem_ft": 11312,
+  "ft": 11316,
+  "ilce": "Grand County",
+  "kasaba": [
+   {
+    "ad": "Winter Park",
+    "mi": 11,
+    "st": "CO",
+    "yon": 6
+   },
+   {
+    "ad": "Empire",
+    "mi": 13,
+    "st": "CO",
+    "yon": 118
+   }
+  ],
+  "m": 3449,
+  "osm_m": 3449,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11307,
+  "wiki_location": "Clear Creek / Grand counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177158587": {
+  "arada": true,
+  "dem_ft": 11369,
+  "ft": 11530,
+  "ilce": "Hinsdale County",
+  "kasaba": [
+   {
+    "ad": "Lake City",
+    "mi": 11,
+    "st": "CO",
+    "yon": 303
+   },
+   {
+    "ad": "the City of Creede",
+    "mi": 41,
+    "st": "CO",
+    "yon": 120
+   }
+  ],
+  "kontrol": true,
+  "m": 3514,
+  "osm_m": 3514,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11530,
+  "wiki_location": "Hinsdale County, Colorado",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177174447": {
+  "arada": true,
+  "dem_ft": 9988,
+  "ft": 10007,
+  "ilce": "Gunnison County",
+  "kasaba": [
+   {
+    "ad": "Crested Butte",
+    "mi": 8,
+    "st": "CO",
+    "yon": 77
+   },
+   {
+    "ad": "Paonia",
+    "mi": 39,
+    "st": "CO",
+    "yon": 274
+   }
+  ],
+  "m": 3050,
+  "osm_m": 3050,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10007,
+  "wiki_location": "Gunnison County, Colorado, United States",
+  "wiki_traversed": "Gunnison County Road 12",
+  "yol_sapma_m": 0
+ },
+ "osm-177185677": {
+  "arada": false,
+  "dem_ft": 9386,
+  "ft": 9380,
+  "ilce": "Huerfano County",
+  "kasaba": [
+   {
+    "ad": "La Veta",
+    "mi": 17,
+    "st": "CO",
+    "yon": 123
+   },
+   {
+    "ad": "Blanca",
+    "mi": 24,
+    "st": "CO",
+    "yon": 231
+   }
+  ],
+  "m": 2859,
+  "osm_m": 2865,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9380,
+  "wiki_location": "Colorado, United States",
+  "wiki_traversed": "Pass Creek Road",
+  "yol_sapma_m": 0
+ },
+ "osm-177192828": {
+  "arada": false,
+  "dem_ft": 12120,
+  "ft": 12119,
+  "ilce": "Chaffee County",
+  "kasaba": [
+   {
+    "ad": "Buena Vista",
+    "mi": 20,
+    "st": "CO",
+    "yon": 88
+   }
+  ],
+  "m": 3694,
+  "osm_m": 3696,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 12119,
+  "wiki_location": "Chaffee–Gunnison counties, Colorado, U.S.",
+  "wiki_traversed": "Chaffee County Road 306 Gunnison County Road 209",
+  "yol_sapma_m": 0
+ },
+ "osm-177240597": {
+  "arada": false,
+  "dem_ft": 9556,
+  "diger": {
+   "ft": 9426,
+   "kaynak": "wikipedia"
+  },
+  "ft": 9573,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Steamboat Springs",
+    "mi": 23,
+    "st": "CO",
+    "yon": 299
+   },
+   {
+    "ad": "Kremmling",
+    "mi": 34,
+    "st": "CO",
+    "yon": 151
+   }
+  ],
+  "m": 2918,
+  "osm_m": 2918,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9426,
+  "wiki_location": "Jackson / Grand counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-177259338": {
+  "arada": false,
+  "dem_ft": 10280,
+  "ft": 10276,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Walden",
+    "mi": 32,
+    "st": "CO",
+    "yon": 306
+   }
+  ],
+  "m": 3132,
+  "osm_m": 3132,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10276,
+  "wiki_location": "Jackson / Larimer counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177267399": {
+  "arada": false,
+  "dem_ft": 9616,
+  "ft": 9682,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Granby",
+    "mi": 27,
+    "st": "CO",
+    "yon": 155
+   }
+  ],
+  "m": 2951,
+  "osm_m": 2951,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9683,
+  "wiki_location": "Grand / Jackson counties, Colorado, United States",
+  "wiki_traversed": "State Highway 125",
+  "yol_sapma_m": 0
+ },
+ "osm-177267937": {
+  "arada": true,
+  "dem_ft": 8703,
+  "ft": 8772,
+  "ilce": "Grand County",
+  "kasaba": [
+   {
+    "ad": "Steamboat Springs",
+    "mi": 26,
+    "st": "CO",
+    "yon": 300
+   },
+   {
+    "ad": "Kremmling",
+    "mi": 28,
+    "st": "CO",
+    "yon": 154
+   }
+  ],
+  "m": 2674,
+  "osm_m": 2674,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8772,
+  "wiki_location": "Grand / Jackson counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177342013": {
+  "arada": true,
+  "dem_ft": 11318,
+  "ft": 11318,
+  "ilce": "Lake County",
+  "kasaba": [
+   {
+    "ad": "Leadville",
+    "mi": 12,
+    "st": "CO",
+    "yon": 214
+   },
+   {
+    "ad": "Frisco",
+    "mi": 18,
+    "st": "CO",
+    "yon": 19
+   }
+  ],
+  "m": 3450,
+  "osm_m": 3450,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11318,
+  "wiki_location": "Lake County, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177472947": {
+  "arada": true,
+  "dem_ft": 9931,
+  "diger": {
+   "ft": 9995,
+   "kaynak": "wikipedia"
+  },
+  "ft": 9941,
+  "ilce": "Las Animas County",
+  "kasaba": [
+   {
+    "ad": "Cuchara",
+    "mi": 6,
+    "st": "CO",
+    "yon": 338
+   },
+   {
+    "ad": "Cokedale",
+    "mi": 35,
+    "st": "CO",
+    "yon": 116
+   }
+  ],
+  "m": 3030,
+  "osm_m": 3030,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9995,
+  "wiki_location": "Las Animas / Huerfano counties, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177483419": {
+  "arada": true,
+  "dem_ft": 11261,
+  "ft": 11253,
+  "ilce": "Huerfano County",
+  "kasaba": [
+   {
+    "ad": "Cuchara",
+    "mi": 12,
+    "st": "CO",
+    "yon": 296
+   },
+   {
+    "ad": "Aguilar",
+    "mi": 29,
+    "st": "CO",
+    "yon": 79
+   }
+  ],
+  "m": 3430,
+  "osm_m": 3430,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177588687": {
+  "arada": true,
+  "dem_ft": 7957,
+  "diger": {
+   "ft": 8042,
+   "kaynak": "wikipedia"
+  },
+  "ft": 8005,
+  "ilce": "Montrose County",
+  "kasaba": [
+   {
+    "ad": "Montrose",
+    "mi": 14,
+    "st": "CO",
+    "yon": 284
+   },
+   {
+    "ad": "Lake City",
+    "mi": 60,
+    "st": "CO",
+    "yon": 148
+   }
+  ],
+  "m": 2440,
+  "osm_m": 2440,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8042,
+  "wiki_location": "Montrose County, Colorado, United States",
+  "wiki_traversed": "U.S. Route 50",
+  "yol_sapma_m": 0
+ },
+ "osm-177772576": {
+  "arada": true,
+  "dem_ft": 8757,
+  "ft": 8755,
+  "ilce": "Pitkin County",
+  "kasaba": [
+   {
+    "ad": "Redstone",
+    "mi": 9,
+    "st": "CO",
+    "yon": 27
+   },
+   {
+    "ad": "Paonia",
+    "mi": 33,
+    "st": "CO",
+    "yon": 224
+   }
+  ],
+  "m": 2669,
+  "osm_m": 2670,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8755,
+  "wiki_location": "Gunnison / Pitkin counties, Colorado, U.S.",
+  "wiki_traversed": "State Highway 133",
+  "yol_sapma_m": 0
+ },
+ "osm-177785170": {
+  "arada": false,
+  "dem_ft": 11971,
+  "ft": 11926,
+  "ilce": "Pitkin County",
+  "kasaba": [
+   {
+    "ad": "Basalt",
+    "mi": 46,
+    "st": "CO",
+    "yon": 284
+   }
+  ],
+  "m": 3635,
+  "osm_m": 3635,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 1374
+ },
+ "osm-177802838": {
+  "arada": true,
+  "dem_ft": 11530,
+  "ft": 11539,
+  "ilce": "Summit County",
+  "kasaba": [
+   {
+    "ad": "Alma",
+    "mi": 6,
+    "st": "CO",
+    "yon": 183
+   },
+   {
+    "ad": "Blue River",
+    "mi": 7,
+    "st": "CO",
+    "yon": 13
+   }
+  ],
+  "m": 3517,
+  "osm_m": 3517,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11542,
+  "wiki_location": "Park / Summit counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-177962696": {
+  "arada": false,
+  "dem_ft": 9765,
+  "ft": 9764,
+  "ilce": "Rio Blanco County",
+  "kasaba": [
+   {
+    "ad": "Oak Creek",
+    "mi": 20,
+    "st": "CO",
+    "yon": 65
+   }
+  ],
+  "m": 2976,
+  "osm_m": 2976,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9767,
+  "wiki_location": "Rio Blanco County, Colorado",
+  "wiki_traversed": "Rio Blanco County Road 8 (unpaved road)",
+  "yol_sapma_m": 0
+ },
+ "osm-178055960": {
+  "arada": true,
+  "dem_ft": 10643,
+  "ft": 10640,
+  "ilce": "San Juan County",
+  "kasaba": [
+   {
+    "ad": "Silverton",
+    "mi": 14,
+    "st": "CO",
+    "yon": 39
+   },
+   {
+    "ad": "Rico",
+    "mi": 32,
+    "st": "CO",
+    "yon": 267
+   }
+  ],
+  "m": 3243,
+  "osm_m": 3249,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10640,
+  "wiki_location": "San Juan County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-178056150": {
+  "arada": true,
+  "dem_ft": 10906,
+  "ft": 10909,
+  "ilce": "San Juan County",
+  "kasaba": [
+   {
+    "ad": "Silverton",
+    "mi": 7,
+    "st": "CO",
+    "yon": 20
+   },
+   {
+    "ad": "Rico",
+    "mi": 39,
+    "st": "CO",
+    "yon": 260
+   }
+  ],
+  "m": 3325,
+  "osm_m": 3325,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10910,
+  "wiki_location": "San Juan County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-178060898": {
+  "arada": true,
+  "dem_ft": 10153,
+  "ft": 10148,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Saguache",
+    "mi": 31,
+    "st": "CO",
+    "yon": 111
+   },
+   {
+    "ad": "Gunnison",
+    "mi": 39,
+    "st": "CO",
+    "yon": 321
+   }
+  ],
+  "m": 3093,
+  "osm_m": 3093,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10135,
+  "wiki_location": "Saguache County, Colorado, U.S.",
+  "wiki_traversed": "State Highway 114",
+  "yol_sapma_m": 0
+ },
+ "osm-178066856": {
+  "arada": true,
+  "dem_ft": 10250,
+  "ft": 10222,
+  "ilce": "San Miguel County",
+  "kasaba": [
+   {
+    "ad": "Ophir",
+    "mi": 7,
+    "st": "CO",
+    "yon": 53
+   },
+   {
+    "ad": "Rico",
+    "mi": 12,
+    "st": "CO",
+    "yon": 219
+   }
+  ],
+  "m": 3116,
+  "osm_m": 3115,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10222,
+  "wiki_location": "Dolores / San Miguel counties, Colorado, United States",
+  "wiki_traversed": "State Highway 145",
+  "yol_sapma_m": 0
+ },
+ "osm-178112890": {
+  "arada": false,
+  "dem_ft": 11492,
+  "ft": 11483,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Fairplay",
+    "mi": 20,
+    "st": "CO",
+    "yon": 188
+   },
+   {
+    "ad": "Blue River",
+    "mi": 39,
+    "st": "CO",
+    "yon": 297
+   }
+  ],
+  "m": 3500,
+  "osm_m": 3500,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11481,
+  "wiki_location": "Park / Summit counties, Colorado, U.S.",
+  "wiki_traversed": "Boreas Pass Road (unpaved)",
+  "yol_sapma_m": 0
+ },
+ "osm-1833562514": {
+  "arada": false,
+  "dem_ft": 7913,
+  "ft": 7943,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Cucamonga",
+    "mi": 50,
+    "st": "CA",
+    "yon": 148
+   }
+  ],
+  "m": 2421,
+  "osm_m": 2421,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7943,
+  "wiki_location": "Los Angeles County, California",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-1843228624": {
+  "arada": true,
+  "dem_ft": 8035,
+  "ft": 8048,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Cooke City",
+    "mi": 0,
+    "st": "MT",
+    "yon": 178
+   },
+   {
+    "ad": "Red Lodge",
+    "mi": 62,
+    "st": "MT",
+    "yon": 70
+   }
+  ],
+  "m": 2453,
+  "osm_m": 2453,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 1
+ },
+ "osm-194841515": {
+  "arada": true,
+  "dem_ft": 1962,
+  "ft": 1950,
+  "ilce": "Grafton County",
+  "kasaba": [
+   {
+    "ad": "North Woodstock",
+    "mi": 12,
+    "st": "NH",
+    "yon": 183
+   },
+   {
+    "ad": "Bethlehem",
+    "mi": 13,
+    "st": "NH",
+    "yon": 360
+   }
+  ],
+  "m": 594,
+  "osm_m": 594,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1950,
+  "wiki_location": "Franconia / Lincoln, Grafton County, New Hampshire, United States",
+  "wiki_traversed": "Interstate 93, U.S. Route 3",
+  "yol_sapma_m": 0
+ },
+ "osm-204187588": {
+  "arada": true,
+  "dem_ft": 2416,
+  "diger": {
+   "ft": 2448,
+   "kaynak": "osm"
+  },
+  "ft": 2424,
+  "ilce": "Addison County",
+  "kasaba": [
+   {
+    "ad": "Lincoln",
+    "mi": 5,
+    "st": "VT",
+    "yon": 279
+   },
+   {
+    "ad": "Waitsfield",
+    "mi": 10,
+    "st": "VT",
+    "yon": 38
+   }
+  ],
+  "m": 739,
+  "osm_m": 746,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2424,
+  "wiki_location": "Lincoln (Addison County), Vermont, United States",
+  "wiki_traversed": "Lincoln Gap Road",
+  "yol_sapma_m": 0
+ },
+ "osm-204253424": {
+  "arada": true,
+  "dem_ft": 2170,
+  "ft": 2133,
+  "ilce": "Addison County",
+  "kasaba": [
+   {
+    "ad": "Brandon",
+    "mi": 8,
+    "st": "VT",
+    "yon": 245
+   },
+   {
+    "ad": "Rochester",
+    "mi": 10,
+    "st": "VT",
+    "yon": 73
+   }
+  ],
+  "m": 650,
+  "osm_m": 650,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-204284746": {
+  "arada": true,
+  "dem_ft": 2139,
+  "ft": 2144,
+  "ilce": "Addison County",
+  "kasaba": [
+   {
+    "ad": "East Middlebury",
+    "mi": 9,
+    "st": "VT",
+    "yon": 289
+   },
+   {
+    "ad": "Rochester",
+    "mi": 11,
+    "st": "VT",
+    "yon": 120
+   }
+  ],
+  "m": 653,
+  "osm_m": 650,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2144,
+  "wiki_location": "Hancock, Addison County, Vermont, United States",
+  "wiki_traversed": "25px Vermont Route 125",
+  "yol_sapma_m": 1
+ },
+ "osm-204597109": {
+  "arada": true,
+  "dem_ft": 2371,
+  "ft": 2375,
+  "ilce": "Chittenden County",
+  "kasaba": [
+   {
+    "ad": "Hanksville",
+    "mi": 5,
+    "st": "VT",
+    "yon": 332
+   },
+   {
+    "ad": "Waitsfield",
+    "mi": 7,
+    "st": "VT",
+    "yon": 108
+   }
+  ],
+  "m": 724,
+  "osm_m": 720,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2375,
+  "wiki_location": "Buels Gore, Chittenden County, Vermont, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-204656201": {
+  "arada": true,
+  "dem_ft": 2164,
+  "diger": {
+   "ft": 2215,
+   "kaynak": "osm"
+  },
+  "ft": 2165,
+  "ilce": "Lamoille County",
+  "kasaba": [
+   {
+    "ad": "Jeffersonville",
+    "mi": 8,
+    "st": "VT",
+    "yon": 345
+   },
+   {
+    "ad": "Stowe",
+    "mi": 10,
+    "st": "VT",
+    "yon": 139
+   }
+  ],
+  "m": 660,
+  "osm_m": 675,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2165,
+  "wiki_location": "Cambridge, Lamoille County, Vermont, U.S.",
+  "wiki_traversed": "25px Vermont Route 108",
+  "yol_sapma_m": 0
+ },
+ "osm-2146868986": {
+  "arada": true,
+  "dem_ft": 4820,
+  "ft": 4817,
+  "ilce": "Linn County",
+  "kasaba": [
+   {
+    "ad": "Camp Sherman",
+    "mi": 14,
+    "st": "OR",
+    "yon": 80
+   },
+   {
+    "ad": "Idanha",
+    "mi": 33,
+    "st": "OR",
+    "yon": 329
+   }
+  ],
+  "m": 1468,
+  "osm_m": 1468,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4817,
+  "wiki_location": "Jefferson – Linn counties, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-2261554739": {
+  "arada": false,
+  "dem_ft": 10104,
+  "ft": 10066,
+  "ilce": "Gunnison County",
+  "kasaba": [
+   {
+    "ad": "Crested Butte",
+    "mi": 9,
+    "st": "CO",
+    "yon": 71
+   }
+  ],
+  "m": 3068,
+  "osm_m": 3068,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10065,
+  "wiki_location": "Gunnison County, Colorado, United States",
+  "wiki_traversed": "Gunnison County Road 730 (Unpaved road)",
+  "yol_sapma_m": 0
+ },
+ "osm-2338854015": {
+  "arada": false,
+  "dem_ft": 6666,
+  "diger": {
+   "ft": 6631,
+   "kaynak": "osm"
+  },
+  "ft": 6680,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "Sierra Madre",
+    "mi": 52,
+    "st": "CA",
+    "yon": 221
+   }
+  ],
+  "m": 2036,
+  "osm_m": 2021,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6680,
+  "wiki_location": "Los Angeles County, California",
+  "wiki_traversed": "(closed; at summit)",
+  "yol_sapma_m": 0
+ },
+ "osm-2454879734": {
+  "arada": false,
+  "dem_ft": 2001,
+  "ft": 2028,
+  "ilce": "Cocke County",
+  "kasaba": [
+   {
+    "ad": "Cosby",
+    "mi": 13,
+    "st": "TN",
+    "yon": 282
+   },
+   {
+    "ad": "Maggie Valley",
+    "mi": 32,
+    "st": "NC",
+    "yon": 168
+   }
+  ],
+  "m": 618,
+  "osm_m": 618,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-2454879832": {
+  "arada": false,
+  "dem_ft": 3882,
+  "ft": 3901,
+  "ilce": "Haywood County",
+  "kasaba": [
+   {
+    "ad": "Pittman Center",
+    "mi": 29,
+    "st": "TN",
+    "yon": 284
+   },
+   {
+    "ad": "Maggie Valley",
+    "mi": 37,
+    "st": "NC",
+    "yon": 167
+   }
+  ],
+  "m": 1189,
+  "osm_m": 1189,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-2454879849": {
+  "arada": false,
+  "dem_ft": 5127,
+  "ft": 5128,
+  "ilce": "Swain County",
+  "kasaba": [
+   {
+    "ad": "Wolftown Community",
+    "mi": 15,
+    "st": "NC",
+    "yon": 213
+   },
+   {
+    "ad": "Clyde",
+    "mi": 24,
+    "st": "NC",
+    "yon": 98
+   }
+  ],
+  "m": 1563,
+  "osm_m": 1563,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 1
+ },
+ "osm-2522397112": {
+  "arada": false,
+  "dem_ft": 10173,
+  "ft": 10167,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Saguache",
+    "mi": 26,
+    "st": "CO",
+    "yon": 70
+   }
+  ],
+  "m": 3099,
+  "osm_m": 3099,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10166,
+  "wiki_location": "Saguache County, Colorado, United States",
+  "wiki_traversed": "Saguache County Road 41G (Unpaved road)",
+  "yol_sapma_m": 0
+ },
+ "osm-260639506": {
+  "arada": false,
+  "dem_ft": 8867,
+  "ft": 8858,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "West Yellowstone",
+    "mi": 44,
+    "st": "MT",
+    "yon": 255
+   }
+  ],
+  "m": 2700,
+  "osm_m": 2700,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-26497399": {
+  "arada": true,
+  "dem_ft": 1812,
+  "ft": 1808,
+  "ilce": "Santa Clara County",
+  "kasaba": [
+   {
+    "ad": "Lexington Hills",
+    "mi": 4,
+    "st": "CA",
+    "yon": 335
+   },
+   {
+    "ad": "Scotts Valley",
+    "mi": 8,
+    "st": "CA",
+    "yon": 190
+   }
+  ],
+  "m": 551,
+  "osm_m": 548,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1808,
+  "wiki_location": "Santa Clara and Santa Cruz Counties, California",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-2728938000": {
+  "arada": false,
+  "dem_ft": 7466,
+  "ft": 7484,
+  "ilce": "Lander County",
+  "kasaba": [
+   {
+    "ad": "Austin",
+    "mi": 3,
+    "st": "NV",
+    "yon": 302
+   }
+  ],
+  "m": 2281,
+  "osm_m": 2281,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-2828204542": {
+  "arada": true,
+  "dem_ft": 7184,
+  "ft": 7119,
+  "ilce": "Park County",
+  "kasaba": [
+   {
+    "ad": "Mammoth",
+    "mi": 5,
+    "st": "WY",
+    "yon": 30
+   },
+   {
+    "ad": "West Yellowstone",
+    "mi": 44,
+    "st": "MT",
+    "yon": 225
+   }
+  ],
+  "m": 2170,
+  "osm_m": 2170,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7119,
+  "wiki_location": "Park County, Wyoming, United States",
+  "wiki_traversed": "U.S. Route 89",
+  "yol_sapma_m": 0
+ },
+ "osm-2893596753": {
+  "arada": true,
+  "dem_ft": 3694,
+  "ft": 3694,
+  "ilce": "Macon County",
+  "kasaba": [
+   {
+    "ad": "Franklin",
+    "mi": 12,
+    "st": "NC",
+    "yon": 67
+   },
+   {
+    "ad": "Hayesville",
+    "mi": 23,
+    "st": "NC",
+    "yon": 251
+   }
+  ],
+  "m": 1126,
+  "osm_m": 1126,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-2954866478": {
+  "arada": true,
+  "dem_ft": 1694,
+  "ft": 1631,
+  "ilce": "Bell County",
+  "kasaba": [
+   {
+    "ad": "Middlesborough",
+    "mi": 5,
+    "st": "KY",
+    "yon": 285
+   },
+   {
+    "ad": "Harrogate",
+    "mi": 7,
+    "st": "TN",
+    "yon": 128
+   }
+  ],
+  "m": 497,
+  "osm_m": 497,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1631,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-297629103": {
+  "arada": false,
+  "dem_ft": 4476,
+  "diger": {
+   "ft": 4500,
+   "kaynak": "wikipedia"
+  },
+  "ft": 4469,
+  "ilce": "Lewis County",
+  "kasaba": [
+   {
+    "ad": "Naches",
+    "mi": 39,
+    "st": "WA",
+    "yon": 79
+   }
+  ],
+  "m": 1362,
+  "osm_m": 1362,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4500,
+  "wiki_location": "Lewis / Yakima counties, Washington, U.S.",
+  "wiki_traversed": "U.S. Highway 12",
+  "yol_sapma_m": 0
+ },
+ "osm-3087386549": {
+  "arada": true,
+  "dem_ft": 9729,
+  "ft": 9718,
+  "ilce": "Wasatch County",
+  "kasaba": [
+   {
+    "ad": "Big Cottonwood Canyon Resorts",
+    "mi": 6,
+    "st": "UT",
+    "yon": 278
+   },
+   {
+    "ad": "Interlaken",
+    "mi": 10,
+    "st": "UT",
+    "yon": 137
+   }
+  ],
+  "m": 2962,
+  "osm_m": 2962,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9717,
+  "wiki_location": "Salt Lake / Wasatch counties, Utah, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-3194476279": {
+  "arada": true,
+  "dem_ft": 7336,
+  "ft": 7333,
+  "ilce": "Douglas County",
+  "kasaba": [
+   {
+    "ad": "Round Hill Village",
+    "mi": 3,
+    "st": "NV",
+    "yon": 318
+   },
+   {
+    "ad": "Minden",
+    "mi": 15,
+    "st": "NV",
+    "yon": 95
+   }
+  ],
+  "m": 2235,
+  "osm_m": 2235,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7343,
+  "wiki_location": "Douglas County, Nevada, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-33442857": {
+  "arada": true,
+  "dem_ft": 4161,
+  "ft": 4157,
+  "ilce": "Hood River County",
+  "kasaba": [
+   {
+    "ad": "Government Camp",
+    "mi": 5,
+    "st": "OR",
+    "yon": 292
+   },
+   {
+    "ad": "Dufur",
+    "mi": 38,
+    "st": "OR",
+    "yon": 66
+   }
+  ],
+  "m": 1267,
+  "osm_m": 1267,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4155,
+  "wiki_location": "Clackamas / Hood River counties, Oregon, United States",
+  "wiki_traversed": "and Pacific Crest Trail",
+  "yol_sapma_m": 0
+ },
+ "osm-3357050534": {
+  "arada": true,
+  "dem_ft": 11836,
+  "ft": 11827,
+  "ilce": "Larimer County",
+  "kasaba": [
+   {
+    "ad": "Estes Park",
+    "mi": 24,
+    "st": "CO",
+    "yon": 104
+   },
+   {
+    "ad": "Hot Sulphur Springs",
+    "mi": 49,
+    "st": "CO",
+    "yon": 218
+   }
+  ],
+  "m": 3605,
+  "osm_m": 3605,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Trail Ridge High Point 40.4093 N, 105.7142 W, Elevation: (1991–2020 normals)",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-35416289": {
+  "arada": false,
+  "dem_ft": 5056,
+  "ft": 5046,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Jacksonville",
+    "mi": 28,
+    "st": "OR",
+    "yon": 354
+   }
+  ],
+  "m": 1538,
+  "osm_m": 1538,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-35461713": {
+  "arada": true,
+  "dem_ft": 4310,
+  "ft": 4311,
+  "ilce": "Jackson County",
+  "kasaba": [
+   {
+    "ad": "Ashland",
+    "mi": 22,
+    "st": "OR",
+    "yon": 332
+   },
+   {
+    "ad": "Yreka",
+    "mi": 27,
+    "st": "CA",
+    "yon": 182
+   }
+  ],
+  "m": 1314,
+  "osm_m": 1314,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-357729626": {
+  "arada": false,
+  "dem_ft": 1774,
+  "ft": 1768,
+  "ilce": "Carroll County",
+  "kasaba": [
+   {
+    "ad": "Bartlett",
+    "mi": 4,
+    "st": "NH",
+    "yon": 39
+   }
+  ],
+  "m": 539,
+  "osm_m": 539,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 1
+ },
+ "osm-35831495": {
+  "arada": true,
+  "dem_ft": 3023,
+  "ft": 3015,
+  "ilce": "King County",
+  "kasaba": [
+   {
+    "ad": "North Bend",
+    "mi": 22,
+    "st": "WA",
+    "yon": 285
+   },
+   {
+    "ad": "Cle Elum",
+    "mi": 32,
+    "st": "WA",
+    "yon": 128
+   }
+  ],
+  "m": 919,
+  "osm_m": 919,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3015,
+  "wiki_location": "King / Kittitas counties, Washington, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-358652129": {
+  "arada": false,
+  "dem_ft": 6684,
+  "ft": 6906,
+  "ilce": "Owyhee County",
+  "kasaba": [
+   {
+    "ad": "Jordan Valley",
+    "mi": 26,
+    "st": "OR",
+    "yon": 257
+   },
+   {
+    "ad": "Melba",
+    "mi": 40,
+    "st": "ID",
+    "yon": 22
+   }
+  ],
+  "kontrol": true,
+  "m": 2105,
+  "osm_m": 2105,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358653809": {
+  "arada": false,
+  "dem_ft": 4799,
+  "ft": 4734,
+  "ilce": "Ada County",
+  "kasaba": [
+   {
+    "ad": "Robie Creek",
+    "mi": 7,
+    "st": "ID",
+    "yon": 76
+   },
+   {
+    "ad": "Boise City",
+    "mi": 11,
+    "st": "ID",
+    "yon": 255
+   }
+  ],
+  "m": 1443,
+  "osm_m": 1443,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358657560": {
+  "arada": false,
+  "dem_ft": 6121,
+  "ft": 6118,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Idaho City",
+    "mi": 13,
+    "st": "ID",
+    "yon": 228
+   }
+  ],
+  "m": 1865,
+  "osm_m": 1864,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6118,
+  "wiki_location": "Boise County, Idaho, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-358658339": {
+  "arada": false,
+  "dem_ft": 6103,
+  "ft": 6184,
+  "ilce": "Blaine County",
+  "kasaba": [
+   {
+    "ad": "Hailey",
+    "mi": 12,
+    "st": "ID",
+    "yon": 62
+   },
+   {
+    "ad": "Fairfield",
+    "mi": 23,
+    "st": "ID",
+    "yon": 251
+   }
+  ],
+  "m": 1885,
+  "osm_m": 1885,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358659551": {
+  "arada": false,
+  "dem_ft": 7294,
+  "ft": 7297,
+  "ilce": "Valley County",
+  "kasaba": [
+   {
+    "ad": "Cascade",
+    "mi": 35,
+    "st": "ID",
+    "yon": 247
+   }
+  ],
+  "m": 2224,
+  "osm_m": 2224,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358661550": {
+  "arada": false,
+  "dem_ft": 6287,
+  "ft": 6322,
+  "ilce": "Valley County",
+  "kasaba": [
+   {
+    "ad": "Cascade",
+    "mi": 26,
+    "st": "ID",
+    "yon": 264
+   }
+  ],
+  "m": 1927,
+  "osm_m": 1927,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358661570": {
+  "arada": false,
+  "dem_ft": 7026,
+  "ft": 7011,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Placerville",
+    "mi": 17,
+    "st": "ID",
+    "yon": 248
+   },
+   {
+    "ad": "Lowman",
+    "mi": 24,
+    "st": "ID",
+    "yon": 49
+   }
+  ],
+  "m": 2137,
+  "osm_m": 2137,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358663048": {
+  "arada": false,
+  "dem_ft": 4686,
+  "ft": 4682,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Robie Creek",
+    "mi": 8,
+    "st": "ID",
+    "yon": 166
+   },
+   {
+    "ad": "Idaho City",
+    "mi": 18,
+    "st": "ID",
+    "yon": 52
+   }
+  ],
+  "m": 1427,
+  "osm_m": 1427,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358663060": {
+  "arada": false,
+  "dem_ft": 6893,
+  "ft": 6883,
+  "ilce": "Camas County",
+  "kasaba": [
+   {
+    "ad": "Fairfield",
+    "mi": 14,
+    "st": "ID",
+    "yon": 180
+   }
+  ],
+  "m": 2098,
+  "osm_m": 2098,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358663083": {
+  "arada": false,
+  "dem_ft": 4480,
+  "ft": 4524,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Robie Creek",
+    "mi": 6,
+    "st": "ID",
+    "yon": 141
+   },
+   {
+    "ad": "Garden City",
+    "mi": 37,
+    "st": "ID",
+    "yon": 253
+   }
+  ],
+  "m": 1379,
+  "osm_m": 1379,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358663249": {
+  "arada": true,
+  "dem_ft": 3066,
+  "diger": {
+   "ft": 3425,
+   "kaynak": "osm"
+  },
+  "ft": 3081,
+  "ilce": "Kootenai County",
+  "kasaba": [
+   {
+    "ad": "Fernan Lake Village",
+    "mi": 13,
+    "st": "ID",
+    "yon": 288
+   },
+   {
+    "ad": "Pinehurst",
+    "mi": 18,
+    "st": "ID",
+    "yon": 114
+   }
+  ],
+  "m": 939,
+  "osm_m": 1044,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3081,
+  "wiki_location": "Kootenai County, Idaho, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-358663689": {
+  "arada": false,
+  "dem_ft": 5760,
+  "ft": 5814,
+  "ilce": "Boise County",
+  "kasaba": [
+   {
+    "ad": "Idaho City",
+    "mi": 9,
+    "st": "ID",
+    "yon": 291
+   }
+  ],
+  "m": 1772,
+  "osm_m": 1772,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-358795151": {
+  "arada": true,
+  "dem_ft": 3647,
+  "ft": 3681,
+  "ilce": "San Diego County",
+  "kasaba": [
+   {
+    "ad": "San Jose Del Valle",
+    "mi": 7,
+    "st": "CA",
+    "yon": 321
+   },
+   {
+    "ad": "Valle De San Felipe",
+    "mi": 8,
+    "st": "CA",
+    "yon": 141
+   }
+  ],
+  "m": 1122,
+  "osm_m": 1122,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-358802553": {
+  "arada": true,
+  "dem_ft": 8042,
+  "ft": 8084,
+  "ilce": "Alpine County",
+  "kasaba": [
+   {
+    "ad": "Bear Valley",
+    "mi": 11,
+    "st": "CA",
+    "yon": 248
+   },
+   {
+    "ad": "East Fork Township",
+    "mi": 48,
+    "st": "NV",
+    "yon": 18
+   }
+  ],
+  "m": 2464,
+  "osm_m": 2464,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-359214962": {
+  "arada": true,
+  "dem_ft": 5201,
+  "ft": 5220,
+  "ilce": "Lassen County",
+  "kasaba": [
+   {
+    "ad": "Chilcoot-Vinton",
+    "mi": 2,
+    "st": "CA",
+    "yon": 308
+   },
+   {
+    "ad": "Cold Springs",
+    "mi": 15,
+    "st": "NV",
+    "yon": 135
+   }
+  ],
+  "m": 1591,
+  "osm_m": 1591,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5221,
+  "wiki_location": "Plumas County",
+  "wiki_traversed": "Feather River Route",
+  "yol_sapma_m": 0
+ },
+ "osm-36224443": {
+  "arada": false,
+  "dem_ft": 3364,
+  "ft": 3363,
+  "ilce": "Wasco County",
+  "kasaba": [
+   {
+    "ad": "Shaniko",
+    "mi": 17,
+    "st": "OR",
+    "yon": 84
+   },
+   {
+    "ad": "Maupin",
+    "mi": 18,
+    "st": "OR",
+    "yon": 340
+   }
+  ],
+  "m": 1025,
+  "osm_m": 1025,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3360,
+  "wiki_location": "Wasco County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-3733811902": {
+  "arada": false,
+  "dem_ft": 3140,
+  "ft": 3150,
+  "ilce": "Clark County",
+  "kasaba": [
+   {
+    "ad": "Indian Springs",
+    "mi": 4,
+    "st": "NV",
+    "yon": 268
+   },
+   {
+    "ad": "Las Vegas",
+    "mi": 33,
+    "st": "NV",
+    "yon": 133
+   }
+  ],
+  "m": 960,
+  "osm_m": 960,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Indian Springs, Clark County, Nevada, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-374831881": {
+  "arada": false,
+  "dem_ft": 3133,
+  "ft": 3166,
+  "ilce": "Graham County",
+  "kasaba": [
+   {
+    "ad": "Robbinsville",
+    "mi": 8,
+    "st": "NC",
+    "yon": 244
+   }
+  ],
+  "m": 965,
+  "osm_m": 965,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-3767982428": {
+  "arada": true,
+  "dem_ft": 8331,
+  "ft": 8314,
+  "ilce": "Alpine County",
+  "kasaba": [
+   {
+    "ad": "Topaz",
+    "mi": 13,
+    "st": "CA",
+    "yon": 117
+   },
+   {
+    "ad": "South Lake Tahoe",
+    "mi": 42,
+    "st": "CA",
+    "yon": 311
+   }
+  ],
+  "m": 2534,
+  "osm_m": 2534,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8314,
+  "wiki_location": "Alpine County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-3774025482": {
+  "arada": false,
+  "dem_ft": 4334,
+  "ft": 4334,
+  "ilce": "Skamania County",
+  "kasaba": [],
+  "m": 1321,
+  "osm_m": 1321,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4350,
+  "wiki_location": "Skamania County, Washington, U.S.",
+  "wiki_traversed": "U.S. Forest Route 23",
+  "yol_sapma_m": null
+ },
+ "osm-3783910761": {
+  "arada": false,
+  "dem_ft": 10705,
+  "ft": 10705,
+  "ilce": "Gunnison County",
+  "kasaba": [
+   {
+    "ad": "Crested Butte",
+    "mi": 15,
+    "st": "CO",
+    "yon": 159
+   }
+  ],
+  "m": 3263,
+  "osm_m": 3263,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10707,
+  "wiki_location": "Gunnison County, Colorado, U.S.",
+  "wiki_traversed": "Unimproved road",
+  "yol_sapma_m": 0
+ },
+ "osm-3842011748": {
+  "arada": false,
+  "dem_ft": 9179,
+  "ft": 9177,
+  "ilce": "Fresno County",
+  "kasaba": [
+   {
+    "ad": "Big Tree",
+    "mi": 90,
+    "st": "CA",
+    "yon": 299
+   }
+  ],
+  "m": 2797,
+  "osm_m": 2797,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-3846578163": {
+  "arada": false,
+  "dem_ft": 10520,
+  "ft": 10515,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Cathedral",
+    "mi": 7,
+    "st": "CO",
+    "yon": 278
+   }
+  ],
+  "m": 3205,
+  "osm_m": 3205,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10509,
+  "wiki_location": "Saguache County, Colorado, United States",
+  "wiki_traversed": "Forest Road 788 (Unpaved road)",
+  "yol_sapma_m": 0
+ },
+ "osm-38770755": {
+  "arada": true,
+  "dem_ft": 4727,
+  "ft": 4731,
+  "ilce": "Wheeler County",
+  "kasaba": [
+   {
+    "ad": "Mitchell",
+    "mi": 16,
+    "st": "OR",
+    "yon": 67
+   },
+   {
+    "ad": "Prineville",
+    "mi": 33,
+    "st": "OR",
+    "yon": 239
+   }
+  ],
+  "m": 1442,
+  "osm_m": 1439,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4731,
+  "wiki_location": "Crook / Wheeler counties, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-3892471162": {
+  "arada": false,
+  "dem_ft": 9402,
+  "ft": 9658,
+  "ilce": "Teton County",
+  "kasaba": [
+   {
+    "ad": "Dubois",
+    "mi": 31,
+    "st": "WY",
+    "yon": 126
+   }
+  ],
+  "kontrol": true,
+  "m": 2944,
+  "osm_m": 2944,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9658,
+  "wiki_location": "Teton County, Wyoming, U.S.",
+  "wiki_traversed": "/ <!--U.S. Highway 287/U.S. Highway 26-->",
+  "yol_sapma_m": 0
+ },
+ "osm-39287729": {
+  "arada": false,
+  "dem_ft": 5815,
+  "ft": 5817,
+  "ilce": "Klamath County",
+  "kasaba": [
+   {
+    "ad": "La Pine",
+    "mi": 49,
+    "st": "OR",
+    "yon": 51
+   }
+  ],
+  "m": 1773,
+  "osm_m": 1773,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-3980483922": {
+  "arada": false,
+  "dem_ft": 3169,
+  "ft": 3176,
+  "ilce": "Lumpkin County",
+  "kasaba": [
+   {
+    "ad": "Dahlonega",
+    "mi": 14,
+    "st": "GA",
+    "yon": 175
+   },
+   {
+    "ad": "Blairsville",
+    "mi": 23,
+    "st": "GA",
+    "yon": 11
+   }
+  ],
+  "m": 968,
+  "osm_m": 968,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-40448496": {
+  "arada": false,
+  "dem_ft": 7053,
+  "ft": 7054,
+  "ilce": "Lemhi County",
+  "kasaba": [
+   {
+    "ad": "Salmon",
+    "mi": 42,
+    "st": "ID",
+    "yon": 186
+   }
+  ],
+  "m": 2150,
+  "osm_m": 2150,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7055,
+  "wiki_location": "Beaverhead–Deerlodge National Forest, Beaverhead County, Montana Salmon National Forest, Lemhi County, Idaho, U.S.",
+  "wiki_traversed": "Continental Divide Trail",
+  "yol_sapma_m": 1
+ },
+ "osm-40778497": {
+  "arada": true,
+  "dem_ft": 5716,
+  "ft": 5719,
+  "ilce": "Gallatin County",
+  "kasaba": [
+   {
+    "ad": "Livingston",
+    "mi": 14,
+    "st": "MT",
+    "yon": 92
+   },
+   {
+    "ad": "Bozeman",
+    "mi": 20,
+    "st": "MT",
+    "yon": 277
+   }
+  ],
+  "m": 1743,
+  "osm_m": 1743,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5702,
+  "wiki_location": "Gallatin County, Montana, United States",
+  "wiki_traversed": "Interstate 90 and BNSF Railway",
+  "yol_sapma_m": 0
+ },
+ "osm-4100669834": {
+  "arada": false,
+  "dem_ft": 5434,
+  "ft": 5430,
+  "ilce": "Yakima County",
+  "kasaba": [
+   {
+    "ad": "Enumclaw",
+    "mi": 45,
+    "st": "WA",
+    "yon": 315
+   }
+  ],
+  "m": 1655,
+  "osm_m": 1655,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5430,
+  "wiki_location": "Pierce / Yakima counties, Washington, United States",
+  "wiki_traversed": "State Route 410",
+  "yol_sapma_m": 0
+ },
+ "osm-4102373439": {
+  "arada": false,
+  "dem_ft": 3678,
+  "ft": 3672,
+  "ilce": "Kittitas County",
+  "kasaba": [
+   {
+    "ad": "Easton",
+    "mi": 13,
+    "st": "WA",
+    "yon": 107
+   },
+   {
+    "ad": "Snoqualmie Pass",
+    "mi": 14,
+    "st": "WA",
+    "yon": 341
+   }
+  ],
+  "m": 1119,
+  "osm_m": 1119,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3672,
+  "wiki_location": "King / Kittitas counties, Washington, US",
+  "wiki_traversed": "Forest Service Road 54, BNSF Railway",
+  "yol_sapma_m": 1
+ },
+ "osm-4272733018": {
+  "arada": true,
+  "dem_ft": 4312,
+  "ft": 4310,
+  "ilce": "Okanogan County",
+  "kasaba": [
+   {
+    "ad": "Republic",
+    "mi": 14,
+    "st": "WA",
+    "yon": 117
+   },
+   {
+    "ad": "Tonasket",
+    "mi": 27,
+    "st": "WA",
+    "yon": 267
+   }
+  ],
+  "m": 1314,
+  "osm_m": 1313,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4310,
+  "wiki_location": "Okanogan County, Washington, United States",
+  "wiki_traversed": "State Route 20",
+  "yol_sapma_m": 1
+ },
+ "osm-4365607876": {
+  "arada": true,
+  "dem_ft": 4105,
+  "diger": {
+   "ft": 4124,
+   "kaynak": "wikipedia"
+  },
+  "ft": 4101,
+  "ilce": "Chelan County",
+  "kasaba": [
+   {
+    "ad": "Leavenworth",
+    "mi": 26,
+    "st": "WA",
+    "yon": 348
+   },
+   {
+    "ad": "South Cle Elum",
+    "mi": 28,
+    "st": "WA",
+    "yon": 240
+   }
+  ],
+  "m": 1250,
+  "osm_m": 1250,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4124,
+  "wiki_location": "Chelan / Kittitas Counties, Washington, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-440832732": {
+  "arada": true,
+  "dem_ft": 4652,
+  "ft": 4672,
+  "ilce": "Hood River County",
+  "kasaba": [
+   {
+    "ad": "Government Camp",
+    "mi": 9,
+    "st": "OR",
+    "yon": 263
+   },
+   {
+    "ad": "Hood River",
+    "mi": 33,
+    "st": "OR",
+    "yon": 13
+   }
+  ],
+  "m": 1424,
+  "osm_m": 1424,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-4506950832": {
+  "arada": true,
+  "dem_ft": 8984,
+  "ft": 8983,
+  "ilce": "Ouray County",
+  "kasaba": [
+   {
+    "ad": "Ridgway",
+    "mi": 12,
+    "st": "CO",
+    "yon": 59
+   },
+   {
+    "ad": "Sawpit",
+    "mi": 17,
+    "st": "CO",
+    "yon": 222
+   }
+  ],
+  "m": 2738,
+  "osm_m": 2744,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8983,
+  "wiki_location": "Ouray / San Miguel counties, Colorado, U.S.",
+  "wiki_traversed": "State Highway 62",
+  "yol_sapma_m": 0
+ },
+ "osm-451145130": {
+  "arada": true,
+  "dem_ft": 8572,
+  "ft": 8573,
+  "ilce": "Alpine County",
+  "kasaba": [
+   {
+    "ad": "Kirkwood",
+    "mi": 7,
+    "st": "CA",
+    "yon": 269
+   },
+   {
+    "ad": "Markleeville",
+    "mi": 23,
+    "st": "CA",
+    "yon": 94
+   }
+  ],
+  "m": 2613,
+  "osm_m": 2613,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8574,
+  "wiki_location": "Sierra Crest, Eldorado National Forest, Alpine County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-4515968092": {
+  "arada": false,
+  "dem_ft": 8038,
+  "ft": 8035,
+  "ilce": "Mono County",
+  "kasaba": [
+   {
+    "ad": "June Lake",
+    "mi": 10,
+    "st": "CA",
+    "yon": 258
+   }
+  ],
+  "m": 2449,
+  "osm_m": 2449,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8047,
+  "wiki_location": "Mono County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-4515968093": {
+  "arada": true,
+  "dem_ft": 6992,
+  "ft": 6427,
+  "ilce": "Mono County",
+  "kasaba": [
+   {
+    "ad": "Sunny Slopes",
+    "mi": 3,
+    "st": "CA",
+    "yon": 303
+   },
+   {
+    "ad": "Bishop",
+    "mi": 22,
+    "st": "CA",
+    "yon": 133
+   }
+  ],
+  "kontrol": true,
+  "m": 1959,
+  "osm_m": 1959,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6427,
+  "wiki_location": "Mono County, California, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-45658997": {
+  "arada": true,
+  "dem_ft": 7018,
+  "ft": 7014,
+  "ilce": "Ravalli County",
+  "kasaba": [
+   {
+    "ad": "Darby",
+    "mi": 31,
+    "st": "MT",
+    "yon": 334
+   },
+   {
+    "ad": "Salmon",
+    "mi": 47,
+    "st": "ID",
+    "yon": 175
+   }
+  ],
+  "m": 2138,
+  "osm_m": 2138,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7014,
+  "wiki_location": "Lemhi County, Idaho / Ravalli County, Montana, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-45797840": {
+  "arada": false,
+  "dem_ft": 6593,
+  "ft": 6587,
+  "ilce": "Idaho County",
+  "kasaba": [
+   {
+    "ad": "Darby",
+    "mi": 35,
+    "st": "MT",
+    "yon": 36
+   }
+  ],
+  "m": 2008,
+  "osm_m": 2007,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 6587,
+  "wiki_location": "Idaho County, Idaho / Ravalli County, Montana, United States",
+  "wiki_traversed": "Unpaved road",
+  "yol_sapma_m": 1
+ },
+ "osm-4677395837": {
+  "arada": false,
+  "dem_ft": 2855,
+  "diger": {
+   "ft": 2959,
+   "kaynak": "wikipedia"
+  },
+  "ft": 2864,
+  "ilce": "Brewster County",
+  "kasaba": [],
+  "m": 873,
+  "osm_m": 873,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 2959,
+  "wiki_location": "Brewster County, Texas, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": null
+ },
+ "osm-46992450": {
+  "arada": true,
+  "dem_ft": 4069,
+  "ft": 4062,
+  "ilce": "King County",
+  "kasaba": [
+   {
+    "ad": "Skykomish",
+    "mi": 16,
+    "st": "WA",
+    "yon": 259
+   },
+   {
+    "ad": "Leavenworth",
+    "mi": 35,
+    "st": "WA",
+    "yon": 118
+   }
+  ],
+  "m": 1238,
+  "osm_m": 1238,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4061,
+  "wiki_location": "Chelan / King counties, Washington, United States",
+  "wiki_traversed": "U.S. Route 2",
+  "yol_sapma_m": 0
+ },
+ "osm-47098274": {
+  "arada": false,
+  "dem_ft": 4855,
+  "ft": 4875,
+  "ilce": "Skagit County",
+  "kasaba": [
+   {
+    "ad": "Twisp",
+    "mi": 25,
+    "st": "WA",
+    "yon": 111
+   }
+  ],
+  "m": 1486,
+  "osm_m": 1486,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 13901
+ },
+ "osm-477453727": {
+  "arada": false,
+  "dem_ft": 3128,
+  "ft": 3132,
+  "ilce": "Buncombe County",
+  "kasaba": [
+   {
+    "ad": "Asheville",
+    "mi": 9,
+    "st": "NC",
+    "yon": 208
+   },
+   {
+    "ad": "Weaverville",
+    "mi": 11,
+    "st": "NC",
+    "yon": 312
+   }
+  ],
+  "m": 955,
+  "osm_m": 955,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3132,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-47975368": {
+  "arada": true,
+  "dem_ft": 5497,
+  "ft": 5574,
+  "ilce": "Ferry County",
+  "kasaba": [
+   {
+    "ad": "Pine Grove",
+    "mi": 14,
+    "st": "WA",
+    "yon": 288
+   },
+   {
+    "ad": "Kettle Falls",
+    "mi": 26,
+    "st": "WA",
+    "yon": 90
+   }
+  ],
+  "m": 1699,
+  "osm_m": 1699,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5575,
+  "wiki_location": "Ferry County, Washington, United States",
+  "wiki_traversed": "State Route 20",
+  "yol_sapma_m": 0
+ },
+ "osm-4915446022": {
+  "arada": true,
+  "dem_ft": 1036,
+  "ft": 1027,
+  "ilce": "Fauquier County",
+  "kasaba": [
+   {
+    "ad": "Paris",
+    "mi": 2,
+    "st": "VA",
+    "yon": 148
+   },
+   {
+    "ad": "Shenandoah Farms",
+    "mi": 8,
+    "st": "VA",
+    "yon": 251
+   }
+  ],
+  "m": 313,
+  "osm_m": 313,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1027,
+  "wiki_location": "Virginia, United States",
+  "wiki_traversed": "20px U.S. Route 50",
+  "yol_sapma_m": 0
+ },
+ "osm-4915446024": {
+  "arada": true,
+  "dem_ft": 1069,
+  "ft": 1056,
+  "ilce": "Clarke County",
+  "kasaba": [
+   {
+    "ad": "Shenandoah Retreat",
+    "mi": 4,
+    "st": "VA",
+    "yon": 315
+   },
+   {
+    "ad": "Round Hill",
+    "mi": 5,
+    "st": "VA",
+    "yon": 79
+   }
+  ],
+  "m": 322,
+  "osm_m": 322,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1056,
+  "wiki_location": "Clarke County / Loudoun County, Virginia, United States",
+  "wiki_traversed": "20px Virginia Route 7",
+  "yol_sapma_m": 0
+ },
+ "osm-49560247": {
+  "arada": true,
+  "dem_ft": 1733,
+  "ft": 1742,
+  "ilce": "San Diego County",
+  "kasaba": [
+   {
+    "ad": "Borrego Springs",
+    "mi": 10,
+    "st": "CA",
+    "yon": 351
+   },
+   {
+    "ad": "Cuyamaca",
+    "mi": 32,
+    "st": "CA",
+    "yon": 222
+   }
+  ],
+  "m": 531,
+  "osm_m": 531,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1742,
+  "wiki_location": "San Diego County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-50310230": {
+  "arada": true,
+  "dem_ft": 4016,
+  "ft": 4022,
+  "ilce": "Okanogan County",
+  "kasaba": [
+   {
+    "ad": "Twisp",
+    "mi": 13,
+    "st": "WA",
+    "yon": 261
+   },
+   {
+    "ad": "Okanogan",
+    "mi": 20,
+    "st": "WA",
+    "yon": 93
+   }
+  ],
+  "m": 1226,
+  "osm_m": 1226,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-50698581": {
+  "arada": false,
+  "dem_ft": 2316,
+  "ft": 2362,
+  "ilce": "Snohomish County",
+  "kasaba": [
+   {
+    "ad": "Granite Falls",
+    "mi": 31,
+    "st": "WA",
+    "yon": 279
+   }
+  ],
+  "m": 720,
+  "osm_m": 720,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2362,
+  "wiki_location": "Snohomish County, Washington, United States",
+  "wiki_traversed": "Mountain Loop Highway",
+  "yol_sapma_m": 0
+ },
+ "osm-5102486900": {
+  "arada": false,
+  "dem_ft": 4184,
+  "ft": 4177,
+  "ilce": "Scotts Bluff County",
+  "kasaba": [
+   {
+    "ad": "Gering",
+    "mi": 3,
+    "st": "NE",
+    "yon": 96
+   },
+   {
+    "ad": "Mitchell",
+    "mi": 12,
+    "st": "NE",
+    "yon": 328
+   }
+  ],
+  "m": 1273,
+  "osm_m": 1273,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-5221748669": {
+  "arada": true,
+  "dem_ft": 1790,
+  "ft": 1791,
+  "ilce": "Orleans County",
+  "kasaba": [
+   {
+    "ad": "Lowell",
+    "mi": 5,
+    "st": "VT",
+    "yon": 129
+   },
+   {
+    "ad": "Enosburg Falls",
+    "mi": 18,
+    "st": "VT",
+    "yon": 289
+   }
+  ],
+  "m": 546,
+  "osm_m": 546,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1793,
+  "wiki_location": "Orleans County, Vermont, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-53058285": {
+  "arada": false,
+  "dem_ft": 3443,
+  "ft": 3540,
+  "ilce": "Kittitas County",
+  "kasaba": [
+   {
+    "ad": "Easton",
+    "mi": 21,
+    "st": "WA",
+    "yon": 65
+   }
+  ],
+  "m": 1079,
+  "osm_m": 1079,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-5373275217": {
+  "arada": false,
+  "dem_ft": 5324,
+  "diger": {
+   "ft": 5213,
+   "kaynak": "osm"
+  },
+  "ft": 5325,
+  "ilce": "Deschutes County",
+  "kasaba": [
+   {
+    "ad": "Sisters",
+    "mi": 15,
+    "st": "OR",
+    "yon": 80
+   }
+  ],
+  "m": 1623,
+  "osm_m": 1589,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5325,
+  "wiki_location": "Deschutes and Linn counties, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-54863220": {
+  "arada": false,
+  "dem_ft": 2068,
+  "ft": 2072,
+  "ilce": "San Bernardino County",
+  "kasaba": [
+   {
+    "ad": "Tecopa",
+    "mi": 11,
+    "st": "CA",
+    "yon": 60
+   }
+  ],
+  "m": 632,
+  "osm_m": 632,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2072,
+  "wiki_location": "Inyo County-San Bernardino County, California border, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-58737875": {
+  "arada": true,
+  "dem_ft": 5743,
+  "ft": 5751,
+  "ilce": "Lassen County",
+  "kasaba": [
+   {
+    "ad": "Westwood",
+    "mi": 9,
+    "st": "CA",
+    "yon": 241
+   },
+   {
+    "ad": "Susanville",
+    "mi": 17,
+    "st": "CA",
+    "yon": 76
+   }
+  ],
+  "m": 1753,
+  "osm_m": 1753,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5752,
+  "wiki_location": "Lassen County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-599901578": {
+  "arada": true,
+  "dem_ft": 7827,
+  "ft": 7834,
+  "ilce": "Colfax County",
+  "kasaba": [
+   {
+    "ad": "Starkville",
+    "mi": 13,
+    "st": "CO",
+    "yon": 346
+   },
+   {
+    "ad": "Raton",
+    "mi": 16,
+    "st": "NM",
+    "yon": 164
+   }
+  ],
+  "m": 2388,
+  "osm_m": 2388,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7834,
+  "wiki_location": "Colfax County, New Mexico and Las Animas County, Colorado, US",
+  "wiki_traversed": ", Burlington Northern Santa Fe Railroad",
+  "yol_sapma_m": 0
+ },
+ "osm-6211984975": {
+  "arada": true,
+  "dem_ft": 7231,
+  "diger": {
+   "ft": 7056,
+   "kaynak": "wikipedia"
+  },
+  "ft": 7228,
+  "ilce": "Nevada County",
+  "kasaba": [
+   {
+    "ad": "Soda Springs",
+    "mi": 11,
+    "st": "CA",
+    "yon": 239
+   },
+   {
+    "ad": "Truckee",
+    "mi": 12,
+    "st": "CA",
+    "yon": 86
+   }
+  ],
+  "m": 2203,
+  "osm_m": 2203,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7056,
+  "wiki_location": "Nevada County, California, United States",
+  "wiki_traversed": "California Trail Lincoln Highway (until 1964) Overland Route (Indirectly, See below)",
+  "yol_sapma_m": 0
+ },
+ "osm-621683331": {
+  "arada": false,
+  "dem_ft": 10069,
+  "diger": {
+   "ft": 10023,
+   "kaynak": "osm"
+  },
+  "ft": 10067,
+  "ilce": "Saguache County",
+  "kasaba": [
+   {
+    "ad": "Saguache",
+    "mi": 32,
+    "st": "CO",
+    "yon": 102
+   }
+  ],
+  "m": 3068,
+  "osm_m": 3055,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 10067,
+  "wiki_location": "Saguache County, Colorado, United States",
+  "wiki_traversed": "CR NN14 / FR 750",
+  "yol_sapma_m": 0
+ },
+ "osm-6218968307": {
+  "arada": true,
+  "dem_ft": 9491,
+  "ft": 9346,
+  "ilce": "Chaffee County",
+  "kasaba": [
+   {
+    "ad": "Johnson Village",
+    "mi": 12,
+    "st": "CO",
+    "yon": 226
+   },
+   {
+    "ad": "Fairplay",
+    "mi": 23,
+    "st": "CO",
+    "yon": 356
+   }
+  ],
+  "kontrol": true,
+  "m": 2849,
+  "osm_m": 2849,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9346,
+  "wiki_location": "Chaffee / Park counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-6473803342": {
+  "arada": true,
+  "dem_ft": 3117,
+  "ft": 3107,
+  "ilce": "Klickitat County",
+  "kasaba": [
+   {
+    "ad": "Goldendale",
+    "mi": 15,
+    "st": "WA",
+    "yon": 216
+   },
+   {
+    "ad": "Toppenish",
+    "mi": 35,
+    "st": "WA",
+    "yon": 31
+   }
+  ],
+  "m": 947,
+  "osm_m": 947,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3107,
+  "wiki_location": "Klickitat County, Washington, U.S.",
+  "wiki_traversed": "U.S. Highway 97",
+  "yol_sapma_m": 0
+ },
+ "osm-6722119792": {
+  "arada": true,
+  "dem_ft": 11788,
+  "ft": 11795,
+  "ilce": "Larimer County",
+  "kasaba": [
+   {
+    "ad": "Grand Lake",
+    "mi": 24,
+    "st": "CO",
+    "yon": 194
+   },
+   {
+    "ad": "Loveland",
+    "mi": 56,
+    "st": "CO",
+    "yon": 94
+   }
+  ],
+  "m": 3595,
+  "osm_m": 3595,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 11796,
+  "wiki_location": "Rocky Mountain National Park, Larimer County, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-6751570469": {
+  "arada": true,
+  "dem_ft": 4340,
+  "ft": 4340,
+  "ilce": "Haywood County",
+  "kasaba": [
+   {
+    "ad": "Wolftown Community",
+    "mi": 6,
+    "st": "NC",
+    "yon": 258
+   },
+   {
+    "ad": "Maggie Valley",
+    "mi": 8,
+    "st": "NC",
+    "yon": 74
+   }
+  ],
+  "m": 1323,
+  "osm_m": 1323,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 4340,
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-6760756804": {
+  "arada": false,
+  "dem_ft": 7376,
+  "ft": 7373,
+  "ilce": "Lemhi County",
+  "kasaba": [
+   {
+    "ad": "Salmon",
+    "mi": 32,
+    "st": "ID",
+    "yon": 302
+   },
+   {
+    "ad": "Leadore",
+    "mi": 38,
+    "st": "ID",
+    "yon": 168
+   }
+  ],
+  "m": 2247,
+  "osm_m": 2247,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7373,
+  "wiki_location": "Lemhi County, Idaho / Beaverhead County, Montana,",
+  "wiki_traversed": "Unpaved road",
+  "yol_sapma_m": 0
+ },
+ "osm-679416952": {
+  "arada": true,
+  "dem_ft": 6318,
+  "ft": 6312,
+  "ilce": "Lewis and Clark County",
+  "kasaba": [
+   {
+    "ad": "Elliston",
+    "mi": 9,
+    "st": "MT",
+    "yon": 271
+   },
+   {
+    "ad": "Rimini",
+    "mi": 13,
+    "st": "MT",
+    "yon": 149
+   }
+  ],
+  "m": 1924,
+  "osm_m": 1924,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 6312,
+  "wiki_location": "Lewis and Clark / Powell counties, Montana, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-680042675": {
+  "arada": false,
+  "dem_ft": 5236,
+  "ft": 5233,
+  "ilce": "Idaho County",
+  "kasaba": [
+   {
+    "ad": "Alberton",
+    "mi": 36,
+    "st": "MT",
+    "yon": 10
+   }
+  ],
+  "m": 1595,
+  "osm_m": 1595,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5233,
+  "wiki_location": "Idaho County, Idaho, / Missoula County, Montana, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-7057664029": {
+  "arada": true,
+  "dem_ft": 1956,
+  "ft": 1952,
+  "ilce": "Mendocino County",
+  "kasaba": [
+   {
+    "ad": "Willits",
+    "mi": 6,
+    "st": "CA",
+    "yon": 350
+   },
+   {
+    "ad": "Redwood Valley",
+    "mi": 10,
+    "st": "CA",
+    "yon": 133
+   }
+  ],
+  "m": 595,
+  "osm_m": 595,
+  "rakim_kaynak": "osm",
+  "wiki_location": "",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-7450403972": {
+  "arada": false,
+  "dem_ft": 3810,
+  "ft": 3777,
+  "ilce": "San Bernardino County",
+  "kasaba": [
+   {
+    "ad": "Hesperia",
+    "mi": 10,
+    "st": "CA",
+    "yon": 56
+   },
+   {
+    "ad": "Rialto",
+    "mi": 21,
+    "st": "CA",
+    "yon": 169
+   }
+  ],
+  "m": 1151,
+  "osm_m": 1151,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 3777,
+  "wiki_location": "San Bernardino County, California, United States",
+  "wiki_traversed": "''(from 1926-1979)''<!-- DO NOT CHANGE IT TO \"1926-PRESENT\". US 66 WAS TRUNCATED TO KINGMAN, ARIZONA IN 1979. --> ''(until 1974)'' ''(until 1979)'' Union Pacific Railroad/BNSF Railway/Amtrak ''(indirectly)''",
+  "yol_sapma_m": 0
+ },
+ "osm-7732086805": {
+  "arada": true,
+  "dem_ft": 5079,
+  "ft": 5075,
+  "ilce": "Grant County",
+  "kasaba": [
+   {
+    "ad": "Long Creek",
+    "mi": 4,
+    "st": "OR",
+    "yon": 28
+   },
+   {
+    "ad": "Mount Vernon",
+    "mi": 24,
+    "st": "OR",
+    "yon": 177
+   }
+  ],
+  "m": 1547,
+  "osm_m": 1547,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5075,
+  "wiki_location": "Grant County, Oregon, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-7928541765": {
+  "arada": false,
+  "dem_ft": 4311,
+  "ft": 4318,
+  "ilce": "Inyo County",
+  "kasaba": [
+   {
+    "ad": "Beatty Township",
+    "mi": 57,
+    "st": "NV",
+    "yon": 96
+   }
+  ],
+  "m": 1316,
+  "osm_m": 1316,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-7961498567": {
+  "arada": true,
+  "dem_ft": 5324,
+  "ft": 5367,
+  "ilce": "Haywood County",
+  "kasaba": [
+   {
+    "ad": "Rosman",
+    "mi": 18,
+    "st": "NC",
+    "yon": 154
+   },
+   {
+    "ad": "Canton",
+    "mi": 24,
+    "st": "NC",
+    "yon": 14
+   }
+  ],
+  "m": 1636,
+  "osm_m": 1636,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-8105381378": {
+  "arada": true,
+  "dem_ft": 9651,
+  "ft": 9662,
+  "ilce": "Johnson County",
+  "kasaba": [
+   {
+    "ad": "Meadow Lark Lake",
+    "mi": 10,
+    "st": "WY",
+    "yon": 296
+   },
+   {
+    "ad": "Buffalo",
+    "mi": 33,
+    "st": "WY",
+    "yon": 53
+   }
+  ],
+  "m": 2945,
+  "osm_m": 2945,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 9666,
+  "wiki_location": "Johnson County, Wyoming, United States",
+  "wiki_traversed": "U.S. Highway 16",
+  "yol_sapma_m": 0
+ },
+ "osm-8195551213": {
+  "arada": true,
+  "dem_ft": 2354,
+  "ft": 2365,
+  "ilce": "Rockingham County",
+  "kasaba": [
+   {
+    "ad": "Elkton",
+    "mi": 7,
+    "st": "VA",
+    "yon": 307
+   },
+   {
+    "ad": "Stanardsville",
+    "mi": 9,
+    "st": "VA",
+    "yon": 124
+   }
+  ],
+  "m": 721,
+  "osm_m": 721,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2365,
+  "wiki_location": "Greene / Rockingham counties, Virginia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-8235996107": {
+  "arada": false,
+  "dem_ft": 5691,
+  "ft": 5696,
+  "ilce": "Idaho County",
+  "kasaba": [
+   {
+    "ad": "Riggins",
+    "mi": 22,
+    "st": "ID",
+    "yon": 251
+   }
+  ],
+  "m": 1736,
+  "osm_m": 1736,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-8262059129": {
+  "arada": true,
+  "dem_ft": 2879,
+  "ft": 2890,
+  "ilce": "Henderson County",
+  "kasaba": [
+   {
+    "ad": "Gerton",
+    "mi": 1,
+    "st": "NC",
+    "yon": 153
+   },
+   {
+    "ad": "Fairview",
+    "mi": 5,
+    "st": "NC",
+    "yon": 324
+   }
+  ],
+  "m": 881,
+  "osm_m": 881,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-83709600": {
+  "arada": false,
+  "dem_ft": 7430,
+  "ft": 7421,
+  "ilce": "Morgan County",
+  "kasaba": [
+   {
+    "ad": "Emigration Canyon",
+    "mi": 12,
+    "st": "UT",
+    "yon": 234
+   },
+   {
+    "ad": "Silver Summit",
+    "mi": 23,
+    "st": "UT",
+    "yon": 124
+   }
+  ],
+  "m": 2262,
+  "osm_m": 2262,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7420,
+  "wiki_location": "Morgan / Salt Lake counties, Utah, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-83738326": {
+  "arada": false,
+  "dem_ft": 10564,
+  "ft": 10538,
+  "ilce": "San Juan County",
+  "kasaba": [
+   {
+    "ad": "Spanish Valley",
+    "mi": 19,
+    "st": "UT",
+    "yon": 260
+   }
+  ],
+  "m": 3212,
+  "osm_m": 3212,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10528,
+  "wiki_location": "San Juan County, Utah",
+  "wiki_traversed": "Geyser Pass Road",
+  "yol_sapma_m": 0
+ },
+ "osm-84214299": {
+  "arada": false,
+  "dem_ft": 7994,
+  "ft": 8005,
+  "ilce": "Wasatch County",
+  "kasaba": [
+   {
+    "ad": "Independence",
+    "mi": 8,
+    "st": "UT",
+    "yon": 345
+   }
+  ],
+  "m": 2440,
+  "osm_m": 2440,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8020,
+  "wiki_location": "Wasatch County, Utah United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-8558707149": {
+  "arada": false,
+  "dem_ft": 5352,
+  "ft": 5364,
+  "ilce": "Kern County",
+  "kasaba": [
+   {
+    "ad": "Ridgecrest",
+    "mi": 42,
+    "st": "CA",
+    "yon": 78
+   }
+  ],
+  "m": 1635,
+  "osm_m": 1635,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-8558707164": {
+  "arada": false,
+  "dem_ft": 5245,
+  "ft": 5249,
+  "ilce": "Kern County",
+  "kasaba": [
+   {
+    "ad": "Ridgecrest",
+    "mi": 26,
+    "st": "CA",
+    "yon": 96
+   }
+  ],
+  "m": 1600,
+  "osm_m": 1600,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5250,
+  "wiki_location": "Sierra Crest, Kern County, California, US",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-86296007": {
+  "arada": false,
+  "dem_ft": 8727,
+  "ft": 8734,
+  "ilce": "Alpine County",
+  "kasaba": [
+   {
+    "ad": "Markleeville",
+    "mi": 20,
+    "st": "CA",
+    "yon": 357
+   }
+  ],
+  "m": 2662,
+  "osm_m": 2662,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 8736,
+  "wiki_location": "Alpine County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-8705571403": {
+  "arada": true,
+  "dem_ft": 1800,
+  "ft": 1808,
+  "ilce": "Page County",
+  "kasaba": [
+   {
+    "ad": "New Market",
+    "mi": 4,
+    "st": "VA",
+    "yon": 274
+   },
+   {
+    "ad": "Luray",
+    "mi": 9,
+    "st": "VA",
+    "yon": 79
+   }
+  ],
+  "m": 551,
+  "osm_m": 551,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 1808,
+  "wiki_location": "Page County / Shenandoah County, Virginia, United States",
+  "wiki_traversed": "20px U.S. Route 211",
+  "yol_sapma_m": 0
+ },
+ "osm-87372030": {
+  "arada": false,
+  "dem_ft": 7382,
+  "ft": 7382,
+  "ilce": "El Dorado County",
+  "kasaba": [
+   {
+    "ad": "Meyers",
+    "mi": 5,
+    "st": "CA",
+    "yon": 20
+   },
+   {
+    "ad": "Kirkwood",
+    "mi": 31,
+    "st": "CA",
+    "yon": 192
+   }
+  ],
+  "m": 2250,
+  "osm_m": 2248,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 7382,
+  "wiki_location": "El Dorado County, California, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-87414473": {
+  "arada": true,
+  "dem_ft": 7734,
+  "ft": 7736,
+  "ilce": "Alpine County",
+  "kasaba": [
+   {
+    "ad": "Meyers",
+    "mi": 8,
+    "st": "CA",
+    "yon": 309
+   },
+   {
+    "ad": "Alpine Village",
+    "mi": 10,
+    "st": "CA",
+    "yon": 94
+   }
+  ],
+  "m": 2358,
+  "osm_m": 2358,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7740,
+  "wiki_location": "Alpine / El Dorado counties, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-87746490": {
+  "arada": false,
+  "dem_ft": 5021,
+  "diger": {
+   "ft": 4984,
+   "kaynak": "wikipedia"
+  },
+  "ft": 5007,
+  "ilce": "Glenn County",
+  "kasaba": [
+   {
+    "ad": "Willits",
+    "mi": 68,
+    "st": "CA",
+    "yon": 217
+   }
+  ],
+  "m": 1526,
+  "osm_m": 1526,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 4984,
+  "wiki_location": "Glenn County, California, U.S.",
+  "wiki_traversed": "US Forest Highway 7",
+  "yol_sapma_m": 0
+ },
+ "osm-88352322": {
+  "arada": false,
+  "dem_ft": 7307,
+  "ft": 7323,
+  "ilce": "Inyo County",
+  "kasaba": [
+   {
+    "ad": "Bishop",
+    "mi": 29,
+    "st": "CA",
+    "yon": 289
+   }
+  ],
+  "m": 2232,
+  "osm_m": 2232,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 7323,
+  "wiki_location": "Inyo County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-88376657": {
+  "arada": false,
+  "dem_ft": 3291,
+  "ft": 3314,
+  "ilce": "Inyo County",
+  "kasaba": [
+   {
+    "ad": "Shoshone",
+    "mi": 6,
+    "st": "CA",
+    "yon": 69
+   }
+  ],
+  "m": 1010,
+  "osm_m": 1010,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-89471958": {
+  "arada": false,
+  "dem_ft": 8141,
+  "ft": 8143,
+  "ilce": "Mono County",
+  "kasaba": [
+   {
+    "ad": "Virginia Lakes",
+    "mi": 6,
+    "st": "CA",
+    "yon": 235
+   }
+  ],
+  "m": 2482,
+  "osm_m": 2482,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8143,
+  "wiki_location": "Mono County, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-89737487": {
+  "arada": false,
+  "dem_ft": 7521,
+  "ft": 7520,
+  "ilce": "Mono County",
+  "kasaba": [
+   {
+    "ad": "Bridgeport",
+    "mi": 12,
+    "st": "CA",
+    "yon": 135
+   }
+  ],
+  "m": 2292,
+  "osm_m": 2292,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-8991630755": {
+  "arada": true,
+  "dem_ft": 2336,
+  "ft": 2392,
+  "ilce": "Wise County",
+  "kasaba": [
+   {
+    "ad": "Payne Gap",
+    "mi": 3,
+    "st": "KY",
+    "yon": 262
+   },
+   {
+    "ad": "Pound",
+    "mi": 4,
+    "st": "VA",
+    "yon": 153
+   }
+  ],
+  "m": 729,
+  "osm_m": 729,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 2392,
+  "wiki_location": "Letcher County, Kentucky / Wise County, Virginia, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 1
+ },
+ "osm-9068537353": {
+  "arada": true,
+  "dem_ft": 2340,
+  "ft": 2358,
+  "ilce": "Clark County",
+  "kasaba": [
+   {
+    "ad": "Henderson Township",
+    "mi": 6,
+    "st": "NV",
+    "yon": 324
+   },
+   {
+    "ad": "Nelson Township",
+    "mi": 10,
+    "st": "NV",
+    "yon": 112
+   }
+  ],
+  "m": 719,
+  "osm_m": 721,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 2358,
+  "wiki_location": "Henderson, Nevada",
+  "wiki_traversed": "Dawson Avenue",
+  "yol_sapma_m": 0
+ },
+ "osm-9068537356": {
+  "arada": true,
+  "dem_ft": 5471,
+  "ft": 5496,
+  "ilce": "Clark County",
+  "kasaba": [
+   {
+    "ad": "Blue Diamond",
+    "mi": 9,
+    "st": "NV",
+    "yon": 77
+   },
+   {
+    "ad": "Pahrump Township",
+    "mi": 41,
+    "st": "NV",
+    "yon": 281
+   }
+  ],
+  "m": 1675,
+  "osm_m": 1677,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 5496,
+  "wiki_location": "Clark County, Nevada",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-9191116511": {
+  "arada": true,
+  "dem_ft": 6090,
+  "ft": 6115,
+  "ilce": "Eureka County",
+  "kasaba": [
+   {
+    "ad": "Carlin",
+    "mi": 9,
+    "st": "NV",
+    "yon": 61
+   },
+   {
+    "ad": "Beowawe Township",
+    "mi": 24,
+    "st": "NV",
+    "yon": 214
+   }
+  ],
+  "m": 1864,
+  "osm_m": 1864,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 6125,
+  "wiki_location": "Eureka County, Nevada, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "osm-94489273": {
+  "arada": false,
+  "dem_ft": 5970,
+  "ft": 5955,
+  "ilce": "Siskiyou County",
+  "kasaba": [
+   {
+    "ad": "Etna",
+    "mi": 10,
+    "st": "CA",
+    "yon": 50
+   }
+  ],
+  "m": 1815,
+  "osm_m": 1815,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-954847585": {
+  "arada": true,
+  "dem_ft": 3586,
+  "ft": 3586,
+  "ilce": "Mohave County",
+  "kasaba": [
+   {
+    "ad": "Oatman",
+    "mi": 4,
+    "st": "AZ",
+    "yon": 227
+   },
+   {
+    "ad": "Kingman",
+    "mi": 29,
+    "st": "AZ",
+    "yon": 57
+   }
+  ],
+  "m": 1093,
+  "osm_m": 1093,
+  "rakim_kaynak": "osm",
+  "wiki_location": "Mohave County, Arizona, United States",
+  "wiki_traversed": "| location = Mohave County, Arizona, United States",
+  "yol_sapma_m": 0
+ },
+ "osm-9702040492": {
+  "arada": false,
+  "dem_ft": 1096,
+  "ft": 1073,
+  "ilce": "Rockingham County",
+  "kasaba": [
+   {
+    "ad": "Broadway",
+    "mi": 5,
+    "st": "VA",
+    "yon": 127
+   }
+  ],
+  "m": 327,
+  "osm_m": 327,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 1073,
+  "wiki_location": "Rockingham county, Virginia, United States",
+  "wiki_traversed": "Virginia Route 259",
+  "yol_sapma_m": 0
+ },
+ "osm-975668439": {
+  "arada": false,
+  "dem_ft": 5404,
+  "ft": 5407,
+  "ilce": "Trinity County",
+  "kasaba": [
+   {
+    "ad": "Etna",
+    "mi": 21,
+    "st": "CA",
+    "yon": 321
+   }
+  ],
+  "m": 1648,
+  "osm_m": 1648,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-976441273": {
+  "arada": false,
+  "dem_ft": 5322,
+  "ft": 5358,
+  "ilce": "Siskiyou County",
+  "kasaba": [
+   {
+    "ad": "Jacksonville",
+    "mi": 39,
+    "st": "OR",
+    "yon": 353
+   }
+  ],
+  "m": 1633,
+  "osm_m": 1633,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-976442703": {
+  "arada": false,
+  "dem_ft": 4735,
+  "ft": 4738,
+  "ilce": "Siskiyou County",
+  "kasaba": [
+   {
+    "ad": "Jacksonville",
+    "mi": 39,
+    "st": "OR",
+    "yon": 19
+   }
+  ],
+  "m": 1444,
+  "osm_m": 1444,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-9784539070": {
+  "arada": true,
+  "dem_ft": 1525,
+  "ft": 1755,
+  "ilce": "Los Angeles County",
+  "kasaba": [
+   {
+    "ad": "San Fernando",
+    "mi": 6,
+    "st": "CA",
+    "yon": 128
+   },
+   {
+    "ad": "Stevenson Ranch",
+    "mi": 7,
+    "st": "CA",
+    "yon": 307
+   }
+  ],
+  "kontrol": true,
+  "m": 535,
+  "osm_m": 535,
+  "rakim_kaynak": "osm",
+  "yol_sapma_m": 0
+ },
+ "osm-985822238": {
+  "arada": false,
+  "dem_ft": 3438,
+  "diger": {
+   "ft": 3415,
+   "kaynak": "wikipedia"
+  },
+  "ft": 3438,
+  "ilce": "Hood River County",
+  "kasaba": [
+   {
+    "ad": "Rhododendron",
+    "mi": 15,
+    "st": "OR",
+    "yon": 202
+   },
+   {
+    "ad": "Hood River",
+    "mi": 34,
+    "st": "OR",
+    "yon": 35
+   }
+  ],
+  "m": 1048,
+  "osm_m": 1048,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 3415,
+  "wiki_location": "{{ubl",
+  "wiki_traversed": "Lolo Pass Road",
+  "yol_sapma_m": 0
+ },
+ "red-mountain": {
+  "arada": true,
+  "dem_ft": 11087,
+  "ft": 11018,
+  "ilce": "Ouray County",
+  "kasaba": [
+   {
+    "ad": "Silverton",
+    "mi": 10,
+    "st": "CO",
+    "yon": 157
+   },
+   {
+    "ad": "Ouray",
+    "mi": 13,
+    "st": "CO",
+    "yon": 13
+   }
+  ],
+  "m": 3358,
+  "osm_m": 3358,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 11018,
+  "wiki_location": "Ouray / San Juan counties, Colorado, U.S.",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "sonora": {
+  "arada": false,
+  "dem_ft": 9628,
+  "ft": 9624,
+  "ilce": "Alpine County",
+  "kasaba": [],
+  "m": 2933,
+  "osm_m": 2933,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9624,
+  "wiki_location": "Mono / Tuolumne / Alpine counties, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": null
+ },
+ "teton": {
+  "arada": true,
+  "dem_ft": 8423,
+  "ft": 8431,
+  "ilce": "Teton County",
+  "kasaba": [
+   {
+    "ad": "Wilson",
+    "mi": 5,
+    "st": "WY",
+    "yon": 90
+   },
+   {
+    "ad": "Victor",
+    "mi": 13,
+    "st": "ID",
+    "yon": 310
+   }
+  ],
+  "m": 2570,
+  "osm_m": 2571,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 8431,
+  "wiki_location": "Teton County, Wyoming, U.S.",
+  "wiki_traversed": "(to )",
+  "yol_sapma_m": 0
+ },
+ "tioga": {
+  "arada": true,
+  "dem_ft": 9950,
+  "ft": 9945,
+  "ilce": "Tuolumne County",
+  "kasaba": [
+   {
+    "ad": "Lee Vining",
+    "mi": 13,
+    "st": "CA",
+    "yon": 67
+   },
+   {
+    "ad": "Big Tree",
+    "mi": 87,
+    "st": "CA",
+    "yon": 214
+   }
+  ],
+  "m": 3031,
+  "osm_m": 3031,
+  "rakim_kaynak": "wikipedia",
+  "wiki_ft": 9945,
+  "wiki_location": "Mono / Tuolumne counties, California, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ },
+ "washington": {
+  "arada": false,
+  "dem_ft": 5473,
+  "ft": 5476,
+  "ilce": "Okanogan County",
+  "kasaba": [
+   {
+    "ad": "Twisp",
+    "mi": 25,
+    "st": "WA",
+    "yon": 114
+   }
+  ],
+  "m": 1669,
+  "osm_m": 1669,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 5477,
+  "wiki_location": "Chelan / Okanogan counties, Washington, United States",
+  "wiki_traversed": "State Route 20",
+  "yol_sapma_m": 9637
+ },
+ "wolf-creek": {
+  "arada": true,
+  "dem_ft": 10852,
+  "ft": 10856,
+  "ilce": "Mineral County",
+  "kasaba": [
+   {
+    "ad": "South Fork",
+    "mi": 20,
+    "st": "CO",
+    "yon": 36
+   },
+   {
+    "ad": "Pagosa Springs",
+    "mi": 24,
+    "st": "CO",
+    "yon": 218
+   }
+  ],
+  "m": 3309,
+  "osm_m": 3309,
+  "rakim_kaynak": "osm",
+  "wiki_ft": 10857,
+  "wiki_location": "Mineral County, Colorado, United States",
+  "wiki_traversed": "",
+  "yol_sapma_m": 0
+ }
+}

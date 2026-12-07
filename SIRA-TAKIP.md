@@ -34,13 +34,38 @@ bu tablodaki bir sorguyu hedefler (`REHBER-GOREVI.md`). İki haftada bir aynı y
 | motorcycle route planner | araç | `/en/motorcycle-route-generator/` | 38 (12) | calimoto, Kurviger, Motobit (App Store) | — | 2026-12-19 |
 | motorcycle route planner free | araç | `/en/motorcycle-route-generator/` | 25,9 (12) | calimoto, Kurviger (OSM wiki), Nav-on-Bike | 5 Ara: aynı "harita uygulaması" sorusu (EN) | 2026-12-19 |
 | random motorcycle route generator | araç | `/en/motorcycle-route-generator/` | 6,1 (12) | ölçülmedi | — (ilk sayfada; tut) | 2026-12-19 |
-| sherwin summit | bilgi | `/en/passes/sherwin-summit/` | 10,5 (79) | ölçülmedi | — | 2026-12-19 |
-| bozeman pass | bilgi | `/en/passes/bozeman-pass/` | 14,2 (62) | ölçülmedi | — | 2026-12-19 |
 | stilfser joch motorrad (schwierigkeitsgrad / anfänger) | bilgi | `/de/ratgeber/stilfser-joch-motorrad/` (5 Ara yayında) | gösterim yok | 5 Ara Bing: motorradonline Tourentipp (~450 kelime, Saison/Anfänger yok), YouTube, Kurvenkönig, motorradhotels-suedtirol, biketrailspfannenstiel "für Anfänger" (~850 kelime; 48 Kehren, früh fahren, Wohnmobile) | yazı: iki rampa tablosu (Kehren, Länge, Höhenunterschied, Steigung max 15/12 %), "Wie schwer…? / für Anfänger? / welche Seite leichter?" başlıkları, Radtag, Sperrungen, Umbrail-Runde, SSS 5. `/de/paesse/stilfser-joch/` (ve EN eşi) başlık/H1'i "Lage, Höhe und Pässe in der Nähe" oldu + yazıya öbekli bağlantı; alpenpaesse yazısından bağlantı | 2026-12-19 |
 | motorradtouren alpen | bilgi | `/de/ratgeber/motorradtouren-alpen/` (5 Ara yayında) | gösterim yok | 5 Ara Bing: outdooractive (10 tur, km/Dauer/Hm, ~400 kelime editoryal), tourenfahrer (48 tur listesi, ücretli GPS), motorradalpen (6 tur + Maut/Vignette + Lärm-Fahrverbote), alpen-marathon, kurveneldorado | yazı: 6 tur tablosu (Land, Länge, Pässe, Start), ülke başına bölüm, Saison, Maut/Vignette/Fahrverbote, kendi turunu planlama adımları, SSS 5; üsttekilerde olmayan: her sayının resmî kaynağı, sezon penceresi, Tirol 95 dB. Eksik kalan: üsttekiler GPX/harita gömülü tur veriyor, bizde yok | 2026-12-19 |
 | motosiklet rotaları istanbul | bilgi | henüz yok (REHBER-KUYRUK 3) | gösterim yok | ölçülmedi | kuyrukta (otomatik tamamlamada "motosiklet rotaları istanbul / izmir / ankara") | 2026-12-19 |
 | best motorcycle roads in colorado | bilgi | henüz yok (REHBER-KUYRUK 4) | gösterim yok | ölçülmedi | kuyrukta | 2026-12-19 |
 | picos de europa en moto | bilgi | `/es/guias/rutas-en-moto-picos-de-europa/` | 47,8 (25) | ölçülmedi | — | 2026-12-19 |
+
+## ABD geçitleri (8 Ara 2026 turu)
+
+Konum = Search Console, ABD süzgeci, 8 Kas–5 Ara 2026 ortalama konumu (gösterim). "Üstteki 3" = WebSearch aracı (motoru belirsiz, ABD dizini); Google'a bakılmadı (önceki turda 429). Bütün ABD geçitlerine (295) uygulanan şablon: ilk cümle "<Pass> is a mountain pass in <County>, <State>, at X ft (Y m) on <yol> between <A> and <B>.", ilçe (Nüfus Bürosu), en yakın iki kasaba + yol mili (USGS GNIS yerleşim + OSRM; "between" yalnız A→B rotası geçitten geçiyorsa), SSS + FAQPage (rakım / nerede / kışın açık mı [kapanış verisi ya da Interstate varsa, eyalet yol durumu sayfasına bağlantı] / asfalt mı / motosiklet [elle]), başlık "<Pass> (<State>): Elevation, Location & Road", rakım Vikipedi/OSM + USGS 3DEP denetimli (gecit/abd.py).
+
+| Sorgu | Sayfa | 5 Ara konumu (gösterim) | Üstteki 3 | Yapılan | Sonraki kontrol |
+|---|---|---|---|---|---|
+| sherwin summit | `/en/passes/sherwin-summit/` | 10,4 (81) | Vikipedi (6.427 ft, GNIS), Wikiwand/aynalar, Mountain Project (kaya tırmanışı); sorgunun ilk sayfası çoğunlukla alakasız (Sherwin-Williams) | 8 Ara: ABD şablonu (aşağıdaki not); US-395 elle (Vikipedi), rakım çelişkisi sayfada açık: GNIS/Vikipedi 6.427 ft, 3DEP haritadaki yol noktasında 6.992 ft | 2026-12-21 |
+| disautel pass | `/en/passes/disautel-pass/` | 10,1 (71) | Vikipedi (taslak: 3.252 ft, SR 155, Okanogan County), Vikipedi Disautel (CDP), passbagger | 8 Ara: ABD şablonu (aşağıdaki not); ilk cümlede "(sometimes written Desautel Pass)" | 2026-12-21 |
+| desautel pass | `/en/passes/disautel-pass/` | 9,8 (28) | WebSearch aynı Disautel sayfalarını veriyor; "Desautel" yazımı hiçbir kaynakta yok | 8 Ara: ABD şablonu (aşağıdaki not); varyant ilk cümlede bir kez | 2026-12-21 |
+| monida pass | `/en/passes/monida-pass/` | 10,8 (61) | Vikipedi (6.870 ft, I-15, Beaverhead/Clark), Vikipedi Monida MT, alakasız | 8 Ara: ABD şablonu (aşağıdaki not); I-15 ve "Idaho–Montana state line" elle (Vikipedi) | 2026-12-21 |
+| monida pass elevation | `/en/passes/monida-pass/` | 9,3 (18) | aynı | aynı; "What is the elevation of Monida Pass?" SSS | 2026-12-21 |
+| where is monida pass | `/en/passes/monida-pass/` | 9,3 (7) | aynı | "Where is Monida Pass?" SSS: ilçe, yol, kasabaya mil + yön, koordinat | 2026-12-21 |
+| soldier summit elevation | `/en/passes/soldier-summit/` | 9,4 (43) | topographic-map.com (alan ort. 7.621 ft), Vikipedi Soldier Mountains (alakasız), passbagger (7.477 ft) | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| soldier summit utah elevation | `/en/passes/soldier-summit/` | 8,0 (12) | aynı | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| bozeman pass | `/en/passes/bozeman-pass/` | 15,8 (42) | Vikipedi (5.702 ft, I-90, Bozeman 13 mi / Livingston 15 mi), Wikiwand, NPS | 8 Ara: ABD şablonu (aşağıdaki not); Vikipedi 5.702 ft sayfada "Wikipedia lists" olarak; gösterilen 5.719 ft (OSM) 3DEP'e daha yakın (5.716) | 2026-12-21 |
+| bozeman pass elevation | `/en/passes/bozeman-pass/` | 10,4 (39) | Vikipedi, PeakVisor (5.719 / 5.702 ft), bozemannet (5.819 ft) | aynı | 2026-12-21 |
+| tacoma pass | `/en/passes/tacoma-pass/` | 8,0 (19) | ölçülmedi | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| washington pass | `/en/passes/washington-pass/` | 24,4 (17) | ölçülmedi | 8 Ara: ABD şablonu (aşağıdaki not) (kış kapanışı + WSDOT bağlantısı) | 2026-12-21 |
+| cuchara pass colorado / cucharas pass | `/en/passes/cucharas-pass/` | 27,2 (15) / 10,5 (12) | Vikipedi (9.995 ft, SH-12), mountain-forecast (3.030 m = 9.941 ft), Cuchara anlam ayrımı | 8 Ara: ABD şablonu (aşağıdaki not); gösterilen 9.941 ft (OSM, 3DEP 9.931); Vikipedi 9.995 ft sayfada anılıyor | 2026-12-21 |
+| scott mountain summit | `/en/passes/scott-mountain-summit/` | 7,0 (9) | ölçülmedi | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| devils gate pass | `/en/passes/devils-gate-pass/` | 6,7 (6) | ölçülmedi | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| snoqualmie pass elevation (how high / what is the elevation) | `/en/passes/snoqualmie-pass/` | 9–11 | Vikipedi (3.015 ft), Vikipedi CDP, AARoads/WA SoS (3.022 ft) | 8 Ara: ABD şablonu (aşağıdaki not); I-90 kış cevabı + WSDOT bağlantısı | 2026-12-21 |
+| sherman pass elevation | `/en/passes/sherman-pass-california/` | 9,0 (27) | ölçülmedi | 8 Ara: ABD şablonu (aşağıdaki not) | 2026-12-21 |
+| guanella pass motorcycle route | `/en/passes/guanella-pass/` | 37,2 | motorcycleroads.com, trails.colorado.gov, motorcyclecolorado.com | 8 Ara: başlık/H1 "Guanella Pass Motorcycle Route" + motosiklet bölümü (kaplama, kapanış kapıları, yakıt; Vikipedi + Clear Creek County) | 2026-12-21 |
+| boreas pass motorcycle route | `/en/passes/boreas-pass/` | 40 | fs.usda.gov auto tour, trails.colorado.gov, komoot | 8 Ara: aynı; kaplama doğrulandı: GRAVEL (Vikipedi "gravel road", Colorado Trail Explorer "Unpaved") | 2026-12-21 |
+| loveland pass motorcycle route | `/en/passes/loveland-pass/` | 6 | ölçülmedi | 8 Ara: aynı (US-6, %6,7, Eisenhower Tüneli, hazmat, kış; Vikipedi + COtrip) | 2026-12-21 |
 
 **5 Ara 2026 DE turu (rakip okuması):** Google canlı sonuç yine okunamadı: curl'de JS duvarı, tarayıcıda `google.com/sorry` (HTTP 429, CAPTCHA) — çözülmedi. Üsttekiler **Bing (de-DE, cc=DE)** sonuç sayfasından alındı ve ilk 3–5 sayfa WebFetch ile açılıp okundu; Google sırası bundan farklı olabilir. Search Console'a bu turda bakılmadı (sütundaki 4 Ara değerleri aynı kaldı); 19 Ara'da aynı 28 günlük pencereyle yeniden ölç.
 
