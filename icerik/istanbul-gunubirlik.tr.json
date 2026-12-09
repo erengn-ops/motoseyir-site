@@ -1,0 +1,130 @@
+{
+  "slug": "istanbul-motosiklet-rotalari",
+  "sira": 9,
+  "baslik": "İstanbul Çevresi Motosiklet Rotaları: Şile, Sapanca, Abant",
+  "aciklama": "İstanbul’dan günübirlik motosiklet rotaları: Şile–Ağva sahili, Sapanca–Maşukiye–Kartepe ve Abant–Yedigöller; mesafeler, yol notları, 2026 park giriş ücreti.",
+  "h1": "İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e",
+  "eyebrow": "Rotalar · İstanbul ve Marmara",
+  "lead": "İstanbul’dan sabah çıkıp akşam dönülebilecek üç güzergâh bu yazıda toplandı: Karadeniz kıyısında Şile ve Ağva, Sapanca Gölü’nden Kartepe’ye çıkan yol ve Bolu’da Abant ile Yedigöller. Uzaklıklar ve yükseklikler Vikipedi’den, park giriş ücretleri Doğa Koruma ve Milli Parklar Genel Müdürlüğü’nün 2026 tarifesinden alındı.",
+  "yayin": "2026-12-09",
+  "guncelleme": "2026-12-09",
+  "ozet": "Şile–Ağva sahili, Sapanca–Maşukiye–Kartepe ve Abant–Yedigöller: İstanbul’a uzaklıklar, yol notları, kış kapanışı ve 2026 park giriş ücretleri.",
+  "bolumler": [
+    {
+      "id": "bir-bakista",
+      "h2": "Üç rotayı bir bakışta karşılaştır",
+      "icerik": [
+        {"p": "Tablodaki uzunluklar Motoseyir’in hazır rotalarından geliyor ve yalnız durakların arasını sayıyor. İstanbul’dan başlangıç noktasına gidiş ile eve dönüş bunun üstüne ekleniyor; İstanbul’a uzaklık sütunu bu yüzden ayrı yazıldı."},
+        {"tablo": {
+          "baslik_metni": "İstanbul’dan günübirlik sürülebilecek üç motosiklet rotası",
+          "baslik": ["Rota", "Duraklar", "Rota uzunluğu", "İstanbul’a uzaklık"],
+          "satirlar": [
+            ["Şile–Ağva Sahili", "Riva, Şile, Ağva", "85,6 km", "Ağva 97 km; Şile Üsküdar’a 70 km"],
+            ["Sapanca–Maşukiye–Kartepe", "Sapanca, Maşukiye, Kartepe", "36,4 km", "Kartepe Kayak Merkezi 135 km"],
+            ["Abant–Yedigöller", "Bolu, Abant, Yedigöller", "118,7 km", "Abant Gölü 258 km"]
+          ],
+          "not": "Rota uzunlukları Motoseyir hazır rotalarından; İstanbul’a uzaklıklar Vikipedi’deki Ağva, Şile, Kartepe Kayak Merkezi ve Abant Gölü sayfalarında verildiği gibi. Yol mesafesi seçtiğin güzergâha göre değişir."
+        }}
+      ]
+    },
+    {
+      "id": "sile-agva",
+      "h2": "Şile–Ağva: Karadeniz kıyısı",
+      "icerik": [
+        {"p": "Rota Beykoz’a bağlı Riva’dan başlıyor. Riva, Riva Deresi’nin Karadeniz’e döküldüğü yerde kurulmuş bir mahalle. Yol buradan ormanın içinden Şile’ye geçiyor."},
+        {"p": "Şile’nin Karadeniz kıyısında 60 km’lik bir sahil şeridi var; ilçe merkezindeki kumsal tek başına 10 km. Vikipedi ilçenin Üsküdar’a 70 km, Kadıköy’e 71 km, Taksim’e 78 km uzaklıkta olduğunu yazıyor. 1860’ta kurulan Şile Feneri kasabanın simgesi."},
+        {"p": "Ağva, Şile’ye bağlı bir mahalle ve Göksu ile Yeşilçay derelerinin arasında kalıyor. İstanbul’a uzaklığı 97 km. Vikipedi’ye göre otomobille Ümraniye–Şile yolu izleniyor, Şile’den sonra sahil yoluna geçiliyor ve yolculuk yaklaşık bir buçuk saat sürüyor. Kilimli ve Kadırga koylarına Kandıra yolu üzerinden ulaşılıyor; Ağva’da yalnız denizden ulaşılan küçük koylar da var."},
+        {"p": "Riva ile Şile arasında Beykoz’un Polonezköy’üne sapmak da mümkün. 1842’de kurulan köydeki Polonezköy Tabiat Parkı korunan alan sayılıyor; 2026 tarifesinde İstanbul’daki birinci kategori alanlar için motosiklet girişi 150 TL."}
+      ]
+    },
+    {
+      "id": "sapanca-kartepe",
+      "h2": "Sapanca–Maşukiye–Kartepe: gölden dağa",
+      "icerik": [
+        {"p": "Üç rotanın en kısası 36,4 km ve Sapanca Gölü’nün kıyısından başlıyor. Göl Kocaeli ile Sakarya arasında; 16 km uzunluğunda, 5 km genişliğinde, yüzölçümü 46,9 km². Yüzeyi denizden 33 m yüksekte, en derin yeri 61 m."},
+        {"p": "Maşukiye, Kartepe ilçesine bağlı bir mahalle ve İzmit’e 20 km uzaklıkta. Kuzeyinde Sapanca Gölü, güneyinde Kartepe ve Samanlı dağları yükseliyor. Mahallenin çevresinde Maşukiye, Kuzuyayla ve Akçakese şelaleleri var."},
+        {"p": "Yol Maşukiye’den sonra dağa tırmanıyor. Kartepe ilçe merkezi denizden ortalama 15 m yüksekte; kayak merkezinin bulunduğu Kartepe’nin zirvesi 1.601 m. Göl kıyısıyla zirve arasındaki bin altı yüz metreye yakın fark kısa bir mesafede çıkılıyor. Kayak sezonunda üst kesimde kar ve buzlanma olabilir; kışın tırmanmadan önce yol durumuna bak."}
+      ]
+    },
+    {
+      "id": "abant-yedigoller",
+      "h2": "Abant ve Yedigöller: Bolu’nun iki gölü",
+      "icerik": [
+        {"p": "Bu rota İstanbul’dan en uzağa giden seçenek; Abant Gölü İstanbul’a 258 km. Günübirlik sürmek istersen erken çıkman gerekiyor, iki güne bölmek de iyi bir seçenek."},
+        {"h3": "Abant Gölü"},
+        {"p": "Abant’a D-100 karayolunun 203. kilometresinde ayrılan Ömerler köyü sapağından 22 km asfalt yolla çıkılıyor. Göl Bolu’nun yaklaşık 33–35 km güneybatısında. Vikipedi gölün yüzey rakımını bilgi kutusunda 1.350 m, metinde 1.328 m veriyor; yüzölçümü 1,28 km², en derin yeri 18 m. Abant 9 Haziran 2022’de Türkiye’nin 48. millî parkı oldu. Bakanlığın 2026 ücret tarifesi eki ise alanı hâlâ “Abant Gölü Tabiat Parkı” adıyla, Bolu’nun birinci kategori alanları arasında sayıyor."},
+        {"h3": "Yedigöller"},
+        {"p": "Yedigöller Millî Parkı 1965’te kuruldu. İngilizce Vikipedi parkı Bolu’nun 42 km kuzeyinde ve 900 m yükseklikte gösteriyor. Yedi göl heyelanların oluşturduğu set gölleri: Büyükgöl, Deringöl, Seringöl, Nazlıgöl, Sazlıgöl, İncegöl ve Küçükgöl. Parkın alanı Türkçe Vikipedi’de 2.019 hektar, İngilizcesinde 1.623 hektar olarak yazıyor."},
+        {"p": "Parka Bolu’dan kuzeye ayrılan yolla ya da Yeniçağa–Mengen–Yazıcık üzerinden gidiliyor. Türkçe Vikipedi’ye göre iki yolun da yaklaşık 30 km’lik kesimi stabilize. Kışın Bolu–Yedigöller yolu karla kapandığı için ulaşım yalnız Yeniçağa–Mengen–Yazıcık üzerinden yapılıyor. Stabilize yolda lastik basıncını ve hızını buna göre ayarla."}
+      ]
+    },
+    {
+      "id": "giris-ucreti",
+      "h2": "Milli park ve tabiat parkı giriş ücreti (2026)",
+      "icerik": [
+        {"p": "Abant, Yedigöller ve Polonezköy, Doğa Koruma ve Milli Parklar Genel Müdürlüğü’nün korunan alanları arasında. Ücret ilin bölgesine ve alanın kategorisine göre değişiyor. 2026 araç girişi tarifesinde motosiklet ile ATV aynı satırda duruyor."},
+        {"tablo": {
+          "baslik_metni": "2026 korunan alan girişi: motosiklet ve kişi ücreti",
+          "baslik": ["Alan", "Tarife bölgesi ve kategori", "Motosiklet / ATV", "Şahıs girişi"],
+          "satirlar": [
+            ["Polonezköy Tabiat Parkı", "Marmara-2 (İstanbul), I. kategori", "150 TL", "75 TL"],
+            ["Abant Gölü", "Karadeniz-1 (Bolu), I. kategori", "150 TL", "75 TL"],
+            ["Yedigöller Millî Parkı", "Karadeniz-1 (Bolu), I. kategori", "150 TL", "75 TL"]
+          ],
+          "not": "Kaynak: Tarım ve Orman Bakanlığı, 2026 Yılı Korunan Alanlar Ücret Tarifesi (Ek-1 alan listesi, Ek-2 şahıs, Ek-3 araç). Fiyatlar 2026 içindir ve her yıl yenilenir."
+        }},
+        {"p": "Tarifenin uygulama esaslarına göre araçla girişte araç ücreti alınıyor; trafik tescil belgesindeki yolcu kapasitesinin üstündeki her yolcu için ayrıca şahıs ücreti ekleniyor. Bazı alanların girişi sözleşmeli bir işletmeciye verilmiş olabilir; gitmeden önce alanın güncel duyurusuna bak."}
+      ]
+    },
+    {
+      "id": "yola-cikmadan",
+      "h2": "Yola çıkmadan bakılacaklar",
+      "icerik": [
+        {"liste": [
+          "Kış aylarında Kartepe’ye ve Yedigöller’e çıkmadan önce Karayolları Genel Müdürlüğü’nün <a href=\"https://yol.kgm.gov.tr/kapaliyollar\">kapalı yollar listesine</a> bak; telefonla Yol Danışma hattı 159.",
+                    "Yedigöller’in stabilize kesiminde yakıt ve yardım uzak olabilir; deposu dolu çık ve yolu gün ışığında bitir.",
+          "Bolu yaylalarında hava İstanbul’dan soğuk ve yağışlı olabilir; ince bir ara katman ve yağmurluk yanında dursun."
+        ]},
+        {"p": "Türkiye’nin öteki bölgelerindeki güzergâhlar <a href=\"{@turkiye-rotalari}\">Türkiye’nin motosiklet rotaları</a> yazısında, otoyolu atlayan ara yolları kullanmak <a href=\"{@koy-yolu}\">köy yolu rotası</a> yazısında anlatılıyor."}
+      ]
+    }
+  ],
+  "sss": [
+    {"s": "İstanbul’a en yakın motosiklet rotası hangisi?", "c": "Bu üç rota arasında Şile–Ağva İstanbul’a en yakın olanı: Şile Üsküdar’a 70 km, Ağva İstanbul’a 97 km. Sapanca–Maşukiye–Kartepe ise rota olarak en kısası, 36,4 km."},
+    {"s": "Ağva’ya motosikletle hangi yoldan gidilir?", "c": "Vikipedi’ye göre Ümraniye–Şile yolu izleniyor, Şile’den sonra sahil yoluna geçiliyor; yolculuk yaklaşık bir buçuk saat. Riva’dan başlayıp ormanın içinden Şile’ye gelmek de mümkün."},
+    {"s": "Yedigöller’e kışın motosikletle gidilir mi?", "c": "Kışın Bolu–Yedigöller yolu karla kapanıyor, ulaşım yalnız Yeniçağa–Mengen–Yazıcık üzerinden yapılıyor ve iki yolun da yaklaşık 30 km’si stabilize. Gitmeden önce Karayolları’nın kapalı yollar listesine bak."},
+    {"s": "Abant ve Yedigöller’e motosiklet giriş ücreti ne kadar?", "c": "Bakanlığın 2026 tarifesinde Bolu’daki birinci kategori alanlar için motosiklet ve ATV girişi 150 TL, şahıs girişi 75 TL. Araç ücreti ruhsattaki yolcu kapasitesini kapsıyor; kapasitenin üstündeki her kişi için ayrıca şahıs ücreti alınıyor."}
+  ],
+  "kaynaklar": [
+    {"ad": "Ağva, Vikipedi (İstanbul’a 97 km, dereler, Şile yolu, koylar)", "url": "https://tr.wikipedia.org/wiki/A%C4%9Fva"},
+    {"ad": "Şile, Vikipedi (Üsküdar 70 km, 60 km sahil, 10 km kumsal, Şile Feneri 1860)", "url": "https://tr.wikipedia.org/wiki/%C5%9Eile"},
+    {"ad": "Riva, Beykoz, Vikipedi (Riva Deresi)", "url": "https://tr.wikipedia.org/wiki/Riva,_Beykoz"},
+    {"ad": "Polonezköy, Vikipedi (Beykoz, 1842)", "url": "https://tr.wikipedia.org/wiki/Polonezk%C3%B6y"},
+    {"ad": "Sapanca Gölü, Vikipedi (16 × 5 km, 46,9 km², 33 m, 61 m)", "url": "https://tr.wikipedia.org/wiki/Sapanca_G%C3%B6l%C3%BC"},
+    {"ad": "Maşukiye, Vikipedi (İzmit’e 20 km, şelaleler)", "url": "https://tr.wikipedia.org/wiki/Ma%C5%9Fukiye,_Kartepe"},
+    {"ad": "Kartepe, Vikipedi (ilçe merkezi rakımı)", "url": "https://tr.wikipedia.org/wiki/Kartepe"},
+    {"ad": "Kartepe Kayak Merkezi, Vikipedi (1.601 m, İstanbul’a 135 km)", "url": "https://tr.wikipedia.org/wiki/Kartepe_Kayak_Merkezi"},
+    {"ad": "Abant Gölü, Vikipedi (rakım, alan, yol, millî park 2022)", "url": "https://tr.wikipedia.org/wiki/Abant_G%C3%B6l%C3%BC"},
+    {"ad": "Yedigöller Millî Parkı, Vikipedi (1965, 2.019 ha, stabilize yol, kış güzergâhı)", "url": "https://tr.wikipedia.org/wiki/Yedig%C3%B6ller_Milli_Park%C4%B1"},
+    {"ad": "Yedigöller National Park, Wikipedia (42 km, 900 m, göllerin adları, 1.623 ha)", "url": "https://en.wikipedia.org/wiki/Yedig%C3%B6ller_National_Park"},
+    {"ad": "Tarım ve Orman Bakanlığı DKMP, 2026 Korunan Alanlar Ücret Tarifesi (alan listesi, şahıs ve araç girişi, uygulama esasları)", "url": "https://www.tarimorman.gov.tr/DKMP/Menu/39/Korunan-Alanlar-Ucret-Tarifesi"},
+    {"ad": "Karayolları Genel Müdürlüğü, trafiğe kapalı yollar", "url": "https://yol.kgm.gov.tr/kapaliyollar"},
+    {"ad": "Motoseyir hazır rotaları (Şile–Ağva, Sapanca–Maşukiye–Kartepe, Abant–Yedigöller uzunlukları)", "url": "https://motoseyir-app.com/ozellikler.html"}
+  ],
+  "urun": {
+    "h2": "Günübirlik turunu evinden başlat",
+    "p": [
+      "İstanbul’da her motorcunun çıkış noktası farklı; turun başlangıcını kendi adresin yapınca gidiş ve dönüş de hesaba giriyor. Riva, Polonezköy ya da Maşukiye’yi arama kutusundan durak olarak ekleyebilir, bir koy sapağını haritaya uzun basarak işaretleyebilirsin. Durakların sırası sonradan da değişebiliyor.",
+      "Şile’den Ağva’ya kıyıdan gitmek istersen tur ekranındaki mod düğmesinden Sahil’i seç (Pro); rota kıyı boyunca tutuluyor. Yedigöller gibi stabilize kesimi olan bir hedefte Tur üret’le kendiliğinden tur kuruyorsan toprak yolu dışarıda bırakabilirsin."
+    ],
+    "adimlar": [
+      "Turlarım’da yeni bir tur aç ve başlangıç olarak evini seç.",
+      "Şile, Ağva ya da Kartepe gibi durakları ekle; dönüş için evini son durak olarak koy.",
+      "Belirli bir yoldan geçmek istersen haritada o yola uzun bas ve “Buradan geç”i seç.",
+      "Turu başlat; navigasyon durakları sırayla izler."
+    ],
+    "ikincil": "Efsane sekmesinde Şile–Ağva Sahili, Sapanca–Maşukiye–Kartepe ve Abant–Yedigöller hazır rota olarak da duruyor; birini açtığında durakları kendi turuna kopyalanır.",
+    "gorsel": "efsane",
+    "gorsel_alt": "Motoseyir Efsane sekmesi: Şile–Ağva Sahili ve Sapanca–Maşukiye–Kartepe hazır rotaları"
+  }
+}
