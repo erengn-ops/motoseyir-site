@@ -26,7 +26,18 @@
   "toprak_kisa": "Toprak",
   "bilinmiyor": "—",
   "gecit": {
-    "kart": {"etiket": "Motosikletle", "dugme": "Motoseyir'de aç", "harita": "Harita: {ad}", "ekran_alt": "Motoseyir uygulamasında Dağ geçitleri ekranı", "maddeler": ["Rotan bu ay kapalı olabilecek bir geçitten geçiyorsa Motoseyir yola çıkmadan uyarır.", "Rota üzerinde yağmur bekleniyorsa uygulama bunu gösterir. Rota, navigasyon ve bu uyarılar Türkiye, Avrupa ve ABD'de ücretsiz.", "Tur üret, kapalı olabilecek geçitleri atlar.", "Geçtiğin geçitler sürüş kaydında kendiliğinden işaretlenir."]},
+    "kart": {
+      "etiket": "Motosikletle",
+      "dugme": "Motoseyir'de aç",
+      "harita": "Harita: {ad}",
+      "ekran_alt": "Motoseyir uygulamasında Dağ geçitleri ekranı",
+      "maddeler": [
+        "Rotan bu ay kapalı olabilecek bir geçitten geçiyorsa Motoseyir yola çıkmadan uyarır.",
+        "Rota üzerinde yağmur bekleniyorsa uygulama bunu gösterir. Rota, navigasyon ve bu uyarılar Türkiye, Avrupa ve ABD'de ücretsiz.",
+        "Tur üret, kapalı olabilecek geçitleri atlar.",
+        "Geçtiğin geçitler sürüş kaydında kendiliğinden işaretlenir."
+      ]
+    },
     "baslik": [
       "{ad} ({rakim}): Motosikletle Geçit Bilgisi",
       "{ad} ({rakim}) Motosiklet Rotası",
@@ -88,24 +99,24 @@
     "tur_alt": "{ad} başlangıçlı turu rota oluşturucuda aç",
     "tur_hub": "Bu geçitlerden geçen turu motosiklet rota oluşturucuyla planla",
     "baslik_il": [
-      "{ad} Rakım {rakim}, {il} – Motosikletle Geçilir mi?",
-      "{ad} Rakım {rakim} – {il}, Motosikletle Geçit",
-      "{ad} Rakım {rakim}, {il} – Motosiklet Rehberi",
-      "{ad} Rakım {rakim}, {il}",
-      "{ad} Rakım {rakim}"
+      "{ad} nerede? Rakım {rakim}, {il} · Konum ve yol",
+      "{ad} nerede? Rakım {rakim}, konum ve yol",
+      "{ad} nerede? Rakım {rakim}, {il}",
+      "{ad} nerede? Rakım {rakim}",
+      "{ad} rakımı {rakim}"
     ],
-    "aciklama_bas_il": "{ad} nerede, rakımı kaç metre? {il}, rakım {rakim_tam}{yuzey_kisa_il}.",
+    "aciklama_bas_il": "{ad} nerede? {yer_kisa}{yol_kisa}, rakım {rakim_tam}.{merkez_kisa}",
     "aciklama_kuyruk_il": [
-      " Motosikletle geçilir mi, yakındaki geçitler ve ücretsiz tur Motoseyir'de.",
-      " Motosikletle geçilir mi, yakındaki geçitler ve ücretsiz tur burada.",
-      " Yakındaki geçitler ve üstünden geçen ücretsiz motosiklet turu burada.",
-      " Yakındaki geçitler ve ücretsiz tur Motoseyir'de.",
-      " Yakındaki geçitler ve tur burada.",
-      " Ücretsiz tur Motoseyir'de."
+      " Kışın durumu, yol bilgisi ve yakındaki geçitler burada.",
+      " Kış ve yol durumu, yakındaki geçitler burada.",
+      " Yol durumu ve yakındaki geçitler burada.",
+      " Yakındaki geçitler ve ücretsiz tur burada.",
+      " Kış ve yol durumu burada.",
+      " Yakındaki geçitler burada."
     ],
     "yuzey_il_asfalt": ", yol asfalt",
     "yuzey_il_toprak": ", yol toprak ya da stabilize",
-    "lead_il": "{ad}, {yer_cumle} Rakımı {rakim_tam}. {gecilir} {siralama}",
+    "lead_il": "{ad}, {yer_yol} {rakim_tam} rakımda bir dağ geçidi. {gecilir} {siralama}",
     "yer_ilce": "{il} ili {ilce} ilçesi sınırları içinde.",
     "yer_il": "{il} ili sınırları içinde.",
     "gecilir_asfalt": "Motosikletle geçilir mi? Kayıtlarımıza göre yol asfalt",
@@ -132,7 +143,29 @@
     "sss_yuzey": "{ad} yolu asfalt mı?",
     "sss_asfalt_c": "Kayıtlarımıza göre geçitten geçen yol asfalt.",
     "sss_toprak_c": "Hayır, kayıtlarımıza göre yol toprak ya da stabilize. Motosikletle geçilir ama asfalt yola göre daha dikkat ister.",
-    "sss_kis": "{ad} kışın açık mı?"
+    "sss_kis": "{ad} kışın açık mı, yol durumu nasıl?",
+    "yer_yol_ilce": "{il} ili {ilce} ilçesinde,",
+    "yer_yol_merkez": "{il} merkez ilçesinde,",
+    "yer_yol_il": "{il} ilinde,",
+    "yol_arasinda": "{a} ile {b} arasındaki",
+    "yol_d": "{ref} karayolunun üzerinde",
+    "yol_il": "{ref} numaralı il yolunun üzerinde",
+    "yol_kisa_d": ", {ref} karayolu üzerinde",
+    "yol_kisa_il": ", {ref} il yolu üzerinde",
+    "yer_kisa_ilce": "{il} ili {ilce} ilçesinde",
+    "yer_kisa_merkez": "{il} merkez ilçesinde",
+    "yer_kisa_il": "{il} ilinde",
+    "merkez_kisa": " {ad} merkezine karayoluyla {km} km.",
+    "sss_hangi_yol": "{ad} hangi yol üzerinde?",
+    "sss_hangi_yol_c": "{ad}, {yol}. Yol numarası ve adı OpenStreetMap kaydından.",
+    "sss_km": "{ad} kaç km uzaklıkta?",
+    "sss_km_c": "Karayoluyla {uzaklik}. Mesafe, OpenStreetMap yol ağında ölçülen en kısa yol; sürdüğün yol biraz farklı olabilir.",
+    "sss_kgm": "Güncel bilgi için Karayolları Genel Müdürlüğü'nün Kapalı Yollar ve Yol Durumu sayfalarına bak; anlık yol durumu verimiz yok.",
+    "sss_kgm_html": "Güncel bilgi için Karayolları Genel Müdürlüğü'nün <a href=\"https://yol.kgm.gov.tr/kapaliyollar/\" rel=\"noopener\">Kapalı Yollar</a> ve <a href=\"https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/YolDanisma/CalismaYapilanYollar.aspx\" rel=\"noopener\">Yol Durumu</a> sayfalarına bak; anlık yol durumu verimiz yok.",
+    "sss_srtm": "NASA'nın SRTM yükseklik modeli aynı noktada yaklaşık {srtm} m veriyor; fark ölçüm noktasından ya da modelin 30 metrelik çözünürlüğünden gelebilir.",
+    "yol_o": "{ref} otoyolunun üzerinde",
+    "yol_kisa_o": ", {ref} otoyolu üzerinde",
+    "sss_yol_tr": "Geçit, {yol}."
   },
   "yonler": [
     "K",

@@ -1,0 +1,158 @@
+{
+ "_aciklama": "yol.json'da yol numarası olmayan TR geçitleri için 14 Ara 2026'da Overpass API ile okunan yol kayıtları: geçit noktasına 60 m'den yakın, ref etiketli highway yolları (OpenStreetMap). Yalnız TR sayfalarında kullanılır (uret.py gecit_yol_bilgisi_tr).",
+ "tarih": "2026-12-14",
+ "yollar": {
+  "sertavul": {
+   "ref": [
+    "D-715"
+   ],
+   "ad": [
+    "Eski Silifke - Konya Yolu"
+   ]
+  },
+  "gulek": {
+   "ref": [
+    "O-21"
+   ],
+   "ad": [
+    "Ankara-Tarsus Otoyolu"
+   ]
+  },
+  "osm-160358065": {
+   "ref": [
+    "D 955"
+   ],
+   "ad": [
+    "Posof - Damal Yolu"
+   ]
+  },
+  "osm-8931286771": {
+   "ref": [
+    "25-03"
+   ],
+   "ad": [
+    "Narman - Tortum Yolu"
+   ]
+  },
+  "osm-6675808686": {
+   "ref": [
+    "38-50"
+   ],
+   "ad": [
+    "Develi - Kayseri Yolu"
+   ]
+  },
+  "osm-2049508445": {
+   "ref": [
+    "D955"
+   ],
+   "ad": [
+    "Hınıs - Köprüköy Yolu"
+   ]
+  },
+  "osm-13357137183": {
+   "ref": [
+    "D 010"
+   ],
+   "ad": [
+    "Çıldır - Kars Yolu"
+   ]
+  },
+  "osm-11594277812": {
+   "ref": [
+    "D100"
+   ],
+   "ad": [
+    "Ağrı - Erzurum Yolu"
+   ]
+  },
+  "osm-1788583967": {
+   "ref": [
+    "D300"
+   ],
+   "ad": [
+    "Elazığ-Bingöl yolu"
+   ]
+  },
+  "osm-1788583963": {
+   "ref": [
+    "D300"
+   ],
+   "ad": [
+    "Şehit Mehmet Türksever Bulvarı"
+   ]
+  },
+  "osm-6345634818": {
+   "ref": [
+    "D330"
+   ],
+   "ad": [
+    "Konya-Beyşehir yolu"
+   ]
+  },
+  "osm-2192392599": {
+   "ref": [
+    "D750"
+   ],
+   "ad": [
+    "Ankara-Bolu yolu"
+   ]
+  },
+  "osm-10229999427": {
+   "ref": [
+    "D-330"
+   ],
+   "ad": [
+    "Beyşehir - Konya Yolu"
+   ]
+  },
+  "osm-313901398": {
+   "ref": [
+    "03-26",
+    "32-04"
+   ],
+   "ad": []
+  },
+  "osm-1378373401": {
+   "ref": [
+    "D-330",
+    "D-585"
+   ],
+   "ad": [
+    "Denizli - Antalya Yolu"
+   ]
+  },
+  "osm-946825631": {
+   "ref": [
+    "D765"
+   ],
+   "ad": [
+    "Kastamonu-İnebolu yolu"
+   ]
+  },
+  "osm-599958163": {
+   "ref": [
+    "D380"
+   ],
+   "ad": [
+    "Mardin-Midyat yolu"
+   ]
+  },
+  "osm-12944211812": {
+   "ref": [
+    "D650"
+   ],
+   "ad": [
+    "Eski Antalya - Burdur Yolu"
+   ]
+  },
+  "osm-2425661008": {
+   "ref": [
+    "35-26"
+   ],
+   "ad": [
+    "Torbalı Caddesi"
+   ]
+  }
+ }
+}

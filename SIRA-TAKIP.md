@@ -69,6 +69,34 @@ Konum = Search Console, ABD süzgeci, 8 Kas–5 Ara 2026 ortalama konumu (göste
 
 **5 Ara 2026 DE turu (rakip okuması):** Google canlı sonuç yine okunamadı: curl'de JS duvarı, tarayıcıda `google.com/sorry` (HTTP 429, CAPTCHA) — çözülmedi. Üsttekiler **Bing (de-DE, cc=DE)** sonuç sayfasından alındı ve ilk 3–5 sayfa WebFetch ile açılıp okundu; Google sırası bundan farklı olabilir. Search Console'a bu turda bakılmadı (sütundaki 4 Ara değerleri aynı kaldı); 19 Ara'da aynı 28 günlük pencereyle yeniden ölç.
 
+## TR geçitleri: soru sorguları (14 Ara 2026 turu)
+
+Konum = Search Console, son 28 gün (14 Ara 2026'da koordinatörün aktardığı değerler: konum (gösterim), tık). Üstteki 3'e bu turda bakılmadı.
+Bütün TR geçitlerine (115) uygulanan şablon: ilk cümle "<Geçit>, <il> ili <ilçe> ilçesinde, <A> ile <B> arasındaki <yol no> … üzerinde, <rakım> rakımda bir dağ geçidi."
+(yol no OSM: gecit/yol.json + eksikler için gecit/yol-ek.tr.json; il yolu numarası yalnız ilk iki hane ilin plaka koduysa; A/B OSM yol adından);
+başlık "<Geçit> nerede? Rakım X m, <il> · Konum ve yol"; açıklama aynı cevapla; SSS + FAQPage: nerede / rakım (SRTM farkı ≥ 80 m ise ikinci değer) /
+hangi yol üzerinde / kaç km (ilçe ve il merkezinden OSRM yol mesafesi) / asfalt mı / kışın açık mı, yol durumu (KGM Kapalı Yollar + Yol Durumu bağlantısı).
+
+| Sorgu | Sayfa | 14 Ara konumu (gösterim) | Yapılan | Sonraki kontrol |
+|---|---|---|---|---|
+| kurtbeli geçidi nerede | `/gecitler/kurtbeli-gecidi/` | 8,4 (426), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| tendürek geçidi nerede | `/gecitler/tendurek-gecidi/` | 8,8 (42), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| kızıldağ geçidi nerede | `/gecitler/kizildag-gecidi/` | 10,1 (40), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| sertavul geçidi kaç km | `/gecitler/sertavul-gecidi/` | 8,6 (26), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| kireçli geçidi nerede | `/gecitler/kirecli-gecidi/` | 9,0 (26), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| suolmaz geçidi nerede | `/gecitler/suolmaz-gecidi/` | 9,1 (26), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| ziyaret geçidi nerede | `/gecitler/ziyaret-gecidi/` | 8,2 (25), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| sipikör geçidi nerede | `/gecitler/spikor-gecidi/` | 8,9 (21), 0 tık | 14 Ara: TR soru şablonu | 2026-12-28 |
+| akyarma (geçidi) | `/gecitler/akyarma-gecidi/` | — (17) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| tersun (geçidi) | `/gecitler/tersun-dagi-gecidi/` | — (16) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| göğübeli (geçidi) | `/gecitler/gogubeli-gecidi/` | — (12) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| dokuzdolambaç (geçidi) | `/gecitler/dokuzdolambac-gecidi/` | — (12) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| kop (geçidi) | `/gecitler/kop-gecidi/` | — (12) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| kop geçidi kaç km | `/gecitler/kop-gecidi/` | — (8) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| bartın ahmet usta geçidi kaç km | `/gecitler/ahmetusta-gecidi/` | — (8) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| zigana dağı rakımı | `/gecitler/zigana-gecidi/` | — (5) | 14 Ara: TR soru şablonu | 2026-12-28 |
+| tendürek yol durumu | `/gecitler/tendurek-gecidi/` | — (3) | 14 Ara: TR soru şablonu | 2026-12-28 |
+
 ## Rakip "alternative" sayfaları (14 Ara 2026 turu)
 
 Sayfalar yeni; Search Console değeri yok. "Üstteki 3" = WebSearch aracı (Google değil, ABD ağırlıklı dizin); Google canlı sonucu

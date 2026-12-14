@@ -2074,7 +2074,22 @@ GECIT_YAKIN_KM = 120
 GECIT_GUNCELLEME = "2026-12-04"  # 4 Ara 2026: "Yol" satırı (OSM yol numarası/adı) bütün geçit sayfalarına eklendi; FR/IT/ES eşleri
 # TR geçit sayfalarının görünür ilk paragrafı ve "Kısaca" tablosu 8 Kas 2026'da gerçekten değişti (il/ilçe, motosikletle geçilir mi cevabı):
 # yalnız TR geçit sayfaları bu tarihi taşır; EN/DE geçit sayfaları ve TR liste sayfası metni değişmediği için 27 Eki'de kalır.
-GECIT_GUNCELLEME_TR = "2026-12-05"  # 5 Ara 2026 sıra turu: TR geçitlerinde "Merkeze uzaklık" satırı + soru başlıklı SSS (FAQPage)
+GECIT_GUNCELLEME_TR = "2026-12-14"  # 5 Ara: "Merkeze uzaklık" + SSS; 14 Ara soru sorguları turu: ilk cümle il/ilçe + iki yerleşim + yol no + rakım, "nerede?" başlığı, yol/km/KGM SSS
+GECIT_YOL_EK_TR = GECIT_DIZIN / "yol-ek.tr.json"  # 14 Ara 2026: yol.json'da numarası olmayan TR geçitleri (Overpass, 60 m); yalnız TR sayfaları
+GECIT_SRTM_TR = GECIT_DIZIN / "srtm.tr.json"  # 14 Ara 2026: ikinci rakım kaynağı (NASA SRTM 30 m, OpenTopoData); fark ≥ GECIT_SRTM_FARK ise SSS'de söylenir
+GECIT_SRTM_FARK = 80
+# İl plaka kodu: il yolu numarası "28-03" ilk iki hanesiyle ilin kodunu taşır (KGM il yolu numaralaması); kod geçidin iliyle uyuşmazsa numara yazılmaz
+IL_PLAKA = {"Adana": "01", "Adıyaman": "02", "Afyonkarahisar": "03", "Ağrı": "04", "Amasya": "05", "Ankara": "06", "Antalya": "07", "Artvin": "08",
+            "Aydın": "09", "Balıkesir": "10", "Bilecik": "11", "Bingöl": "12", "Bitlis": "13", "Bolu": "14", "Burdur": "15", "Bursa": "16",
+            "Çanakkale": "17", "Çankırı": "18", "Çorum": "19", "Denizli": "20", "Diyarbakır": "21", "Edirne": "22", "Elazığ": "23", "Erzincan": "24",
+            "Erzurum": "25", "Eskişehir": "26", "Gaziantep": "27", "Giresun": "28", "Gümüşhane": "29", "Hakkâri": "30", "Hakkari": "30", "Hatay": "31",
+            "Isparta": "32", "Mersin": "33", "İstanbul": "34", "İzmir": "35", "Kars": "36", "Kastamonu": "37", "Kayseri": "38", "Kırklareli": "39",
+            "Kırşehir": "40", "Kocaeli": "41", "Konya": "42", "Kütahya": "43", "Malatya": "44", "Manisa": "45", "Kahramanmaraş": "46", "Mardin": "47",
+            "Muğla": "48", "Muş": "49", "Nevşehir": "50", "Niğde": "51", "Ordu": "52", "Rize": "53", "Sakarya": "54", "Samsun": "55", "Siirt": "56",
+            "Sinop": "57", "Sivas": "58", "Tekirdağ": "59", "Tokat": "60", "Trabzon": "61", "Tunceli": "62", "Şanlıurfa": "63", "Uşak": "64", "Van": "65",
+            "Yozgat": "66", "Zonguldak": "67", "Aksaray": "68", "Bayburt": "69", "Karaman": "70", "Kırıkkale": "71", "Batman": "72", "Şırnak": "73",
+            "Bartın": "74", "Ardahan": "75", "Iğdır": "76", "Yalova": "77", "Karabük": "78", "Kilis": "79", "Osmaniye": "80", "Düzce": "81"}
+_gecit_tr_ek_onbellek: dict = {}
 GECIT_YER_TR = GECIT_DIZIN / "yer.tr.json"  # {id: {il, ilce, alt:[...]}}; üretici: gecit/yer.py (OpenStreetMap Nominatim + düğüm etiketleri)
 GECIT_YOL = GECIT_DIZIN / "yol.json"  # {yollar: {id: {ref:[...], ad:[...]}}}; üretici: gecit/yol.py (Overpass: geçit düğümünden geçen highway)
 _gecit_yol_onbellek: dict = {}
@@ -2088,10 +2103,55 @@ def gecit_merkez_bilgisi(g: dict) -> dict:
     return _gecit_merkez_onbellek["v"].get(g["id"], {})
 
 
+def _gecit_tr_ek(ad: str) -> dict:
+    if ad not in _gecit_tr_ek_onbellek:
+        yol = GECIT_YOL_EK_TR if ad == "yol" else GECIT_SRTM_TR
+        v = json.loads(yol.read_text(encoding="utf-8")) if yol.exists() else {}
+        _gecit_tr_ek_onbellek[ad] = v.get("yollar" if ad == "yol" else "srtm", {})
+    return _gecit_tr_ek_onbellek[ad]
+
+
+_YOL_ARASI = re.compile(r"^(?!Eski )([^;\-–—]+?)\s*[-–—]\s*([^;\-–—]+?)\s+(?:[Kk]ara)?[Yy]olu$")
+
+
+def gecit_yol_tr(g: dict) -> dict:
+    """TR geçidinin yolu (14 Ara 2026): {tur: d|o|il, ref, a, b}. Numara OSM'den (yol.json, yoksa yol-ek.tr.json);
+    devlet yolu D-xxx, otoyol O-xx, il yolu NN-NN yalnız NN geçidin ilinin plaka koduysa. İki yerleşim OSM yol adından ("Yağlıdere - Alucra yolu")."""
+    y = gecit_yol_bilgisi(g)
+    if not y.get("ref"):
+        y = _gecit_tr_ek("yol").get(g["id"], y)
+    sonuc = {}
+    for r in y.get("ref", []):
+        r = r.strip()
+        md = re.fullmatch(r"([DO])\s*-?\s*(\d{2,3})", r)
+        mi = re.fullmatch(r"(\d{2})-(\d{2,3})", r)
+        if md:
+            sonuc = {"tur": md.group(1).lower(), "ref": f"{md.group(1)}-{md.group(2)}"}
+            break
+        if mi and not sonuc and IL_PLAKA.get(g.get("il", "")) == mi.group(1):
+            sonuc = {"tur": "il", "ref": r}
+    for a in y.get("ad", []):
+        x = _YOL_ARASI.match(a.strip())
+        if x and x.group(1).strip() != x.group(2).strip():
+            sonuc.update(a=x.group(1).strip(), b=x.group(2).strip())
+            break
+    return sonuc
+
+
+def gecit_yol_cumle_tr(g: dict, gm: dict) -> str:
+    """'Yağlıdere ile Alucra arasındaki 28-03 numaralı il yolunun üzerinde' ya da ''."""
+    y = gecit_yol_tr(g)
+    if not y.get("ref"):
+        return ""
+    arada = gm["yol_arasinda"].format(a=y["a"], b=y["b"]) + " " if y.get("a") else ""
+    return arada + gm["yol_" + y["tur"]].format(ref=y["ref"])
+
+
 def gecit_tr_sss(g: dict, m: dict, p: dict) -> tuple:
-    """TR geçidi (4 Ara 2026 sıra turu): Search Console'daki "<geçit> nerede / rakım / kaç km" sorgularına soru başlıklı cevap.
-    (merkez satırı ya da "", [(soru, cevap)]). Cevaplar sayfadaki veriden; veri yoksa soru çıkmaz."""
+    """TR geçidi (4 Ara 2026 sıra turu; 14 Ara soru sorguları turu): Search Console'daki "<geçit> nerede / rakım / kaç km / yol durumu"
+    sorgularına soru başlıklı cevap. (merkez satırı ya da "", [(soru, cevap)], [(soru html, cevap html)]). Veri yoksa soru çıkmaz."""
     gm = m["gecit"]
+    e = _html.escape
     mk = gecit_merkez_bilgisi(g)
     parca = []
     for tur in ("ilce", "il"):
@@ -2108,16 +2168,24 @@ def gecit_tr_sss(g: dict, m: dict, p: dict) -> tuple:
     else:
         yer = gm["sss_yer_il"].format(il=g["il"])
     nerede = f"{ad}, {yer}"
+    yol_c = gecit_yol_cumle_tr(g, gm)
+    if yol_c:
+        nerede += " " + gm["sss_yol_tr"].format(yol=yol_c)
     if parca:
         nerede += " " + gm["sss_uzaklik"].format(uzaklik=", ".join(parca))
-    yol_m = gecit_yol_metni(g, m)
-    if yol_m:
-        nerede += " " + gm["sss_yol"].format(yol=yol_m)
-    sss = [(gm["sss_nerede"].format(ad=ad), nerede),
-           (gm["sss_rakim"].format(ad=ad), f'{gm["sss_rakim_c"].format(ad=ad, rakim_tam=p["rakim_tam"])} {p["siralama"]}'.strip()),
-           (gm["sss_yuzey"].format(ad=ad), gm["sss_toprak_c" if g.get("toprak") else "sss_asfalt_c"]),
-           (gm["sss_kis"].format(ad=ad), p["kis"])]
-    return merkez, sss
+    rakim = f'{gm["sss_rakim_c"].format(ad=ad, rakim_tam=p["rakim_tam"])} {p["siralama"]}'.strip()
+    srtm = _gecit_tr_ek("srtm").get(g["id"])
+    if srtm is not None and abs(srtm - g["rakimM"]) >= GECIT_SRTM_FARK:
+        rakim += " " + gm["sss_srtm"].format(srtm=_sayi(srtm, m))
+    sss = [(gm["sss_nerede"].format(ad=ad), nerede), (gm["sss_rakim"].format(ad=ad), rakim)]
+    if yol_c:
+        sss.append((gm["sss_hangi_yol"].format(ad=ad), gm["sss_hangi_yol_c"].format(ad=ad, yol=yol_c)))
+    if parca:
+        sss.append((gm["sss_km"].format(ad=ad), gm["sss_km_c"].format(uzaklik=", ".join(parca))))
+    sss.append((gm["sss_yuzey"].format(ad=ad), gm["sss_toprak_c" if g.get("toprak") else "sss_asfalt_c"]))
+    sss.append((gm["sss_kis"].format(ad=ad), p["kis"] + " " + gm["sss_kgm"]))
+    sss_html = [(e(s), e(c)) for s, c in sss[:-1]] + [(e(sss[-1][0]), e(p["kis"]) + " " + gm["sss_kgm_html"])]
+    return merkez, sss, sss_html
 
 
 def gecit_yol_bilgisi(g: dict) -> dict:
@@ -2454,6 +2522,18 @@ def _gecit_yapi(kod: str, g: dict, m: dict, ui: dict) -> dict:
             kapanis_c = gm["gecilir_acik"]
         p["gecilir"] = yuzey_c + kapanis_c
         p["yuzey_kisa_il"] = gm["yuzey_il_toprak"] if g.get("toprak") else gm["yuzey_il_asfalt"]
+        # 14 Ara 2026 (TR soru sorguları): ilk cümle ve açıklama "nerede?" sorusunu yer + yol + rakımla cevaplar
+        if kod == "tr" and "yer_yol_ilce" in gm:
+            ilce = g.get("ilce") or ""
+            tur = "merkez" if ilce.endswith(" Merkez") else ("ilce" if ilce else "il")
+            yol_c = gecit_yol_cumle_tr(g, gm)
+            p["yer_yol"] = gm["yer_yol_" + tur].format(il=g["il"], ilce=ilce) + (f" {yol_c}," if yol_c else "")
+            p["yer_kisa"] = gm["yer_kisa_" + tur].format(il=g["il"], ilce=ilce)
+            y = gecit_yol_tr(g)
+            p["yol_kisa"] = gm["yol_kisa_" + y["tur"]].format(ref=y["ref"]) if y.get("ref") else ""
+            mk = gecit_merkez_bilgisi(g)
+            x = next((mk[t] for t in ("ilce", "il") if mk.get(t, {}).get("yol_km")), None)
+            p["merkez_kisa"] = gm["merkez_kisa"].format(ad=x["ad"], km=_sayi(x["yol_km"], m)) if x else ""
     return p
 
 
@@ -2675,7 +2755,13 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     rehber_bag = gecit_rehber_baglantisi(kod, g, gm)
     if rehber_bag and "baslik_rehber" in gm:  # 5 Ara 2026: ayrıntılı rehberi olan geçitte "<geçit> mit dem Motorrad" öbeği rehberde kalır
         baslik = _baslik_sec([b.format(**p) for b in gm["baslik_rehber"]])
-    if il_var:
+    if il_var and "yer_kisa" in p:  # 14 Ara 2026: uzunsa önce merkez, sonra yol numarası düşer; yer ve rakım hep kalır
+        for q in (p, {**p, "merkez_kisa": ""}, {**p, "merkez_kisa": "", "yol_kisa": ""},
+                  {**p, "merkez_kisa": "", "yol_kisa": "", "yer_kisa": p["il"] + " ilinde"}):
+            aciklama = _aciklama_sec(gm["aciklama_bas_il"].format(**q), gm["aciklama_kuyruk_il"], 160)
+            if len(aciklama) <= 160:
+                break
+    elif il_var:
         aciklama = _aciklama_sec(gm["aciklama_bas_il"].format(**p), gm["aciklama_kuyruk_il"], 155)
     else:
         aciklama = _aciklama_sec(gm["aciklama_bas"].format(**p), gm["aciklama_kuyruk"])
@@ -2728,16 +2814,19 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     if g.get("alt"):
         satirlar.append((gm["b_alt"], e(", ".join(g["alt"]))))
     sss = []
+    sss_html = None
     if kod == "tr" and il_var and "sss_nerede" in gm:
-        merkez, sss = gecit_tr_sss(g, m, p)
+        merkez, sss, sss_html = gecit_tr_sss(g, m, p)
         if merkez:
             satirlar.append((gm["b_merkez"], e(merkez)))
-    sss_html = None
     if ab:
         sss = [(s, c) for s, c, _ in ab["sss"]]
         sss_html = [(e(s), h or e(c)) for s, c, h in ab["sss"]]
     p["sss"] = sss
     yol_m = ab["yol"] if (ab and ab["yol"]) else gecit_yol_metni(g, m)
+    if not yol_m and kod == "tr" and il_var:  # 14 Ara 2026: yol.json'da numarası olmayan TR geçidi → yol-ek.tr.json
+        yk = gecit_yol_tr(g)
+        yol_m = " · ".join(x for x in (yk.get("ref"), _gecit_tr_ek("yol").get(g["id"], {}).get("ad", [""])[0] if yk.get("a") else "") if x)
     if yol_m:
         satirlar.append((gm["b_yol"], e(yol_m)))
     satirlar += [(gm["b_yuzey"], yuzey), (gm["b_kis"], e(p["kis"])),

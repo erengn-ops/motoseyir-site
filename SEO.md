@@ -361,3 +361,15 @@ TR sayfası açılırsa `seo-alt-<rakip>-tr`. Var olanlar değişmedi: `site-<ko
 Tek eksik: karşılaştırma sayfalarının fiyat kartı/kaynak listesindeki Motoseyir App Store bağlantıları `pt`/`ct` taşımıyordu →
 `kendi_magaza_etiketle` rehber sayfalarındaki her Motoseyir App Store `href`ine sayfanın `ct`sini ekler (JSON-LD'ye dokunmaz).
 Sitede blog/haber sayfa türü yok (blog uygulama içinde).
+
+## 11. TR geçitleri: "nerede / kaç km / yol durumu" soru sorguları (14 Ara 2026)
+
+ABD turunun (38b30ff4) TR karşılığı, şablon düzeyinde bütün TR geçitlerinde (`gecit_tr_sss`, `_gecit_yapi`, `gecit/metin.tr.json`):
+ilk cümle il/ilçe + iki yerleşim + yol numarası + rakım; başlık "<Geçit> nerede? Rakım …"; açıklama aynı cevapla (uzunsa önce merkez, sonra yol düşer);
+soru başlıklı SSS + FAQPage (nerede, rakım, hangi yol, kaç km, asfalt mı, kışın açık mı / yol durumu).
+- Yol numarası OSM'den: `gecit/yol.json`, numarası olmayanlara `gecit/yol-ek.tr.json` (Overpass, 60 m). D-xxx / O-xx olduğu gibi; il yolu NN-NN yalnız NN ilin plaka koduysa
+  (`IL_PLAKA`); başka biçim (ör. "300-20") yazılmaz. İki yerleşim OSM yol adından ("A - B yolu"; "Eski …" ve çok adlı kayıtlar alınmaz).
+- "Kaç km" yalnız OSRM yol mesafesiyle (gecit/merkez.tr.json); kuş uçuşu hiçbir yerde yol mesafesi diye yazılmaz.
+- Rakımın ikinci kaynağı NASA SRTM 30 m (`gecit/srtm.tr.json`); fark ≥ 80 m ise rakım cevabı SRTM değerini ayrıca söyler, sayfa değeri değişmez.
+- Yol durumu için canlı veri yok: KGM Kapalı Yollar (yol.kgm.gov.tr/kapaliyollar/) ve Yol Durumu sayfalarına bağlantı.
+- Sürücü kartı, harita ve EN/DE/FR… geçit metinleri değişmedi.
