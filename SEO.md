@@ -345,7 +345,8 @@ Rakip hücreleri `veri/alternatif.json`da, her hücrede kaynak adresi (`k`, derl
 sayfada "Facts about X checked on …" satırı bu tarihten. Bölümler: tablo → puanlama → kime hangisi (rakibin iyi olduğu kartlar dahil)
 → fiyat (RAKAM YOK: rakibin kendi sayfası + `{@anasayfa}#fiyat`) → geliştiricinin kendi anlatımı → SSS (gerçek sorular) → kaynaklar.
 İlk ekranda tek ana düğme (`r_alt_cta`, `data-play` ile Android'de Play) + fiyat bağlantısı. Rakip logosu/ekranı YOK (baş harf rozeti),
-App Store puanı YOK. Motoseyir hücreleri koddan: çevrimdışı harita KAPALI (`CEVRIMDISI_HARITA_ACIK = false`) → 0 puan, "henüz yok".
+App Store puanı YOK. Motoseyir hücreleri koddan, MAĞAZADAKİ sürümün dalından: çevrimdışı harita VAR (Pro; iPhone 21 Eki 2026 6c473d15 / 1.1.9, Android 23 Eki f508cdf3; tur ya da çerçevelenen bölge indirilir, sinyal gidince navigasyon ona geçer) → 5 puan.
+**Uyarı:** `~/Claude/moto-rota` çalışma kopyası eski bir dalda olabilir (14 Ara 2026: `surum-115`, orada bayrak hâlâ `false` → yanlış "henüz yok" yazıldı, aynı gün düzeltildi). Bayrağı/kapıyı çalışma kopyasından okuma: iTunes lookup (id=6792549131) ile mağaza sürümünü bul, `app.json` sürümü ona eşit dalı seç (`git show <dal>:src/services/ozellikBayraklari.ts`), dal değiştirme.
 Rakip eski adla aranıyorsa `rakipler[].diger_ad` (RISER → Cardo Ride); `icerik-denetim.py` onu da izinli sayar.
 Yeni rakip: önce otomatik tamamlamada "<ad> alternative" var mı bak (yoksa sayfa açma), sonra hücreleri rakibin kendi
 sayfalarından doldur, `SIRA-TAKIP.md`ye satır aç.

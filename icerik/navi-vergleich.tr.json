@@ -65,7 +65,7 @@
      "p": "Fiyat, App Store puanı, Türkçe arayüz ve ücretsiz sürümün kapsamı sayfada duruyor ama puana katılmıyor. Fiyat ülkeye ve kampanyaya göre değişiyor, kullanıcı puanı da başka bir şeyi ölçüyor."
     },
     {
-     "p": "calimoto 83 puanla önde, Motoseyir 78 puanla ikinci sırada geliyor. Kriterleri başka ağırlıkla tartarsan sıra değişir. Ücretsiz sesli navigasyon, interkomlu grup sürüşü ya da geçit kaydı senin için öndeyse Motoseyir öne çıkar; virajlı rota, çevrimdışı harita ve Android Auto istiyorsan calimoto ile Kurviger daha uygun."
+     "p": "Motoseyir 94 puanla önde, calimoto 83 puanla ikinci. Kriterleri başka ağırlıkla tartarsan sıra değişir. Ücretsiz sesli navigasyon, interkomlu grup sürüşü ya da geçit kaydı senin için öndeyse Motoseyir öne çıkar; Android Auto calimoto, Kurviger ve Scenic'te var, Kurviger virajlı profilleri ücretsiz veriyor."
     }
    ]
   },
@@ -76,7 +76,7 @@
     {
      "liste": [
       "<strong>Önde:</strong> ücretsiz sürümde sınırsız sesli navigasyon; interkomlu grup sürüşü ve AI CoRider sesli asistanı; 36 ülkede 1.638 dağ geçidinin kaydı; yön, uzunluk ve virajlılığa göre dönüşlü tur.",
-      "<strong>Geride:</strong> Android Auto desteği yok; Türkiye, Avrupa ve ABD dışında rota ve navigasyon için Pro gerekiyor; birkaç viraj seviyesi yerine tek bir köy yolları modu var; çevrimdışı harita henüz yok; hız kamerası uyarısı yalnız Türkiye'de çalışıyor.",
+      "<strong>Geride:</strong> Android Auto desteği yok; A'dan B'ye rotada viraj seviyeleri yalnız Pro'da; çevrimdışı harita bir tur ya da seçilen bölge için, bütün bir ülke indirilmiyor; hız kamerası uyarısı yalnız Türkiye'de çalışıyor.",
       "<strong>App Store puanı:</strong> Türkiye'de beş uygulamanın en düşüğü, oy sayısı da az (aşağıda)."
      ]
     }
@@ -123,7 +123,7 @@
       {
        "ikon": "viraj",
        "h3": "En virajlı yolu istiyorsan",
-       "p": "calimoto ve Kurviger A'dan B'ye rotada birden fazla viraj seviyesi sunuyor. Motoseyir varsayılan olarak en kısa mesafeyi hesaplıyor, küçük yollar için tek modu Köy yolları."
+       "p": "calimoto ve Kurviger A'dan B'ye rotada birden fazla viraj seviyesi sunuyor, Kurviger bunu ücretsiz sürümde de veriyor. Motoseyir varsayılan olarak en kısa mesafeyi hesaplıyor; Köy yolları modunda (Pro) üç viraj seviyesinden birini seçiyorsun."
       },
       {
        "ikon": "araba",
@@ -143,7 +143,7 @@
       {
        "ikon": "dunya",
        "h3": "Uzaklara gidiyorsan",
-       "p": "Beş uygulama da dünyanın her yerinde rota çiziyor. Motoseyir'de rota ve navigasyon Türkiye, Avrupa ve ABD'de ücretsiz, başka ülkelerde Pro'ya dahil."
+       "p": "Beş uygulama da dünyanın her yerinde rota çiziyor. Motoseyir'de rota ve navigasyon, uygulamanın satıldığı her ülkede ücretsiz."
       }
      ]
     }
@@ -181,7 +181,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir rotayı dakikaya göre değil mesafeye göre seçiyor ve birden çok durağı en uygun sıraya diziyor. Rota hesaplama ve sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız. Pro planında Köy yolları ve Sahil modu, dönüşlü turun virajlı seviyeleri, Apple CarPlay, interkomlu grup kurma ve AI CoRider bulunuyor. Çevrimdışı harita henüz sunulmuyor."
+     "p": "Motoseyir rotayı dakikaya göre değil mesafeye göre seçiyor ve birden çok durağı en uygun sıraya diziyor. Rota hesaplama ve sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız. Pro planında Köy yolları (A'dan B'ye rotada üç viraj seviyesi) ve Sahil modu, dönüşlü turun virajlı seviyeleri, iPhone ve Android'de çevrimdışı harita, Apple CarPlay, interkomlu grup kurma ve AI CoRider var."
     }
    ]
   }
@@ -189,7 +189,7 @@
  "sss": [
   {
    "s": "En iyi motosiklet navigasyon uygulaması hangisi?",
-   "c": "Kullanımına bağlı. Bizim on iki kriterimizde calimoto 83 puanla Motoseyir'in (78) önünde. Virajlı rota, çevrimdışı harita ve Android Auto istiyorsan calimoto ya da Kurviger, ücretsiz sesli navigasyon ve interkomlu grup sürüşü istiyorsan Motoseyir daha uygun."
+   "c": "Kullanımına bağlı. Bizim on iki kriterimizde Motoseyir 94 puanla calimoto'nun (83) önünde. Android Auto istiyorsan calimoto ya da Kurviger, Türkiye dışında hız kamerası uyarısı istiyorsan calimoto ya da Scenic, ücretsiz sesli navigasyon ve interkomlu grup sürüşü istiyorsan Motoseyir daha uygun."
   },
   {
    "s": "Uygulamaları nasıl puanladınız?",
@@ -197,7 +197,7 @@
   },
   {
    "s": "Motoseyir ücretsiz mi?",
-   "c": "Rota hesaplama ve sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız. Dönüşlü turun virajlı seviyeleri, CarPlay, grup kurma ve AI CoRider Pro'da; Türkiye App Store'da aylık ₺149,99, yıllık ₺1.099,99."
+   "c": "Rota hesaplama ve sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız. Virajlı seviyeler, çevrimdışı harita, CarPlay, grup kurma ve AI CoRider Pro'da; Türkiye App Store'da aylık ₺149,99, yıllık ₺1.099,99."
   },
   {
    "s": "Motoseyir Android Auto destekliyor mu?",
@@ -277,7 +277,7 @@
  "urun": {
   "h2": "Sıradaki turunu Motoseyir'de çiz",
   "p": [
-   "Başlangıcı ve bitişi seçiyorsun, durakları arama kutusundan ya da haritaya uzun basarak ekliyorsun; Motoseyir en kısa sırayı kendisi buluyor. Sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız."
+   "Başlangıcı ve bitişi seçiyorsun, durakları arama kutusundan ya da haritaya uzun basarak ekliyorsun; Motoseyir en kısa sırayı kendisi buluyor. Sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız."
   ],
   "ikincil": "Fikir lazımsa Efsane sekmesindeki hazır rotaları turlarına kopyalayıp değiştirebilirsin.",
   "gorseller": [

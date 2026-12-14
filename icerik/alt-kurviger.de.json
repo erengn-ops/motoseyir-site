@@ -48,7 +48,7 @@
      "karsi": "kurallar"
     },
     {
-     "p": "Motoseyir kommt auf 78, Kurviger auf 68. Kurviger punktet bei den Kurvigkeitsstufen, den Offline-Karten und Android Auto. Motoseyir punktet bei der Navigation in der Gratisversion, bei Gruppenfahrten, beim Sprachassistenten und bei der Pass-Datenbank."
+     "p": "Motoseyir kommt auf 94, Kurviger auf 68. Kurviger punktet bei Android Auto und gibt seine kurvigen Profile schon gratis. Motoseyir punktet bei der Navigation in der Gratisversion, bei Gruppenfahrten, beim Sprachassistenten und bei der Pass-Datenbank."
     }
    ]
   },
@@ -61,7 +61,7 @@
       {
        "ikon": "viraj",
        "h3": "Du planst nach Kurven",
-       "p": "Kurviger bietet schon gratis drei kurvige Profile für jede Route von A nach B. Motoseyir hat dafür einen Nebenstraßenmodus und im Rundtour-Generator drei Kurvigkeitsstufen."
+       "p": "Kurviger bietet schon gratis drei kurvige Profile für jede Route von A nach B. Motoseyir hat dafür den Nebenstraßenmodus mit drei Kurvigkeitsstufen und im Rundtour-Generator ebenfalls drei Stufen; die kurvigeren gehören zu Pro."
       },
       {
        "ikon": "araba",
@@ -71,12 +71,12 @@
       {
        "ikon": "harita",
        "h3": "Du brauchst Offline-Karten",
-       "p": "Kurviger Tourer+ enthält Offline-Karten. Motoseyir bietet sie noch nicht an."
+       "p": "Kurviger Tourer+ enthält Offline-Karten. Motoseyir Pro lädt die Karte einer Tour oder eines gewählten Bereichs, auf iPhone und Android."
       },
       {
        "ikon": "cuzdan",
        "h3": "Du willst ohne Abo navigieren",
-       "p": "Laut Dokumentation braucht die Navigation bei Kurviger Tourer+. Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt."
+       "p": "Laut Dokumentation braucht die Navigation bei Kurviger Tourer+. Die Sprachnavigation von Motoseyir ist in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt."
       },
       {
        "ikon": "grup",
@@ -115,7 +115,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto; in anderen Ländern gehören sie zu Pro. Pro bringt außerdem die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei."
+     "p": "Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen (für Routen von A nach B mit drei Kurvigkeitsstufen) und Küste, die kurvigeren Stufen der Rundtour, Offline-Karten auf iPhone und Android, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei."
     }
    ]
   }
@@ -123,7 +123,7 @@
  "sss": [
   {
    "s": "Gibt es eine Kurviger-Alternative mit kostenloser Navigation?",
-   "c": "Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt. Bei Kurviger gehört die Navigation laut Dokumentation zu Tourer+."
+   "c": "Die Sprachnavigation von Motoseyir ist in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt. Bei Kurviger gehört die Navigation laut Dokumentation zu Tourer+."
   },
   {
    "s": "Kann ich meine Kurviger-Routen in Motoseyir nutzen?",
@@ -131,11 +131,11 @@
   },
   {
    "s": "Hat Motoseyir Kurvigkeitsstufen wie Kurviger?",
-   "c": "Der Rundtour-Generator hat drei Kurvigkeitsstufen, die beiden kurvigeren gehören zu Pro. Für eine Route von A nach B gibt es einen Nebenstraßenmodus, ebenfalls in Pro."
+   "c": "Ja. Der Rundtour-Generator hat drei Kurvigkeitsstufen, und für Routen von A nach B hat der Nebenstraßenmodus ebenfalls drei. Die kurvigeren Stufen gehören zu Pro; bei Kurviger sind die kurvigen Profile gratis."
   },
   {
    "s": "Hat Motoseyir Offline-Karten?",
-   "c": "Nein, derzeit nicht. Kurviger bietet Offline-Karten mit Tourer+."
+   "c": "Ja, mit Pro, auf iPhone und Android: Du lädst die Karte einer Tour oder eines Bereichs, den du auf der Karte wählst. Ist das Signal länger weg, wechselt die Navigation von selbst zur geladenen Karte. Kurviger bietet Offline-Karten mit Tourer+."
   }
  ],
  "kaynaklar": [
@@ -187,7 +187,7 @@
  "urun": {
   "h2": "Die nächste Tour mit Motoseyir planen",
   "p": [
-   "Start und Ziel wählen, Stopps über die Suche oder per langem Druck auf die Karte setzen, und Motoseyir bringt sie in die kürzeste Reihenfolge. Die Sprachnavigation ist in der Türkei, in Europa und den USA gratis."
+   "Start und Ziel wählen, Stopps über die Suche oder per langem Druck auf die Karte setzen, und Motoseyir bringt sie in die kürzeste Reihenfolge. Die Sprachnavigation ist in jedem Land, in dem die App angeboten wird, gratis."
   ],
   "ikincil": "Im Tab „Legendär“ liegen fertige Routen, die du als ersten Entwurf in deine Touren kopieren kannst.",
   "gorseller": [

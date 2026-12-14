@@ -48,7 +48,7 @@
      "karsi": "kurallar"
     },
     {
-     "p": "Motoseyir ends on 78 and Kurviger on 68. Kurviger gains on curviness levels, offline maps and Android Auto. Motoseyir gains on navigation in the free version, group rides, the voice assistant and the pass database."
+     "p": "Motoseyir ends on 94 and Kurviger on 68. Kurviger gains on Android Auto and gives its curvy profiles for free. Motoseyir gains on navigation in the free version, group rides, the voice assistant and the pass database."
     }
    ]
   },
@@ -61,7 +61,7 @@
       {
        "ikon": "viraj",
        "h3": "Curviness is what you plan around",
-       "p": "Kurviger offers three curvy profiles for any A-to-B route in its free version. Motoseyir has one small-road mode for that, plus three curviness levels in its round trip generator."
+       "p": "Kurviger offers three curvy profiles for any A-to-B route in its free version. Motoseyir has three curviness levels in its Back roads mode for A-to-B routes and three in its round trip generator; the curvier levels are Pro."
       },
       {
        "ikon": "araba",
@@ -71,12 +71,12 @@
       {
        "ikon": "harita",
        "h3": "You need offline maps",
-       "p": "Kurviger Tourer+ includes offline maps. Motoseyir does not offer them yet."
+       "p": "Kurviger Tourer+ includes offline maps. Motoseyir Pro downloads the map of a tour or of an area you frame, on iPhone and Android."
       },
       {
        "ikon": "cuzdan",
        "h3": "You want navigation without a subscription",
-       "p": "Kurviger's documentation says navigation needs Tourer+. Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA."
+       "p": "Kurviger's documentation says navigation needs Tourer+. Motoseyir's voice navigation is free and unlimited in every country where the app is sold."
       },
       {
        "ikon": "grup",
@@ -115,7 +115,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir works out the route by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; in other countries they need Pro. Pro also adds the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts work in Türkiye only."
+     "p": "Motoseyir works out the route by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts work in Türkiye only."
     }
    ]
   }
@@ -123,7 +123,7 @@
  "sss": [
   {
    "s": "Is there a Kurviger alternative with free navigation?",
-   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited in Türkiye, Europe and the USA. Kurviger's documentation puts navigation in Tourer+."
+   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited in every country where the app is sold. Kurviger's documentation puts navigation in Tourer+."
   },
   {
    "s": "Can I use my Kurviger routes in Motoseyir?",
@@ -131,11 +131,11 @@
   },
   {
    "s": "Does Motoseyir have curviness levels like Kurviger?",
-   "c": "Its round trip generator has three curviness levels, and the curvier two are Pro. For an A-to-B route it has one small-road mode, Back roads, also in Pro."
+   "c": "Yes. Its round trip generator has three curviness levels, and for A-to-B routes the Back roads mode has three as well. The curvier levels are Pro; Kurviger's curvy profiles are free."
   },
   {
    "s": "Does Motoseyir have offline maps?",
-   "c": "No, not at the moment. Kurviger offers offline maps with Tourer+."
+   "c": "Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map. When the signal is gone for a while, navigation switches to the downloaded map on its own. Kurviger offers offline maps with Tourer+."
   }
  ],
  "kaynaklar": [
@@ -187,7 +187,7 @@
  "urun": {
   "h2": "Plan the next ride in Motoseyir",
   "p": [
-   "Choose where you start and end, add stops by searching or by holding a finger on the map, and Motoseyir sorts them into the shortest order. Voice navigation is free in Türkiye, Europe and the USA."
+   "Choose where you start and end, add stops by searching or by holding a finger on the map, and Motoseyir sorts them into the shortest order. Voice navigation is free in every country where the app is sold."
   ],
   "ikincil": "The Legendary tab keeps a few ready-made routes you can copy into your own tours as a first draft.",
   "gorseller": [

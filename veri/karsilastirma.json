@@ -1,5 +1,5 @@
 {
- "_aciklama": "Karşılaştırma sayfalarının ortak verisi (24 Kas 2026). icerik/navi-vergleich.{en,de,tr}.json içindeki {\"karsi\": \"...\"} blokları bunu çizer. Her hücre o uygulamanın KENDİ App Store sayfasından ya da sitesinden; doğrulanamayan hücre d=\"b\" (not stated) ve 0 puan. Puan kuralı kriterlerde 'kural'; toplam = Σ ağırlık × puan / 5. Ağırlığı sonuca bakarak değiştirme. App Store puanları iTunes Lookup API (averageUserRating, userRatingCount), fiyatlar apps.apple.com 'In-App Purchases' listesi, ikisi de 24 Kas 2026. JSON-LD'ye puan YAZILMAZ. 14 Ara 2026: Motoseyir çevrimdışı harita hücresi 0 ('Henüz yok'): uygulamada CEVRIMDISI_HARITA_ACIK = false (src/services/ozellikBayraklari.ts); bayrak açılınca 5'e dön. Rakip hücreleri 24 Kas 2026 tarihli kalır; [rakip] alternative sayfalarının 14 Ara 2026 tarihli rakip verisi veri/alternatif.json'da.",
+ "_aciklama": "Karşılaştırma sayfalarının ortak verisi (24 Kas 2026). icerik/navi-vergleich.{en,de,tr}.json içindeki {\"karsi\": \"...\"} blokları bunu çizer. Her hücre o uygulamanın KENDİ App Store sayfasından ya da sitesinden; doğrulanamayan hücre d=\"b\" (not stated) ve 0 puan. Puan kuralı kriterlerde 'kural'; toplam = Σ ağırlık × puan / 5. Ağırlığı sonuca bakarak değiştirme. App Store puanları iTunes Lookup API (averageUserRating, userRatingCount), fiyatlar apps.apple.com 'In-App Purchases' listesi, ikisi de 24 Kas 2026. JSON-LD'ye puan YAZILMAZ. 14 Ara 2026 düzeltmesi: Motoseyir çevrimdışı harita 5 (bayrak 21 Eki 2026'da açıldı, 6c473d15, 1.1.9; Android 23 Eki f508cdf3; Pro; tur ya da çerçevelenen bölge); A→B Köy yolları modunda 3 viraj seviyesi (24 Kas, virajliAdaylar) → yol 5; rota her satış ülkesinde ücretsiz (ucretsizRota 'ek'). Motoseyir hücreleri mağazadaki sürümün dalından (testflight-379, 1.3.4) okundu — moto-rota çalışma kopyası eski dalda olabilir. Rakip hücreleri 24 Kas 2026 tarihli kalır; [rakip] alternative sayfalarının 14 Ara 2026 tarihli rakip verisi veri/alternatif.json'da.",
  "tarih": "2026-11-24",
  "vitrin": {
   "en": "us",
@@ -576,11 +576,11 @@
  "hucreler": {
   "motoseyir": {
    "yol": {
-    "p": 3,
-    "d": "k",
-    "en": "Back roads mode (Pro); default is the shortest distance",
-    "de": "Modus Nebenstraßen (Pro); Standard ist die kürzeste Strecke",
-    "tr": "Köy yolları modu (Pro); varsayılan en kısa mesafe"
+    "p": 5,
+    "d": "v",
+    "en": "Back roads mode with 3 curviness levels (Pro); default is the shortest distance",
+    "de": "Modus Nebenstraßen mit 3 Kurvigkeitsstufen (Pro); Standard ist die kürzeste Strecke",
+    "tr": "Köy yolları modunda 3 viraj seviyesi (Pro); varsayılan en kısa mesafe"
    },
    "otoyol": {
     "p": 5,
@@ -592,23 +592,23 @@
    "tur": {
     "p": 5,
     "d": "v",
-    "en": "Direction, length and 3 curviness levels; curvier levels Pro",
-    "de": "Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen Pro",
-    "tr": "Yön, uzunluk ve 3 viraj seviyesi; virajlı seviyeler Pro"
+    "en": "Direction, length and 3 curviness levels; curvier levels and No motorways are Pro",
+    "de": "Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen und „Keine Autobahn“ Pro",
+    "tr": "Yön, uzunluk ve 3 viraj seviyesi; virajlı seviyeler ve Otoyol yok Pro"
    },
    "nav": {
     "p": 5,
     "d": "v",
-    "en": "Free and unlimited in Türkiye, Europe and the USA",
-    "de": "Gratis und unbegrenzt in der Türkei, Europa und den USA",
-    "tr": "Türkiye, Avrupa ve ABD'de ücretsiz ve sınırsız"
+    "en": "Free and unlimited in every country where the app is sold",
+    "de": "Gratis und unbegrenzt in jedem Land, in dem die App angeboten wird",
+    "tr": "Uygulamanın satıldığı her ülkede ücretsiz ve sınırsız"
    },
    "offline": {
-    "p": 0,
-    "d": "x",
-    "en": "Not offered yet",
-    "de": "Noch nicht verfügbar",
-    "tr": "Henüz yok"
+    "p": 5,
+    "d": "v",
+    "en": "Yes (Pro): download a tour or a framed area; iPhone and Android",
+    "de": "Ja (Pro): Tour oder gewählten Bereich laden; iPhone und Android",
+    "tr": "Var (Pro): tur ya da seçilen bölge indirilir; iPhone ve Android"
    },
    "arac": {
     "p": 3,
@@ -655,9 +655,9 @@
    "kapsam": {
     "p": 5,
     "d": "v",
-    "en": "Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)",
-    "de": "Weltweit (gratis in der Türkei, Europa und den USA; sonst Pro)",
-    "tr": "Dünya geneli (Türkiye, Avrupa ve ABD'de ücretsiz; başka yerde Pro)"
+    "en": "Worldwide maps; routing free in every country where the app is sold",
+    "de": "Weltweite Karten; Routen gratis in jedem Land, in dem die App angeboten wird",
+    "tr": "Dünya geneli harita; uygulamanın satıldığı her ülkede rota ücretsiz"
    }
   },
   "calimoto": {

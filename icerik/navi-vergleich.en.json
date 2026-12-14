@@ -65,7 +65,7 @@
      "p": "Prices, App Store ratings, the Turkish interface and what the free version does are shown but not scored. Prices differ by country and by offer, and a user rating measures something else."
     },
     {
-     "p": "calimoto leads with 83 and Motoseyir follows with 78. Weigh the criteria differently and the order changes. If free voice navigation, a group ride with an intercom or a pass database matters most to you, Motoseyir comes out ahead; for curvy routing, offline maps and Android Auto, calimoto and Kurviger do."
+     "p": "Motoseyir leads with 94 and calimoto follows with 83. Weigh the criteria differently and the order changes. If free voice navigation, a group ride with an intercom or a pass database matters most to you, Motoseyir comes out ahead; calimoto, Kurviger and Scenic have Android Auto, and Kurviger gives curvy profiles for free."
     }
    ]
   },
@@ -76,7 +76,7 @@
     {
      "liste": [
       "<strong>Ahead:</strong> voice turn-by-turn navigation in the free version, without a limit; a group ride with an intercom and the AI CoRider voice assistant; a database of 1,638 mountain passes in 36 countries; round trips by direction, length and twistiness.",
-      "<strong>Behind:</strong> no Android Auto; outside Türkiye, Europe and the USA, routing and navigation need Pro; one small-road mode instead of several curviness levels; no offline maps yet; speed camera alerts only in Türkiye.",
+      "<strong>Behind:</strong> no Android Auto; curviness levels for A-to-B routes only with Pro; offline maps cover a tour or a framed area, not whole countries; speed camera alerts only in Türkiye.",
       "<strong>App Store ratings:</strong> far fewer than the others so far (see below)."
      ]
     }
@@ -118,7 +118,7 @@
       {
        "ikon": "viraj",
        "h3": "You want the curviest road",
-       "p": "calimoto and Kurviger offer more than one curviness level for an A-to-B route. Motoseyir's default is the shortest distance; Back roads is its one small-road mode."
+       "p": "calimoto and Kurviger offer more than one curviness level for an A-to-B route, Kurviger even in its free version. Motoseyir's default is the shortest distance; in its Back roads mode (Pro) you pick one of three curviness levels."
       },
       {
        "ikon": "araba",
@@ -128,7 +128,7 @@
       {
        "ikon": "dunya",
        "h3": "You ride far from home",
-       "p": "All five apps route anywhere in the world. Motoseyir's routing and navigation are free in Türkiye, Europe and the USA; elsewhere they are part of Pro."
+       "p": "All five apps route anywhere in the world. Motoseyir's routing and navigation are free in every country where the app is sold."
       },
       {
        "ikon": "cuzdan",
@@ -181,7 +181,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir picks the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account. Pro adds Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay, creating a group ride with intercom and AI CoRider. Offline maps are not offered yet."
+     "p": "Motoseyir picks the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay, creating a group ride with intercom and AI CoRider."
     }
    ]
   }
@@ -189,7 +189,7 @@
  "sss": [
   {
    "s": "What is a good calimoto alternative?",
-   "c": "Kurviger is closest if you want curvy routing worldwide with Android Auto. Motoseyir comes second on our criteria, after calimoto: navigation is free, it has group rides with an intercom, a voice assistant and a pass database, but it has no Android Auto or offline maps, and outside Türkiye, Europe and the USA navigation needs Pro."
+   "c": "Kurviger is closest if you want curvy routing with Android Auto, and its curvy profiles are free. On our criteria Motoseyir scores highest: navigation is free, Pro adds curviness levels for A-to-B routes and offline maps, and it has group rides with an intercom, a voice assistant and a pass database. It has no Android Auto."
   },
   {
    "s": "How were the apps scored?",
@@ -197,7 +197,7 @@
   },
   {
    "s": "Is Motoseyir free?",
-   "c": "Routing and voice turn-by-turn navigation are free and unlimited in Türkiye, Europe and the USA, without an account. The curvier round-trip levels, CarPlay, creating a group ride and AI CoRider are part of Pro, from $8.99 a month or $39.99 a year on the US App Store."
+   "c": "Routing and voice turn-by-turn navigation are free and unlimited in every country where the app is sold, without an account. The curvier levels, offline maps, CarPlay, creating a group ride and AI CoRider are part of Pro, from $8.99 a month or $39.99 a year on the US App Store."
   },
   {
    "s": "Does Motoseyir support Android Auto?",
@@ -277,7 +277,7 @@
  "urun": {
   "h2": "Plan your next ride in Motoseyir",
   "p": [
-   "Pick a start and an end, add your stops by search or with a long press on the map, and Motoseyir works out the shortest order. Voice navigation is free and unlimited in Türkiye, Europe and the USA, without an account."
+   "Pick a start and an end, add your stops by search or with a long press on the map, and Motoseyir works out the shortest order. Voice navigation is free and unlimited in every country where the app is sold, without an account."
   ],
   "ikincil": "For ideas, the Legendary tab has ready-made routes you can copy into your tours and change.",
   "gorseller": [

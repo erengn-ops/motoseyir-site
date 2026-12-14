@@ -3458,19 +3458,19 @@ Wir veröffentlichen Motoseyir, diese Seite ist also nicht neutral. Regeln und G
 
 Unsere Kriterienwertung (von 100)
 
+Motoseyir
+
+Von uns veröffentlicht
+
+94/100
+
+App-Store-Bewertung der Nutzer · deutscher App StoreNoch keine Bewertungen
+
 calimoto
 
 83/100
 
 App-Store-Bewertung der Nutzer · deutscher App Store 4,6 · 17.742 Bewertungen
-
-Motoseyir
-
-Von uns veröffentlicht
-
-78/100
-
-App-Store-Bewertung der Nutzer · deutscher App StoreNoch keine Bewertungen
 
 Kurviger
 
@@ -3498,24 +3498,24 @@ Jede Zelle nennt, was der Hersteller angibt, und daneben die Punkte 0–5 nach d
 
 Seitlich wischen, um alle Apps zu sehen →
 
-| Kriterium | calimoto | Motoseyir | Kurviger | Scenic | REVER |
+| Kriterium | Motoseyir | calimoto | Kurviger | Scenic | REVER |
 |---|---|---|---|---|---|
-| Kurvige oder landschaftliche StreckenGewicht 15 | Ja: Profile Winding und Twisty5/5 | Teilweise: Modus Nebenstraßen (Pro); Standard ist die kürzeste Strecke3/5 | Ja: Modi Kurvig, Extra kurvig, Alle kurvig5/5 | Teilweise: Kurvenmodus (Premium)3/5 | Teilweise: Twisty Routing (PRO)3/5 |
-| Autobahnen meidenGewicht 5 | Ja: Profil „No highway“5/5 | Ja: Route ohne Autobahn; Nebenstraßen meidet auch Maut5/5 | Ja: Autobahnen, Maut, Fähren u. a. meiden5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
-| Rundtour-GeneratorGewicht 10 | Ja: Acht Richtungen, vier Profile (Premium)5/5 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen Pro5/5 | Ja: Distanz und Richtung; 300 km gratis, 600 km mit Tourer5/5 | Ja: Distanz, beliebige Richtung (Premium)5/5 | Keine Angabe: Keine Angabe0/5 |
-| Navigation in der GratisversionGewicht 10 | Nein: Nur Premium; gratis: planen und speichern0/5 | Ja: Gratis und unbegrenzt in der Türkei, Europa und den USA5/5 | Nein: Nur Tourer+; Routenplanung gratis0/5 | Teilweise: Linie folgen gratis; Abbiegehinweise Premium1/5 | Teilweise: Routenlinie gratis; Abbiegehinweise PRO1/5 |
-| Offline-KartenGewicht 10 | Ja: Weltweit (Premium)5/5 | Nein: Noch nicht verfügbar0/5 | Ja: Ja (Tourer+)5/5 | Ja: Weltweit (Premium)5/5 | Ja: Ja (PRO)5/5 |
-| Apple CarPlay / Android AutoGewicht 10 | Ja: Beide (Premium)5/5 | Teilweise: CarPlay (Pro); kein Android Auto3/5 | Ja: Beide5/5 | Ja: Beide5/5 | Teilweise: CarPlay; Android Auto keine Angabe3/5 |
-| GPX-Import und -ExportGewicht 5 | Ja: Import gratis, Export Premium5/5 | Ja: Import und Export5/5 | Ja: GPX/ITN rein; GPX/ITN/KML raus5/5 | Ja: Import und Export (Premium)5/5 | Ja: Import gratis, Export PRO5/5 |
-| Gruppenfahrt und Live-StandortGewicht 10 | Ja: Synchronisierte Gruppenfahrten mit Standort (Premium)5/5 | Ja: Gruppenfahrt, alle live auf der Karte (erstellen: Pro, beitreten: gratis)5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Teilweise: Live-Standort teilen (PRO)3/5 |
-| Intercom oder SprachassistentGewicht 5 | Keine Angabe: Keine Angabe0/5 | Ja: Sprachassistent AI CoRider und Gruppen-Intercom (Pro)5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
-| BlitzerwarnungGewicht 5 | Ja: Blitzer und Gefahrenstellen (Premium)5/5 | Teilweise: Nur Türkei (726 Blitzer)3/5 | Keine Angabe: Keine Angabe0/5 | Ja: Blitzer und Rotlichtkameras (Premium)5/5 | Keine Angabe: Keine Angabe0/5 |
-| Pass-DatenbankGewicht 5 | Teilweise: Pässe als Kartenpunkte3/5 | Ja: 1.638 Pässe in 36 Ländern5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
-| AbdeckungGewicht 10 | Ja: Weltweit5/5 | Ja: Weltweit (gratis in der Türkei, Europa und den USA; sonst Pro)5/5 | Ja: Überall auf der Welt5/5 | Ja: Überall auf der Welt5/5 | Ja: Überall auf der Welt5/5 |
-| Unsere Kriterienwertung | 83/100 | 78/100 | 65/100 | 61/100 | 48/100 |
+| Kurvige oder landschaftliche StreckenGewicht 15 | Ja: Modus Nebenstraßen mit 3 Kurvigkeitsstufen (Pro); Standard ist die kürzeste Strecke5/5 | Ja: Profile Winding und Twisty5/5 | Ja: Modi Kurvig, Extra kurvig, Alle kurvig5/5 | Teilweise: Kurvenmodus (Premium)3/5 | Teilweise: Twisty Routing (PRO)3/5 |
+| Autobahnen meidenGewicht 5 | Ja: Route ohne Autobahn; Nebenstraßen meidet auch Maut5/5 | Ja: Profil „No highway“5/5 | Ja: Autobahnen, Maut, Fähren u. a. meiden5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
+| Rundtour-GeneratorGewicht 10 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen und „Keine Autobahn“ Pro5/5 | Ja: Acht Richtungen, vier Profile (Premium)5/5 | Ja: Distanz und Richtung; 300 km gratis, 600 km mit Tourer5/5 | Ja: Distanz, beliebige Richtung (Premium)5/5 | Keine Angabe: Keine Angabe0/5 |
+| Navigation in der GratisversionGewicht 10 | Ja: Gratis und unbegrenzt in jedem Land, in dem die App angeboten wird5/5 | Nein: Nur Premium; gratis: planen und speichern0/5 | Nein: Nur Tourer+; Routenplanung gratis0/5 | Teilweise: Linie folgen gratis; Abbiegehinweise Premium1/5 | Teilweise: Routenlinie gratis; Abbiegehinweise PRO1/5 |
+| Offline-KartenGewicht 10 | Ja: Ja (Pro): Tour oder gewählten Bereich laden; iPhone und Android5/5 | Ja: Weltweit (Premium)5/5 | Ja: Ja (Tourer+)5/5 | Ja: Weltweit (Premium)5/5 | Ja: Ja (PRO)5/5 |
+| Apple CarPlay / Android AutoGewicht 10 | Teilweise: CarPlay (Pro); kein Android Auto3/5 | Ja: Beide (Premium)5/5 | Ja: Beide5/5 | Ja: Beide5/5 | Teilweise: CarPlay; Android Auto keine Angabe3/5 |
+| GPX-Import und -ExportGewicht 5 | Ja: Import und Export5/5 | Ja: Import gratis, Export Premium5/5 | Ja: GPX/ITN rein; GPX/ITN/KML raus5/5 | Ja: Import und Export (Premium)5/5 | Ja: Import gratis, Export PRO5/5 |
+| Gruppenfahrt und Live-StandortGewicht 10 | Ja: Gruppenfahrt, alle live auf der Karte (erstellen: Pro, beitreten: gratis)5/5 | Ja: Synchronisierte Gruppenfahrten mit Standort (Premium)5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Teilweise: Live-Standort teilen (PRO)3/5 |
+| Intercom oder SprachassistentGewicht 5 | Ja: Sprachassistent AI CoRider und Gruppen-Intercom (Pro)5/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
+| BlitzerwarnungGewicht 5 | Teilweise: Nur Türkei (726 Blitzer)3/5 | Ja: Blitzer und Gefahrenstellen (Premium)5/5 | Keine Angabe: Keine Angabe0/5 | Ja: Blitzer und Rotlichtkameras (Premium)5/5 | Keine Angabe: Keine Angabe0/5 |
+| Pass-DatenbankGewicht 5 | Ja: 1.638 Pässe in 36 Ländern5/5 | Teilweise: Pässe als Kartenpunkte3/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 | Keine Angabe: Keine Angabe0/5 |
+| AbdeckungGewicht 10 | Ja: Weltweite Karten; Routen gratis in jedem Land, in dem die App angeboten wird5/5 | Ja: Weltweit5/5 | Ja: Überall auf der Welt5/5 | Ja: Überall auf der Welt5/5 | Ja: Überall auf der Welt5/5 |
+| Unsere Kriterienwertung | 94/100 | 83/100 | 65/100 | 61/100 | 48/100 |
 | Ohne Wertung |
-| Türkische Oberfläche | Nein (13 Sprachen, ohne Türkisch) | Ja | Nein (6 Sprachen) | Ja | Nein (6 Sprachen) |
-| Was die Gratisversion kann | Routen planen und speichern, Rundtouren, GPX-Import | Routen und Sprachnavigation ohne Limit, 1 gespeicherte Tour | Routenplanung, Rundtouren bis 300 km | Navigation entlang der Linie, CarPlay und Android Auto | Navigation entlang der Linie, GPX-Import, Communities |
+| Türkische Oberfläche | Ja | Nein (13 Sprachen, ohne Türkisch) | Nein (6 Sprachen) | Ja | Nein (6 Sprachen) |
+| Was die Gratisversion kann | Routen und Sprachnavigation ohne Limit, 1 gespeicherte Tour | Routen planen und speichern, Rundtouren, GPX-Import | Routenplanung, Rundtouren bis 300 km | Navigation entlang der Linie, CarPlay und Android Auto | Navigation entlang der Linie, GPX-Import, Communities |
 
 Die Spalten sind nach unserer Kriterienwertung sortiert. Die Spalte von Motoseyir ist nur zum leichteren Finden eingefärbt; für sie gelten dieselben Regeln.
 
@@ -3540,13 +3540,13 @@ Zwölf Kriterien, jedes nach fester Regel mit 0, 1, 3 oder 5 Punkten, dann gewic
 
 Preise, App-Store-Bewertungen, türkische Oberfläche und der Umfang der Gratisversion stehen auf der Seite, fließen aber nicht in die Wertung ein. Preise hängen von Land und Angebot ab, eine Nutzerbewertung misst etwas anderes.
 
-calimoto führt mit 83, Motoseyir folgt mit 78. Wer die Kriterien anders gewichtet, bekommt eine andere Reihenfolge. Zählen für dich Sprachnavigation ohne Abo, Gruppenfahrten mit Intercom oder die Pass-Datenbank, liegt Motoseyir vorn; bei kurvigen Routen, Offline-Karten und Android Auto sind es calimoto und Kurviger.
+Motoseyir führt mit 94, calimoto folgt mit 83. Wer die Kriterien anders gewichtet, bekommt eine andere Reihenfolge. Zählen für dich Sprachnavigation ohne Abo, Gruppenfahrten mit Intercom oder die Pass-Datenbank, liegt Motoseyir vorn; Android Auto haben calimoto, Kurviger und Scenic, und Kurviger gibt kurvige Profile schon gratis.
 
 ## Wo Motoseyir vorne liegt und wo nicht
 
 - Vorne: Sprachnavigation schon in der Gratisversion, ohne Limit; Gruppenfahrt mit Intercom und dem Sprachassistenten AI CoRider; eine Datenbank mit 1.638 Pässen in 36 Ländern; Rundtouren nach Richtung, Länge und Kurvigkeit.
 
-- Hinten: kein Android Auto; außerhalb der Türkei, Europas und der USA brauchen Routen und Navigation Pro; ein Nebenstraßenmodus statt mehrerer Kurvigkeitsstufen; noch keine Offline-Karten; Blitzerwarnung nur in der Türkei.
+- Hinten: kein Android Auto; die Kurvigkeitsstufen für Routen von A nach B gibt es nur mit Pro; Offline-Karten für eine Tour oder einen gewählten Bereich, nicht für ganze Länder; Blitzerwarnung nur in der Türkei.
 
 - App-Store-Bewertungen: bisher weit weniger als bei den anderen (siehe unten).
 
@@ -3664,7 +3664,7 @@ Preise unterscheiden sich je nach Land. Abgelesen aus der Liste „In-App-Käufe
 
 ### Du willst die kurvigste Strecke
 
-calimoto und Kurviger bieten für eine Route von A nach B mehrere Kurvigkeitsstufen. Motoseyir rechnet standardmäßig die kürzeste Strecke; Nebenstraßen ist sein einziger Modus für kleine Straßen.
+calimoto und Kurviger bieten für eine Route von A nach B mehrere Kurvigkeitsstufen, bei Kurviger schon gratis. Motoseyir rechnet standardmäßig die kürzeste Strecke; im Nebenstraßenmodus (Pro) wählst du eine von drei Kurvigkeitsstufen.
 
 ### Android Auto muss sein
 
@@ -3672,7 +3672,7 @@ Dann calimoto, Kurviger oder Scenic; alle drei nennen Android Auto. Motoseyir ha
 
 ### Du fährst weit weg
 
-Alle fünf Apps routen überall auf der Welt. Bei Motoseyir sind Routen und Navigation in der Türkei, in Europa und den USA gratis, anderswo gehören sie zu Pro.
+Alle fünf Apps routen überall auf der Welt. Bei Motoseyir sind Routen und Navigation in jedem Land, in dem die App angeboten wird, gratis.
 
 ### Du willst für die Navigation nichts zahlen
 
@@ -3706,11 +3706,11 @@ REVER kommt von Rever, LLC und deckt Motorräder, Quads, Schneemobile und 4x4 ab
 
 ### Motoseyir
 
-Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay, das Erstellen einer Gruppenfahrt mit Intercom und AI CoRider. Offline-Karten gibt es noch nicht.
+Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen (drei Kurvigkeitsstufen für Routen von A nach B) und Küste, die kurvigeren Stufen der Rundtour, Offline-Karten auf iPhone und Android, Apple CarPlay, das Erstellen einer Gruppenfahrt mit Intercom und AI CoRider.
 
 ## Plan deine nächste Fahrt in Motoseyir
 
-Du legst Start und Ziel fest, setzt Stopps über die Suche oder per langem Druck auf die Karte, und Motoseyir rechnet die kürzeste Reihenfolge aus. Die Sprachnavigation ist in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto.
+Du legst Start und Ziel fest, setzt Stopps über die Suche oder per langem Druck auf die Karte, und Motoseyir rechnet die kürzeste Reihenfolge aus. Die Sprachnavigation ist in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto.
 
 Im App Store ladenJetzt bei Google Play
 
@@ -3720,7 +3720,7 @@ Ideen liefern die fertigen Routen unter Legendär; du übernimmst sie in deine T
 
 ### Welche Motorrad-Navi-App ist die beste?
 
-Das hängt vom Einsatz ab. Nach unseren zwölf Kriterien liegt calimoto mit 83 vor Motoseyir mit 78; wer vor allem kurvige Routen, Offline-Karten und Android Auto braucht, ist mit calimoto oder Kurviger besser bedient, wer Sprachnavigation ohne Abo und Gruppenfahrten mit Intercom sucht, mit Motoseyir.
+Das hängt vom Einsatz ab. Nach unseren zwölf Kriterien liegt Motoseyir mit 94 vor calimoto mit 83. Wer Android Auto braucht, ist mit calimoto oder Kurviger besser bedient, wer Blitzerwarnungen außerhalb der Türkei braucht, mit calimoto oder Scenic; wer Sprachnavigation ohne Abo und Gruppenfahrten mit Intercom sucht, mit Motoseyir.
 
 ### Wie wurden die Apps bewertet?
 
@@ -3728,7 +3728,7 @@ Zwölf Kriterien, jedes nach offengelegter Regel mit 0, 1, 3 oder 5 Punkten, gew
 
 ### Ist Motoseyir kostenlos?
 
-Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Die kurvigeren Stufen der Rundtour, CarPlay, das Erstellen einer Gruppenfahrt und AI CoRider gehören zu Pro, im deutschen App Store ab 8,99 € im Monat oder 39,99 € im Jahr.
+Routen und Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto. Die kurvigen Stufen, Offline-Karten, CarPlay, das Erstellen einer Gruppenfahrt und AI CoRider gehören zu Pro, im deutschen App Store ab 8,99 € im Monat oder 39,99 € im Jahr.
 
 ### Unterstützt Motoseyir Android Auto?
 
@@ -4986,7 +4986,7 @@ Motoseyir
 
 Von uns veröffentlicht
 
-78/100
+94/100
 
 Kurviger
 
@@ -5000,22 +5000,22 @@ Jede Zelle nennt, was der Hersteller angibt, und die Punktzahl von 0 bis 5 nach 
 
 | Kriterium | Motoseyir | Kurviger |
 |---|---|---|
-| Kurvige oder landschaftliche StreckenGewicht 15 | Teilweise: Modus Nebenstraßen (Pro); Standard ist die kürzeste Strecke3/5 | Ja: Schnell und kurvig, Kurvig, Extra kurvig (gratis)5/5 |
+| Kurvige oder landschaftliche StreckenGewicht 15 | Ja: Modus Nebenstraßen mit 3 Kurvigkeitsstufen (Pro); Standard ist die kürzeste Strecke5/5 | Ja: Schnell und kurvig, Kurvig, Extra kurvig (gratis)5/5 |
 | Autobahnen meidenGewicht 5 | Ja: Route ohne Autobahn; Nebenstraßen meidet auch Maut5/5 | Ja: Autobahnen und Mautstraßen ausschließen5/5 |
-| Rundtour-GeneratorGewicht 10 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen Pro5/5 | Ja: Richtung und Länge; 300 km gratis, 600 km mit Tourer5/5 |
-| Navigation in der GratisversionGewicht 10 | Ja: Gratis und unbegrenzt in der Türkei, Europa und den USA5/5 | Nein: Navigation nur mit Tourer+0/5 |
-| Offline-KartenGewicht 10 | Nein: Noch nicht verfügbar0/5 | Ja: Offline-Karten (Tourer+)5/5 |
+| Rundtour-GeneratorGewicht 10 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen und „Keine Autobahn“ Pro5/5 | Ja: Richtung und Länge; 300 km gratis, 600 km mit Tourer5/5 |
+| Navigation in der GratisversionGewicht 10 | Ja: Gratis und unbegrenzt in jedem Land, in dem die App angeboten wird5/5 | Nein: Navigation nur mit Tourer+0/5 |
+| Offline-KartenGewicht 10 | Ja: Ja (Pro): Tour oder gewählten Bereich laden; iPhone und Android5/5 | Ja: Offline-Karten (Tourer+)5/5 |
 | Apple CarPlay / Android AutoGewicht 10 | Teilweise: CarPlay (Pro); kein Android Auto3/5 | Ja: Apple CarPlay und Android Auto5/5 |
 | GPX-Import und -ExportGewicht 5 | Ja: Import und Export5/5 | Ja: GPX, ITN, KML Import und Export5/5 |
 | Gruppenfahrt und Live-StandortGewicht 10 | Ja: Gruppenfahrt, alle live auf der Karte (erstellen: Pro, beitreten: gratis)5/5 | Keine Angabe: Keine Angabe0/5 |
 | Intercom oder SprachassistentGewicht 5 | Ja: Sprachassistent AI CoRider und Gruppen-Intercom (Pro)5/5 | Keine Angabe: Keine Angabe0/5 |
 | BlitzerwarnungGewicht 5 | Teilweise: Nur Türkei (726 Blitzer)3/5 | Keine Angabe: Keine Angabe0/5 |
 | Pass-DatenbankGewicht 5 | Ja: 1.638 Pässe in 36 Ländern5/5 | Teilweise: Pässe als Kartenpunkte3/5 |
-| AbdeckungGewicht 10 | Ja: Weltweit (gratis in der Türkei, Europa und den USA; sonst Pro)5/5 | Ja: Weltweit5/5 |
-| Unsere Kriterienwertung | 78/100 | 68/100 |
+| AbdeckungGewicht 10 | Ja: Weltweite Karten; Routen gratis in jedem Land, in dem die App angeboten wird5/5 | Ja: Weltweit5/5 |
+| Unsere Kriterienwertung | 94/100 | 68/100 |
 | Ohne Wertung |
 | Plattformen | iPhone, Android; Web-Tourenplaner | iPhone, iPad, Android; Web-Planer |
-| Was die Gratisversion kann | Routen und Sprachnavigation ohne Limit in der Türkei, Europa und den USA; 1 gespeicherte Tour | Kurvige Routenplanung, Rundtouren bis 300 km, Import und Export |
+| Was die Gratisversion kann | Routen und Sprachnavigation ohne Limit in jedem Land, in dem die App angeboten wird; 1 gespeicherte Tour | Kurvige Routenplanung, Rundtouren bis 300 km, Import und Export |
 
 Die Spalte von Motoseyir ist nur zur Orientierung eingefärbt; für beide gelten dieselben Regeln.
 
@@ -5038,13 +5038,13 @@ Zwölf Kriterien bekommen nach einer veröffentlichten Regel 0, 1, 3 oder 5 Punk
 | Pass-Datenbank | 5 | 5 = durchsuchbare Passliste mit Details · 3 = Pässe als Kartenpunkte · 0 = keine Angabe |
 | Abdeckung | 10 | 5 = weltweit angegeben · 3 = mehrere Regionen · 1 = ein Land · 0 = keine Angabe |
 
-Motoseyir kommt auf 78, Kurviger auf 68. Kurviger punktet bei den Kurvigkeitsstufen, den Offline-Karten und Android Auto. Motoseyir punktet bei der Navigation in der Gratisversion, bei Gruppenfahrten, beim Sprachassistenten und bei der Pass-Datenbank.
+Motoseyir kommt auf 94, Kurviger auf 68. Kurviger punktet bei Android Auto und gibt seine kurvigen Profile schon gratis. Motoseyir punktet bei der Navigation in der Gratisversion, bei Gruppenfahrten, beim Sprachassistenten und bei der Pass-Datenbank.
 
 ## Welche App zu wem passt
 
 ### Du planst nach Kurven
 
-Kurviger bietet schon gratis drei kurvige Profile für jede Route von A nach B. Motoseyir hat dafür einen Nebenstraßenmodus und im Rundtour-Generator drei Kurvigkeitsstufen.
+Kurviger bietet schon gratis drei kurvige Profile für jede Route von A nach B. Motoseyir hat dafür den Nebenstraßenmodus mit drei Kurvigkeitsstufen und im Rundtour-Generator ebenfalls drei Stufen; die kurvigeren gehören zu Pro.
 
 ### Du fährst mit Android Auto
 
@@ -5052,11 +5052,11 @@ Kurviger dokumentiert Apple CarPlay und Android Auto. Motoseyir hat Apple CarPla
 
 ### Du brauchst Offline-Karten
 
-Kurviger Tourer+ enthält Offline-Karten. Motoseyir bietet sie noch nicht an.
+Kurviger Tourer+ enthält Offline-Karten. Motoseyir Pro lädt die Karte einer Tour oder eines gewählten Bereichs, auf iPhone und Android.
 
 ### Du willst ohne Abo navigieren
 
-Laut Dokumentation braucht die Navigation bei Kurviger Tourer+. Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt.
+Laut Dokumentation braucht die Navigation bei Kurviger Tourer+. Die Sprachnavigation von Motoseyir ist in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt.
 
 ### Du fährst in der Gruppe
 
@@ -5078,11 +5078,11 @@ Die KURVIGER GmbH bietet Kurviger im Browser, für Android und für das iPhone a
 
 ### Motoseyir
 
-Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto; in anderen Ländern gehören sie zu Pro. Pro bringt außerdem die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei.
+Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen (für Routen von A nach B mit drei Kurvigkeitsstufen) und Küste, die kurvigeren Stufen der Rundtour, Offline-Karten auf iPhone und Android, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei.
 
 ## Die nächste Tour mit Motoseyir planen
 
-Start und Ziel wählen, Stopps über die Suche oder per langem Druck auf die Karte setzen, und Motoseyir bringt sie in die kürzeste Reihenfolge. Die Sprachnavigation ist in der Türkei, in Europa und den USA gratis.
+Start und Ziel wählen, Stopps über die Suche oder per langem Druck auf die Karte setzen, und Motoseyir bringt sie in die kürzeste Reihenfolge. Die Sprachnavigation ist in jedem Land, in dem die App angeboten wird, gratis.
 
 Im App Store ladenJetzt bei Google Play
 
@@ -5092,7 +5092,7 @@ Im Tab „Legendär“ liegen fertige Routen, die du als ersten Entwurf in deine
 
 ### Gibt es eine Kurviger-Alternative mit kostenloser Navigation?
 
-Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt. Bei Kurviger gehört die Navigation laut Dokumentation zu Tourer+.
+Die Sprachnavigation von Motoseyir ist in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt. Bei Kurviger gehört die Navigation laut Dokumentation zu Tourer+.
 
 ### Kann ich meine Kurviger-Routen in Motoseyir nutzen?
 
@@ -5100,11 +5100,11 @@ Ja. Kurviger exportiert GPX-Dateien, und Motoseyir importiert sie.
 
 ### Hat Motoseyir Kurvigkeitsstufen wie Kurviger?
 
-Der Rundtour-Generator hat drei Kurvigkeitsstufen, die beiden kurvigeren gehören zu Pro. Für eine Route von A nach B gibt es einen Nebenstraßenmodus, ebenfalls in Pro.
+Ja. Der Rundtour-Generator hat drei Kurvigkeitsstufen, und für Routen von A nach B hat der Nebenstraßenmodus ebenfalls drei. Die kurvigeren Stufen gehören zu Pro; bei Kurviger sind die kurvigen Profile gratis.
 
 ### Hat Motoseyir Offline-Karten?
 
-Nein, derzeit nicht. Kurviger bietet Offline-Karten mit Tourer+.
+Ja, mit Pro, auf iPhone und Android: Du lädst die Karte einer Tour oder eines Bereichs, den du auf der Karte wählst. Ist das Signal länger weg, wechselt die Navigation von selbst zur geladenen Karte. Kurviger bietet Offline-Karten mit Tourer+.
 
 ## Weitere Beiträge
 
@@ -5177,15 +5177,15 @@ Motoseyir ist unsere eigene App, neutral ist diese Seite also nicht. Beide Apps 
 
 Unsere Kriterienwertung (von 100)
 
-calimoto
-
-83/100
-
 Motoseyir
 
 Von uns veröffentlicht
 
-78/100
+94/100
+
+calimoto
+
+83/100
 
 Veröffentlicht: 14 Dezember 2026 · Aktualisiert: 14 Dezember 2026
 
@@ -5193,24 +5193,24 @@ Veröffentlicht: 14 Dezember 2026 · Aktualisiert: 14 Dezember 2026
 
 Jede Zelle nennt, was der Hersteller angibt, und die Punktzahl von 0 bis 5 nach der Regel. Was calimoto auf seiner Website, der Preisseite und im App Store nicht erwähnt, steht als „Keine Angabe“ und bekommt 0 Punkte.
 
-| Kriterium | calimoto | Motoseyir |
+| Kriterium | Motoseyir | calimoto |
 |---|---|---|
-| Kurvige oder landschaftliche StreckenGewicht 15 | Ja: Schnell, Ohne Autobahn, Kurvig, Superkurvig5/5 | Teilweise: Modus Nebenstraßen (Pro); Standard ist die kürzeste Strecke3/5 |
-| Autobahnen meidenGewicht 5 | Ja: Eigenes Profil „Ohne Autobahn“5/5 | Ja: Route ohne Autobahn; Nebenstraßen meidet auch Maut5/5 |
-| Rundtour-GeneratorGewicht 10 | Ja: Rundtour: Länge und 8 Himmelsrichtungen5/5 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen Pro5/5 |
-| Navigation in der GratisversionGewicht 10 | Nein: Sprachnavigation nur mit Premium0/5 | Ja: Gratis und unbegrenzt in der Türkei, Europa und den USA5/5 |
-| Offline-KartenGewicht 10 | Ja: Offline-Karten für jedes Land (Premium)5/5 | Nein: Noch nicht verfügbar0/5 |
-| Apple CarPlay / Android AutoGewicht 10 | Ja: Apple CarPlay und Android Auto (Premium)5/5 | Teilweise: CarPlay (Pro); kein Android Auto3/5 |
-| GPX-Import und -ExportGewicht 5 | Ja: GPX-Import gratis, Export Premium5/5 | Ja: Import und Export5/5 |
-| Gruppenfahrt und Live-StandortGewicht 10 | Ja: Gruppenfahrt, andere live auf der Karte (Premium)5/5 | Ja: Gruppenfahrt, alle live auf der Karte (erstellen: Pro, beitreten: gratis)5/5 |
-| Intercom oder SprachassistentGewicht 5 | Keine Angabe: Keine Angabe0/5 | Ja: Sprachassistent AI CoRider und Gruppen-Intercom (Pro)5/5 |
-| BlitzerwarnungGewicht 5 | Ja: Blitzerwarnung, keine Ländergrenze genannt (Premium)5/5 | Teilweise: Nur Türkei (726 Blitzer)3/5 |
-| Pass-DatenbankGewicht 5 | Teilweise: Gebirgspässe als Kartenpunkte3/5 | Ja: 1.638 Pässe in 36 Ländern5/5 |
-| AbdeckungGewicht 10 | Ja: Weltweit5/5 | Ja: Weltweit (gratis in der Türkei, Europa und den USA; sonst Pro)5/5 |
-| Unsere Kriterienwertung | 83/100 | 78/100 |
+| Kurvige oder landschaftliche StreckenGewicht 15 | Ja: Modus Nebenstraßen mit 3 Kurvigkeitsstufen (Pro); Standard ist die kürzeste Strecke5/5 | Ja: Schnell, Ohne Autobahn, Kurvig, Superkurvig5/5 |
+| Autobahnen meidenGewicht 5 | Ja: Route ohne Autobahn; Nebenstraßen meidet auch Maut5/5 | Ja: Eigenes Profil „Ohne Autobahn“5/5 |
+| Rundtour-GeneratorGewicht 10 | Ja: Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen und „Keine Autobahn“ Pro5/5 | Ja: Rundtour: Länge und 8 Himmelsrichtungen5/5 |
+| Navigation in der GratisversionGewicht 10 | Ja: Gratis und unbegrenzt in jedem Land, in dem die App angeboten wird5/5 | Nein: Sprachnavigation nur mit Premium0/5 |
+| Offline-KartenGewicht 10 | Ja: Ja (Pro): Tour oder gewählten Bereich laden; iPhone und Android5/5 | Ja: Offline-Karten für jedes Land (Premium)5/5 |
+| Apple CarPlay / Android AutoGewicht 10 | Teilweise: CarPlay (Pro); kein Android Auto3/5 | Ja: Apple CarPlay und Android Auto (Premium)5/5 |
+| GPX-Import und -ExportGewicht 5 | Ja: Import und Export5/5 | Ja: GPX-Import gratis, Export Premium5/5 |
+| Gruppenfahrt und Live-StandortGewicht 10 | Ja: Gruppenfahrt, alle live auf der Karte (erstellen: Pro, beitreten: gratis)5/5 | Ja: Gruppenfahrt, andere live auf der Karte (Premium)5/5 |
+| Intercom oder SprachassistentGewicht 5 | Ja: Sprachassistent AI CoRider und Gruppen-Intercom (Pro)5/5 | Keine Angabe: Keine Angabe0/5 |
+| BlitzerwarnungGewicht 5 | Teilweise: Nur Türkei (726 Blitzer)3/5 | Ja: Blitzerwarnung, keine Ländergrenze genannt (Premium)5/5 |
+| Pass-DatenbankGewicht 5 | Ja: 1.638 Pässe in 36 Ländern5/5 | Teilweise: Gebirgspässe als Kartenpunkte3/5 |
+| AbdeckungGewicht 10 | Ja: Weltweite Karten; Routen gratis in jedem Land, in dem die App angeboten wird5/5 | Ja: Weltweit5/5 |
+| Unsere Kriterienwertung | 94/100 | 83/100 |
 | Ohne Wertung |
-| Plattformen | iPhone, Android; Web-Planer | iPhone, Android; Web-Tourenplaner |
-| Was die Gratisversion kann | Kurvige Touren und Rundtouren planen, GPX-Import, POIs | Routen und Sprachnavigation ohne Limit in der Türkei, Europa und den USA; 1 gespeicherte Tour |
+| Plattformen | iPhone, Android; Web-Tourenplaner | iPhone, Android; Web-Planer |
+| Was die Gratisversion kann | Routen und Sprachnavigation ohne Limit in jedem Land, in dem die App angeboten wird; 1 gespeicherte Tour | Kurvige Touren und Rundtouren planen, GPX-Import, POIs |
 
 Motoseyirs Spalte ist nur eingefärbt, damit du sie findest; die Regeln sind für beide gleich.
 
@@ -5233,17 +5233,17 @@ Zwölf Kriterien bekommen nach einer veröffentlichten Regel 0, 1, 3 oder 5 Punk
 | Pass-Datenbank | 5 | 5 = durchsuchbare Passliste mit Details · 3 = Pässe als Kartenpunkte · 0 = keine Angabe |
 | Abdeckung | 10 | 5 = weltweit angegeben · 3 = mehrere Regionen · 1 = ein Land · 0 = keine Angabe |
 
-calimoto liegt mit 83 vor Motoseyir mit 78. calimoto punktet bei den Kurvenprofilen, Offline-Karten, Android Auto und der Blitzerwarnung ohne genannte Ländergrenze. Motoseyir punktet bei der Sprachnavigation in der Gratisversion, beim Sprachassistenten mit Intercom und bei der Pass-Datenbank.
+calimoto kommt auf 83, Motoseyir auf 94. calimoto punktet bei Android Auto und der Blitzerwarnung ohne genannte Ländergrenze. Motoseyir punktet bei der Sprachnavigation in der Gratisversion, beim Sprachassistenten mit Intercom und bei der Pass-Datenbank.
 
 ## Welche App zu wem passt
 
 ### Kurven sind dir am wichtigsten
 
-calimoto hat vier Routenprofile, darunter Kurvig und Superkurvig. Motoseyir hat für Routen von A nach B einen Nebenstraßenmodus in Pro.
+calimoto hat vier Routenprofile, darunter Kurvig und Superkurvig. Motoseyir hat für Routen von A nach B den Nebenstraßenmodus mit drei Kurvigkeitsstufen, in Pro.
 
 ### Du fährst oft ohne Netz
 
-calimoto Premium bietet Offline-Karten für jedes Land. Motoseyir hat noch keine Offline-Karten.
+calimoto Premium bietet Offline-Karten für jedes Land. Motoseyir Pro lädt die Karte einer Tour oder eines Bereichs, den du auf der Karte wählst, auf iPhone und Android; ganze Länder lädt es nicht.
 
 ### Du nutzt Android Auto
 
@@ -5251,7 +5251,7 @@ calimoto Premium läuft mit Apple CarPlay und Android Auto. Motoseyir hat Apple 
 
 ### Navigation soll nichts kosten
 
-Bei calimoto gehört die Sprachnavigation zu Premium. Bei Motoseyir ist sie in der Türkei, in Europa und den USA gratis und unbegrenzt.
+Bei calimoto gehört die Sprachnavigation zu Premium. Bei Motoseyir ist sie in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt.
 
 ### Du willst unterwegs reden
 
@@ -5273,11 +5273,11 @@ Die calimoto GmbH bietet calimoto für das iPhone und für Android an, dazu eine
 
 ### Motoseyir
 
-Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto; in anderen Ländern braucht man Pro. Pro bringt außerdem die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei.
+Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen (für Routen von A nach B mit drei Kurvigkeitsstufen) und Küste, die kurvigeren Stufen der Rundtour, Offline-Karten auf iPhone und Android, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei.
 
 ## Plane die nächste Runde mit Motoseyir
 
-Wähle Start und Ziel, setze Stopps über die Suche oder mit langem Druck auf die Karte, und Motoseyir sortiert sie in die kürzeste Reihenfolge. In der Türkei, in Europa und den USA kostet die Sprachnavigation nichts.
+Wähle Start und Ziel, setze Stopps über die Suche oder mit langem Druck auf die Karte, und Motoseyir sortiert sie in die kürzeste Reihenfolge. Die Sprachnavigation kostet in jedem Land, in dem die App angeboten wird, nichts.
 
 Im App Store ladenJetzt bei Google Play
 
@@ -5287,7 +5287,7 @@ Wer einen Anfang sucht, findet im Tab „Legendär“ fertige Routen zum Kopiere
 
 ### Gibt es eine kostenlose Alternative zu calimoto?
 
-Motoseyir ist gratis zu laden, und Routen samt Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt. Kurvigere Rundtouren, CarPlay und das Erstellen einer Gruppenfahrt gehören zu Pro.
+Motoseyir ist gratis zu laden, und Routen samt Sprachnavigation sind in jedem Land, in dem die App angeboten wird, gratis und unbegrenzt. Kurvige Stufen, Offline-Karten, CarPlay und das Erstellen einer Gruppenfahrt gehören zu Pro.
 
 ### Kann ich meine calimoto-Touren in Motoseyir öffnen?
 
@@ -5295,7 +5295,7 @@ Ja, als GPX-Datei. calimoto exportiert Touren mit Premium, und Motoseyir importi
 
 ### Hat Motoseyir Offline-Karten?
 
-Nein, derzeit nicht. calimoto bietet Offline-Karten mit Premium.
+Ja, mit Pro, auf iPhone und Android. Du lädst die Karte einer Tour oder eines Bereichs, den du auf der Karte wählst; ist das Signal länger weg, wechselt die Navigation von selbst zur geladenen Karte. calimoto Premium lädt Offline-Karten für ganze Länder.
 
 ### Unterstützt Motoseyir Android Auto?
 
@@ -5360,19 +5360,19 @@ We publish Motoseyir, so this page is not neutral. The rules and weights below w
 
 Our criteria score (out of 100)
 
+Motoseyir
+
+Published by us
+
+94/100
+
+App Store user rating · US App Store 5.0 · 1 rating (few ratings)
+
 calimoto
 
 83/100
 
 App Store user rating · US App Store 4.6 · 986 ratings
-
-Motoseyir
-
-Published by us
-
-78/100
-
-App Store user rating · US App Store 5.0 · 1 rating (few ratings)
 
 Kurviger
 
@@ -5400,24 +5400,24 @@ Each cell says what the developer states, then the 0–5 score that rule gives. 
 
 Swipe sideways to see every app →
 
-| Criterion | calimoto | Motoseyir | Kurviger | Scenic | REVER |
+| Criterion | Motoseyir | calimoto | Kurviger | Scenic | REVER |
 |---|---|---|---|---|---|
-| Curvy or scenic road choiceWeight 15 | Yes: Winding and Twisty profiles5/5 | Partly: Back roads mode (Pro); default is the shortest distance3/5 | Yes: Curvy, Extra curvy and All curvy modes5/5 | Partly: Curvy routing mode (Premium)3/5 | Partly: Twisty Routing (PRO)3/5 |
-| Avoid motorwaysWeight 5 | Yes: “No highway” profile5/5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Yes: Avoid motorways, toll roads, ferries and more5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
-| Round trip generatorWeight 10 | Yes: Eight directions, four profiles (Premium)5/5 | Yes: Direction, length and 3 curviness levels; curvier levels Pro5/5 | Yes: Distance and direction; 300 km free, 600 km in Tourer5/5 | Yes: Distance, any direction (Premium)5/5 | Not stated: Not stated0/5 |
-| Navigation in the free versionWeight 10 | No: Premium only; free plan plans and saves routes0/5 | Yes: Free and unlimited in Türkiye, Europe and the USA5/5 | No: Tourer+ only; route planning is free0/5 | Partly: Follow-the-line free; turn-by-turn Premium1/5 | Partly: Route line free; turn-by-turn PRO1/5 |
-| Offline mapsWeight 10 | Yes: Worldwide (Premium)5/5 | No: Not offered yet0/5 | Yes: Yes (Tourer+)5/5 | Yes: Global coverage (Premium)5/5 | Yes: Yes (PRO)5/5 |
-| Apple CarPlay / Android AutoWeight 10 | Yes: Both (Premium)5/5 | Partly: CarPlay (Pro); no Android Auto3/5 | Yes: Both5/5 | Yes: Both5/5 | Partly: CarPlay; Android Auto not stated3/5 |
-| GPX import and exportWeight 5 | Yes: Import free, export Premium5/5 | Yes: Import and export5/5 | Yes: GPX/ITN in; GPX/ITN/KML out5/5 | Yes: Import and export (Premium)5/5 | Yes: Import free, export PRO5/5 |
-| Group ride and live locationWeight 10 | Yes: Synchronised group rides with location sharing (Premium)5/5 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Partly: Live location sharing (PRO)3/5 |
-| Intercom or voice assistantWeight 5 | Not stated: Not stated0/5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
-| Speed camera alertsWeight 5 | Yes: Speed cameras and caution points (Premium)5/5 | Partly: Türkiye only (726 cameras)3/5 | Not stated: Not stated0/5 | Yes: Speed and red-light cameras (Premium)5/5 | Not stated: Not stated0/5 |
-| Mountain pass databaseWeight 5 | Partly: Passes as points on the map3/5 | Yes: 1,638 passes in 36 countries5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
-| CoverageWeight 10 | Yes: Worldwide5/5 | Yes: Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)5/5 | Yes: Anywhere in the world5/5 | Yes: Anywhere in the world5/5 | Yes: Anywhere in the world5/5 |
-| Our criteria score | 83/100 | 78/100 | 65/100 | 61/100 | 48/100 |
+| Curvy or scenic road choiceWeight 15 | Yes: Back roads mode with 3 curviness levels (Pro); default is the shortest distance5/5 | Yes: Winding and Twisty profiles5/5 | Yes: Curvy, Extra curvy and All curvy modes5/5 | Partly: Curvy routing mode (Premium)3/5 | Partly: Twisty Routing (PRO)3/5 |
+| Avoid motorwaysWeight 5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Yes: “No highway” profile5/5 | Yes: Avoid motorways, toll roads, ferries and more5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
+| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels and No motorways are Pro5/5 | Yes: Eight directions, four profiles (Premium)5/5 | Yes: Distance and direction; 300 km free, 600 km in Tourer5/5 | Yes: Distance, any direction (Premium)5/5 | Not stated: Not stated0/5 |
+| Navigation in the free versionWeight 10 | Yes: Free and unlimited in every country where the app is sold5/5 | No: Premium only; free plan plans and saves routes0/5 | No: Tourer+ only; route planning is free0/5 | Partly: Follow-the-line free; turn-by-turn Premium1/5 | Partly: Route line free; turn-by-turn PRO1/5 |
+| Offline mapsWeight 10 | Yes: Yes (Pro): download a tour or a framed area; iPhone and Android5/5 | Yes: Worldwide (Premium)5/5 | Yes: Yes (Tourer+)5/5 | Yes: Global coverage (Premium)5/5 | Yes: Yes (PRO)5/5 |
+| Apple CarPlay / Android AutoWeight 10 | Partly: CarPlay (Pro); no Android Auto3/5 | Yes: Both (Premium)5/5 | Yes: Both5/5 | Yes: Both5/5 | Partly: CarPlay; Android Auto not stated3/5 |
+| GPX import and exportWeight 5 | Yes: Import and export5/5 | Yes: Import free, export Premium5/5 | Yes: GPX/ITN in; GPX/ITN/KML out5/5 | Yes: Import and export (Premium)5/5 | Yes: Import free, export PRO5/5 |
+| Group ride and live locationWeight 10 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Yes: Synchronised group rides with location sharing (Premium)5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Partly: Live location sharing (PRO)3/5 |
+| Intercom or voice assistantWeight 5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
+| Speed camera alertsWeight 5 | Partly: Türkiye only (726 cameras)3/5 | Yes: Speed cameras and caution points (Premium)5/5 | Not stated: Not stated0/5 | Yes: Speed and red-light cameras (Premium)5/5 | Not stated: Not stated0/5 |
+| Mountain pass databaseWeight 5 | Yes: 1,638 passes in 36 countries5/5 | Partly: Passes as points on the map3/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 | Not stated: Not stated0/5 |
+| CoverageWeight 10 | Yes: Worldwide maps; routing free in every country where the app is sold5/5 | Yes: Worldwide5/5 | Yes: Anywhere in the world5/5 | Yes: Anywhere in the world5/5 | Yes: Anywhere in the world5/5 |
+| Our criteria score | 94/100 | 83/100 | 65/100 | 61/100 | 48/100 |
 | Not scored |
-| Turkish interface | No (13 languages, Turkish not among them) | Yes | No (6 languages) | Yes | No (6 languages) |
-| What the free version does | Plan and save routes, round trips, GPX import | Routing and voice navigation without limit, 1 saved tour | Route planning, round trips up to 300 km | Follow-the-line navigation, CarPlay and Android Auto | Route line navigation, GPX import, communities |
+| Turkish interface | Yes | No (13 languages, Turkish not among them) | No (6 languages) | Yes | No (6 languages) |
+| What the free version does | Routing and voice navigation without limit, 1 saved tour | Plan and save routes, round trips, GPX import | Route planning, round trips up to 300 km | Follow-the-line navigation, CarPlay and Android Auto | Route line navigation, GPX import, communities |
 
 Columns are ordered by our criteria score. Motoseyir's column is tinted only so you can find it; it follows the same rules as the others.
 
@@ -5442,13 +5442,13 @@ Twelve criteria, each scored 0, 1, 3 or 5 by a fixed rule, then weighted. The we
 
 Prices, App Store ratings, the Turkish interface and what the free version does are shown but not scored. Prices differ by country and by offer, and a user rating measures something else.
 
-calimoto leads with 83 and Motoseyir follows with 78. Weigh the criteria differently and the order changes. If free voice navigation, a group ride with an intercom or a pass database matters most to you, Motoseyir comes out ahead; for curvy routing, offline maps and Android Auto, calimoto and Kurviger do.
+Motoseyir leads with 94 and calimoto follows with 83. Weigh the criteria differently and the order changes. If free voice navigation, a group ride with an intercom or a pass database matters most to you, Motoseyir comes out ahead; calimoto, Kurviger and Scenic have Android Auto, and Kurviger gives curvy profiles for free.
 
 ## Where Motoseyir is ahead, and where it is behind
 
 - Ahead: voice turn-by-turn navigation in the free version, without a limit; a group ride with an intercom and the AI CoRider voice assistant; a database of 1,638 mountain passes in 36 countries; round trips by direction, length and twistiness.
 
-- Behind: no Android Auto; outside Türkiye, Europe and the USA, routing and navigation need Pro; one small-road mode instead of several curviness levels; no offline maps yet; speed camera alerts only in Türkiye.
+- Behind: no Android Auto; curviness levels for A-to-B routes only with Pro; offline maps cover a tour or a framed area, not whole countries; speed camera alerts only in Türkiye.
 
 - App Store ratings: far fewer than the others so far (see below).
 
@@ -5566,7 +5566,7 @@ Prices vary by country. Read from the US App Store “In-App Purchases” list o
 
 ### You want the curviest road
 
-calimoto and Kurviger offer more than one curviness level for an A-to-B route. Motoseyir's default is the shortest distance; Back roads is its one small-road mode.
+calimoto and Kurviger offer more than one curviness level for an A-to-B route, Kurviger even in its free version. Motoseyir's default is the shortest distance; in its Back roads mode (Pro) you pick one of three curviness levels.
 
 ### Android Auto is a must
 
@@ -5574,7 +5574,7 @@ Pick calimoto, Kurviger or Scenic; all three list Android Auto. Motoseyir has Ap
 
 ### You ride far from home
 
-All five apps route anywhere in the world. Motoseyir's routing and navigation are free in Türkiye, Europe and the USA; elsewhere they are part of Pro.
+All five apps route anywhere in the world. Motoseyir's routing and navigation are free in every country where the app is sold.
 
 ### You don't want to pay for navigation
 
@@ -5608,11 +5608,11 @@ REVER is published by Rever, LLC and covers motorcycles, ATVs, snowmobiles and 4
 
 ### Motoseyir
 
-Motoseyir picks the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account. Pro adds Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay, creating a group ride with intercom and AI CoRider. Offline maps are not offered yet.
+Motoseyir picks the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay, creating a group ride with intercom and AI CoRider.
 
 ## Plan your next ride in Motoseyir
 
-Pick a start and an end, add your stops by search or with a long press on the map, and Motoseyir works out the shortest order. Voice navigation is free and unlimited in Türkiye, Europe and the USA, without an account.
+Pick a start and an end, add your stops by search or with a long press on the map, and Motoseyir works out the shortest order. Voice navigation is free and unlimited in every country where the app is sold, without an account.
 
 Download on the App StoreGet it on Google Play
 
@@ -5622,7 +5622,7 @@ For ideas, the Legendary tab has ready-made routes you can copy into your tours 
 
 ### What is a good calimoto alternative?
 
-Kurviger is closest if you want curvy routing worldwide with Android Auto. Motoseyir comes second on our criteria, after calimoto: navigation is free, it has group rides with an intercom, a voice assistant and a pass database, but it has no Android Auto or offline maps, and outside Türkiye, Europe and the USA navigation needs Pro.
+Kurviger is closest if you want curvy routing with Android Auto, and its curvy profiles are free. On our criteria Motoseyir scores highest: navigation is free, Pro adds curviness levels for A-to-B routes and offline maps, and it has group rides with an intercom, a voice assistant and a pass database. It has no Android Auto.
 
 ### How were the apps scored?
 
@@ -5630,7 +5630,7 @@ Twelve criteria, each scored 0, 1, 3 or 5 by a published rule, weighted to a tot
 
 ### Is Motoseyir free?
 
-Routing and voice turn-by-turn navigation are free and unlimited in Türkiye, Europe and the USA, without an account. The curvier round-trip levels, CarPlay, creating a group ride and AI CoRider are part of Pro, from $8.99 a month or $39.99 a year on the US App Store.
+Routing and voice turn-by-turn navigation are free and unlimited in every country where the app is sold, without an account. The curvier levels, offline maps, CarPlay, creating a group ride and AI CoRider are part of Pro, from $8.99 a month or $39.99 a year on the US App Store.
 
 ### Does Motoseyir support Android Auto?
 
@@ -6803,7 +6803,7 @@ Motoseyir
 
 Published by us
 
-78/100
+94/100
 
 REVER
 
@@ -6817,22 +6817,22 @@ Each cell says what the developer states and the 0–5 score its rule gives. “
 
 | Criterion | Motoseyir | REVER |
 |---|---|---|
-| Curvy or scenic road choiceWeight 15 | Partly: Back roads mode (Pro); default is the shortest distance3/5 | Partly: Twisty Routing, one mode (PRO)3/5 |
+| Curvy or scenic road choiceWeight 15 | Yes: Back roads mode with 3 curviness levels (Pro); default is the shortest distance5/5 | Partly: Twisty Routing, one mode (PRO)3/5 |
 | Avoid motorwaysWeight 5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Yes: Avoid highways, tolls and ferries (A/B planner)5/5 |
-| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels Pro5/5 | Not stated: Not stated0/5 |
-| Navigation in the free versionWeight 10 | Yes: Free and unlimited in Türkiye, Europe and the USA5/5 | Partly: Free: follow the route line; turn-by-turn PRO1/5 |
-| Offline mapsWeight 10 | No: Not offered yet0/5 | Yes: Offline maps and routes (PRO)5/5 |
+| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels and No motorways are Pro5/5 | Not stated: Not stated0/5 |
+| Navigation in the free versionWeight 10 | Yes: Free and unlimited in every country where the app is sold5/5 | Partly: Free: follow the route line; turn-by-turn PRO1/5 |
+| Offline mapsWeight 10 | Yes: Yes (Pro): download a tour or a framed area; iPhone and Android5/5 | Yes: Offline maps and routes (PRO)5/5 |
 | Apple CarPlay / Android AutoWeight 10 | Partly: CarPlay (Pro); no Android Auto3/5 | Partly: Apple CarPlay; Android Auto not available3/5 |
 | GPX import and exportWeight 5 | Yes: Import and export5/5 | Yes: Import free, export PRO (on the website)5/5 |
 | Group ride and live locationWeight 10 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Partly: Live location sharing (PRO)3/5 |
 | Intercom or voice assistantWeight 5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 |
 | Speed camera alertsWeight 5 | Partly: Türkiye only (726 cameras)3/5 | Not stated: Not stated0/5 |
 | Mountain pass databaseWeight 5 | Yes: 1,638 passes in 36 countries5/5 | Not stated: Not stated0/5 |
-| CoverageWeight 10 | Yes: Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)5/5 | Yes: Anywhere in the world5/5 |
-| Our criteria score | 78/100 | 53/100 |
+| CoverageWeight 10 | Yes: Worldwide maps; routing free in every country where the app is sold5/5 | Yes: Anywhere in the world5/5 |
+| Our criteria score | 94/100 | 53/100 |
 | Not scored |
 | Platforms | iPhone, Android; web tour planner | iPhone, Android; web planner |
-| What the free version does | Routing and voice navigation without limit in Türkiye, Europe and the USA; 1 saved tour | Plan and record rides, follow the route line, GPX import, communities |
+| What the free version does | Routing and voice navigation without limit in every country where the app is sold; 1 saved tour | Plan and record rides, follow the route line, GPX import, communities |
 
 Motoseyir's column is tinted only so you can find it. The same rules apply to both apps.
 
@@ -6855,7 +6855,7 @@ There are twelve criteria. A fixed rule gives each one 0, 1, 3 or 5 points, and 
 | Mountain pass database | 5 | 5 = searchable list of passes with details · 3 = passes shown as map points · 0 = not stated |
 | Coverage | 10 | 5 = worldwide stated · 3 = several regions · 1 = one country · 0 = not stated |
 
-Motoseyir scores 78 and REVER 53. Most of the gap sits in three rows: navigation in the free version, the round trip generator and group rides. REVER is ahead on offline maps, which Motoseyir does not offer yet.
+Motoseyir scores 94 and REVER 53. Most of the gap sits in four rows: navigation in the free version, curviness levels, the round trip generator and group rides. Both apps put offline maps in their paid plan.
 
 ## Which app fits which rider
 
@@ -6865,7 +6865,7 @@ REVER describes an off-road planner and covers ATVs, snowmobiles and 4x4s as wel
 
 ### You ride where there is no signal
 
-REVER PRO downloads maps and routes for offline use. Motoseyir has no offline maps at the moment.
+REVER PRO downloads maps and routes for offline use. Motoseyir Pro downloads the map of a tour or of an area you frame, on iPhone and Android.
 
 ### You like challenges and communities
 
@@ -6873,7 +6873,7 @@ REVER's free version includes communities and riding challenges, alongside ride 
 
 ### You don't want to pay for voice directions
 
-Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. In REVER's free version you follow the route line; turn-by-turn is in PRO.
+Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold. In REVER's free version you follow the route line; turn-by-turn is in PRO.
 
 ### You ride as a group
 
@@ -6897,11 +6897,11 @@ Rever, LLC publishes REVER for iPhone and Android, with a ride planner on the we
 
 ### Motoseyir
 
-Motoseyir chooses the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; elsewhere they are part of Pro. Pro also brings the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts cover Türkiye only.
+Motoseyir chooses the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro brings the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts cover Türkiye only.
 
 ## Try Motoseyir on your next ride
 
-Set a start and an end, add stops from the search box or by long-pressing the map, and Motoseyir puts them in the shortest order. Voice navigation costs nothing in Türkiye, Europe and the USA.
+Set a start and an end, add stops from the search box or by long-pressing the map, and Motoseyir puts them in the shortest order. Voice navigation costs nothing in every country where the app is sold.
 
 Download on the App StoreGet it on Google Play
 
@@ -6911,11 +6911,11 @@ Ready-made routes in the Legendary tab are there as a starting point; copy one i
 
 ### Is there a REVER alternative with free voice navigation?
 
-Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. Outside those three regions, navigation is part of Pro.
+Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold. REVER's free version follows the route line; turn-by-turn is in PRO.
 
 ### Does Motoseyir have offline maps like REVER PRO?
 
-Not yet. REVER PRO lists offline maps and routes; Motoseyir does not offer offline maps at the moment.
+Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map, and navigation switches to it on its own when the signal is gone for a while. REVER PRO lists offline maps and routes.
 
 ### Can I take a route from REVER to Motoseyir?
 
@@ -7000,7 +7000,7 @@ Motoseyir
 
 Published by us
 
-78/100
+94/100
 
 Kurviger
 
@@ -7014,22 +7014,22 @@ A cell shows what the developer states, then the score its rule gives from 0 to 
 
 | Criterion | Motoseyir | Kurviger |
 |---|---|---|
-| Curvy or scenic road choiceWeight 15 | Partly: Back roads mode (Pro); default is the shortest distance3/5 | Yes: Fast and curvy, Curvy, Extra curvy (free)5/5 |
+| Curvy or scenic road choiceWeight 15 | Yes: Back roads mode with 3 curviness levels (Pro); default is the shortest distance5/5 | Yes: Fast and curvy, Curvy, Extra curvy (free)5/5 |
 | Avoid motorwaysWeight 5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Yes: Exclude highways and toll roads5/5 |
-| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels Pro5/5 | Yes: Direction and distance; 300 km free, 600 km in Tourer5/5 |
-| Navigation in the free versionWeight 10 | Yes: Free and unlimited in Türkiye, Europe and the USA5/5 | No: Navigation only with Tourer+0/5 |
-| Offline mapsWeight 10 | No: Not offered yet0/5 | Yes: Offline maps (Tourer+)5/5 |
+| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels and No motorways are Pro5/5 | Yes: Direction and distance; 300 km free, 600 km in Tourer5/5 |
+| Navigation in the free versionWeight 10 | Yes: Free and unlimited in every country where the app is sold5/5 | No: Navigation only with Tourer+0/5 |
+| Offline mapsWeight 10 | Yes: Yes (Pro): download a tour or a framed area; iPhone and Android5/5 | Yes: Offline maps (Tourer+)5/5 |
 | Apple CarPlay / Android AutoWeight 10 | Partly: CarPlay (Pro); no Android Auto3/5 | Yes: Apple CarPlay and Android Auto5/5 |
 | GPX import and exportWeight 5 | Yes: Import and export5/5 | Yes: GPX, ITN, KML import and export5/5 |
 | Group ride and live locationWeight 10 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Not stated: Not stated0/5 |
 | Intercom or voice assistantWeight 5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 |
 | Speed camera alertsWeight 5 | Partly: Türkiye only (726 cameras)3/5 | Not stated: Not stated0/5 |
 | Mountain pass databaseWeight 5 | Yes: 1,638 passes in 36 countries5/5 | Partly: Mountain passes as map points3/5 |
-| CoverageWeight 10 | Yes: Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)5/5 | Yes: Anywhere in the world5/5 |
-| Our criteria score | 78/100 | 68/100 |
+| CoverageWeight 10 | Yes: Worldwide maps; routing free in every country where the app is sold5/5 | Yes: Anywhere in the world5/5 |
+| Our criteria score | 94/100 | 68/100 |
 | Not scored |
 | Platforms | iPhone, Android; web tour planner | iPhone, iPad, Android; web planner |
-| What the free version does | Routing and voice navigation without limit in Türkiye, Europe and the USA; 1 saved tour | Curvy route planning, round trips up to 300 km, import and export |
+| What the free version does | Routing and voice navigation without limit in every country where the app is sold; 1 saved tour | Curvy route planning, round trips up to 300 km, import and export |
 
 The tint on Motoseyir's column only helps you find it; both columns follow the same rules.
 
@@ -7052,13 +7052,13 @@ Twelve criteria get 0, 1, 3 or 5 points from a published rule and are weighted t
 | Mountain pass database | 5 | 5 = searchable list of passes with details · 3 = passes shown as map points · 0 = not stated |
 | Coverage | 10 | 5 = worldwide stated · 3 = several regions · 1 = one country · 0 = not stated |
 
-Motoseyir ends on 78 and Kurviger on 68. Kurviger gains on curviness levels, offline maps and Android Auto. Motoseyir gains on navigation in the free version, group rides, the voice assistant and the pass database.
+Motoseyir ends on 94 and Kurviger on 68. Kurviger gains on Android Auto and gives its curvy profiles for free. Motoseyir gains on navigation in the free version, group rides, the voice assistant and the pass database.
 
 ## Who should pick which
 
 ### Curviness is what you plan around
 
-Kurviger offers three curvy profiles for any A-to-B route in its free version. Motoseyir has one small-road mode for that, plus three curviness levels in its round trip generator.
+Kurviger offers three curvy profiles for any A-to-B route in its free version. Motoseyir has three curviness levels in its Back roads mode for A-to-B routes and three in its round trip generator; the curvier levels are Pro.
 
 ### You use Android Auto
 
@@ -7066,11 +7066,11 @@ Kurviger documents both Apple CarPlay and Android Auto. Motoseyir has Apple CarP
 
 ### You need offline maps
 
-Kurviger Tourer+ includes offline maps. Motoseyir does not offer them yet.
+Kurviger Tourer+ includes offline maps. Motoseyir Pro downloads the map of a tour or of an area you frame, on iPhone and Android.
 
 ### You want navigation without a subscription
 
-Kurviger's documentation says navigation needs Tourer+. Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA.
+Kurviger's documentation says navigation needs Tourer+. Motoseyir's voice navigation is free and unlimited in every country where the app is sold.
 
 ### You ride with friends
 
@@ -7092,11 +7092,11 @@ KURVIGER GmbH publishes Kurviger on the web, Android and iPhone. Its documentati
 
 ### Motoseyir
 
-Motoseyir works out the route by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; in other countries they need Pro. Pro also adds the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts work in Türkiye only.
+Motoseyir works out the route by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts work in Türkiye only.
 
 ## Plan the next ride in Motoseyir
 
-Choose where you start and end, add stops by searching or by holding a finger on the map, and Motoseyir sorts them into the shortest order. Voice navigation is free in Türkiye, Europe and the USA.
+Choose where you start and end, add stops by searching or by holding a finger on the map, and Motoseyir sorts them into the shortest order. Voice navigation is free in every country where the app is sold.
 
 Download on the App StoreGet it on Google Play
 
@@ -7106,7 +7106,7 @@ The Legendary tab keeps a few ready-made routes you can copy into your own tours
 
 ### Is there a Kurviger alternative with free navigation?
 
-Motoseyir's voice turn-by-turn navigation is free and unlimited in Türkiye, Europe and the USA. Kurviger's documentation puts navigation in Tourer+.
+Motoseyir's voice turn-by-turn navigation is free and unlimited in every country where the app is sold. Kurviger's documentation puts navigation in Tourer+.
 
 ### Can I use my Kurviger routes in Motoseyir?
 
@@ -7114,11 +7114,11 @@ Yes. Kurviger exports GPX files and Motoseyir imports them.
 
 ### Does Motoseyir have curviness levels like Kurviger?
 
-Its round trip generator has three curviness levels, and the curvier two are Pro. For an A-to-B route it has one small-road mode, Back roads, also in Pro.
+Yes. Its round trip generator has three curviness levels, and for A-to-B routes the Back roads mode has three as well. The curvier levels are Pro; Kurviger's curvy profiles are free.
 
 ### Does Motoseyir have offline maps?
 
-No, not at the moment. Kurviger offers offline maps with Tourer+.
+Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map. When the signal is gone for a while, navigation switches to the downloaded map on its own. Kurviger offers offline maps with Tourer+.
 
 ## More guides
 
@@ -7199,7 +7199,7 @@ Motoseyir
 
 Published by us
 
-78/100
+94/100
 
 Cardo Ride (RISER)
 
@@ -7213,22 +7213,22 @@ Every cell repeats what the developer states and gives the 0–5 score of its ru
 
 | Criterion | Motoseyir | Cardo Ride (RISER) |
 |---|---|---|
-| Curvy or scenic road choiceWeight 15 | Partly: Back roads mode (Pro); default is the shortest distance3/5 | Yes: Curvy and Super Curvy roads (PRO)5/5 |
+| Curvy or scenic road choiceWeight 15 | Yes: Back roads mode with 3 curviness levels (Pro); default is the shortest distance5/5 | Yes: Curvy and Super Curvy roads (PRO)5/5 |
 | Avoid motorwaysWeight 5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Not stated: Not stated0/5 |
-| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels Pro5/5 | Partly: Finds a round trip; length and direction not stated3/5 |
-| Navigation in the free versionWeight 10 | Yes: Free and unlimited in Türkiye, Europe and the USA5/5 | Partly: Turn-by-turn in the free plan; voice not stated3/5 |
-| Offline mapsWeight 10 | No: Not offered yet0/5 | Yes: Offline maps (PRO)5/5 |
+| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels and No motorways are Pro5/5 | Partly: Finds a round trip; length and direction not stated3/5 |
+| Navigation in the free versionWeight 10 | Yes: Free and unlimited in every country where the app is sold5/5 | Partly: Turn-by-turn in the free plan; voice not stated3/5 |
+| Offline mapsWeight 10 | Yes: Yes (Pro): download a tour or a framed area; iPhone and Android5/5 | Yes: Offline maps (PRO)5/5 |
 | Apple CarPlay / Android AutoWeight 10 | Partly: CarPlay (Pro); no Android Auto3/5 | Yes: Apple CarPlay (PRO) and Android Auto5/5 |
 | GPX import and exportWeight 5 | Yes: Import and export5/5 | Partly: Export of recorded trips (PRO); import not stated3/5 |
 | Group ride and live locationWeight 10 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Yes: Group Ride live on the map (free 30 min, PRO unlimited)5/5 |
 | Intercom or voice assistantWeight 5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 |
 | Speed camera alertsWeight 5 | Partly: Türkiye only (726 cameras)3/5 | Not stated: Not stated0/5 |
 | Mountain pass databaseWeight 5 | Yes: 1,638 passes in 36 countries5/5 | Not stated: Not stated0/5 |
-| CoverageWeight 10 | Yes: Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)5/5 | Yes: Routes worldwide5/5 |
-| Our criteria score | 78/100 | 70/100 |
+| CoverageWeight 10 | Yes: Worldwide maps; routing free in every country where the app is sold5/5 | Yes: Routes worldwide5/5 |
+| Our criteria score | 94/100 | 70/100 |
 | Not scored |
 | Platforms | iPhone, Android; web tour planner | iPhone, Android; web route planner |
-| What the free version does | Routing and voice navigation without limit in Türkiye, Europe and the USA; 1 saved tour | Ride recording, turn-by-turn, community, group ride up to 30 min |
+| What the free version does | Routing and voice navigation without limit in every country where the app is sold; 1 saved tour | Ride recording, turn-by-turn, community, group ride up to 30 min |
 
 Motoseyir's column is tinted so it is easy to find. It is scored by the same rules.
 
@@ -7251,13 +7251,13 @@ Each of the twelve criteria gets 0, 1, 3 or 5 points from a published rule, and 
 | Mountain pass database | 5 | 5 = searchable list of passes with details · 3 = passes shown as map points · 0 = not stated |
 | Coverage | 10 | 5 = worldwide stated · 3 = several regions · 1 = one country · 0 = not stated |
 
-Motoseyir reaches 78 and Cardo Ride 70. Cardo Ride is ahead on curvy routing, offline maps and Android Auto. Motoseyir is ahead on avoiding motorways, the round trip settings, GPX import, the voice assistant and intercom, speed cameras in Türkiye and the pass database.
+Motoseyir reaches 94 and Cardo Ride 70. Cardo Ride is ahead on Android Auto. Motoseyir is ahead on avoiding motorways, the round trip settings, free navigation, GPX import, the voice assistant and intercom, speed cameras in Türkiye and the pass database. Both put curvy routing and offline maps in their paid plan.
 
 ## Which one suits you
 
 ### You want the twistiest route
 
-Cardo Ride PRO lists Curvy and Super Curvy routing. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro.
+Cardo Ride PRO lists Curvy and Super Curvy routing. For A-to-B routes Motoseyir has the Back roads mode with three curviness levels, in Pro.
 
 ### You like to record and share rides
 
@@ -7269,7 +7269,7 @@ Cardo Ride lists Apple CarPlay (PRO) and Android Auto. Motoseyir has Apple CarPl
 
 ### Voice navigation should be free
 
-Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA. Cardo Ride lists turn-by-turn navigation in its free plan; its pages do not say whether there is voice.
+Motoseyir's voice navigation is free and unlimited in every country where the app is sold. Cardo Ride lists turn-by-turn navigation in its free plan; its pages do not say whether there is voice.
 
 ### You want to talk while you ride
 
@@ -7291,11 +7291,11 @@ RISER GmbH publishes Cardo Ride for iPhone and Android, with a route planner on 
 
 ### Motoseyir
 
-Motoseyir plans the route by distance rather than minutes and sorts several stops into the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; outside those regions they belong to Pro. Pro also includes the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Offline maps are not offered yet.
+Motoseyir plans the route by distance rather than minutes and sorts several stops into the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro includes the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant.
 
 ## Put Motoseyir on your phone
 
-Pick a start and an end, add your stops by search or with a long press on the map, and the app finds the shortest order. In Türkiye, Europe and the USA, voice navigation is free.
+Pick a start and an end, add your stops by search or with a long press on the map, and the app finds the shortest order. Voice navigation is free in every country where the app is sold.
 
 Download on the App StoreGet it on Google Play
 
@@ -7309,11 +7309,11 @@ Its website says RISER is now Cardo Ride, built by Cardo. On the App Store the a
 
 ### Is there a RISER alternative with free voice navigation?
 
-Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. Elsewhere navigation is part of Pro.
+Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold.
 
 ### Does Motoseyir have offline maps?
 
-Not at the moment. Cardo Ride lists offline maps in PRO.
+Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map, and navigation switches to it on its own when the signal is gone for a while. Cardo Ride lists offline maps in PRO.
 
 ### Does Motoseyir work with Android Auto?
 
@@ -7392,7 +7392,7 @@ Motoseyir
 
 Published by us
 
-78/100
+94/100
 
 Detecht
 
@@ -7406,22 +7406,22 @@ Each cell gives what the developer states and the score from 0 to 5 that its rul
 
 | Criterion | Motoseyir | Detecht |
 |---|---|---|
-| Curvy or scenic road choiceWeight 15 | Partly: Back roads mode (Pro); default is the shortest distance3/5 | Yes: Winding (free) and Curvy (Premium)5/5 |
+| Curvy or scenic road choiceWeight 15 | Yes: Back roads mode with 3 curviness levels (Pro); default is the shortest distance5/5 | Yes: Winding (free) and Curvy (Premium)5/5 |
 | Avoid motorwaysWeight 5 | Yes: No-motorway route option; Back roads also skips tolls5/5 | Yes: Avoid highways, toll roads, ferries, unpaved5/5 |
-| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels Pro5/5 | Yes: Round trip by distance and direction (Premium)5/5 |
-| Navigation in the free versionWeight 10 | Yes: Free and unlimited in Türkiye, Europe and the USA5/5 | Partly: Voice turn-by-turn free on your own routes3/5 |
-| Offline mapsWeight 10 | No: Not offered yet0/5 | Not stated: Not stated0/5 |
+| Round trip generatorWeight 10 | Yes: Direction, length and 3 curviness levels; curvier levels and No motorways are Pro5/5 | Yes: Round trip by distance and direction (Premium)5/5 |
+| Navigation in the free versionWeight 10 | Yes: Free and unlimited in every country where the app is sold5/5 | Partly: Voice turn-by-turn free on your own routes3/5 |
+| Offline mapsWeight 10 | Yes: Yes (Pro): download a tour or a framed area; iPhone and Android5/5 | Not stated: Not stated0/5 |
 | Apple CarPlay / Android AutoWeight 10 | Partly: CarPlay (Pro); no Android Auto3/5 | Yes: Apple CarPlay (beta, Premium) and Android Auto5/5 |
 | GPX import and exportWeight 5 | Yes: Import and export5/5 | Yes: GPX import and export (Premium)5/5 |
 | Group ride and live locationWeight 10 | Yes: Group ride, everyone live on the map (create: Pro, join: free)5/5 | Yes: Ride Session, every rider live on the map5/5 |
 | Intercom or voice assistantWeight 5 | Yes: AI CoRider voice assistant and group intercom (Pro)5/5 | Not stated: Not stated0/5 |
 | Speed camera alertsWeight 5 | Partly: Türkiye only (726 cameras)3/5 | Partly: Select countries (Premium)3/5 |
 | Mountain pass databaseWeight 5 | Yes: 1,638 passes in 36 countries5/5 | Not stated: Not stated0/5 |
-| CoverageWeight 10 | Yes: Worldwide (free in Türkiye, Europe and the USA; Pro elsewhere)5/5 | Yes: Routes in 150+ countries5/5 |
-| Our criteria score | 78/100 | 74/100 |
+| CoverageWeight 10 | Yes: Worldwide maps; routing free in every country where the app is sold5/5 | Yes: Routes in 150+ countries5/5 |
+| Our criteria score | 94/100 | 74/100 |
 | Not scored |
 | Platforms | iPhone, Android; web tour planner | iPhone, Android; web trip planner |
-| What the free version does | Routing and voice navigation without limit in Türkiye, Europe and the USA; 1 saved tour | Crash detection, ride tracking, route planning, voice navigation on your own routes |
+| What the free version does | Routing and voice navigation without limit in every country where the app is sold; 1 saved tour | Crash detection, ride tracking, route planning, voice navigation on your own routes |
 
 We tinted Motoseyir's column so you can find it quickly. The rules are the same for both.
 
@@ -7444,7 +7444,7 @@ Twelve criteria, each worth 0, 1, 3 or 5 points by a written rule, weighted to a
 | Mountain pass database | 5 | 5 = searchable list of passes with details · 3 = passes shown as map points · 0 = not stated |
 | Coverage | 10 | 5 = worldwide stated · 3 = several regions · 1 = one country · 0 = not stated |
 
-Motoseyir scores 78 and Detecht 74, a narrow gap. Detecht is ahead on curviness levels and Android Auto; Motoseyir is ahead on free navigation for every route, the voice assistant and intercom, and the pass database.
+Motoseyir scores 94 and Detecht 74. Detecht is ahead on Android Auto and gives a Winding profile for free; Motoseyir is ahead on free navigation for every route, offline maps, the voice assistant and intercom, and the pass database.
 
 ## Crash detection is not in the score
 
@@ -7454,7 +7454,7 @@ Our twelve criteria are about planning and navigating a route, so safety feature
 
 ### You plan around curves
 
-Detecht has a Winding profile in the free version and Curvy in Premium. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro.
+Detecht has a Winding profile in the free version and Curvy in Premium. For A-to-B routes Motoseyir has the Back roads mode with three curviness levels, in Pro.
 
 ### You ride with Android Auto
 
@@ -7462,7 +7462,7 @@ Detecht's help center covers Android Auto and Apple CarPlay, the latter in beta 
 
 ### You follow other riders' routes
 
-Detecht's free turn-by-turn works on your own routes; on other riders' routes it is Premium. Motoseyir's voice navigation is free on every route in Türkiye, Europe and the USA.
+Detecht's free turn-by-turn works on your own routes; on other riders' routes it is Premium. Motoseyir's voice navigation is free on every route in every country where the app is sold.
 
 ### You want to talk on the road
 
@@ -7488,11 +7488,11 @@ Detecht Technologies AB publishes Detecht for iPhone and Android and has a trip 
 
 ### Motoseyir
 
-Motoseyir picks routes by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; other countries need Pro. Pro also brings the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. There are no offline maps yet.
+Motoseyir picks routes by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant.
 
 ## Ride your next route with Motoseyir
 
-Start from where you are or anywhere you like, add stops by searching or by pressing on the map, and let the app put them in the shortest order. Voice navigation is free in Türkiye, Europe and the USA.
+Start from where you are or anywhere you like, add stops by searching or by pressing on the map, and let the app put them in the shortest order. Voice navigation is free in every country where the app is sold.
 
 Download on the App StoreGet it on Google Play
 
@@ -7506,7 +7506,7 @@ No. Detecht describes automatic crash detection that alerts your safety contacts
 
 ### Is there a Detecht alternative with free navigation on any route?
 
-Motoseyir's voice turn-by-turn navigation is free and unlimited on every route in Türkiye, Europe and the USA. Detecht's free navigation covers your own planned and tracked routes.
+Motoseyir's voice turn-by-turn navigation is free and unlimited on every route, in every country where the app is sold. Detecht's free navigation covers your own planned and tracked routes.
 
 ### Can I move my Detecht routes to Motoseyir?
 
@@ -7891,19 +7891,19 @@ Bu sayfayı Motoseyir yayınlıyor, yani tarafsız sayılmaz. Kurallar ve ağır
 
 Kriter puanımız (100 üzerinden)
 
+Motoseyir
+
+Bizim uygulamamız
+
+94/100
+
+App Store kullanıcı puanı · Türkiye App Store 3,8 · 21 oy (az oy)
+
 calimoto
 
 83/100
 
 App Store kullanıcı puanı · Türkiye App Store 4,6 · 11 oy (az oy)
-
-Motoseyir
-
-Bizim uygulamamız
-
-78/100
-
-App Store kullanıcı puanı · Türkiye App Store 3,8 · 21 oy (az oy)
 
 Kurviger
 
@@ -7931,24 +7931,24 @@ Her hücrede geliştiricinin söylediği ve o kurala göre verilen 0–5 puan ya
 
 Tüm uygulamaları görmek için yana kaydır →
 
-| Kriter | calimoto | Motoseyir | Kurviger | Scenic | REVER |
+| Kriter | Motoseyir | calimoto | Kurviger | Scenic | REVER |
 |---|---|---|---|---|---|
-| Virajlı ya da manzaralı yol seçimiAğırlık 15 | Var: Winding ve Twisty profilleri5/5 | Kısmen: Köy yolları modu (Pro); varsayılan en kısa mesafe3/5 | Var: Curvy, Extra curvy, All curvy modları5/5 | Kısmen: Virajlı rota modu (Premium)3/5 | Kısmen: Twisty Routing (PRO)3/5 |
-| Otoyoldan kaçınmaAğırlık 5 | Var: “No highway” profili5/5 | Var: Otoyolsuz rota seçeneği; Köy yolları ücretli yolu da atlar5/5 | Var: Otoyol, ücretli yol, feribot ve daha fazlasından kaçınma5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
-| Dönüşlü tur üretimiAğırlık 10 | Var: Sekiz yön, dört profil (Premium)5/5 | Var: Yön, uzunluk ve 3 viraj seviyesi; virajlı seviyeler Pro5/5 | Var: Mesafe ve yön; ücretsiz 300 km, Tourer'da 600 km5/5 | Var: Mesafe, istenen yön (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 |
-| Ücretsiz sürümde navigasyonAğırlık 10 | Yok: Yalnız Premium; ücretsiz planda rota planlama ve kaydetme0/5 | Var: Türkiye, Avrupa ve ABD'de ücretsiz ve sınırsız5/5 | Yok: Yalnız Tourer+; rota planlama ücretsiz0/5 | Kısmen: Çizgiyi takip ücretsiz; adım adım Premium1/5 | Kısmen: Rota çizgisi ücretsiz; adım adım PRO1/5 |
-| Çevrimdışı haritaAğırlık 10 | Var: Dünya geneli (Premium)5/5 | Yok: Henüz yok0/5 | Var: Var (Tourer+)5/5 | Var: Dünya geneli (Premium)5/5 | Var: Var (PRO)5/5 |
-| Apple CarPlay / Android AutoAğırlık 10 | Var: İkisi de (Premium)5/5 | Kısmen: CarPlay (Pro); Android Auto yok3/5 | Var: İkisi de5/5 | Var: İkisi de5/5 | Kısmen: CarPlay; Android Auto belirtilmemiş3/5 |
-| GPX içe ve dışa aktarmaAğırlık 5 | Var: İçe ücretsiz, dışa Premium5/5 | Var: İçe ve dışa5/5 | Var: GPX/ITN içe; GPX/ITN/KML dışa5/5 | Var: İçe ve dışa (Premium)5/5 | Var: İçe ücretsiz, dışa PRO5/5 |
-| Grup sürüşü ve canlı konumAğırlık 10 | Var: Konum paylaşımlı senkron grup sürüşü (Premium)5/5 | Var: Grup sürüşü, herkes haritada canlı (kurmak Pro, katılmak ücretsiz)5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Kısmen: Canlı konum paylaşımı (PRO)3/5 |
-| İnterkom ya da sesli asistanAğırlık 5 | Belirtilmemiş: Belirtilmemiş0/5 | Var: AI CoRider sesli asistan ve grup interkomu (Pro)5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
-| Hız kamerası uyarısıAğırlık 5 | Var: Hız kamerası ve dikkat noktası (Premium)5/5 | Kısmen: Yalnız Türkiye (726 kamera)3/5 | Belirtilmemiş: Belirtilmemiş0/5 | Var: Hız ve kırmızı ışık kamerası (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 |
-| Dağ geçidi veritabanıAğırlık 5 | Kısmen: Geçitler haritada nokta olarak3/5 | Var: 36 ülkede 1.638 geçit5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
-| Kapsam (ülkeler)Ağırlık 10 | Var: Dünya geneli5/5 | Var: Dünya geneli (Türkiye, Avrupa ve ABD'de ücretsiz; başka yerde Pro)5/5 | Var: Dünyanın her yerinde5/5 | Var: Dünyanın her yerinde5/5 | Var: Dünyanın her yerinde5/5 |
-| Kriter puanımız | 83/100 | 78/100 | 65/100 | 61/100 | 48/100 |
+| Virajlı ya da manzaralı yol seçimiAğırlık 15 | Var: Köy yolları modunda 3 viraj seviyesi (Pro); varsayılan en kısa mesafe5/5 | Var: Winding ve Twisty profilleri5/5 | Var: Curvy, Extra curvy, All curvy modları5/5 | Kısmen: Virajlı rota modu (Premium)3/5 | Kısmen: Twisty Routing (PRO)3/5 |
+| Otoyoldan kaçınmaAğırlık 5 | Var: Otoyolsuz rota seçeneği; Köy yolları ücretli yolu da atlar5/5 | Var: “No highway” profili5/5 | Var: Otoyol, ücretli yol, feribot ve daha fazlasından kaçınma5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
+| Dönüşlü tur üretimiAğırlık 10 | Var: Yön, uzunluk ve 3 viraj seviyesi; virajlı seviyeler ve Otoyol yok Pro5/5 | Var: Sekiz yön, dört profil (Premium)5/5 | Var: Mesafe ve yön; ücretsiz 300 km, Tourer'da 600 km5/5 | Var: Mesafe, istenen yön (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 |
+| Ücretsiz sürümde navigasyonAğırlık 10 | Var: Uygulamanın satıldığı her ülkede ücretsiz ve sınırsız5/5 | Yok: Yalnız Premium; ücretsiz planda rota planlama ve kaydetme0/5 | Yok: Yalnız Tourer+; rota planlama ücretsiz0/5 | Kısmen: Çizgiyi takip ücretsiz; adım adım Premium1/5 | Kısmen: Rota çizgisi ücretsiz; adım adım PRO1/5 |
+| Çevrimdışı haritaAğırlık 10 | Var: Var (Pro): tur ya da seçilen bölge indirilir; iPhone ve Android5/5 | Var: Dünya geneli (Premium)5/5 | Var: Var (Tourer+)5/5 | Var: Dünya geneli (Premium)5/5 | Var: Var (PRO)5/5 |
+| Apple CarPlay / Android AutoAğırlık 10 | Kısmen: CarPlay (Pro); Android Auto yok3/5 | Var: İkisi de (Premium)5/5 | Var: İkisi de5/5 | Var: İkisi de5/5 | Kısmen: CarPlay; Android Auto belirtilmemiş3/5 |
+| GPX içe ve dışa aktarmaAğırlık 5 | Var: İçe ve dışa5/5 | Var: İçe ücretsiz, dışa Premium5/5 | Var: GPX/ITN içe; GPX/ITN/KML dışa5/5 | Var: İçe ve dışa (Premium)5/5 | Var: İçe ücretsiz, dışa PRO5/5 |
+| Grup sürüşü ve canlı konumAğırlık 10 | Var: Grup sürüşü, herkes haritada canlı (kurmak Pro, katılmak ücretsiz)5/5 | Var: Konum paylaşımlı senkron grup sürüşü (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Kısmen: Canlı konum paylaşımı (PRO)3/5 |
+| İnterkom ya da sesli asistanAğırlık 5 | Var: AI CoRider sesli asistan ve grup interkomu (Pro)5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
+| Hız kamerası uyarısıAğırlık 5 | Kısmen: Yalnız Türkiye (726 kamera)3/5 | Var: Hız kamerası ve dikkat noktası (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 | Var: Hız ve kırmızı ışık kamerası (Premium)5/5 | Belirtilmemiş: Belirtilmemiş0/5 |
+| Dağ geçidi veritabanıAğırlık 5 | Var: 36 ülkede 1.638 geçit5/5 | Kısmen: Geçitler haritada nokta olarak3/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 | Belirtilmemiş: Belirtilmemiş0/5 |
+| Kapsam (ülkeler)Ağırlık 10 | Var: Dünya geneli harita; uygulamanın satıldığı her ülkede rota ücretsiz5/5 | Var: Dünya geneli5/5 | Var: Dünyanın her yerinde5/5 | Var: Dünyanın her yerinde5/5 | Var: Dünyanın her yerinde5/5 |
+| Kriter puanımız | 94/100 | 83/100 | 65/100 | 61/100 | 48/100 |
 | Puana katılmayanlar |
-| Türkçe arayüz | Yok (13 dil, Türkçe yok) | Var | Yok (6 dil) | Var | Yok (6 dil) |
-| Ücretsiz sürümde ne var | Rota planlama ve kaydetme, dönüşlü tur, GPX içe aktarma | Sınırsız rota ve sesli navigasyon, 1 kayıtlı tur | Rota planlama, 300 km'ye kadar dönüşlü tur | Çizgiyi takip eden navigasyon, CarPlay ve Android Auto | Rota çizgisiyle navigasyon, GPX içe aktarma, topluluklar |
+| Türkçe arayüz | Var | Yok (13 dil, Türkçe yok) | Yok (6 dil) | Var | Yok (6 dil) |
+| Ücretsiz sürümde ne var | Sınırsız rota ve sesli navigasyon, 1 kayıtlı tur | Rota planlama ve kaydetme, dönüşlü tur, GPX içe aktarma | Rota planlama, 300 km'ye kadar dönüşlü tur | Çizgiyi takip eden navigasyon, CarPlay ve Android Auto | Rota çizgisiyle navigasyon, GPX içe aktarma, topluluklar |
 
 Sütunlar kriter puanımıza göre sıralı. Motoseyir sütunu yalnız kolay bulunsun diye renkli; ona da aynı kurallar uygulanıyor.
 
@@ -7973,13 +7973,13 @@ On iki kriterin her biri sabit bir kurala göre 0, 1, 3 ya da 5 puan alıyor, so
 
 Fiyat, App Store puanı, Türkçe arayüz ve ücretsiz sürümün kapsamı sayfada duruyor ama puana katılmıyor. Fiyat ülkeye ve kampanyaya göre değişiyor, kullanıcı puanı da başka bir şeyi ölçüyor.
 
-calimoto 83 puanla önde, Motoseyir 78 puanla ikinci sırada geliyor. Kriterleri başka ağırlıkla tartarsan sıra değişir. Ücretsiz sesli navigasyon, interkomlu grup sürüşü ya da geçit kaydı senin için öndeyse Motoseyir öne çıkar; virajlı rota, çevrimdışı harita ve Android Auto istiyorsan calimoto ile Kurviger daha uygun.
+Motoseyir 94 puanla önde, calimoto 83 puanla ikinci. Kriterleri başka ağırlıkla tartarsan sıra değişir. Ücretsiz sesli navigasyon, interkomlu grup sürüşü ya da geçit kaydı senin için öndeyse Motoseyir öne çıkar; Android Auto calimoto, Kurviger ve Scenic'te var, Kurviger virajlı profilleri ücretsiz veriyor.
 
 ## Motoseyir nerede önde, nerede geride
 
 - Önde: ücretsiz sürümde sınırsız sesli navigasyon; interkomlu grup sürüşü ve AI CoRider sesli asistanı; 36 ülkede 1.638 dağ geçidinin kaydı; yön, uzunluk ve virajlılığa göre dönüşlü tur.
 
-- Geride: Android Auto desteği yok; Türkiye, Avrupa ve ABD dışında rota ve navigasyon için Pro gerekiyor; birkaç viraj seviyesi yerine tek bir köy yolları modu var; çevrimdışı harita henüz yok; hız kamerası uyarısı yalnız Türkiye'de çalışıyor.
+- Geride: Android Auto desteği yok; A'dan B'ye rotada viraj seviyeleri yalnız Pro'da; çevrimdışı harita bir tur ya da seçilen bölge için, bütün bir ülke indirilmiyor; hız kamerası uyarısı yalnız Türkiye'de çalışıyor.
 
 - App Store puanı: Türkiye'de beş uygulamanın en düşüğü, oy sayısı da az (aşağıda).
 
@@ -8101,7 +8101,7 @@ Türkçe arayüz Motoseyir ve Scenic'te var. Motoseyir Türkiye'deki 726 hız ka
 
 ### En virajlı yolu istiyorsan
 
-calimoto ve Kurviger A'dan B'ye rotada birden fazla viraj seviyesi sunuyor. Motoseyir varsayılan olarak en kısa mesafeyi hesaplıyor, küçük yollar için tek modu Köy yolları.
+calimoto ve Kurviger A'dan B'ye rotada birden fazla viraj seviyesi sunuyor, Kurviger bunu ücretsiz sürümde de veriyor. Motoseyir varsayılan olarak en kısa mesafeyi hesaplıyor; Köy yolları modunda (Pro) üç viraj seviyesinden birini seçiyorsun.
 
 ### Android Auto şartsa
 
@@ -8117,7 +8117,7 @@ Motoseyir ve calimoto bütün grubu tek haritada canlı gösteriyor. Motoseyir'd
 
 ### Uzaklara gidiyorsan
 
-Beş uygulama da dünyanın her yerinde rota çiziyor. Motoseyir'de rota ve navigasyon Türkiye, Avrupa ve ABD'de ücretsiz, başka ülkelerde Pro'ya dahil.
+Beş uygulama da dünyanın her yerinde rota çiziyor. Motoseyir'de rota ve navigasyon, uygulamanın satıldığı her ülkede ücretsiz.
 
 ## Geliştiriciler kendi uygulamasını nasıl anlatıyor
 
@@ -8139,11 +8139,11 @@ REVER'i Rever, LLC yayınlıyor; motosikletin yanında ATV, kar motosikleti ve 4
 
 ### Motoseyir
 
-Motoseyir rotayı dakikaya göre değil mesafeye göre seçiyor ve birden çok durağı en uygun sıraya diziyor. Rota hesaplama ve sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız. Pro planında Köy yolları ve Sahil modu, dönüşlü turun virajlı seviyeleri, Apple CarPlay, interkomlu grup kurma ve AI CoRider bulunuyor. Çevrimdışı harita henüz sunulmuyor.
+Motoseyir rotayı dakikaya göre değil mesafeye göre seçiyor ve birden çok durağı en uygun sıraya diziyor. Rota hesaplama ve sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız. Pro planında Köy yolları (A'dan B'ye rotada üç viraj seviyesi) ve Sahil modu, dönüşlü turun virajlı seviyeleri, iPhone ve Android'de çevrimdışı harita, Apple CarPlay, interkomlu grup kurma ve AI CoRider var.
 
 ## Sıradaki turunu Motoseyir'de çiz
 
-Başlangıcı ve bitişi seçiyorsun, durakları arama kutusundan ya da haritaya uzun basarak ekliyorsun; Motoseyir en kısa sırayı kendisi buluyor. Sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız.
+Başlangıcı ve bitişi seçiyorsun, durakları arama kutusundan ya da haritaya uzun basarak ekliyorsun; Motoseyir en kısa sırayı kendisi buluyor. Sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız.
 
 App Store’da İndirGoogle Play’den Alın
 
@@ -8153,7 +8153,7 @@ Fikir lazımsa Efsane sekmesindeki hazır rotaları turlarına kopyalayıp deği
 
 ### En iyi motosiklet navigasyon uygulaması hangisi?
 
-Kullanımına bağlı. Bizim on iki kriterimizde calimoto 83 puanla Motoseyir'in (78) önünde. Virajlı rota, çevrimdışı harita ve Android Auto istiyorsan calimoto ya da Kurviger, ücretsiz sesli navigasyon ve interkomlu grup sürüşü istiyorsan Motoseyir daha uygun.
+Kullanımına bağlı. Bizim on iki kriterimizde Motoseyir 94 puanla calimoto'nun (83) önünde. Android Auto istiyorsan calimoto ya da Kurviger, Türkiye dışında hız kamerası uyarısı istiyorsan calimoto ya da Scenic, ücretsiz sesli navigasyon ve interkomlu grup sürüşü istiyorsan Motoseyir daha uygun.
 
 ### Uygulamaları nasıl puanladınız?
 
@@ -8161,7 +8161,7 @@ On iki kriterin her biri yayımlanan bir kurala göre 0, 1, 3 ya da 5 puan aldı
 
 ### Motoseyir ücretsiz mi?
 
-Rota hesaplama ve sesli navigasyon Türkiye, Avrupa ve ABD'de hesap açmadan ücretsiz ve sınırsız. Dönüşlü turun virajlı seviyeleri, CarPlay, grup kurma ve AI CoRider Pro'da; Türkiye App Store'da aylık ₺149,99, yıllık ₺1.099,99.
+Rota hesaplama ve sesli navigasyon, uygulamanın satıldığı her ülkede hesap açmadan ücretsiz ve sınırsız. Virajlı seviyeler, çevrimdışı harita, CarPlay, grup kurma ve AI CoRider Pro'da; Türkiye App Store'da aylık ₺149,99, yıllık ₺1.099,99.
 
 ### Motoseyir Android Auto destekliyor mu?
 

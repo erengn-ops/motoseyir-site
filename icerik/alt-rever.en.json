@@ -48,7 +48,7 @@
      "karsi": "kurallar"
     },
     {
-     "p": "Motoseyir scores 78 and REVER 53. Most of the gap sits in three rows: navigation in the free version, the round trip generator and group rides. REVER is ahead on offline maps, which Motoseyir does not offer yet."
+     "p": "Motoseyir scores 94 and REVER 53. Most of the gap sits in four rows: navigation in the free version, curviness levels, the round trip generator and group rides. Both apps put offline maps in their paid plan."
     }
    ]
   },
@@ -66,7 +66,7 @@
       {
        "ikon": "harita",
        "h3": "You ride where there is no signal",
-       "p": "REVER PRO downloads maps and routes for offline use. Motoseyir has no offline maps at the moment."
+       "p": "REVER PRO downloads maps and routes for offline use. Motoseyir Pro downloads the map of a tour or of an area you frame, on iPhone and Android."
       },
       {
        "ikon": "bayrak",
@@ -76,7 +76,7 @@
       {
        "ikon": "cuzdan",
        "h3": "You don't want to pay for voice directions",
-       "p": "Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. In REVER's free version you follow the route line; turn-by-turn is in PRO."
+       "p": "Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold. In REVER's free version you follow the route line; turn-by-turn is in PRO."
       },
       {
        "ikon": "grup",
@@ -118,7 +118,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir chooses the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; elsewhere they are part of Pro. Pro also brings the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts cover Türkiye only."
+     "p": "Motoseyir chooses the route by distance rather than minutes and puts several stops in the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro brings the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts cover Türkiye only."
     }
    ]
   }
@@ -126,11 +126,11 @@
  "sss": [
   {
    "s": "Is there a REVER alternative with free voice navigation?",
-   "c": "Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. Outside those three regions, navigation is part of Pro."
+   "c": "Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold. REVER's free version follows the route line; turn-by-turn is in PRO."
   },
   {
    "s": "Does Motoseyir have offline maps like REVER PRO?",
-   "c": "Not yet. REVER PRO lists offline maps and routes; Motoseyir does not offer offline maps at the moment."
+   "c": "Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map, and navigation switches to it on its own when the signal is gone for a while. REVER PRO lists offline maps and routes."
   },
   {
    "s": "Can I take a route from REVER to Motoseyir?",
@@ -182,7 +182,7 @@
  "urun": {
   "h2": "Try Motoseyir on your next ride",
   "p": [
-   "Set a start and an end, add stops from the search box or by long-pressing the map, and Motoseyir puts them in the shortest order. Voice navigation costs nothing in Türkiye, Europe and the USA."
+   "Set a start and an end, add stops from the search box or by long-pressing the map, and Motoseyir puts them in the shortest order. Voice navigation costs nothing in every country where the app is sold."
   ],
   "ikincil": "Ready-made routes in the Legendary tab are there as a starting point; copy one into your tours and change it.",
   "gorseller": [

@@ -51,7 +51,7 @@
      "karsi": "kurallar"
     },
     {
-     "p": "Motoseyir reaches 78 and Cardo Ride 70. Cardo Ride is ahead on curvy routing, offline maps and Android Auto. Motoseyir is ahead on avoiding motorways, the round trip settings, GPX import, the voice assistant and intercom, speed cameras in Türkiye and the pass database."
+     "p": "Motoseyir reaches 94 and Cardo Ride 70. Cardo Ride is ahead on Android Auto. Motoseyir is ahead on avoiding motorways, the round trip settings, free navigation, GPX import, the voice assistant and intercom, speed cameras in Türkiye and the pass database. Both put curvy routing and offline maps in their paid plan."
     }
    ]
   },
@@ -64,7 +64,7 @@
       {
        "ikon": "viraj",
        "h3": "You want the twistiest route",
-       "p": "Cardo Ride PRO lists Curvy and Super Curvy routing. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro."
+       "p": "Cardo Ride PRO lists Curvy and Super Curvy routing. For A-to-B routes Motoseyir has the Back roads mode with three curviness levels, in Pro."
       },
       {
        "ikon": "bayrak",
@@ -79,7 +79,7 @@
       {
        "ikon": "cuzdan",
        "h3": "Voice navigation should be free",
-       "p": "Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA. Cardo Ride lists turn-by-turn navigation in its free plan; its pages do not say whether there is voice."
+       "p": "Motoseyir's voice navigation is free and unlimited in every country where the app is sold. Cardo Ride lists turn-by-turn navigation in its free plan; its pages do not say whether there is voice."
       },
       {
        "ikon": "ses",
@@ -118,7 +118,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir plans the route by distance rather than minutes and sorts several stops into the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; outside those regions they belong to Pro. Pro also includes the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Offline maps are not offered yet."
+     "p": "Motoseyir plans the route by distance rather than minutes and sorts several stops into the best order. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro includes the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant."
     }
    ]
   }
@@ -130,11 +130,11 @@
   },
   {
    "s": "Is there a RISER alternative with free voice navigation?",
-   "c": "Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. Elsewhere navigation is part of Pro."
+   "c": "Motoseyir gives voice turn-by-turn navigation free and without a limit in every country where the app is sold."
   },
   {
    "s": "Does Motoseyir have offline maps?",
-   "c": "Not at the moment. Cardo Ride lists offline maps in PRO."
+   "c": "Yes, with Pro, on iPhone and Android: you download the map of a tour or of an area you frame on the map, and navigation switches to it on its own when the signal is gone for a while. Cardo Ride lists offline maps in PRO."
   },
   {
    "s": "Does Motoseyir work with Android Auto?",
@@ -178,7 +178,7 @@
  "urun": {
   "h2": "Put Motoseyir on your phone",
   "p": [
-   "Pick a start and an end, add your stops by search or with a long press on the map, and the app finds the shortest order. In Türkiye, Europe and the USA, voice navigation is free."
+   "Pick a start and an end, add your stops by search or with a long press on the map, and the app finds the shortest order. Voice navigation is free in every country where the app is sold."
   ],
   "ikincil": "If you want somewhere to begin, the Legendary tab has ready-made routes to copy into your tours and edit.",
   "gorseller": [

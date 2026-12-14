@@ -48,7 +48,7 @@
      "karsi": "kurallar"
     },
     {
-     "p": "Motoseyir scores 78 and Detecht 74, a narrow gap. Detecht is ahead on curviness levels and Android Auto; Motoseyir is ahead on free navigation for every route, the voice assistant and intercom, and the pass database."
+     "p": "Motoseyir scores 94 and Detecht 74. Detecht is ahead on Android Auto and gives a Winding profile for free; Motoseyir is ahead on free navigation for every route, offline maps, the voice assistant and intercom, and the pass database."
     }
    ]
   },
@@ -70,7 +70,7 @@
       {
        "ikon": "viraj",
        "h3": "You plan around curves",
-       "p": "Detecht has a Winding profile in the free version and Curvy in Premium. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro."
+       "p": "Detecht has a Winding profile in the free version and Curvy in Premium. For A-to-B routes Motoseyir has the Back roads mode with three curviness levels, in Pro."
       },
       {
        "ikon": "araba",
@@ -80,7 +80,7 @@
       {
        "ikon": "cuzdan",
        "h3": "You follow other riders' routes",
-       "p": "Detecht's free turn-by-turn works on your own routes; on other riders' routes it is Premium. Motoseyir's voice navigation is free on every route in Türkiye, Europe and the USA."
+       "p": "Detecht's free turn-by-turn works on your own routes; on other riders' routes it is Premium. Motoseyir's voice navigation is free on every route in every country where the app is sold."
       },
       {
        "ikon": "ses",
@@ -124,7 +124,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir picks routes by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; other countries need Pro. Pro also brings the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. There are no offline maps yet."
+     "p": "Motoseyir picks routes by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in every country where the app is sold, without an account. Pro adds the Back roads mode (three curviness levels for A-to-B routes) and the Coast mode, the curvier round-trip levels, offline maps on iPhone and Android, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant."
     }
    ]
   }
@@ -136,7 +136,7 @@
   },
   {
    "s": "Is there a Detecht alternative with free navigation on any route?",
-   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited on every route in Türkiye, Europe and the USA. Detecht's free navigation covers your own planned and tracked routes."
+   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited on every route, in every country where the app is sold. Detecht's free navigation covers your own planned and tracked routes."
   },
   {
    "s": "Can I move my Detecht routes to Motoseyir?",
@@ -200,7 +200,7 @@
  "urun": {
   "h2": "Ride your next route with Motoseyir",
   "p": [
-   "Start from where you are or anywhere you like, add stops by searching or by pressing on the map, and let the app put them in the shortest order. Voice navigation is free in Türkiye, Europe and the USA."
+   "Start from where you are or anywhere you like, add stops by searching or by pressing on the map, and let the app put them in the shortest order. Voice navigation is free in every country where the app is sold."
   ],
   "ikincil": "Ready-made routes are waiting in the Legendary tab if you want a first draft to change.",
   "gorseller": [
