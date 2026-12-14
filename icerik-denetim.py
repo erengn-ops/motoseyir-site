@@ -27,7 +27,7 @@ from pathlib import Path
 
 KOK = Path(__file__).resolve().parent
 RAKIP = ["google maps", "waze", "calimoto", "kurviger", "garmin", "tomtom", "rever", "komoot", "strava", "sygic", "scenic", "mapout",
-         "apple maps", "motoatlas", "here wego", "yandex", "mapy.cz", "organic maps", "osmand", "cardo"]
+         "apple maps", "motoatlas", "here wego", "yandex", "mapy.cz", "organic maps", "osmand", "cardo", "riser", "detecht"]
 YAZI_ALAN = ("baslik", "aciklama", "h1", "eyebrow", "lead", "ozet")
 
 
@@ -133,7 +133,11 @@ def main() -> int:
         # rakip adı. İSTİSNA (24 Kas 2026): `"karsilastirma": true` yazıları (calimoto alternative / Motorrad Navi App Vergleich)
         # rakip adı taşır; onlarda her geçen rakip `rakipler` listesinde olmalı ve o rakibin App Store sayfası + sitesi `kaynaklar`da durmalı.
         tum = " ".join(t for _, t in metinler(v)).lower()
-        izinli = {r["ad"].lower() for r in v.get("rakipler", [])} if v.get("karsilastirma") else set()
+        # 14 Ara 2026: rakibin eski adı (`diger_ad`, ör. RISER → Cardo Ride) ve çok kelimeli adın her kelimesi de izinli.
+        izinli = set()
+        for r in (v.get("rakipler", []) if v.get("karsilastirma") else []):
+            for ad_ in [r["ad"], *r.get("diger_ad", [])]:
+                izinli |= {ad_.lower(), *ad_.lower().split()}
         kaynak_url = {k["url"] for k in v.get("kaynaklar", [])}
         for r in v.get("rakipler", []) if v.get("karsilastirma") else []:
             for alan in ("url", "site"):

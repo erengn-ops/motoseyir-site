@@ -336,3 +336,28 @@ viraj etiketi (geçit yolunun kıvrımlılığına dair veri yok), derin bağlan
 **Tasarım dili:** geçit, liste ve dizin sayfaları karşılaştırma sayfalarının (24 Kas) bileşenlerine taşındı: açık petrol degrade üst bölüm,
 16 px kart + petrol gölge, büyük harfli petrol etiket, kart SSS, anasayfanın çizgili satır listesi (yakın geçitler, eyalet/ülke listeleri),
 petrol degrade uygulama kutusu. Yeni renk/yarıçap yok.
+
+## 10. Rakip "alternative" sayfaları ve kampanya adları (14 Ara 2026)
+
+**Kalıp.** `icerik/alt-<rakip>.<dil>.json`, `"karsilastirma": true` + `"alternatif": "<rakip id>"` + `"magaza_etiket": "seo-alt-<rakip>"`.
+İki sütun (Motoseyir + rakip), beş uygulamalı karşılaştırmanın kriterleri, ağırlıkları ve 0–5 kuralı (`veri/karsilastirma.json`).
+Rakip hücreleri `veri/alternatif.json`da, her hücrede kaynak adresi (`k`, derleme zorunlu tutar) ve dosyada tek kontrol tarihi;
+sayfada "Facts about X checked on …" satırı bu tarihten. Bölümler: tablo → puanlama → kime hangisi (rakibin iyi olduğu kartlar dahil)
+→ fiyat (RAKAM YOK: rakibin kendi sayfası + `{@anasayfa}#fiyat`) → geliştiricinin kendi anlatımı → SSS (gerçek sorular) → kaynaklar.
+İlk ekranda tek ana düğme (`r_alt_cta`, `data-play` ile Android'de Play) + fiyat bağlantısı. Rakip logosu/ekranı YOK (baş harf rozeti),
+App Store puanı YOK. Motoseyir hücreleri koddan: çevrimdışı harita KAPALI (`CEVRIMDISI_HARITA_ACIK = false`) → 0 puan, "henüz yok".
+Rakip eski adla aranıyorsa `rakipler[].diger_ad` (RISER → Cardo Ride); `icerik-denetim.py` onu da izinli sayar.
+Yeni rakip: önce otomatik tamamlamada "<ad> alternative" var mı bak (yoksa sayfa açma), sonra hücreleri rakibin kendi
+sayfalarından doldur, `SIRA-TAKIP.md`ye satır aç.
+
+**Kampanya adları (`ct`, hepsinde `pt=128439797`).** `seo-alt-rever`, `seo-alt-kurviger` (EN+DE), `seo-alt-riser`, `seo-alt-detecht`,
+`seo-alt-calimoto` (DE); Play'de `referrer=utm_source=<ct>`. App Store bağlantısı vitrinsiz: `apps.apple.com/app/id6792549131?...`.
+TR sayfası açılırsa `seo-alt-<rakip>-tr`. Var olanlar değişmedi: `site-<kod>` (anasayfa, özellikler, nasıl, CoRider, yasal),
+`site-<kod>-rehber`, `seo-compare-<kod>`, `seo-gecit` / `seo-gecit-kart`, `site-<kod>-tur-uret`, `site-<kod>-web-tur`,
+`site-<kod>-hakkinda`, `canli-izle`.
+
+**Düğme/fiyat denetimi (14 Ara 2026).** Bütün sayfa türlerinde üst çubukta görünür "İndir" düğmesi (`data-play`) ve menüde
+`#fiyat` bağlantısı var; `/indir/`, `/get/` (yönlendirme, noindex), 404 ve eski geçit adreslerinin yönlendirme sayfaları hariç.
+Tek eksik: karşılaştırma sayfalarının fiyat kartı/kaynak listesindeki Motoseyir App Store bağlantıları `pt`/`ct` taşımıyordu →
+`kendi_magaza_etiketle` rehber sayfalarındaki her Motoseyir App Store `href`ine sayfanın `ct`sini ekler (JSON-LD'ye dokunmaz).
+Sitede blog/haber sayfa türü yok (blog uygulama içinde).

@@ -1,0 +1,193 @@
+{
+ "slug": "riser-alternative",
+ "sira": 10,
+ "karsilastirma": true,
+ "alternatif": "riser",
+ "magaza_etiket": "seo-alt-riser",
+ "rakipler": [
+  {
+   "ad": "Cardo Ride",
+   "diger_ad": [
+    "RISER"
+   ],
+   "url": "https://apps.apple.com/us/app/cardo-ride-motorcycle-app/id1087005682",
+   "site": "https://cardoride.com"
+  }
+ ],
+ "baslik": "RISER app alternative: Cardo Ride vs Motoseyir",
+ "aciklama": "The RISER app is now Cardo Ride. Here it is scored against Motoseyir on 12 published criteria, from free navigation to group rides. Checked 14 December 2026.",
+ "h1": "RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature",
+ "eyebrow": "Comparison · checked 14 Dec 2026",
+ "lead": "The motorcycle app RISER now goes by Cardo Ride. Its website says so, and RISER GmbH is still the developer on the App Store. If you are weighing another app for planning and navigating rides, here is how Motoseyir compares, using only what each developer publishes.",
+ "tarafsizlik": "We publish Motoseyir, so this page is not neutral. Both apps are scored with the rules and weights of our <a href=\"{@navi-vergleich}\">five-app comparison</a>, and every Cardo Ride fact links to its own website or store listing.",
+ "hub_oku": "Compare Cardo Ride and Motoseyir",
+ "yayin": "2026-12-14",
+ "guncelleme": "2026-12-14",
+ "ozet": "Cardo Ride, formerly RISER, scored against Motoseyir on twelve published criteria, with Cardo Ride's own strengths spelled out.",
+ "bolumler": [
+  {
+   "id": "tablo",
+   "h2": "Cardo Ride and Motoseyir, criterion by criterion",
+   "icerik": [
+    {
+     "p": "Every cell repeats what the developer states and gives the 0–5 score of its rule. Where cardoride.com and the store listings say nothing about a feature, the cell reads “Not stated” and scores 0. An app can have a feature it does not describe, so treat those cells with care."
+    },
+    {
+     "karsi": "matris"
+    },
+    {
+     "not": "Motoseyir's column is tinted so it is easy to find. It is scored by the same rules."
+    }
+   ]
+  },
+  {
+   "id": "yontem",
+   "h2": "How the points are given",
+   "icerik": [
+    {
+     "p": "Each of the twelve criteria gets 0, 1, 3 or 5 points from a published rule, and the weights add up to 100. They are the weights of our <a href=\"{@navi-vergleich}\">five-app comparison</a>, set before any app was scored."
+    },
+    {
+     "karsi": "kurallar"
+    },
+    {
+     "p": "Motoseyir reaches 78 and Cardo Ride 70. Cardo Ride is ahead on curvy routing, offline maps and Android Auto. Motoseyir is ahead on avoiding motorways, the round trip settings, GPX import, the voice assistant and intercom, speed cameras in Türkiye and the pass database."
+    }
+   ]
+  },
+  {
+   "id": "kime",
+   "h2": "Which one suits you",
+   "icerik": [
+    {
+     "kartlar": [
+      {
+       "ikon": "viraj",
+       "h3": "You want the twistiest route",
+       "p": "Cardo Ride PRO lists Curvy and Super Curvy routing. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro."
+      },
+      {
+       "ikon": "bayrak",
+       "h3": "You like to record and share rides",
+       "p": "Cardo Ride records trips by GPS with photos and has a rider community and challenges. Motoseyir puts its weight on planning and navigating the ride."
+      },
+      {
+       "ikon": "araba",
+       "h3": "You use Android Auto",
+       "p": "Cardo Ride lists Apple CarPlay (PRO) and Android Auto. Motoseyir has Apple CarPlay on iPhone and no Android Auto."
+      },
+      {
+       "ikon": "cuzdan",
+       "h3": "Voice navigation should be free",
+       "p": "Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA. Cardo Ride lists turn-by-turn navigation in its free plan; its pages do not say whether there is voice."
+      },
+      {
+       "ikon": "ses",
+       "h3": "You want to talk while you ride",
+       "p": "Motoseyir has an intercom over the internet for group rides and the AI CoRider voice assistant, both in Pro. We found neither on Cardo Ride's pages."
+      },
+      {
+       "ikon": "grup",
+       "h3": "Your group rides are long",
+       "p": "Cardo Ride's free Group Ride runs for 30 minutes, beyond that the pack leader needs PRO. In Motoseyir joining a group is free and creating one is Pro."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "h2": "What it costs",
+   "icerik": [
+    {
+     "p": "Both apps are free to download and offer a paid plan: PRO for Cardo Ride and Pro for Motoseyir. Prices change by country and with offers, so they are not repeated here. Cardo Ride's plans are on its <a href=\"https://apps.apple.com/us/app/cardo-ride-motorcycle-app/id1087005682\" rel=\"noopener\">App Store page</a>, and Motoseyir's prices for your country are in the <a href=\"{@anasayfa}#fiyat\">pricing section</a> of our home page."
+    }
+   ]
+  },
+  {
+   "id": "uygulamalar",
+   "h2": "What the developers say",
+   "icerik": [
+    {
+     "h3": "Cardo Ride (formerly RISER)"
+    },
+    {
+     "p": "RISER GmbH publishes Cardo Ride for iPhone and Android, with a route planner on the web. The free Basic plan records rides, gives turn-by-turn navigation, includes the community and challenges, and allows a Group Ride of 30 minutes. PRO adds Curvy and Super Curvy routing, offline maps, Apple CarPlay, GPX export of recorded trips and unlimited Group Ride. The website also lists Android Auto and says the app can find a round trip for you."
+    },
+    {
+     "h3": "Motoseyir"
+    },
+    {
+     "p": "Motoseyir plans the route by distance rather than minutes and sorts several stops into the best order. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; outside those regions they belong to Pro. Pro also includes the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Offline maps are not offered yet."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "What happened to the RISER app?",
+   "c": "Its website says RISER is now Cardo Ride, built by Cardo. On the App Store the app is listed as Cardo Ride, and the developer is still RISER GmbH."
+  },
+  {
+   "s": "Is there a RISER alternative with free voice navigation?",
+   "c": "Motoseyir gives voice turn-by-turn navigation free and without a limit in Türkiye, Europe and the USA. Elsewhere navigation is part of Pro."
+  },
+  {
+   "s": "Does Motoseyir have offline maps?",
+   "c": "Not at the moment. Cardo Ride lists offline maps in PRO."
+  },
+  {
+   "s": "Does Motoseyir work with Android Auto?",
+   "c": "No. It runs on Android phones, and its car screen support is Apple CarPlay on iPhone, part of Pro."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Cardo Ride on the App Store (RISER GmbH)",
+   "url": "https://apps.apple.com/us/app/cardo-ride-motorcycle-app/id1087005682"
+  },
+  {
+   "ad": "Cardo Ride website (RISER is now Cardo Ride)",
+   "url": "https://cardoride.com"
+  },
+  {
+   "ad": "Cardo Ride PRO: free and PRO features",
+   "url": "https://cardoride.com/pro"
+  },
+  {
+   "ad": "Cardo Ride support (CarPlay)",
+   "url": "https://cardoride.com/support"
+  },
+  {
+   "ad": "Cardo Ride on Google Play (Group Ride limit, worldwide routes)",
+   "url": "https://play.google.com/store/apps/details?id=com.riserapp"
+  },
+  {
+   "ad": "Motoseyir features",
+   "url": "https://motoseyir-app.com/en/ozellikler.html"
+  },
+  {
+   "ad": "Motoseyir on the App Store",
+   "url": "https://apps.apple.com/us/app/id6792549131"
+  },
+  {
+   "ad": "Motoseyir on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.batuhanengin.motorota"
+  }
+ ],
+ "urun": {
+  "h2": "Put Motoseyir on your phone",
+  "p": [
+   "Pick a start and an end, add your stops by search or with a long press on the map, and the app finds the shortest order. In Türkiye, Europe and the USA, voice navigation is free."
+  ],
+  "ikincil": "If you want somewhere to begin, the Legendary tab has ready-made routes to copy into your tours and edit.",
+  "gorseller": [
+   "grup",
+   "nav"
+  ],
+  "gorsel_altlar": [
+   "Motoseyir group ride with riders on the map",
+   "Motoseyir navigation with the next turn, distance left and arrival time"
+  ]
+ }
+}

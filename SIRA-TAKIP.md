@@ -69,6 +69,24 @@ Konum = Search Console, ABD süzgeci, 8 Kas–5 Ara 2026 ortalama konumu (göste
 
 **5 Ara 2026 DE turu (rakip okuması):** Google canlı sonuç yine okunamadı: curl'de JS duvarı, tarayıcıda `google.com/sorry` (HTTP 429, CAPTCHA) — çözülmedi. Üsttekiler **Bing (de-DE, cc=DE)** sonuç sayfasından alındı ve ilk 3–5 sayfa WebFetch ile açılıp okundu; Google sırası bundan farklı olabilir. Search Console'a bu turda bakılmadı (sütundaki 4 Ara değerleri aynı kaldı); 19 Ara'da aynı 28 günlük pencereyle yeniden ölç.
 
+## Rakip "alternative" sayfaları (14 Ara 2026 turu)
+
+Sayfalar yeni; Search Console değeri yok. "Üstteki 3" = WebSearch aracı (Google değil, ABD ağırlıklı dizin); Google canlı sonucu
+okunmadı. Google otomatik tamamlama (suggestqueries, hl/gl) sorgunun gerçekten arandığını göstermek için okundu.
+
+| Sorgu | Niyet | Hedef sayfa | 14 Ara sırası | Üstteki 3 | Yapılan | Sonraki kontrol |
+|---|---|---|---|---|---|---|
+| rever alternative | uygulama | `/en/guides/rever-alternative/` | yeni sayfa | g2, capterra.co.za, capterra.com (hepsi aynı adlı B2B yazılım; motosiklet niyeti yok) | başlık/H1'de "REVER" + "motorcycle GPS", sayfa motosiklet uygulaması olduğunu ilk cümlede söylüyor | 2026-12-28 |
+| kurviger alternative | uygulama | `/en/guides/kurviger-alternative/` | yeni sayfa | semrush rakip aracı, alternativeto (Kurviger), alternativeto (Kurvo) | kriter tablosu, ücretsiz/ücretli ayrımı, kaynaklı hücreler; otomatik tamamlamada "kurviger alternative kostenlos" | 2026-12-28 |
+| kurviger alternative / alternative zu kurviger (DE) | uygulama | `/de/ratgeber/kurviger-alternative/` | yeni sayfa | alternativeto, semrush, alternativeto/about (ilk 3'te Almanca liste yok) | Almanca tablo + SSS; EN sayfayla hreflang eşi | 2026-12-28 |
+| riser app alternative | uygulama | `/en/guides/riser-alternative/` | yeni sayfa | producthunt Easy Riser (alakasız) ×2, worldsapps (sv) | RISER artık Cardo Ride: başlıkta iki ad, SSS'de "RISER'a ne oldu" | 2026-12-28 |
+| detecht alternative | uygulama | `/en/guides/detecht-alternative/` | yeni sayfa | capterra/gartner/g2 (alakasız "Dteckt/DeTCT") | kaza algılama ayrı bölümde, puana katılmadı (yalnız Detecht'te var) | 2026-12-28 |
+| calimoto alternative / alternative zu calimoto (DE) | uygulama | `/de/ratgeber/calimoto-alternative/` | yeni sayfa | alternativeto (sayfa 1–2), bennetts calimoto incelemesi; "kostenlos": netzwelt chooser, pcwelt, iphone-ticker | iki sütunlu karşılaştırma, calimoto puanda önde (83/78) açıkça yazılı; `/de/ratgeber/motorrad-navi-app-vergleich/` beş uygulamalı kalır | 2026-12-28 |
+| calimoto alternatifi / benzeri / ücretli mi (TR) | uygulama | — (sayfa açılmadı) | — | Google TR otomatik tamamlama BOŞ | aranmıyor: TR sayfası açılmadı | 2026-12-28 |
+| motoatlas alternatif / benzeri / ücretli mi (TR) | uygulama | — | — | otomatik tamamlama boş; yalnız "motoatlas app" | aranmıyor: TR sayfası açılmadı | 2026-12-28 |
+| clump, virajapp, touride, motosocial, motorota, motoraj, motoway, roamo (+ alternatif / benzeri / ücretli mi) | uygulama | — | — | otomatik tamamlama boş | TR App Store "motosiklet navigasyon / motor rota" ilk 10'unda çıkan yerli uygulamalar; hiçbirinin bu kalıpta araması yok | 2026-12-28 |
+| kurviger / rever / riser / detecht + alternatif (TR) | uygulama | — | — | otomatik tamamlama boş | TR sayfası açılmadı | 2026-12-28 |
+
 ## Kazanılabilir / zor / şimdilik imkânsız
 
 - **Kazanılabilir:** TR geçit adları ("<geçit>", "<geçit> nerede", "<geçit> rakım"). Sıramız 7–11; üstte Vikipedi, haber

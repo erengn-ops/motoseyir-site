@@ -82,7 +82,7 @@
   </url>
   <url>
     <loc>https://motoseyir-app.com/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://motoseyir-app.com/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/"/>
@@ -92,7 +92,7 @@
   </url>
   <url>
     <loc>https://motoseyir-app.com/en/guides/calimoto-alternative/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://motoseyir-app.com/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/"/>
@@ -102,7 +102,7 @@
   </url>
   <url>
     <loc>https://motoseyir-app.com/de/ratgeber/motorrad-navi-app-vergleich/</loc>
-    <lastmod>2026-11-24</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="tr" href="https://motoseyir-app.com/rehber/motosiklet-navigasyon-uygulamalari-karsilastirma/"/>
@@ -249,6 +249,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://motoseyir-app.com/en/guides/kurviger-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://motoseyir-app.com/en/guides/kurviger-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://motoseyir-app.com/de/ratgeber/kurviger-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://motoseyir-app.com/en/guides/kurviger-alternative/"/>
+  </url>
+  <url>
+    <loc>https://motoseyir-app.com/de/ratgeber/kurviger-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://motoseyir-app.com/en/guides/kurviger-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://motoseyir-app.com/de/ratgeber/kurviger-alternative/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://motoseyir-app.com/en/guides/kurviger-alternative/"/>
+  </url>
+  <url>
     <loc>https://motoseyir-app.com/en/guides/motorcycle-route-avoid-motorways/</loc>
     <lastmod>2026-11-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -261,6 +279,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://motoseyir-app.com/de/ratgeber/calimoto-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://motoseyir-app.com/fr/guides/balade-moto-grands-cols-france/</loc>
     <lastmod>2026-10-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -269,6 +293,12 @@
   <url>
     <loc>https://motoseyir-app.com/en/guides/tail-of-the-dragon-beartooth-blue-ridge/</loc>
     <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://motoseyir-app.com/en/guides/rever-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -293,6 +323,18 @@
   <url>
     <loc>https://motoseyir-app.com/rehber/istanbul-motosiklet-rotalari/</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://motoseyir-app.com/en/guides/riser-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://motoseyir-app.com/en/guides/detecht-alternative/</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

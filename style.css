@@ -688,6 +688,12 @@ a:hover { text-decoration-thickness: 2px; }
 .karsi-matris td { min-width: 8.5rem; line-height: 1.4; }
 .karsi-matris .biz { background: #F1F8F8; }
 .karsi-matris thead th.biz { box-shadow: inset 0 3px 0 var(--vurgu); }
+/* [rakip] alternative sayfaları (14 Ara 2026): iki sütun, ilk ekranda tek düğme, rakip logosu yerine baş harf. */
+.karsi-matris.karsi-iki table { min-width: 560px; }
+.karsi-harf { display: grid; place-items: center; font: 800 1.05rem/1 var(--sans); color: var(--yazi-2); background: var(--yuksek); }
+.karsi-hero-cta { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 1.2rem; margin: 1.3rem 0 0; }
+.karsi-fiyat-bag { font-weight: 700; color: var(--vurgu); }
+.karsi-kontrol { margin: .55rem 0 0; font-size: .82rem; color: var(--yazi-3); }
 .karsi-agirlik { display: block; margin-top: .25rem; font-size: .72rem; font-weight: 700; color: var(--vurgu); }
 .karsi-durum { display: inline-grid; place-items: center; width: 1.25rem; height: 1.25rem; border-radius: 50%; margin: 0 .35rem .15rem 0; vertical-align: middle; }
 .karsi-durum svg { width: .85rem; height: .85rem; }

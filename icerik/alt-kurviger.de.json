@@ -1,0 +1,202 @@
+{
+ "slug": "kurviger-alternative",
+ "sira": 6,
+ "karsilastirma": true,
+ "alternatif": "kurviger",
+ "magaza_etiket": "seo-alt-kurviger",
+ "rakipler": [
+  {
+   "ad": "Kurviger",
+   "url": "https://apps.apple.com/de/app/id6473445827",
+   "site": "https://kurviger.com/de"
+  }
+ ],
+ "baslik": "Kurviger Alternative: Kurviger und Motoseyir im Vergleich",
+ "aciklama": "Kurviger und Motoseyir nach 12 offengelegten Kriterien bewertet: kurvige Routen, Gratis-Navigation, Gruppenfahrt, Offline-Karten. Stand 14. Dezember 2026.",
+ "h1": "Kurviger Alternative: Kurviger und Motoseyir, Kriterium für Kriterium verglichen",
+ "eyebrow": "Vergleich · geprüft am 14. Dez. 2026",
+ "lead": "Kurviger von der KURVIGER GmbH steht für kurvige Routenplanung im Browser und in der App. Wer ohne Tourer+-Abo navigieren will, sucht oft weiter. Hier steht, wie Motoseyir abschneidet, und zwar nur mit dem, was beide Hersteller selbst über ihre App schreiben.",
+ "tarafsizlik": "Motoseyir ist unsere eigene App, neutral ist diese Seite also nicht. Beide Apps werden mit den Regeln und Gewichten unseres <a href=\"{@navi-vergleich}\">Vergleichs von fünf Apps</a> bewertet, und jede Angabe zu Kurviger verweist auf Kurvigers eigene Dokumentation oder Store-Seite.",
+ "hub_oku": "Kurviger und Motoseyir vergleichen",
+ "yayin": "2026-12-14",
+ "guncelleme": "2026-12-14",
+ "ozet": "Kurviger und Motoseyir nach zwölf offengelegten Kriterien bewertet, auch dort, wo Kurvigers kurvige Routen die bessere Wahl sind.",
+ "bolumler": [
+  {
+   "id": "tabelle",
+   "h2": "Kurviger und Motoseyir nebeneinander",
+   "icerik": [
+    {
+     "p": "Jede Zelle nennt, was der Hersteller angibt, und die Punktzahl von 0 bis 5 nach der Regel. Kurvigers Werbeseiten laden als Web-App, die wir nicht als Text lesen konnten; die Zellen stammen deshalb aus der offiziellen Dokumentation auf docs.kurviger.com und aus den Store-Seiten. Was wir dort nicht gefunden haben, steht als „Keine Angabe“ und bekommt 0 Punkte."
+    },
+    {
+     "karsi": "matris"
+    },
+    {
+     "not": "Die Spalte von Motoseyir ist nur zur Orientierung eingefärbt; für beide gelten dieselben Regeln."
+    }
+   ]
+  },
+  {
+   "id": "methode",
+   "h2": "So wird bewertet",
+   "icerik": [
+    {
+     "p": "Zwölf Kriterien bekommen nach einer veröffentlichten Regel 0, 1, 3 oder 5 Punkte und werden zu einer Wertung von 100 gewichtet, genau wie im <a href=\"{@navi-vergleich}\">Vergleich von fünf Apps</a>."
+    },
+    {
+     "karsi": "kurallar"
+    },
+    {
+     "p": "Motoseyir kommt auf 78, Kurviger auf 68. Kurviger punktet bei den Kurvigkeitsstufen, den Offline-Karten und Android Auto. Motoseyir punktet bei der Navigation in der Gratisversion, bei Gruppenfahrten, beim Sprachassistenten und bei der Pass-Datenbank."
+    }
+   ]
+  },
+  {
+   "id": "fuer-wen",
+   "h2": "Welche App zu wem passt",
+   "icerik": [
+    {
+     "kartlar": [
+      {
+       "ikon": "viraj",
+       "h3": "Du planst nach Kurven",
+       "p": "Kurviger bietet schon gratis drei kurvige Profile für jede Route von A nach B. Motoseyir hat dafür einen Nebenstraßenmodus und im Rundtour-Generator drei Kurvigkeitsstufen."
+      },
+      {
+       "ikon": "araba",
+       "h3": "Du fährst mit Android Auto",
+       "p": "Kurviger dokumentiert Apple CarPlay und Android Auto. Motoseyir hat Apple CarPlay auf dem iPhone, aber kein Android Auto."
+      },
+      {
+       "ikon": "harita",
+       "h3": "Du brauchst Offline-Karten",
+       "p": "Kurviger Tourer+ enthält Offline-Karten. Motoseyir bietet sie noch nicht an."
+      },
+      {
+       "ikon": "cuzdan",
+       "h3": "Du willst ohne Abo navigieren",
+       "p": "Laut Dokumentation braucht die Navigation bei Kurviger Tourer+. Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt."
+      },
+      {
+       "ikon": "grup",
+       "h3": "Du fährst in der Gruppe",
+       "p": "Bei Motoseyir ist die ganze Gruppe live auf einer Karte, mit Intercom; beitreten kostet nichts. In Kurvigers Dokumentation haben wir keine Gruppenfahrt und kein Live-Teilen gefunden."
+      },
+      {
+       "ikon": "dag",
+       "h3": "Du sammelst Pässe",
+       "p": "Motoseyir führt 1.638 Pässe in 36 Ländern mit ihren Daten. Kurviger zeigt Gebirgspässe als Punkte auf der Karte."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "preise",
+   "h2": "Abos und Preise",
+   "icerik": [
+    {
+     "p": "Beide Apps sind gratis zu laden. Kurviger verkauft Tourer und Tourer+, Motoseyir verkauft Pro. Die Preise hängen vom Land und von Angeboten ab, deshalb stehen sie hier nicht: Kurvigers Abos findest du auf der <a href=\"https://apps.apple.com/de/app/id6473445827\" rel=\"noopener\">App-Store-Seite</a>, die aktuellen Preise von Motoseyir im <a href=\"{@anasayfa}#fiyat\">Preisbereich</a> unserer Startseite."
+    }
+   ]
+  },
+  {
+   "id": "apps",
+   "h2": "Was die Hersteller über ihre App sagen",
+   "icerik": [
+    {
+     "h3": "Kurviger"
+    },
+    {
+     "p": "Die KURVIGER GmbH bietet Kurviger im Browser, für Android und für das iPhone an. Laut Dokumentation sind die Grundfunktionen gratis: kurvige Routenplanung, Rundtouren bis 300 km, Autobahnen und Mautstraßen meiden sowie Import und Export von GPX, ITN und KML. Tourer bringt längere Rundtouren und feinere Planung, Tourer+ die Navigation, Offline-Karten und die Aufzeichnung. CarPlay und Android Auto haben in der Dokumentation je eine eigene Seite."
+    },
+    {
+     "h3": "Motoseyir"
+    },
+    {
+     "p": "Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto; in anderen Ländern gehören sie zu Pro. Pro bringt außerdem die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay auf dem iPhone, das Erstellen einer Gruppenfahrt mit Intercom und den Sprachassistenten AI CoRider. Blitzerwarnungen gibt es nur in der Türkei."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Gibt es eine Kurviger-Alternative mit kostenloser Navigation?",
+   "c": "Die Sprachnavigation von Motoseyir ist in der Türkei, in Europa und den USA gratis und unbegrenzt. Bei Kurviger gehört die Navigation laut Dokumentation zu Tourer+."
+  },
+  {
+   "s": "Kann ich meine Kurviger-Routen in Motoseyir nutzen?",
+   "c": "Ja. Kurviger exportiert GPX-Dateien, und Motoseyir importiert sie."
+  },
+  {
+   "s": "Hat Motoseyir Kurvigkeitsstufen wie Kurviger?",
+   "c": "Der Rundtour-Generator hat drei Kurvigkeitsstufen, die beiden kurvigeren gehören zu Pro. Für eine Route von A nach B gibt es einen Nebenstraßenmodus, ebenfalls in Pro."
+  },
+  {
+   "s": "Hat Motoseyir Offline-Karten?",
+   "c": "Nein, derzeit nicht. Kurviger bietet Offline-Karten mit Tourer+."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Kurviger im App Store (KURVIGER GmbH)",
+   "url": "https://apps.apple.com/de/app/id6473445827"
+  },
+  {
+   "ad": "Kurviger Website",
+   "url": "https://kurviger.com/de"
+  },
+  {
+   "ad": "Kurviger docs: Tourer and Tourer+",
+   "url": "https://docs.kurviger.com/web/kurviger_tourer"
+  },
+  {
+   "ad": "Kurviger docs: getting started in the app (round trips, import, POIs)",
+   "url": "https://docs.kurviger.com/app/getting_started"
+  },
+  {
+   "ad": "Kurviger docs: offline maps",
+   "url": "https://docs.kurviger.com/app/offline_maps"
+  },
+  {
+   "ad": "Kurviger docs: CarPlay",
+   "url": "https://docs.kurviger.com/carplay"
+  },
+  {
+   "ad": "Kurviger docs: Android Auto",
+   "url": "https://docs.kurviger.com/androidauto"
+  },
+  {
+   "ad": "Kurviger on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.kurviger.app"
+  },
+  {
+   "ad": "Motoseyir: Funktionen",
+   "url": "https://motoseyir-app.com/de/ozellikler.html"
+  },
+  {
+   "ad": "Motoseyir im App Store",
+   "url": "https://apps.apple.com/de/app/id6792549131"
+  },
+  {
+   "ad": "Motoseyir bei Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.batuhanengin.motorota"
+  }
+ ],
+ "urun": {
+  "h2": "Die nächste Tour mit Motoseyir planen",
+  "p": [
+   "Start und Ziel wählen, Stopps über die Suche oder per langem Druck auf die Karte setzen, und Motoseyir bringt sie in die kürzeste Reihenfolge. Die Sprachnavigation ist in der Türkei, in Europa und den USA gratis."
+  ],
+  "ikincil": "Im Tab „Legendär“ liegen fertige Routen, die du als ersten Entwurf in deine Touren kopieren kannst.",
+  "gorseller": [
+   "tur",
+   "nav"
+  ],
+  "gorsel_altlar": [
+   "Rundtour-Generator von Motoseyir mit Richtung, Länge und Kurvigkeit",
+   "Navigation in Motoseyir mit nächster Abbiegung und Ankunftszeit"
+  ]
+ }
+}

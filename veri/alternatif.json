@@ -1,0 +1,533 @@
+{
+ "_aciklama": "[rakip] alternative sayfalarının rakip verisi (14 Ara 2026). Kriterler, ağırlıklar ve 0–5 kuralı veri/karsilastirma.json'daki; Motoseyir sütunu da oradan (koddan doğrulanmış). Buradaki her hücre o gün rakibin KENDİ sitesinden, yardım sayfasından ya da App Store / Google Play sayfasından okundu (kaynak = hücredeki 'k'). Doğrulanamayan hücre d='b' (not stated) ve 0 puan. Fiyat RAKAMI yok, App Store puanı yok, rakip logosu yok. Hücreyi yenilerken 'tarih'i ve sayfadaki 'checked on' cümlesini birlikte güncelle.",
+ "tarih": "2026-12-14",
+ "uygulamalar": {
+  "rever": {
+   "ad": "REVER",
+   "gelistirici": "Rever, LLC",
+   "magaza": "https://apps.apple.com/us/app/rever-motorcycle-gps-rides/id975571447",
+   "site": "https://www.rever.co"
+  },
+  "kurviger": {
+   "ad": "Kurviger",
+   "gelistirici": "KURVIGER GmbH",
+   "magaza": "https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827",
+   "site": "https://kurviger.com/en"
+  },
+  "riser": {
+   "ad": "Cardo Ride (RISER)",
+   "gelistirici": "RISER GmbH",
+   "magaza": "https://apps.apple.com/us/app/cardo-ride-motorcycle-app/id1087005682",
+   "site": "https://cardoride.com"
+  },
+  "detecht": {
+   "ad": "Detecht",
+   "gelistirici": "Detecht Technologies AB",
+   "magaza": "https://apps.apple.com/us/app/detecht-motorcycle-app-gps/id1373032762",
+   "site": "https://www.detechtapp.com"
+  },
+  "calimoto": {
+   "ad": "calimoto",
+   "gelistirici": "calimoto GmbH",
+   "magaza": "https://apps.apple.com/de/app/id1209129603",
+   "site": "https://calimoto.com/de"
+  }
+ },
+ "hucreler": {
+  "rever": {
+   "yol": {
+    "p": 3,
+    "d": "k",
+    "en": "Twisty Routing, one mode (PRO)",
+    "de": "Twisty Routing, ein Modus (PRO)",
+    "k": "https://www.rever.co/pro"
+   },
+   "otoyol": {
+    "p": 5,
+    "d": "v",
+    "en": "Avoid highways, tolls and ferries (A/B planner)",
+    "de": "Autobahn, Maut und Fähren meiden (A/B-Planer)",
+    "k": "https://www.rever.co/help/getting-started"
+   },
+   "tur": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "nav": {
+    "p": 1,
+    "d": "k",
+    "en": "Free: follow the route line; turn-by-turn PRO",
+    "de": "Gratis: Routenlinie folgen; Abbiegehinweise PRO",
+    "k": "https://www.rever.co/pro"
+   },
+   "offline": {
+    "p": 5,
+    "d": "v",
+    "en": "Offline maps and routes (PRO)",
+    "de": "Offline-Karten und -Routen (PRO)",
+    "k": "https://www.rever.co/faqs"
+   },
+   "arac": {
+    "p": 3,
+    "d": "k",
+    "en": "Apple CarPlay; Android Auto not available",
+    "de": "Apple CarPlay; kein Android Auto",
+    "k": "https://www.rever.co/faqs"
+   },
+   "gpx": {
+    "p": 5,
+    "d": "v",
+    "en": "Import free, export PRO (on the website)",
+    "de": "Import gratis, Export PRO (auf der Website)",
+    "k": "https://www.rever.co/pro"
+   },
+   "grup": {
+    "p": 3,
+    "d": "k",
+    "en": "Live location sharing (PRO)",
+    "de": "Live-Standort teilen (PRO)",
+    "k": "https://www.rever.co/pro"
+   },
+   "ses": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kamera": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "gecit": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kapsam": {
+    "p": 5,
+    "d": "v",
+    "en": "Anywhere in the world",
+    "de": "Weltweit",
+    "k": "https://www.rever.co/pro"
+   }
+  },
+  "kurviger": {
+   "yol": {
+    "p": 5,
+    "d": "v",
+    "en": "Fast and curvy, Curvy, Extra curvy (free)",
+    "de": "Schnell und kurvig, Kurvig, Extra kurvig (gratis)",
+    "k": "https://docs.kurviger.com/web/kurviger_tourer"
+   },
+   "otoyol": {
+    "p": 5,
+    "d": "v",
+    "en": "Exclude highways and toll roads",
+    "de": "Autobahnen und Mautstraßen ausschließen",
+    "k": "https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827"
+   },
+   "tur": {
+    "p": 5,
+    "d": "v",
+    "en": "Direction and distance; 300 km free, 600 km in Tourer",
+    "de": "Richtung und Länge; 300 km gratis, 600 km mit Tourer",
+    "k": "https://docs.kurviger.com/app/getting_started"
+   },
+   "nav": {
+    "p": 0,
+    "d": "x",
+    "en": "Navigation only with Tourer+",
+    "de": "Navigation nur mit Tourer+",
+    "k": "https://docs.kurviger.com/web/kurviger_tourer"
+   },
+   "offline": {
+    "p": 5,
+    "d": "v",
+    "en": "Offline maps (Tourer+)",
+    "de": "Offline-Karten (Tourer+)",
+    "k": "https://docs.kurviger.com/app/offline_maps"
+   },
+   "arac": {
+    "p": 5,
+    "d": "v",
+    "en": "Apple CarPlay and Android Auto",
+    "de": "Apple CarPlay und Android Auto",
+    "k": "https://docs.kurviger.com/carplay"
+   },
+   "gpx": {
+    "p": 5,
+    "d": "v",
+    "en": "GPX, ITN, KML import and export",
+    "de": "GPX, ITN, KML Import und Export",
+    "k": "https://docs.kurviger.com/app/getting_started"
+   },
+   "grup": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "ses": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kamera": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "gecit": {
+    "p": 3,
+    "d": "k",
+    "en": "Mountain passes as map points",
+    "de": "Pässe als Kartenpunkte",
+    "k": "https://docs.kurviger.com/app/getting_started"
+   },
+   "kapsam": {
+    "p": 5,
+    "d": "v",
+    "en": "Anywhere in the world",
+    "de": "Weltweit",
+    "k": "https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827"
+   }
+  },
+  "riser": {
+   "yol": {
+    "p": 5,
+    "d": "v",
+    "en": "Curvy and Super Curvy roads (PRO)",
+    "de": "Curvy und Super Curvy (PRO)",
+    "k": "https://cardoride.com/pro"
+   },
+   "otoyol": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "tur": {
+    "p": 3,
+    "d": "k",
+    "en": "Finds a round trip; length and direction not stated",
+    "de": "Findet eine Rundtour; Länge und Richtung keine Angabe",
+    "k": "https://cardoride.com/"
+   },
+   "nav": {
+    "p": 3,
+    "d": "k",
+    "en": "Turn-by-turn in the free plan; voice not stated",
+    "de": "Abbiegehinweise gratis; Sprachansage keine Angabe",
+    "k": "https://cardoride.com/pro"
+   },
+   "offline": {
+    "p": 5,
+    "d": "v",
+    "en": "Offline maps (PRO)",
+    "de": "Offline-Karten (PRO)",
+    "k": "https://cardoride.com/pro"
+   },
+   "arac": {
+    "p": 5,
+    "d": "v",
+    "en": "Apple CarPlay (PRO) and Android Auto",
+    "de": "Apple CarPlay (PRO) und Android Auto",
+    "k": "https://cardoride.com/support"
+   },
+   "gpx": {
+    "p": 3,
+    "d": "k",
+    "en": "Export of recorded trips (PRO); import not stated",
+    "de": "Export aufgezeichneter Fahrten (PRO); Import keine Angabe",
+    "k": "https://cardoride.com/pro"
+   },
+   "grup": {
+    "p": 5,
+    "d": "v",
+    "en": "Group Ride live on the map (free 30 min, PRO unlimited)",
+    "de": "Gruppenfahrt live auf der Karte (gratis 30 Min., PRO unbegrenzt)",
+    "k": "https://play.google.com/store/apps/details?id=com.riserapp"
+   },
+   "ses": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kamera": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "gecit": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kapsam": {
+    "p": 5,
+    "d": "v",
+    "en": "Routes worldwide",
+    "de": "Routen weltweit",
+    "k": "https://play.google.com/store/apps/details?id=com.riserapp"
+   }
+  },
+  "detecht": {
+   "yol": {
+    "p": 5,
+    "d": "v",
+    "en": "Winding (free) and Curvy (Premium)",
+    "de": "Winding (gratis) und Curvy (Premium)",
+    "k": "https://www.detechtapp.com/help/plan-a-route-in-the-app"
+   },
+   "otoyol": {
+    "p": 5,
+    "d": "v",
+    "en": "Avoid highways, toll roads, ferries, unpaved",
+    "de": "Autobahn, Maut, Fähren, Schotter meiden",
+    "k": "https://www.detechtapp.com/help/plan-a-route-in-the-app"
+   },
+   "tur": {
+    "p": 5,
+    "d": "v",
+    "en": "Round trip by distance and direction (Premium)",
+    "de": "Rundtour nach Länge und Richtung (Premium)",
+    "k": "https://www.detechtapp.com/premium"
+   },
+   "nav": {
+    "p": 3,
+    "d": "k",
+    "en": "Voice turn-by-turn free on your own routes",
+    "de": "Sprachnavigation gratis auf eigenen Routen",
+    "k": "https://www.detechtapp.com/help/navigate-a-route"
+   },
+   "offline": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "arac": {
+    "p": 5,
+    "d": "v",
+    "en": "Apple CarPlay (beta, Premium) and Android Auto",
+    "de": "Apple CarPlay (Beta, Premium) und Android Auto",
+    "k": "https://www.detechtapp.com/help/riding-navigation"
+   },
+   "gpx": {
+    "p": 5,
+    "d": "v",
+    "en": "GPX import and export (Premium)",
+    "de": "GPX-Import und -Export (Premium)",
+    "k": "https://www.detechtapp.com/help/import-or-export-a-gpx-route"
+   },
+   "grup": {
+    "p": 5,
+    "d": "v",
+    "en": "Ride Session, every rider live on the map",
+    "de": "Ride Session, alle live auf der Karte",
+    "k": "https://www.detechtapp.com/help/ride-together-in-a-ride-session"
+   },
+   "ses": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kamera": {
+    "p": 3,
+    "d": "k",
+    "en": "Select countries (Premium)",
+    "de": "Ausgewählte Länder (Premium)",
+    "k": "https://www.detechtapp.com/premium"
+   },
+   "gecit": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kapsam": {
+    "p": 5,
+    "d": "v",
+    "en": "Routes in 150+ countries",
+    "de": "Routen in über 150 Ländern",
+    "k": "https://www.detechtapp.com/premium"
+   }
+  },
+  "calimoto": {
+   "yol": {
+    "p": 5,
+    "d": "v",
+    "en": "Fast, No motorway, Curvy, Super curvy",
+    "de": "Schnell, Ohne Autobahn, Kurvig, Superkurvig",
+    "k": "https://calimoto.com/de"
+   },
+   "otoyol": {
+    "p": 5,
+    "d": "v",
+    "en": "No motorway profile",
+    "de": "Eigenes Profil „Ohne Autobahn“",
+    "k": "https://calimoto.com/de"
+   },
+   "tur": {
+    "p": 5,
+    "d": "v",
+    "en": "Round trip: length and 8 directions",
+    "de": "Rundtour: Länge und 8 Himmelsrichtungen",
+    "k": "https://calimoto.com/de"
+   },
+   "nav": {
+    "p": 0,
+    "d": "x",
+    "en": "Voice navigation only in Premium",
+    "de": "Sprachnavigation nur mit Premium",
+    "k": "https://calimoto.com/de/preise"
+   },
+   "offline": {
+    "p": 5,
+    "d": "v",
+    "en": "Offline maps for every country (Premium)",
+    "de": "Offline-Karten für jedes Land (Premium)",
+    "k": "https://calimoto.com/de"
+   },
+   "arac": {
+    "p": 5,
+    "d": "v",
+    "en": "Apple CarPlay and Android Auto (Premium)",
+    "de": "Apple CarPlay und Android Auto (Premium)",
+    "k": "https://calimoto.com/de"
+   },
+   "gpx": {
+    "p": 5,
+    "d": "v",
+    "en": "GPX import free, export Premium",
+    "de": "GPX-Import gratis, Export Premium",
+    "k": "https://calimoto.com/de/preise"
+   },
+   "grup": {
+    "p": 5,
+    "d": "v",
+    "en": "Group ride, others live on the map (Premium)",
+    "de": "Gruppenfahrt, andere live auf der Karte (Premium)",
+    "k": "https://calimoto.com/de"
+   },
+   "ses": {
+    "p": 0,
+    "d": "b",
+    "en": "Not stated",
+    "de": "Keine Angabe"
+   },
+   "kamera": {
+    "p": 5,
+    "d": "v",
+    "en": "Speed camera warning, no country limit named (Premium)",
+    "de": "Blitzerwarnung, keine Ländergrenze genannt (Premium)",
+    "k": "https://calimoto.com/de/preise"
+   },
+   "gecit": {
+    "p": 3,
+    "d": "k",
+    "en": "Mountain passes as map points",
+    "de": "Gebirgspässe als Kartenpunkte",
+    "k": "https://calimoto.com/de/preise"
+   },
+   "kapsam": {
+    "p": 5,
+    "d": "v",
+    "en": "Worldwide",
+    "de": "Weltweit",
+    "k": "https://calimoto.com/de/preise"
+   }
+  }
+ },
+ "bilgi": [
+  {
+   "id": "platform",
+   "ad": {
+    "en": "Platforms",
+    "de": "Plattformen"
+   },
+   "hucre": {
+    "motoseyir": {
+     "d": "v",
+     "en": "iPhone, Android; web tour planner",
+     "de": "iPhone, Android; Web-Tourenplaner"
+    },
+    "rever": {
+     "d": "v",
+     "en": "iPhone, Android; web planner",
+     "de": "iPhone, Android; Web-Planer"
+    },
+    "kurviger": {
+     "d": "v",
+     "en": "iPhone, iPad, Android; web planner",
+     "de": "iPhone, iPad, Android; Web-Planer"
+    },
+    "riser": {
+     "d": "v",
+     "en": "iPhone, Android; web route planner",
+     "de": "iPhone, Android; Web-Routenplaner"
+    },
+    "detecht": {
+     "d": "v",
+     "en": "iPhone, Android; web trip planner",
+     "de": "iPhone, Android; Web-Tourenplaner"
+    },
+    "calimoto": {
+     "d": "v",
+     "en": "iPhone, Android; web planner",
+     "de": "iPhone, Android; Web-Planer"
+    }
+   }
+  },
+  {
+   "id": "ucretsiz",
+   "ad": {
+    "en": "What the free version does",
+    "de": "Was die Gratisversion kann"
+   },
+   "hucre": {
+    "motoseyir": {
+     "d": "v",
+     "en": "Routing and voice navigation without limit in Türkiye, Europe and the USA; 1 saved tour",
+     "de": "Routen und Sprachnavigation ohne Limit in der Türkei, Europa und den USA; 1 gespeicherte Tour"
+    },
+    "rever": {
+     "d": "v",
+     "en": "Plan and record rides, follow the route line, GPX import, communities",
+     "de": "Routen planen und aufzeichnen, Routenlinie folgen, GPX-Import, Communities"
+    },
+    "kurviger": {
+     "d": "v",
+     "en": "Curvy route planning, round trips up to 300 km, import and export",
+     "de": "Kurvige Routenplanung, Rundtouren bis 300 km, Import und Export"
+    },
+    "riser": {
+     "d": "v",
+     "en": "Ride recording, turn-by-turn, community, group ride up to 30 min",
+     "de": "Fahrtaufzeichnung, Abbiegehinweise, Community, Gruppenfahrt bis 30 Min."
+    },
+    "detecht": {
+     "d": "v",
+     "en": "Crash detection, ride tracking, route planning, voice navigation on your own routes",
+     "de": "Unfallerkennung, Aufzeichnung, Routenplanung, Sprachnavigation auf eigenen Routen"
+    },
+    "calimoto": {
+     "d": "v",
+     "en": "Curvy tour and round-trip planning, GPX import, points of interest",
+     "de": "Kurvige Touren und Rundtouren planen, GPX-Import, POIs"
+    }
+   }
+  }
+ ]
+}

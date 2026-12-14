@@ -1,5 +1,5 @@
 {
- "_aciklama": "Karşılaştırma sayfalarının ortak verisi (24 Kas 2026). icerik/navi-vergleich.{en,de,tr}.json içindeki {\"karsi\": \"...\"} blokları bunu çizer. Her hücre o uygulamanın KENDİ App Store sayfasından ya da sitesinden; doğrulanamayan hücre d=\"b\" (not stated) ve 0 puan. Puan kuralı kriterlerde 'kural'; toplam = Σ ağırlık × puan / 5. Ağırlığı sonuca bakarak değiştirme. App Store puanları iTunes Lookup API (averageUserRating, userRatingCount), fiyatlar apps.apple.com 'In-App Purchases' listesi, ikisi de 24 Kas 2026. JSON-LD'ye puan YAZILMAZ.",
+ "_aciklama": "Karşılaştırma sayfalarının ortak verisi (24 Kas 2026). icerik/navi-vergleich.{en,de,tr}.json içindeki {\"karsi\": \"...\"} blokları bunu çizer. Her hücre o uygulamanın KENDİ App Store sayfasından ya da sitesinden; doğrulanamayan hücre d=\"b\" (not stated) ve 0 puan. Puan kuralı kriterlerde 'kural'; toplam = Σ ağırlık × puan / 5. Ağırlığı sonuca bakarak değiştirme. App Store puanları iTunes Lookup API (averageUserRating, userRatingCount), fiyatlar apps.apple.com 'In-App Purchases' listesi, ikisi de 24 Kas 2026. JSON-LD'ye puan YAZILMAZ. 14 Ara 2026: Motoseyir çevrimdışı harita hücresi 0 ('Henüz yok'): uygulamada CEVRIMDISI_HARITA_ACIK = false (src/services/ozellikBayraklari.ts); bayrak açılınca 5'e dön. Rakip hücreleri 24 Kas 2026 tarihli kalır; [rakip] alternative sayfalarının 14 Ara 2026 tarihli rakip verisi veri/alternatif.json'da.",
  "tarih": "2026-11-24",
  "vitrin": {
   "en": "us",
@@ -592,9 +592,9 @@
    "tur": {
     "p": 5,
     "d": "v",
-    "en": "Direction, length and twistiness (Pro)",
-    "de": "Richtung, Länge und Kurvigkeit (Pro)",
-    "tr": "Yön, uzunluk ve virajlılık (Pro)"
+    "en": "Direction, length and 3 curviness levels; curvier levels Pro",
+    "de": "Richtung, Länge und 3 Kurvigkeitsstufen; kurvigere Stufen Pro",
+    "tr": "Yön, uzunluk ve 3 viraj seviyesi; virajlı seviyeler Pro"
    },
    "nav": {
     "p": 5,
@@ -604,11 +604,11 @@
     "tr": "Türkiye, Avrupa ve ABD'de ücretsiz ve sınırsız"
    },
    "offline": {
-    "p": 5,
-    "d": "v",
-    "en": "Yes (Pro)",
-    "de": "Ja (Pro)",
-    "tr": "Var (Pro)"
+    "p": 0,
+    "d": "x",
+    "en": "Not offered yet",
+    "de": "Noch nicht verfügbar",
+    "tr": "Henüz yok"
    },
    "arac": {
     "p": 3,

@@ -1448,6 +1448,8 @@ def rehber_magaza(kod: str, v: dict | None = None) -> str:
     etiket = (v or {}).get("magaza_etiket")
     if not etiket:
         return magaza_baglantisi(kod, REHBER_ETIKET)
+    if etiket.startswith("seo-alt-"):  # 14 Ara 2026: alternative sayfaları vitrinsiz bağlantı (App Store ülkeyi kendisi seçer)
+        return f"https://apps.apple.com/app/id{UYGULAMA_ID}?pt={SAGLAYICI}&amp;ct={etiket}&amp;mt=8"
     return magaza_baglantisi(kod, "").replace(f"ct=site-{kod}&amp;", f"ct={etiket}&amp;")
 
 
@@ -1528,6 +1530,47 @@ def karsi_veri() -> dict:
     return _karsi_onbellek
 
 
+# [RAKİP] ALTERNATIVE SAYFALARI (14 Ara 2026; kullanıcı: "Rever, Kurviger, Riser, Detecht" + Kurviger/calimoto Almancası).
+# Karşılaştırmanın iki sütunlu biçimi: Motoseyir + tek rakip. Yazı JSON'u `"karsilastirma": true` + `"alternatif": "<rakip id>"`
+# taşır; kriter/ağırlık/kural ve Motoseyir hücreleri `veri/karsilastirma.json`dan, rakip hücreleri o günün tarihiyle
+# `veri/alternatif.json`dan. Fiyat RAKAMI ve App Store puanı yok (fiyat yerine anasayfanın #fiyat bölümüne bağlantı); rakip
+# logosu yok (yerine adın baş harfi). App Store bağlantısı vitrinsiz `ct=seo-alt-<rakip>` (rehber_magaza).
+ALT_DOSYA = KOK / "veri" / "alternatif.json"
+_alt_onbellek: dict = {}
+ALT_UI = {
+    "en": {"dugme": "Get Motoseyir", "fiyat": "Motoseyir prices in your country", "kontrol": "Facts about {ad} checked on {tarih}"},
+    "de": {"dugme": "Motoseyir laden", "fiyat": "Motoseyir-Preise in deinem Land", "kontrol": "Angaben zu {ad} geprüft am {tarih}"},
+}
+
+
+def alt_veri() -> dict:
+    if not _alt_onbellek:
+        d = json.loads(ALT_DOSYA.read_text(encoding="utf-8"))
+        k = karsi_veri()
+        for uid, h in d["hucreler"].items():
+            for kr in k["kriterler"]:
+                c = h[kr["id"]]
+                if c["p"] not in (0, 1, 3, 5) or c["d"] not in ("v", "k", "x", "b"):
+                    raise SystemExit(f"HATA: alternatif {uid}/{kr['id']}: puan {c['p']} / durum {c['d']}")
+                if c["d"] == "b" and c["p"]:
+                    raise SystemExit(f"HATA: alternatif {uid}/{kr['id']}: 'not stated' hücre 0 puan almalı")
+                if c["d"] != "b" and not c.get("k", "").startswith("https://"):
+                    raise SystemExit(f"HATA: alternatif {uid}/{kr['id']}: kaynak ('k') yok")
+        _alt_onbellek.update(d)
+    return _alt_onbellek
+
+
+def alt_uygulamalar(rakip: str) -> list:
+    """İki sütun: Motoseyir (karşılaştırma verisinden) + rakip (alternatif verisinden); toplam puana göre sıralı."""
+    k, a = karsi_veri(), alt_veri()
+    biz = next(u for u in k["uygulamalar"] if u.get("biz"))
+    r = {"id": rakip, "_harf": True, **a["uygulamalar"][rakip]}
+    for u, h in ((biz, k["hucreler"]["motoseyir"]), (r, a["hucreler"][rakip])):
+        u["_h"] = h
+        u["_toplam"] = round(sum(kr["agirlik"] * h[kr["id"]]["p"] / 5 for kr in k["kriterler"]))
+    return sorted([biz, r], key=lambda u: -u["_toplam"])
+
+
 KARSI_DURUM_SVG = {
     "v": '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>',
     "k": '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 2.5a5.5 5.5 0 0 1 0 11z" fill="currentColor"/></svg>',
@@ -1557,6 +1600,8 @@ def r_kartlar(kartlar: list) -> str:
 
 
 def _karsi_ikon(u: dict, boyut: int = 40) -> str:
+    if u.get("_harf"):
+        return f'<span class="karsi-ikon karsi-harf" aria-hidden="true" style="width:{boyut}px;height:{boyut}px">{u["ad"][0].upper()}</span>'
     return f'<img class="karsi-ikon" src="/m/karsi/{u["id"]}.png" alt="" width="{boyut}" height="{boyut}" loading="lazy">'
 
 
@@ -1646,12 +1691,64 @@ def r_karsi(parca: str, kod: str) -> str:
     raise SystemExit(f"HATA: bilinmeyen karşılaştırma parçası: {parca}")
 
 
+def r_alt(parca: str, kod: str, rakip: str) -> str:
+    """Alternative sayfasının karşılaştırma parçaları: puan_kartlari, matris, kurallar (iki sütun; puan/fiyat rakamı yok)."""
+    d, a = karsi_veri(), alt_veri()
+    t = d["metin"][kod]
+    ul = alt_uygulamalar(rakip)
+    if parca == "kurallar":
+        return r_karsi("kurallar", kod)
+    if parca == "puan_kartlari":
+        ogeler = []
+        for u in ul:
+            biz = " biz" if u.get("biz") else ""
+            rozet = f'<span class="karsi-rozet">{t["biz"]}</span>' if u.get("biz") else ""
+            ogeler.append(
+                f'<li class="karsi-puan{biz}"><div class="karsi-puan-ust">{_karsi_ikon(u, 44)}<div><p class="karsi-ad">{u["ad"]}</p>{rozet}</div>'
+                f'<p class="karsi-sayi"><strong>{u["_toplam"]}</strong><span>/100</span></p></div>'
+                f'<div class="karsi-cubuk" aria-hidden="true"><span style="width:{u["_toplam"]}%"></span></div></li>')
+        return (f'<div class="karsi-puanlar karsi-iki"><p class="karsi-puanlar-baslik">{t["toplam"]} <span>({t["uzerinden"]})</span></p>'
+                f'<ol class="karsi-puan-liste">' + "".join(ogeler) + "</ol></div>")
+    if parca == "matris":
+        bas = f'<th scope="col" class="karsi-kriter-bas">{t["kriter"]}</th>' + "".join(
+            f'<th scope="col" class="{"biz" if u.get("biz") else ""}">{_karsi_ikon(u, 32)}<span>{u["ad"]}</span></th>' for u in ul)
+        satir = []
+        for k in d["kriterler"]:
+            hucre = []
+            for u in ul:
+                c = u["_h"][k["id"]]
+                noktalar = "".join(f'<i class="{"dolu" if j < c["p"] else ""}"></i>' for j in range(5))
+                hucre.append(f'<td class="{"biz" if u.get("biz") else ""}"><span class="karsi-durum d-{c["d"]}" title="{t["dur"][c["d"]]}">'
+                             f'{KARSI_DURUM_SVG[c["d"]]}<span class="gorunmez">{t["dur"][c["d"]]}: </span></span>{c[kod]}'
+                             f'<span class="karsi-nokta" role="img" aria-label="{c["p"]}/5">{noktalar}<b>{c["p"]}/5</b></span></td>')
+            satir.append(f'<tr><th scope="row">{k["ad"][kod]}<span class="karsi-agirlik">{t["agirlik"]} {k["agirlik"]}</span></th>{"".join(hucre)}</tr>')
+        satir.append(f'<tr class="karsi-toplam"><th scope="row">{t["toplam"]}</th>' + "".join(
+            f'<td class="{"biz" if u.get("biz") else ""}"><strong>{u["_toplam"]}</strong>/100</td>' for u in ul) + "</tr>")
+        satir.append(f'<tr class="karsi-ara"><th scope="rowgroup" colspan="{len(ul) + 1}">{t["bilgi_baslik"]}</th></tr>')
+        for b in a["bilgi"]:
+            satir.append(f'<tr><th scope="row">{b["ad"][kod]}</th>' + "".join(
+                f'<td class="{"biz" if u.get("biz") else ""}"><span class="karsi-durum d-{b["hucre"][u["id"]]["d"]}">{KARSI_DURUM_SVG[b["hucre"][u["id"]]["d"]]}</span>'
+                f'{b["hucre"][u["id"]][kod]}</td>' for u in ul) + "</tr>")
+        return (f'<div class="rehber-tablo karsi-matris karsi-iki" role="region" aria-label="{t["mtablo_etiket"]}" tabindex="0"><table>'
+                f'<thead><tr>{bas}</tr></thead><tbody>{"".join(satir)}</tbody></table></div>')
+    raise SystemExit(f"HATA: alternative sayfasında kullanılamayan parça: {parca} (fiyat rakamı ve App Store puanı yok)")
+
+
+def r_alt_cta(kod: str, magaza: str, rakip: str, ui: dict) -> str:
+    """Alternative sayfasının ilk ekranındaki tek ana düğme (Android'de m/z.js `data-play`e çevirir) + fiyat bağlantısı + kontrol tarihi."""
+    a, au = alt_veri(), ALT_UI[kod]
+    kontrol = au["kontrol"].format(ad=a["uygulamalar"][rakip]["ad"], tarih=r_tarih(a["tarih"], ui))
+    return (f'<p class="karsi-hero-cta"><a class="btn btn-primary" href="{magaza}" data-play="{play_esi(magaza, kod)}">{au["dugme"]}</a>'
+            f'<a class="karsi-fiyat-bag" href="{sayfa_yolu(kod, "index.html")}#fiyat">{au["fiyat"]} →</a></p>'
+            f'<p class="karsi-kontrol">{kontrol}</p>')
+
+
 def r_bloklar(bloklar: list, ui: dict) -> str:
     cikti = []
     for b in bloklar:
         (tur, deger), = b.items()
         if tur == "karsi":
-            cikti.append(r_karsi(deger, ui["_kod"]))
+            cikti.append(r_alt(deger, ui["_kod"], ui["_alt"]) if ui.get("_alt") else r_karsi(deger, ui["_kod"]))
             continue
         if tur == "kartlar":
             cikti.append(r_kartlar(deger))
@@ -1739,11 +1836,13 @@ def r_makale_govde(kod: str, grup: str, v: dict, ui: dict, metin: dict) -> str:
         icindekiler = (f'<nav class="rehber-icindekiler" aria-label="{ui["icindekiler"]}"><p class="rehber-icindekiler-baslik">{ui["icindekiler"]}</p><ol>'
                        + "".join(f'<li><a href="#{b["id"]}">{b["h2"]}</a></li>' for b in bolumler) + "</ol></nav>")
     karsi = bool(v.get("karsilastirma"))
+    alt = v.get("alternatif")
     if karsi:
-        ui = {**ui, "_kod": kod}
+        ui = {**ui, "_kod": kod, "_alt": alt}
     parca = [f'<section class="section rehber-ust{" karsi-ust" if karsi else ""}"><div class="wrap">', r_ekmek(kod, ui, metin, duz(v["h1"])),
              f'<span class="eyebrow">{v["eyebrow"]}</span>', f"<h1>{v['h1']}</h1>", f'<p class="section-lead">{v["lead"]}</p>',
-             (f'<p class="karsi-tarafsiz">{v["tarafsizlik"]}</p>' + r_karsi("puan_kartlari", kod)) if karsi else "",
+             r_alt_cta(kod, rehber_magaza(kod, v), alt, ui) if alt else "",
+             (f'<p class="karsi-tarafsiz">{v["tarafsizlik"]}</p>' + (r_alt("puan_kartlari", kod, alt) if alt else r_karsi("puan_kartlari", kod))) if karsi else "",
              f'<p class="rehber-meta">{ui["yayin"]}: <time datetime="{v["yayin"]}">{r_tarih(v["yayin"], ui)}</time> · '
              f'{ui["guncelleme"]}: <time datetime="{v["guncelleme"]}">{r_tarih(v["guncelleme"], ui)}</time></p>',
              "</div></section>", f'<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon{" karsi-kolon" if karsi else ""}">']
@@ -1781,7 +1880,7 @@ HUB_KARSI_YEDEK = {
 
 def r_hub_one_cikan(kod: str) -> str:
     _, makale = rehber_veri()
-    grup = next((g for g, m in makale.items() if any(x.get("karsilastirma") for x in m.values())), None)
+    grup = next((g for g, m in makale.items() if any(x.get("karsilastirma") and not x.get("alternatif") for x in m.values())), None)
     if not grup:
         return ""
     d = karsi_veri()
@@ -1803,7 +1902,8 @@ def r_hub_one_cikan(kod: str) -> str:
 
 def r_hub_govde(kod: str, v: dict, ui: dict, metin: dict) -> str:
     _, makale = rehber_veri()
-    yazilar = sorted((m[kod]["sira"], g) for g, m in makale.items() if kod in m and not m[kod].get("karsilastirma"))
+    yazilar = sorted((m[kod]["sira"], g) for g, m in makale.items()
+                     if kod in m and (not m[kod].get("karsilastirma") or m[kod].get("alternatif")))
     kartlar = "".join(
         f'<li><article class="rehber-kart"><h2><a href="{rehber_yol(kod, g)}">{makale[g][kod]["h1"]}</a></h2>'
         f'<p>{makale[g][kod]["ozet"]}</p><p class="rehber-kart-oku"><a href="{rehber_yol(kod, g)}">{ui["oku"]}</a></p></article></li>'
@@ -1891,6 +1991,19 @@ def rehber_json_ld(kod: str, grup: str, v: dict, ui: dict, metin: dict, baslik: 
     return '<script type="application/ld+json">\n' + govde.replace("</", "<\\/") + "\n</script>"
 
 
+# DÜĞME/FİYAT DENETİMİ (14 Ara 2026): karşılaştırma sayfalarının kaynak listesi ve fiyat kartları Motoseyir'in App Store sayfasına
+# `pt`/`ct` olmadan bağlanıyordu (App Store Connect'te kampanya görünmüyordu). Rehber sayfasında Motoseyir'e giden her App Store
+# bağlantısı (yalnız görünür href; JSON-LD'deki kimlik adresleri olduğu gibi kalır) sayfanın kendi kampanya etiketini alır.
+_KENDI_MAGAZA = re.compile(r'(?<=href=")https://apps\.apple\.com/(?:[a-z]{2}/)?app/(?:[^/"?]+/)?id' + UYGULAMA_ID + r'(?=")')
+
+
+def kendi_magaza_etiketle(html: str, magaza: str) -> str:
+    m = re.search(r"ct=([A-Za-z0-9_-]+)", magaza)
+    if not m:
+        return html
+    return _KENDI_MAGAZA.sub(lambda x: f"{x.group(0)}?pt={SAGLAYICI}&amp;ct={m.group(1)}&amp;mt=8", html)
+
+
 def rehber_yaz() -> int:
     """Her hub ve yazıyı `<dizin>/index.html` olarak yazar; yazılan dosya sayısını döndürür."""
     hub, makale = rehber_veri()
@@ -1926,6 +2039,7 @@ def rehber_yaz() -> int:
             "arac_footer": arac_footer(kod),
         }
         html = doldur(sablon, degerler, f"{kod}/{grup}")
+        html = kendi_magaza_etiketle(html, rehber_magaza(kod, v))
         hedef = KOK / yol.strip("/") / "index.html"
         hedef.parent.mkdir(parents=True, exist_ok=True)
         hedef.write_text(html, encoding="utf-8")

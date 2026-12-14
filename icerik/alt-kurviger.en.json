@@ -1,0 +1,202 @@
+{
+ "slug": "kurviger-alternative",
+ "sira": 9,
+ "karsilastirma": true,
+ "alternatif": "kurviger",
+ "magaza_etiket": "seo-alt-kurviger",
+ "rakipler": [
+  {
+   "ad": "Kurviger",
+   "url": "https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827",
+   "site": "https://kurviger.com/en"
+  }
+ ],
+ "baslik": "Kurviger alternative: how Motoseyir compares",
+ "aciklama": "Kurviger and Motoseyir scored on 12 published criteria: curvy routing, free navigation, group rides, offline maps, CarPlay. Facts checked 14 December 2026.",
+ "h1": "Kurviger alternative: Kurviger and Motoseyir, compared criterion by criterion",
+ "eyebrow": "Comparison · checked 14 Dec 2026",
+ "lead": "Kurviger, from KURVIGER GmbH, is known for curvy route planning on the web and in the app. Riders who want to navigate without the Tourer+ subscription often look further. Here is how Motoseyir compares, using only what each developer publishes.",
+ "tarafsizlik": "We publish Motoseyir, so this page is not neutral. Both apps are scored with the rules and weights of our <a href=\"{@navi-vergleich}\">five-app comparison</a>, and every Kurviger fact links to Kurviger's own documentation or store listing.",
+ "hub_oku": "Compare Kurviger and Motoseyir",
+ "yayin": "2026-12-14",
+ "guncelleme": "2026-12-14",
+ "ozet": "Kurviger and Motoseyir scored on twelve published criteria, including where Kurviger's curvy routing is the stronger choice.",
+ "bolumler": [
+  {
+   "id": "tablo",
+   "h2": "Kurviger and Motoseyir side by side",
+   "icerik": [
+    {
+     "p": "A cell shows what the developer states, then the score its rule gives from 0 to 5. Kurviger's marketing pages load as a web app that we could not read as text, so its cells come from the official documentation at docs.kurviger.com and the store listings. Anything we did not find there is marked “Not stated” and scores 0."
+    },
+    {
+     "karsi": "matris"
+    },
+    {
+     "not": "The tint on Motoseyir's column only helps you find it; both columns follow the same rules."
+    }
+   ]
+  },
+  {
+   "id": "yontem",
+   "h2": "Scoring rules",
+   "icerik": [
+    {
+     "p": "Twelve criteria get 0, 1, 3 or 5 points from a published rule and are weighted to a total out of 100, as in our <a href=\"{@navi-vergleich}\">five-app comparison</a>."
+    },
+    {
+     "karsi": "kurallar"
+    },
+    {
+     "p": "Motoseyir ends on 78 and Kurviger on 68. Kurviger gains on curviness levels, offline maps and Android Auto. Motoseyir gains on navigation in the free version, group rides, the voice assistant and the pass database."
+    }
+   ]
+  },
+  {
+   "id": "kime",
+   "h2": "Who should pick which",
+   "icerik": [
+    {
+     "kartlar": [
+      {
+       "ikon": "viraj",
+       "h3": "Curviness is what you plan around",
+       "p": "Kurviger offers three curvy profiles for any A-to-B route in its free version. Motoseyir has one small-road mode for that, plus three curviness levels in its round trip generator."
+      },
+      {
+       "ikon": "araba",
+       "h3": "You use Android Auto",
+       "p": "Kurviger documents both Apple CarPlay and Android Auto. Motoseyir has Apple CarPlay on iPhone and no Android Auto."
+      },
+      {
+       "ikon": "harita",
+       "h3": "You need offline maps",
+       "p": "Kurviger Tourer+ includes offline maps. Motoseyir does not offer them yet."
+      },
+      {
+       "ikon": "cuzdan",
+       "h3": "You want navigation without a subscription",
+       "p": "Kurviger's documentation says navigation needs Tourer+. Motoseyir's voice navigation is free and unlimited in Türkiye, Europe and the USA."
+      },
+      {
+       "ikon": "grup",
+       "h3": "You ride with friends",
+       "p": "Motoseyir puts the group live on one map with an intercom; joining a group is free. We found no group ride or live location feature in Kurviger's documentation."
+      },
+      {
+       "ikon": "dag",
+       "h3": "You collect mountain passes",
+       "p": "Motoseyir lists 1,638 passes in 36 countries with their details. Kurviger shows mountain passes as points of interest on the map."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "h2": "Plans and prices",
+   "icerik": [
+    {
+     "p": "Both apps are free to download. Kurviger sells Tourer and Tourer+; Motoseyir sells Pro. Prices vary by country and offer, so this page does not repeat them: Kurviger's plans are on its <a href=\"https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827\" rel=\"noopener\">App Store page</a>, and Motoseyir's prices for your country are in the <a href=\"{@anasayfa}#fiyat\">pricing section</a> of our home page."
+    }
+   ]
+  },
+  {
+   "id": "uygulamalar",
+   "h2": "Each app in the developer's words",
+   "icerik": [
+    {
+     "h3": "Kurviger"
+    },
+    {
+     "p": "KURVIGER GmbH publishes Kurviger on the web, Android and iPhone. Its documentation calls the basic features free: curvy route planning, round trips up to 300 km, avoiding highways and toll roads, and importing and exporting GPX, ITN and KML files. Tourer adds longer round trips and finer planning. Tourer+ adds navigation, offline maps and ride recording. CarPlay and Android Auto each have a page in the documentation."
+    },
+    {
+     "h3": "Motoseyir"
+    },
+    {
+     "p": "Motoseyir works out the route by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; in other countries they need Pro. Pro also adds the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, starting a group ride with intercom and the AI CoRider voice assistant. Speed camera alerts work in Türkiye only."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Is there a Kurviger alternative with free navigation?",
+   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited in Türkiye, Europe and the USA. Kurviger's documentation puts navigation in Tourer+."
+  },
+  {
+   "s": "Can I use my Kurviger routes in Motoseyir?",
+   "c": "Yes. Kurviger exports GPX files and Motoseyir imports them."
+  },
+  {
+   "s": "Does Motoseyir have curviness levels like Kurviger?",
+   "c": "Its round trip generator has three curviness levels, and the curvier two are Pro. For an A-to-B route it has one small-road mode, Back roads, also in Pro."
+  },
+  {
+   "s": "Does Motoseyir have offline maps?",
+   "c": "No, not at the moment. Kurviger offers offline maps with Tourer+."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Kurviger on the App Store (KURVIGER GmbH)",
+   "url": "https://apps.apple.com/us/app/kurviger-motorcycle-navigation/id6473445827"
+  },
+  {
+   "ad": "Kurviger website",
+   "url": "https://kurviger.com/en"
+  },
+  {
+   "ad": "Kurviger docs: Tourer and Tourer+",
+   "url": "https://docs.kurviger.com/web/kurviger_tourer"
+  },
+  {
+   "ad": "Kurviger docs: getting started in the app (round trips, import, POIs)",
+   "url": "https://docs.kurviger.com/app/getting_started"
+  },
+  {
+   "ad": "Kurviger docs: offline maps",
+   "url": "https://docs.kurviger.com/app/offline_maps"
+  },
+  {
+   "ad": "Kurviger docs: CarPlay",
+   "url": "https://docs.kurviger.com/carplay"
+  },
+  {
+   "ad": "Kurviger docs: Android Auto",
+   "url": "https://docs.kurviger.com/androidauto"
+  },
+  {
+   "ad": "Kurviger on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.kurviger.app"
+  },
+  {
+   "ad": "Motoseyir features",
+   "url": "https://motoseyir-app.com/en/ozellikler.html"
+  },
+  {
+   "ad": "Motoseyir on the App Store",
+   "url": "https://apps.apple.com/us/app/id6792549131"
+  },
+  {
+   "ad": "Motoseyir on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.batuhanengin.motorota"
+  }
+ ],
+ "urun": {
+  "h2": "Plan the next ride in Motoseyir",
+  "p": [
+   "Choose where you start and end, add stops by searching or by holding a finger on the map, and Motoseyir sorts them into the shortest order. Voice navigation is free in Türkiye, Europe and the USA."
+  ],
+  "ikincil": "The Legendary tab keeps a few ready-made routes you can copy into your own tours as a first draft.",
+  "gorseller": [
+   "tur",
+   "grup"
+  ],
+  "gorsel_altlar": [
+   "Motoseyir's round trip generator with direction, length and curviness",
+   "Motoseyir group ride with riders on the map"
+  ]
+ }
+}

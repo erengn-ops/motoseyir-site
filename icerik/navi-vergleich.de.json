@@ -28,12 +28,12 @@
  "baslik": "Motorrad Navi App Vergleich: fünf Apps mit Wertung",
  "aciklama": "Motorrad Navi App Vergleich: calimoto, Kurviger, Scenic, REVER und Motoseyir nach 12 offenen Kriterien bewertet, mit Euro-Preisen und App-Store-Noten.",
  "h1": "Motorrad Navi App Vergleich: fünf Apps, Funktion für Funktion bewertet",
- "eyebrow": "Vergleich · Stand 24. Nov. 2026",
+ "eyebrow": "Vergleich · Stand 14. Dez. 2026",
  "lead": "Alle Apps hier planen Motorradrouten auf dem iPhone und auf Android. Wir haben sie nach zwölf Kriterien mit offengelegten Gewichten bewertet, nur anhand dessen, was der Hersteller selbst im App Store oder auf seiner Website schreibt, und dazu Euro-Preise und App-Store-Bewertungen gestellt.",
  "tarafsizlik": "Wir veröffentlichen Motoseyir, diese Seite ist also nicht neutral. Regeln und Gewichte standen fest, bevor die Punkte zusammengezählt wurden, und jede Angabe verlinkt auf die Seite des Herstellers.",
  "hub_oku": "Wertung und Preise ansehen",
  "yayin": "2026-11-24",
- "guncelleme": "2026-11-24",
+ "guncelleme": "2026-12-14",
  "ozet": "Fünf Motorrad-Navi-Apps nach zwölf offengelegten Kriterien bewertet, mit Preisen und App-Store-Bewertungen, nur nach Herstellerangaben.",
  "bolumler": [
   {
@@ -65,7 +65,7 @@
      "p": "Preise, App-Store-Bewertungen, türkische Oberfläche und der Umfang der Gratisversion stehen auf der Seite, fließen aber nicht in die Wertung ein. Preise hängen von Land und Angebot ab, eine Nutzerbewertung misst etwas anderes."
     },
     {
-     "p": "Motoseyir führt mit 88, calimoto folgt mit 83. Wer die Kriterien anders gewichtet, bekommt eine andere Reihenfolge. Zählen für dich vor allem kurvige Routen und Android Auto, liegen calimoto und Kurviger vor Motoseyir."
+     "p": "calimoto führt mit 83, Motoseyir folgt mit 78. Wer die Kriterien anders gewichtet, bekommt eine andere Reihenfolge. Zählen für dich Sprachnavigation ohne Abo, Gruppenfahrten mit Intercom oder die Pass-Datenbank, liegt Motoseyir vorn; bei kurvigen Routen, Offline-Karten und Android Auto sind es calimoto und Kurviger."
     }
    ]
   },
@@ -76,7 +76,7 @@
     {
      "liste": [
       "<strong>Vorne:</strong> Sprachnavigation schon in der Gratisversion, ohne Limit; Gruppenfahrt mit Intercom und dem Sprachassistenten AI CoRider; eine Datenbank mit 1.638 Pässen in 36 Ländern; Rundtouren nach Richtung, Länge und Kurvigkeit.",
-      "<strong>Hinten:</strong> kein Android Auto; außerhalb der Türkei, Europas und der USA brauchen Routen und Navigation Pro; ein Nebenstraßenmodus statt mehrerer Kurvigkeitsstufen; Blitzerwarnung nur in der Türkei.",
+      "<strong>Hinten:</strong> kein Android Auto; außerhalb der Türkei, Europas und der USA brauchen Routen und Navigation Pro; ein Nebenstraßenmodus statt mehrerer Kurvigkeitsstufen; noch keine Offline-Karten; Blitzerwarnung nur in der Türkei.",
       "<strong>App-Store-Bewertungen:</strong> bisher weit weniger als bei den anderen (siehe unten)."
      ]
     }
@@ -181,7 +181,7 @@
      "h3": "Motoseyir"
     },
     {
-     "p": "Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen und Küste, Rundtouren, Offline-Karten, Apple CarPlay, das Erstellen einer Gruppenfahrt mit Intercom und AI CoRider."
+     "p": "Motoseyir wählt die Route nach Distanz statt nach Minuten und bringt mehrere Stopps in die beste Reihenfolge. Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Pro bringt die Modi Nebenstraßen und Küste, die kurvigeren Stufen der Rundtour, Apple CarPlay, das Erstellen einer Gruppenfahrt mit Intercom und AI CoRider. Offline-Karten gibt es noch nicht."
     }
    ]
   }
@@ -189,7 +189,7 @@
  "sss": [
   {
    "s": "Welche Motorrad-Navi-App ist die beste?",
-   "c": "Das hängt vom Einsatz ab. Nach unseren zwölf Kriterien liegt Motoseyir mit 88 vor calimoto mit 83; wer vor allem kurvige Routen und Android Auto braucht, ist mit calimoto oder Kurviger besser bedient."
+   "c": "Das hängt vom Einsatz ab. Nach unseren zwölf Kriterien liegt calimoto mit 83 vor Motoseyir mit 78; wer vor allem kurvige Routen, Offline-Karten und Android Auto braucht, ist mit calimoto oder Kurviger besser bedient, wer Sprachnavigation ohne Abo und Gruppenfahrten mit Intercom sucht, mit Motoseyir."
   },
   {
    "s": "Wie wurden die Apps bewertet?",
@@ -197,7 +197,7 @@
   },
   {
    "s": "Ist Motoseyir kostenlos?",
-   "c": "Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Rundtouren, Offline-Karten, CarPlay, das Erstellen einer Gruppenfahrt und AI CoRider gehören zu Pro, im deutschen App Store ab 8,99 € im Monat oder 39,99 € im Jahr."
+   "c": "Routen und Sprachnavigation sind in der Türkei, in Europa und den USA gratis und unbegrenzt, ohne Konto. Die kurvigeren Stufen der Rundtour, CarPlay, das Erstellen einer Gruppenfahrt und AI CoRider gehören zu Pro, im deutschen App Store ab 8,99 € im Monat oder 39,99 € im Jahr."
   },
   {
    "s": "Unterstützt Motoseyir Android Auto?",

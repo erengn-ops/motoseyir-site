@@ -1,0 +1,215 @@
+{
+ "slug": "detecht-alternative",
+ "sira": 11,
+ "karsilastirma": true,
+ "alternatif": "detecht",
+ "magaza_etiket": "seo-alt-detecht",
+ "rakipler": [
+  {
+   "ad": "Detecht",
+   "url": "https://apps.apple.com/us/app/detecht-motorcycle-app-gps/id1373032762",
+   "site": "https://www.detechtapp.com"
+  }
+ ],
+ "baslik": "Detecht alternative: how Motoseyir compares",
+ "aciklama": "Detecht and Motoseyir scored on 12 published criteria: curvy routes, free navigation, group rides, CarPlay, speed cameras. Detecht facts checked 14 Dec 2026.",
+ "h1": "Detecht alternative: Detecht and Motoseyir compared, feature by feature",
+ "eyebrow": "Comparison · checked 14 Dec 2026",
+ "lead": "Detecht, from the Swedish company Detecht Technologies AB, combines route planning with crash detection and a rider community. Here is how Motoseyir compares on twelve route and navigation criteria, with crash detection covered separately below.",
+ "tarafsizlik": "We publish Motoseyir, so this page is not neutral. Both apps are scored with the rules and weights of our <a href=\"{@navi-vergleich}\">five-app comparison</a>, and every Detecht fact links to Detecht's own website or help center.",
+ "hub_oku": "Compare Detecht and Motoseyir",
+ "yayin": "2026-12-14",
+ "guncelleme": "2026-12-14",
+ "ozet": "Detecht and Motoseyir scored on twelve published criteria, plus a note on crash detection, which only Detecht offers.",
+ "bolumler": [
+  {
+   "id": "tablo",
+   "h2": "Detecht and Motoseyir, side by side",
+   "icerik": [
+    {
+     "p": "Each cell gives what the developer states and the score from 0 to 5 that its rule allows. When neither detechtapp.com, its help center nor the store listing mentions a feature, the cell says “Not stated” and gets 0. That can understate an app that has the feature without describing it."
+    },
+    {
+     "karsi": "matris"
+    },
+    {
+     "not": "We tinted Motoseyir's column so you can find it quickly. The rules are the same for both."
+    }
+   ]
+  },
+  {
+   "id": "yontem",
+   "h2": "Scoring",
+   "icerik": [
+    {
+     "p": "Twelve criteria, each worth 0, 1, 3 or 5 points by a written rule, weighted to a total out of 100. The weights come from our <a href=\"{@navi-vergleich}\">five-app comparison</a> and were fixed before scoring."
+    },
+    {
+     "karsi": "kurallar"
+    },
+    {
+     "p": "Motoseyir scores 78 and Detecht 74, a narrow gap. Detecht is ahead on curviness levels and Android Auto; Motoseyir is ahead on free navigation for every route, the voice assistant and intercom, and the pass database."
+    }
+   ]
+  },
+  {
+   "id": "kaza",
+   "h2": "Crash detection is not in the score",
+   "icerik": [
+    {
+     "p": "Our twelve criteria are about planning and navigating a route, so safety features are not scored. Detecht's website describes automatic crash detection that alerts your safety contacts, and its plan table lists it in the free version. Motoseyir has no automatic crash detection. If that matters most to you, Detecht has it and Motoseyir does not."
+    }
+   ]
+  },
+  {
+   "id": "kime",
+   "h2": "Which app for which rider",
+   "icerik": [
+    {
+     "kartlar": [
+      {
+       "ikon": "viraj",
+       "h3": "You plan around curves",
+       "p": "Detecht has a Winding profile in the free version and Curvy in Premium. Motoseyir's one small-road mode for A-to-B routes is Back roads, in Pro."
+      },
+      {
+       "ikon": "araba",
+       "h3": "You ride with Android Auto",
+       "p": "Detecht's help center covers Android Auto and Apple CarPlay, the latter in beta and in Premium. Motoseyir has CarPlay on iPhone and no Android Auto."
+      },
+      {
+       "ikon": "cuzdan",
+       "h3": "You follow other riders' routes",
+       "p": "Detecht's free turn-by-turn works on your own routes; on other riders' routes it is Premium. Motoseyir's voice navigation is free on every route in Türkiye, Europe and the USA."
+      },
+      {
+       "ikon": "ses",
+       "h3": "You want to talk on the road",
+       "p": "Motoseyir has a group intercom over the internet and the AI CoRider voice assistant, both in Pro. We found neither on Detecht's pages."
+      },
+      {
+       "ikon": "dag",
+       "h3": "You hunt for passes",
+       "p": "Motoseyir has a database of 1,638 mountain passes in 36 countries. Detecht offers curated road segments in selected countries."
+      },
+      {
+       "ikon": "dunya",
+       "h3": "You ride in Türkiye",
+       "p": "Detecht's premium page says speed camera alerts are not available in Türkiye, and the app has no Turkish interface. Motoseyir's speed camera alerts cover Türkiye, and its interface is in Turkish."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fiyat",
+   "h2": "Plans and prices",
+   "icerik": [
+    {
+     "p": "You can download both apps for free. Detecht sells Premium and Motoseyir sells Pro. Prices depend on your country and on current offers, so we do not quote them: Detecht's plans are on its <a href=\"https://www.detechtapp.com/premium\" rel=\"noopener\">Premium page</a>, and Motoseyir's prices for your country are in the <a href=\"{@anasayfa}#fiyat\">pricing section</a> of our home page."
+    }
+   ]
+  },
+  {
+   "id": "uygulamalar",
+   "h2": "Each app as its developer describes it",
+   "icerik": [
+    {
+     "h3": "Detecht"
+    },
+    {
+     "p": "Detecht Technologies AB publishes Detecht for iPhone and Android and has a trip planner on the web. The free version includes crash detection, ride tracking, route planning, voice turn-by-turn on your own routes, road hazards and a social feed. Premium adds the Curvy profile, round trips by distance and direction, GPX import and export, speed camera alerts in selected countries and navigation on other riders' routes. Ride Sessions show every rider in the group live on the map."
+    },
+    {
+     "h3": "Motoseyir"
+    },
+    {
+     "p": "Motoseyir picks routes by distance, not minutes, and orders several stops for you. Routing and voice navigation are free and unlimited in Türkiye, Europe and the USA, without an account; other countries need Pro. Pro also brings the Back roads and Coast modes, the curvier round-trip levels, Apple CarPlay on iPhone, creating a group ride with intercom and the AI CoRider voice assistant. There are no offline maps yet."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Does Motoseyir have crash detection like Detecht?",
+   "c": "No. Detecht describes automatic crash detection that alerts your safety contacts; Motoseyir does not have that feature."
+  },
+  {
+   "s": "Is there a Detecht alternative with free navigation on any route?",
+   "c": "Motoseyir's voice turn-by-turn navigation is free and unlimited on every route in Türkiye, Europe and the USA. Detecht's free navigation covers your own planned and tracked routes."
+  },
+  {
+   "s": "Can I move my Detecht routes to Motoseyir?",
+   "c": "Yes, as GPX files. Detecht exports GPX in Premium, and Motoseyir imports GPX."
+  },
+  {
+   "s": "Does Motoseyir work with Android Auto?",
+   "c": "No. Motoseyir runs on Android phones, but its car screen support is Apple CarPlay on iPhone, part of Pro."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Detecht on the App Store (Detecht Technologies AB)",
+   "url": "https://apps.apple.com/us/app/detecht-motorcycle-app-gps/id1373032762"
+  },
+  {
+   "ad": "Detecht website (crash detection)",
+   "url": "https://www.detechtapp.com"
+  },
+  {
+   "ad": "Detecht Premium: free and Premium features",
+   "url": "https://www.detechtapp.com/premium"
+  },
+  {
+   "ad": "Detecht help: plan a route in the app",
+   "url": "https://www.detechtapp.com/help/plan-a-route-in-the-app"
+  },
+  {
+   "ad": "Detecht help: navigate a route",
+   "url": "https://www.detechtapp.com/help/navigate-a-route"
+  },
+  {
+   "ad": "Detecht help: riding and navigation (CarPlay, Android Auto)",
+   "url": "https://www.detechtapp.com/help/riding-navigation"
+  },
+  {
+   "ad": "Detecht help: import or export a GPX route",
+   "url": "https://www.detechtapp.com/help/import-or-export-a-gpx-route"
+  },
+  {
+   "ad": "Detecht help: ride together in a Ride Session",
+   "url": "https://www.detechtapp.com/help/ride-together-in-a-ride-session"
+  },
+  {
+   "ad": "Detecht on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=se.app.detecht"
+  },
+  {
+   "ad": "Motoseyir features",
+   "url": "https://motoseyir-app.com/en/ozellikler.html"
+  },
+  {
+   "ad": "Motoseyir on the App Store",
+   "url": "https://apps.apple.com/us/app/id6792549131"
+  },
+  {
+   "ad": "Motoseyir on Google Play",
+   "url": "https://play.google.com/store/apps/details?id=com.batuhanengin.motorota"
+  }
+ ],
+ "urun": {
+  "h2": "Ride your next route with Motoseyir",
+  "p": [
+   "Start from where you are or anywhere you like, add stops by searching or by pressing on the map, and let the app put them in the shortest order. Voice navigation is free in Türkiye, Europe and the USA."
+  ],
+  "ikincil": "Ready-made routes are waiting in the Legendary tab if you want a first draft to change.",
+  "gorseller": [
+   "nav",
+   "gecit"
+  ],
+  "gorsel_altlar": [
+   "Motoseyir navigation with the next turn, distance left and arrival time",
+   "Motoseyir mountain pass details"
+  ]
+ }
+}
