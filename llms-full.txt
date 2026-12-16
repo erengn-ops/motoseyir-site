@@ -44,6 +44,7 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - [Kurviger alternative: Kurviger and Motoseyir, compared criterion by criterion](https://motoseyir-app.com/en/guides/kurviger-alternative/): Kurviger and Motoseyir scored on 12 published criteria: curvy routing, free navigation, group rides, offline maps, CarPlay. Facts checked 14 December 2026. Updated 2026-12-14.
 - [RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature](https://motoseyir-app.com/en/guides/riser-alternative/): The RISER app is now Cardo Ride. Here it is scored against Motoseyir on 12 published criteria, from free navigation to group rides. Checked 14 December 2026. Updated 2026-12-14.
 - [Detecht alternative: Detecht and Motoseyir compared, feature by feature](https://motoseyir-app.com/en/guides/detecht-alternative/): Detecht and Motoseyir scored on 12 published criteria: curvy routes, free navigation, group rides, CarPlay, speed cameras. Detecht facts checked 14 Dec 2026. Updated 2026-12-14.
+- [Best motorcycle roads in Colorado](https://motoseyir-app.com/en/guides/best-motorcycle-roads-colorado/): Colorado motorcycle roads: Trail Ridge Road at 12,183 ft, Independence Pass, the Million Dollar Highway and Mount Blue Sky, with seasons, permits and fees. Updated 2026-12-16.
 
 ## App comparisons
 
@@ -5660,6 +5661,8 @@ No. Motoseyir runs on Android phones, but its car-screen support is Apple CarPla
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -5829,6 +5832,8 @@ Up to 26 stops in a single tour. On a multi-stop route, Best order (Pro) rearran
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -5991,6 +5996,8 @@ On some. In 2026 the Großglockner High Alpine Road charges €36.50 for a motor
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -6146,6 +6153,8 @@ The Furka, at 2,429 m. The Grimsel is at 2,164 m, and the Susten road reaches 2,
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -6290,6 +6299,8 @@ Usually from late May to early November according to Bormio Turismo, depending o
 - RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+- Best motorcycle roads in Colorado
 
 All guides →
 
@@ -6455,6 +6466,8 @@ It is 48 km long with 36 bends, according to the operator. The Hochtor pass is a
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -6585,6 +6598,8 @@ In Turkey and Greece the route is calculated on Motoseyir's own server. On big p
 - RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+- Best motorcycle roads in Colorado
 
 All guides →
 
@@ -6753,6 +6768,8 @@ No. The National Park Service says there are no gas stations along the Parkway, 
 - RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+- Best motorcycle roads in Colorado
 
 All guides →
 
@@ -6949,6 +6966,8 @@ No. Motoseyir runs on Android phones, but its car screen support is Apple CarPla
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -7143,6 +7162,8 @@ Yes, with Pro, on iPhone and Android: you download the map of a tour or of an ar
 - RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+- Best motorcycle roads in Colorado
 
 All guides →
 
@@ -7343,6 +7364,8 @@ No. It runs on Android phones, and its car screen support is Apple CarPlay on iP
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -7540,6 +7563,8 @@ No. Motoseyir runs on Android phones, but its car screen support is Apple CarPla
 
 - RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
 
+- Best motorcycle roads in Colorado
+
 All guides →
 
 Plan your own ride: motorcycle route planner →
@@ -7573,6 +7598,180 @@ Figures were taken from the pages below and from Motoseyir’s own data. Opening
 - Motoseyir on the App Store
 
 - Motoseyir on Google Play
+
+
+================================================================================
+## Best motorcycle roads in Colorado (English)
+URL: https://motoseyir-app.com/en/guides/best-motorcycle-roads-colorado/
+
+Roads · USA
+
+# Best motorcycle roads in Colorado
+
+Colorado’s best-known motorcycle roads climb above 11,000 feet, and most of them are open only part of the year. This guide covers four that the state’s road agency, the National Park Service and the encyclopedias describe in detail: Trail Ridge Road through Rocky Mountain National Park, Independence Pass on Highway 82, the Million Dollar Highway on US 550 and the road up Mount Blue Sky. For each you get the height, the usual season and the rules that matter on a motorcycle, and at the end how to join them into a tour you draw yourself.
+
+Published: 16 December 2026 · Updated: 16 December 2026
+
+## Four Colorado roads side by side
+
+|  | Trail Ridge Road | Independence Pass | Million Dollar Highway | Mount Blue Sky |
+|---|---|---|---|---|
+| Road | US 34 | CO 82 | US 550 | CO 5 |
+| Between | Estes Park and Grand Lake | Aspen and Twin Lakes | Silverton and Ouray | Echo Lake and the summit |
+| Length | 48 mi (77 km) | — | about 25 mi (40 km) | — |
+| Highest point | 12,183 ft (3,713 m) | 12,095 ft (3,687 m) | Red Mountain Pass, 11,018 ft (3,358 m) | 14,140 ft (4,310 m) |
+| Usual season | Upper section closed October to May | About Memorial Day to early November | Open all year, often closed by snow in winter | Usually Memorial Day weekend to Labor Day |
+| Watch for | Timed entry in summer, park fee | Single-lane stretches | Cliffs, narrow lanes, few guardrails | Road fee; vehicles over 30 ft barred |
+
+Sources: National Park Service (Rocky Mountain National Park), Colorado Department of Transportation, Wikipedia (Trail Ridge Road, Independence Pass, U.S. Route 550, Mount Blue Sky byway).
+
+All four climb above 11,000 feet. At that height the weather on the pass can differ from the weather in the valley you started from, and every one of these roads can close at short notice. Check the operator’s road status on the day you ride.
+
+## Trail Ridge Road (US 34, Rocky Mountain National Park)
+
+Trail Ridge Road covers the 48 miles of US 34 between Estes Park on the east side of Rocky Mountain National Park and Grand Lake on the west. The National Park Service gives its high point as 12,183 feet, and eleven miles of the road run above treeline. Wikipedia calls it the highest continuous paved road in North America. It crosses the Continental Divide at Milner Pass, 10,758 ft (3,279 m), and passes Fall River Pass, which Wikipedia puts at 11,796 ft (3,595 m).
+
+### Season and road status
+
+Wikipedia says the higher portion of the road is closed from October to May. The Park Service runs a recorded Trail Ridge Road status line, available 24 hours a day, at (970) 586-1222.
+
+### Timed entry and fees
+
+In 2026 the park required a timed entry reservation from 22 May to 12 October between 9 a.m. and 2 p.m., Trail Ridge Road included. The Park Service states that this applies to all vehicles, motorcycles too, and that one reservation covers two motorcycles riding together. Riders who enter before 9 a.m. or after 2 p.m. do not need one for Trail Ridge Road. The Bear Lake Road corridor has its own, longer reservation window. The 2027 dates are published by the park; look them up before you book.
+
+A park entrance pass is needed all year. In December 2026 the park’s fee page lists a motorcycle pass at $25 for one day and $30 for seven days, each admitting up to two private motorcycles with up to four people. It also states that non-US residents pay a $100 per person fee on top of the standard pass.
+
+## Independence Pass (Colorado Highway 82)
+
+Highway 82 crosses the Continental Divide at Independence Pass on the way from Aspen to Twin Lakes. The Colorado Department of Transportation calls it the highest paved state highway in Colorado and gives the height as 12,095 feet, the same figure as Wikipedia (3,687 m). Our pass page shows 12,103 ft, the value of the map data. CDOT adds that the road is narrow and curvy in many sections and has several stretches that can take only a single vehicle. Wikipedia mentions single-lane sections with temporary traffic lights where rockfalls have narrowed the road, mostly on the Aspen side.
+
+Vehicles or combinations longer than 35 feet (11 m) are banned from the pass, according to Wikipedia. On a motorcycle that rule does not touch you, but it explains why you meet fewer trucks here than on other high roads.
+
+### Season
+
+Wikipedia says the pass typically closes after the first significant winter snowfall, or by 7 November at the latest. In 2026 CDOT closed it for the winter on 3 November and said the gates near Aspen and Twin Lakes stay shut until it reopens the pass in spring, typically around the Memorial Day weekend, weather permitting. While the pass is closed, CDOT sends traffic from Denver to Aspen over Interstate 70 to Glenwood Springs and then south on Highway 82.
+
+## Million Dollar Highway (US 550) and the San Juan passes
+
+The Million Dollar Highway follows US 550 for about 25 miles (40 km) between Silverton and Ouray. Strictly, Wikipedia notes, the name belongs to the twelve miles south of Ouray through the Uncompahgre Gorge up to Red Mountain Pass, 11,018 ft (3,358 m). That gorge stretch has steep cliffs, narrow lanes and a lack of guardrails. Where the name comes from is disputed; the stories range from a cost of about a million dollars a mile in the 1920s to gold ore in the fill dirt.
+
+South of Silverton, US 550 continues towards Durango over two more passes. Wikipedia gives Molas Pass as 10,970 ft (3,340 m) and Coal Bank Pass as 10,640 ft (3,240 m); our Molas page shows 10,909 ft from the map data. The whole route is part of the San Juan Skyway.
+
+### Winter
+
+Unlike the first two roads, US 550 is kept open all year. Wikipedia adds that snow often closes it in winter, that chains may be required and that the snow season begins in October. For a motorcycle that leaves summer as the realistic window.
+
+## Mount Blue Sky (Colorado Highway 5)
+
+The Mount Blue Sky byway, formerly the Mount Evans road, starts at Idaho Springs off I-70 and passes Echo Lake. From there State Highway 5 climbs to 14,140 ft (4,310 m), close to the 14,271 ft summit. Wikipedia calls it the highest paved road in North America, about 25 feet above the Pikes Peak Highway.
+
+The road is typically accessible from Memorial Day weekend through Labor Day. A fee is charged to ride Highway 5 to the summit, and the upper parking areas have a separate fee. Vehicles over 30 feet long are barred from Highway 5. Wikipedia records that the road closed in September 2024 for repairs and stayed closed through 2025; look at the current status and booking rules before you plan it into a tour.
+
+## Planning a Colorado ride
+
+- Plan the high roads for summer. Trail Ridge Road, Independence Pass and Mount Blue Sky are normally closed for much of the rest of the year.
+
+- For Trail Ridge Road in summer, book the timed entry or ride in before 9 a.m.
+
+- Check the day’s status: the Park Service status line for Trail Ridge Road, CDOT for Highway 82 and US 550.
+
+- On US 550 between Ouray and Red Mountain Pass, allow for the narrow lanes and missing guardrails rather than for the distance.
+
+The mountain passes in Colorado list shows the rest of the state, and the pass index the other US states. For three more American roads, see Tail of the Dragon, Beartooth and Blue Ridge; for setting up stops and stages, how to plan a motorcycle trip.
+
+## Draw your own Colorado ride
+
+Set your start and end, then add the towns at each end of the roads you want as stops: Estes Park and Grand Lake for Trail Ridge Road, Aspen and Twin Lakes for Independence Pass, Ouray and Silverton for the Million Dollar Highway. Drag them into the order you will ride. A long press on the map adds a place without a name, such as a fuel stop or a viewpoint. Route calculation and navigation are free in the US.
+
+- On My Tours, type a name and tap Create.
+
+- Open Legendary → Mountain passes, filter by region and look at the height and closed months of each Colorado pass.
+
+- Add your start, the passes and towns you want, and your end.
+
+- Tap Start; the stops are handed to navigation in order.
+
+Trail Ridge Road and the Million Dollar Highway are also in the Legendary tab; a page about the road opens first, and Ride this road builds the route.
+
+Download on the App StoreGet it on Google Play
+
+## Frequently asked questions
+
+### What is the highest paved road in Colorado?
+
+Wikipedia calls the Mount Blue Sky road, which reaches 14,140 ft (4,310 m), the highest paved road in North America. Trail Ridge Road, at 12,183 ft, is described as the highest continuous paved road. CDOT calls Independence Pass, at 12,095 ft, the highest paved state highway in Colorado.
+
+### Do motorcycles need a timed entry reservation for Trail Ridge Road?
+
+During the timed entry hours, yes. In 2026 these were 9 a.m. to 2 p.m. from 22 May to 12 October, and one reservation covered two motorcycles riding together. Riders entering before 9 a.m. or after 2 p.m. did not need one for Trail Ridge Road.
+
+### How much does Rocky Mountain National Park charge for a motorcycle?
+
+In December 2026 the park’s fee page lists $25 for one day and $30 for seven days, each for up to two private motorcycles with up to four people. Non-US residents pay an extra $100 per person.
+
+### When does Independence Pass open?
+
+CDOT typically reopens it around the Memorial Day weekend, weather permitting. It usually closes after the first significant snowfall, by 7 November at the latest; in 2026 it closed on 3 November.
+
+### How long is the Million Dollar Highway?
+
+About 25 miles (40 km) of US 550 between Silverton and Ouray. In the strict sense the name covers the twelve miles from Ouray through the Uncompahgre Gorge to Red Mountain Pass.
+
+### Is the Million Dollar Highway open in winter?
+
+It is kept open all year, but snow often closes it in winter and chains may be required. The snow season begins in October.
+
+## More guides
+
+- Looking for a calimoto alternative? Five motorcycle navigation apps, scored feature by feature
+
+- How to plan a motorcycle trip, step by step
+
+- Alpine passes by motorcycle: heights, seasons and tolls
+
+- Furka, Grimsel and Susten: the Swiss three-pass loop by motorcycle
+
+- Stelvio Pass by motorcycle: the two sides, the season and the plan
+
+- Grossglockner High Alpine Road by motorcycle: toll, hours and season
+
+- How to plan a motorcycle route without motorways
+
+- Tail of the Dragon, Beartooth Highway and Blue Ridge Parkway by motorcycle
+
+- Looking for a REVER alternative? REVER and Motoseyir compared, feature by feature
+
+- Kurviger alternative: Kurviger and Motoseyir, compared criterion by criterion
+
+- RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
+
+- Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+All guides →
+
+Plan your own ride: motorcycle route planner →
+
+Mountain passes in numbers
+
+## Sources
+
+Figures were taken from the pages below and from Motoseyir’s own data. Opening and closing dates change every year with the snow, so check the operator’s or road authority’s current notice before you go.
+
+- National Park Service: Trail Ridge Road
+
+- National Park Service: Rocky Mountain timed entry permit system
+
+- National Park Service: Rocky Mountain fees and passes
+
+- Trail Ridge Road, Wikipedia
+
+- Colorado Department of Transportation: CO 82 at Independence Pass closes for the winter season (November 2026)
+
+- Independence Pass (Colorado), Wikipedia
+
+- U.S. Route 550 (Million Dollar Highway), Wikipedia
+
+- Mount Blue Sky byway, Wikipedia
 
 
 ================================================================================
