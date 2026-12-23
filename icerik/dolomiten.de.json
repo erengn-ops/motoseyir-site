@@ -1,0 +1,300 @@
+{
+ "slug": "dolomiten-motorrad",
+ "sira": 6,
+ "baslik": "Dolomiten mit dem Motorrad: Sellaronda, Giau, Fedaia",
+ "aciklama": "Dolomiten mit dem Motorrad: Sellaronda, Passo Giau, Falzarego, Valparola und Fedaia mit Höhe, Steigung, vier Rundtouren und den Sperrtagen im Jahr 2027.",
+ "h1": "Dolomiten mit dem Motorrad: Sellaronda, Passo Giau und weitere Pässe",
+ "eyebrow": "Pässe · Italien",
+ "lead": "In den Dolomiten liegen die Pässe so dicht beieinander, dass du an einem Tag mehrere verbinden kannst. Dieser Beitrag stellt die vier Pässe rund um die Sella und vier weitere im Osten und Süden vor: Höhe, Steigung, passende Runden und die Sperrtage und Regeln, die du für 2027 kennen solltest.",
+ "yayin": "2026-12-23",
+ "guncelleme": "2026-12-23",
+ "ozet": "Acht Dolomitenpässe für Motorradfahrer: Höhe und Steigung, vier Runden ab Corvara, Cortina und Canazei, Stoßzeiten, Sperrtage und die Pläne am Grödner Joch.",
+ "bolumler": [
+  {
+   "id": "paesse",
+   "h2": "Acht Dolomitenpässe im Überblick",
+   "icerik": [
+    {
+     "p": "Bei einigen Höhen weichen die Quellen voneinander ab, etwa weil eine die Wasserscheide nennt und eine andere den höchsten Punkt der Straße. In diesen Fällen stehen beide Werte in der Tabelle."
+    },
+    {
+     "tablo": {
+      "baslik_metni": "Dolomitenpässe für Motorradfahrer",
+      "baslik": [
+       "Pass",
+       "Höhe",
+       "Verbindet",
+       "Auffahrt"
+      ],
+      "satirlar": [
+       [
+        "<a href=\"/de/paesse/grodner-joch/\">Grödner Joch</a>",
+        "2.121 m",
+        "Gröden und Gadertal",
+        "je rund 11 km; im Schnitt 5,3 % ab Wolkenstein, 6,3 % ab Corvara"
+       ],
+       [
+        "<a href=\"/de/paesse/sellajoch/\">Sellajoch</a>",
+        "2.218 m (höchster Punkt der Straße: 2.240 m)",
+        "Gröden und Fassatal",
+        "im Schnitt 7,3 bis 7,4 %"
+       ],
+       [
+        "<a href=\"/de/paesse/pordoijoch/\">Pordoijoch</a>",
+        "2.239 m",
+        "Fassatal und Buchenstein",
+        "Teil der Großen Dolomitenstraße"
+       ],
+       [
+        "<a href=\"/de/paesse/passo-campolongo/\">Campolongo</a>",
+        "1.875 m",
+        "Gadertal und Buchenstein",
+        "kurz: 5,8 km ab Corvara, 3,9 km ab Arabba, bis 12 %"
+       ],
+       [
+        "<a href=\"/de/paesse/falzaregopass/\">Falzarego</a>",
+        "2.105 m oder 2.117 m",
+        "Cortina d’Ampezzo und oberes Agordino",
+        "insgesamt 38 Kehren"
+       ],
+       [
+        "<a href=\"/de/paesse/passo-valparola/\">Valparola</a>",
+        "2.168 m oder 2.192 m",
+        "Gadertal und Falzarego",
+        "14 km ab La Villa (Stern), im Schnitt 5,4 %, bis 11 %"
+       ],
+       [
+        "<a href=\"/de/paesse/giaupass/\">Passo Giau</a>",
+        "2.236 m",
+        "Cortina d’Ampezzo und Selva di Cadore",
+        "29 Kehren auf der Seite von Selva di Cadore, bis 14 %"
+       ],
+       [
+        "<a href=\"/de/paesse/passo-fedaia/\">Fedaia</a>",
+        "2.057 m",
+        "Fassatal und Agordino",
+        "am steilsten bei Malga Ciapela: 15, 16 oder 18 %, je nach Quelle"
+       ]
+      ],
+      "not": "Quellen: IDM Südtirol für die Sellapässe und Valparola, Wikipedia (deutsch und italienisch) für die übrigen Höhen, Längen, Steigungen und Kehren."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sellaronda",
+   "h2": "Sellaronda mit dem Motorrad: vier Pässe, eine Runde",
+   "icerik": [
+    {
+     "p": "Die Sellaronda führt über Grödner Joch, Sellajoch, Pordoijoch und Campolongo einmal um den Sellastock. Alta Badia gibt die Rennradrunde, die über dieselben Passstraßen läuft, mit 50,7 km und 1.674 m Anstieg an, gegen den Uhrzeigersinn ab Corvara. Die Steigung liegt laut Tourismusverband meist bei 8 bis 10 %, am Grödner Joch bei bis zu 13 %."
+    },
+    {
+     "p": "Einsteigen kannst du in jedem der Täler: in Corvara, Wolkenstein, Canazei oder Arabba. Die Runde passt in einen Vormittag, danach bleibt Zeit für eine der Touren weiter unten."
+    },
+    {
+     "h3": "Wann ist auf der Sellaronda am wenigsten los?"
+    },
+    {
+     "p": "IDM Südtirol rät, Sellajoch und Pordoijoch im Sommer nicht zwischen 9 und 12 Uhr anzufahren, den Campolongo nicht zwischen 10 und 12 Uhr. Mit Staus ist in den Sommermonaten trotzdem jederzeit zu rechnen. Parkplätze sind auf den Pässen knapp, und Parken am Straßenrand wird bestraft. Fahr also früh los."
+    }
+   ]
+  },
+  {
+   "id": "runden",
+   "h2": "Drei weitere Runden: Giau, Valparola und Fedaia",
+   "icerik": [
+    {
+     "p": "Alle drei Runden enden am Startort. Sie teilen sich einzelne Straßen, du kannst sie unterwegs also auch kombinieren."
+    },
+    {
+     "h3": "Ab Cortina: Passo Giau und Falzarego"
+    },
+    {
+     "p": "Von Cortina geht es zuerst in Richtung Falzarego, in Pocol zweigt die Straße zum Giau ab. Hinter dem Pass fährst du hinunter nach Selva di Cadore, dann nach Westen zur Falzaregostraße bei Cernadoi und über den Falzarego zurück. Die 29 Kehren liegen so in der Abfahrt; wer sie lieber bergauf nimmt, dreht die Runde um."
+    },
+    {
+     "h3": "Ab Corvara: Valparola, Falzarego und Campolongo"
+    },
+    {
+     "p": "Über La Villa kommst du zum Valparola, wo die Festung Tre Sassi heute ein Museum zum Ersten Weltkrieg beherbergt. Der Falzarego folgt kurz danach. Von dort rollst du nach Westen über Cernadoi nach Arabba und fährst über den Campolongo zurück nach Corvara."
+    },
+    {
+     "h3": "Ab Canazei: Fedaia und Pordoijoch"
+    },
+    {
+     "p": "Die Straße über den Fedaia führt am Stausee unter der Marmolada entlang; die Trentiner Seite steigt im Schnitt mit rund 5 %. Hinter dem Pass fällt sie steil nach Malga Ciapela ab, hier hilft ein niedriger Gang den Bremsen. Über Caprile und Arabba geht es zum Pordoijoch und zurück nach Canazei."
+    }
+   ]
+  },
+  {
+   "id": "saison",
+   "h2": "Saison, Winterausrüstung und die Radtage 2027",
+   "icerik": [
+    {
+     "p": "Eine feste Wintersperre nennt die Wikipedia für sieben der acht Pässe nicht, zum Valparola macht sie keine Angabe. Einfach sind die Straßen im Winter deshalb nicht: Am Giau blockieren Lawinen oft die Fahrbahn, und Arabba Fodom Turismo warnt, dass die Dolomitenpässe bei Wetterumschwung ohne Ankündigung vorübergehend gesperrt werden können. Vom 15. November bis 15. April müssen Fahrzeuge im Netz der Dolomitenpässe Winterreifen haben oder geeignete Gleitschutzmittel mitführen."
+    },
+    {
+     "p": "Zwei Termine stehen für 2027 schon fest: Am <strong>Samstag, 5. Juni</strong>, und am <strong>Samstag, 11. September 2027</strong>, sind Grödner Joch, Sellajoch, Pordoijoch und Campolongo wegen des Sellaronda Bike Day von 9 bis 16 Uhr für den Verkehr gesperrt. Sind dann noch viele Radfahrer unterwegs, kann die Polizei die Straßen laut Alta Badia später freigeben."
+    },
+    {
+     "p": "An allen anderen Tagen lohnt morgens ein Blick auf die Verkehrsmeldungen. Das Land Südtirol meldet Grödner Joch, Sellajoch und Campolongo, Viaggiare in Trentino Sellajoch, Pordoijoch und Fedaia, die ANAS Pordoijoch und Falzarego, Veneto Strade Campolongo, Valparola, Fedaia und Giau."
+    }
+   ]
+  },
+  {
+   "id": "regeln",
+   "h2": "Sind die Dolomitenpässe für Motorräder gesperrt?",
+   "icerik": [
+    {
+     "p": "Ein allgemeines Motorradverbot fand sich in den Mitteilungen des Landes, die wir im Dezember 2026 geprüft haben, nicht. Auf Südtiroler Seite sind aber zwei Dinge in Bewegung."
+    },
+    {
+     "liste": [
+      "<strong>Grödner Joch:</strong> Das Land bereitet eine verkehrsberuhigte Zone vor. Ab 1. September 2026 war eine probeweise Begrenzung des Verkehrs vorgesehen. Am 12. August 2026 teilte die Landesregierung dann mit, dass es 2026 keine Einschränkungen gibt und ab September eine digitale Testphase läuft. Sie simuliert Zufahrtsgenehmigungen und Obergrenzen; die Ergebnisse sollen den Gemeinden helfen, das Maß der Einschränkung festzulegen. Sieh vor einer Reise im Sommer 2027 nach dem aktuellen Stand.",
+      "<strong>Organisierte Veranstaltungen:</strong> Seit dem Beschluss vom 19. Juni 2026 sind organisierte Motorsportveranstaltungen auf bestimmten Straßen in Schutzgebieten und über 1.600 m nicht mehr zulässig, auch auf Zufahrten zu den Dolomitenpässen. Das betrifft neben Rennen auch Veranstaltungen mit Unterhaltungscharakter. Der Individualverkehr wird laut Land nicht eingeschränkt. Wer eine Clubausfahrt oder eine geführte Tour plant, fragt vorher beim Land nach."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "planen",
+   "h2": "Motorradtour in den Dolomiten planen",
+   "icerik": [
+    {
+     "liste": [
+      "Bleib zwei oder drei Nächte an einem Ort. Corvara und Arabba liegen direkt an der Sellaronda, Cortina liegt näher an Giau und Falzarego.",
+      "Nimm dir die Sellaronda für den frühen Morgen vor und die östlichen Pässe für die Tagesmitte.",
+      "Rechne nicht nur in Kilometern: Drei Pässe mit vielen Kehren dauern länger, als die Strecke vermuten lässt.",
+      "Leg dir eine zweite Runde zurecht, falls ein Pass gesperrt ist."
+     ]
+    },
+    {
+     "p": "Eine Rundtour über einen Pass ab deinem eigenen Startpunkt baut der <a href=\"{@arac}\">Motorrad Routenplaner</a>. Was sonst in der Nähe liegt, zeigt die Liste der <a href=\"/de/paesse/italien/\">Alpenpässe in Italien</a>, andere Länder findest du unter <a href=\"{@gecitler}\">Pässe nach Land</a>. Weiter westlich wartet das <a href=\"{@stelvio}\">Stilfser Joch</a>, und <a href=\"{@motorradtouren-alpen}\">Motorradtouren in den Alpen</a> stellt Runden in vier Ländern vor."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Wie lang ist die Sellaronda mit dem Motorrad?",
+   "c": "Alta Badia gibt die Straßenrunde mit 50,7 km und 1.674 m Anstieg an. Sie führt über Grödner Joch, Sellajoch, Pordoijoch und Campolongo."
+  },
+  {
+   "s": "Welcher dieser Dolomitenpässe ist der höchste?",
+   "c": "Das Pordoijoch mit 2.239 m, knapp vor dem Passo Giau mit 2.236 m. Die Straße am Sellajoch erreicht an ihrem höchsten Punkt 2.240 m, der Pass selbst wird mit 2.218 m angegeben."
+  },
+  {
+   "s": "Wann ist die Sellaronda 2027 für Motorräder gesperrt?",
+   "c": "An den beiden Sellaronda Bike Days, Samstag, 5. Juni, und Samstag, 11. September 2027, jeweils von 9 bis 16 Uhr. Dann sind alle vier Pässe für den Verkehr gesperrt."
+  },
+  {
+   "s": "Wie viele Kehren hat der Passo Giau?",
+   "c": "Die Seite von Selva di Cadore hat laut Wikipedia 29 Kehren und drei Lawinenschutztunnel. Dort liegt mit 14 % auch das steilste Stück."
+  },
+  {
+   "s": "Braucht man für das Grödner Joch eine Genehmigung?",
+   "c": "2026 nicht: Das Land Südtirol hat Einschränkungen für das Jahr ausgeschlossen und testet nur digital. Für 2027 stand bei Redaktionsschluss im Dezember 2026 noch keine Regelung fest."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Alta Badia: Sellaronda auf der Straße (Länge, Anstieg, Steigung)",
+   "url": "https://www.altabadia.org/en/bike/cycling-tours-dolomites/detail/oa/sellaronda-road-bike-tour"
+  },
+  {
+   "ad": "Alta Badia: Sellaronda Bike Day (Termine und Uhrzeiten 2027)",
+   "url": "https://www.altabadia.org/de/events/sellaronda-bike-day.html"
+  },
+  {
+   "ad": "IDM Südtirol: Gebirgspässe in Südtirol",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol"
+  },
+  {
+   "ad": "IDM Südtirol: Sellajoch",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/sellajoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Pordoijoch",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/pordoijoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Campolongo",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/campolongo-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Valparola",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/valparola"
+  },
+  {
+   "ad": "Arabba Fodom Turismo: Verkehr auf den Dolomitenpässen",
+   "url": "https://www.arabba.it/en/info-events/infrastructure-useful-information/traffic-mountain-passes/80-0.html"
+  },
+  {
+   "ad": "Land Südtirol: digitale Testphase am Grödner Joch (12. August 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/verkehrsberuhigung-am-grodner-joch-ab-september-digitale-testphase"
+  },
+  {
+   "ad": "ORF Südtirol: digitale Testphase statt Beschränkung am Grödner Joch (22. September 2026)",
+   "url": "https://suedtirol.orf.at/stories/3372185"
+  },
+  {
+   "ad": "Land Südtirol: Motorsportveranstaltungen in geschützten Gebieten (19. Juni 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/kunftig-keine-motorsportveranstaltungen-in-geschutzten-gebieten"
+  },
+  {
+   "ad": "Passo Gardena, Wikipedia (italienisch)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Gardena"
+  },
+  {
+   "ad": "Sellajoch, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Sellajoch"
+  },
+  {
+   "ad": "Passo di Campolongo, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Campolongo"
+  },
+  {
+   "ad": "Passo Giau, Wikipedia (italienisch)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Giau"
+  },
+  {
+   "ad": "Passo di Giau, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Giau"
+  },
+  {
+   "ad": "Passo di Falzarego, Wikipedia (italienisch)",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Falzarego"
+  },
+  {
+   "ad": "Falzaregopass, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Falzaregopass"
+  },
+  {
+   "ad": "Passo di Valparola, Wikipedia (italienisch)",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Valparola"
+  },
+  {
+   "ad": "Passo Fedaia, Wikipedia (italienisch)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Fedaia"
+  },
+  {
+   "ad": "Fedaiapass, Wikipedia",
+   "url": "https://de.wikipedia.org/wiki/Fedaiapass"
+  }
+ ],
+ "urun": {
+  "h2": "Verbinde die Pässe zu deiner Runde",
+  "p": [
+   "Trag deine Unterkunft als Start und Ziel ein und setz die Pässe als Stopps dazwischen. Durch Verschieben bestimmst du, in welcher Richtung du die Runde fährst. Ist ein Pass gesperrt, nimmst du den Stopp aus der Tour. Einen Aussichtspunkt ohne Namen setzt du mit langem Druck auf die Karte."
+  ],
+  "adimlar": [
+   "Leg unter Meine Touren eine Tour an, mit deinem Quartier als Start und Ziel.",
+   "Such unter Legendär → Bergpässe die Dolomitenpässe heraus und füg sie hinzu.",
+   "Ordne die Stopps im oder gegen den Uhrzeigersinn.",
+   "Tippe auf Starten und fahr die Stopps der Reihe nach ab."
+  ],
+  "ikincil": "Wer nur die klassische Runde fahren will, findet die Sellaronda auch als fertige Route im Tab Legendär.",
+  "gorsel": "gecit",
+  "gorsel_alt": "Die Passkarte in Motoseyir mit der Höhe der einzelnen Bergpässe"
+ }
+}

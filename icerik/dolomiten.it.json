@@ -1,0 +1,300 @@
+{
+ "slug": "dolomiti-in-moto",
+ "sira": 9,
+ "baslik": "Dolomiti in moto: Sellaronda, Giau e altri tre passi",
+ "aciklama": "Dolomiti in moto: Sellaronda, Giau, Falzarego, Valparola e Fedaia con quote, pendenze, quattro giri ad anello e i giorni di chiusura già fissati per il 2027.",
+ "h1": "Dolomiti in moto: la Sellaronda, il Giau e gli altri passi",
+ "eyebrow": "Dolomiti · Itinerari",
+ "lead": "Nelle Dolomiti i passi sono così vicini che in una giornata se ne collegano diversi. Qui trovi i quattro attorno al Sella e altri quattro a est e a sud: quanto sono alti, quanto sono ripidi, come unirli in un anello e quali chiusure e regole conoscere prima di partire nel 2027.",
+ "yayin": "2026-12-23",
+ "guncelleme": "2026-12-23",
+ "ozet": "Otto passi dolomitici per chi va in moto: quote e pendenze, quattro anelli da Corvara, Cortina e Canazei, ore di punta, giorni di chiusura e progetti sul Gardena.",
+ "bolumler": [
+  {
+   "id": "passi",
+   "h2": "Otto passi dolomitici a confronto",
+   "icerik": [
+    {
+     "p": "Per alcune quote le fonti non concordano, ad esempio perché una indica lo spartiacque e un’altra il punto più alto della strada. In questi casi la tabella riporta entrambi i valori."
+    },
+    {
+     "tablo": {
+      "baslik_metni": "I passi delle Dolomiti in moto",
+      "baslik": [
+       "Passo",
+       "Quota",
+       "Collega",
+       "La salita"
+      ],
+      "satirlar": [
+       [
+        "<a href=\"/it/passi/passo-gardena/\">Passo Gardena</a>",
+        "2.121 m",
+        "Val Gardena e Val Badia",
+        "Circa 11 km per versante; media 5,3% da Selva, 6,3% da Corvara"
+       ],
+       [
+        "<a href=\"/it/passi/passo-sella/\">Passo Sella</a>",
+        "2.218 m (punto più alto della strada: 2.240 m)",
+        "Val Gardena e Val di Fassa",
+        "Media 7,3–7,4%"
+       ],
+       [
+        "<a href=\"/it/passi/passo-pordoi/\">Passo Pordoi</a>",
+        "2.239 m",
+        "Val di Fassa e Livinallongo",
+        "Sulla Grande Strada delle Dolomiti (SS 48)"
+       ],
+       [
+        "<a href=\"/it/passi/passo-campolongo/\">Passo Campolongo</a>",
+        "1.875 m",
+        "Val Badia e Livinallongo",
+        "Breve: 5,8 km da Corvara, 3,9 km da Arabba, fino al 12%"
+       ],
+       [
+        "<a href=\"/it/passi/passo-falzarego/\">Passo Falzarego</a>",
+        "2.105 m o 2.117 m",
+        "Cortina d’Ampezzo e alto Agordino",
+        "38 tornanti in totale"
+       ],
+       [
+        "<a href=\"/it/passi/passo-valparola/\">Passo Valparola</a>",
+        "2.168 m o 2.192 m",
+        "Val Badia e Falzarego",
+        "14 km da La Villa, media 5,4%, fino all’11%"
+       ],
+       [
+        "<a href=\"/it/passi/passo-di-giau/\">Passo Giau</a>",
+        "2.236 m",
+        "Cortina d’Ampezzo e Selva di Cadore",
+        "29 tornanti dal lato di Selva di Cadore, fino al 14%"
+       ],
+       [
+        "<a href=\"/it/passi/passo-fedaia/\">Passo Fedaia</a>",
+        "2.057 m",
+        "Val di Fassa e Agordino",
+        "Tratto più ripido verso Malga Ciapela: 15, 16 o 18% secondo la fonte"
+       ]
+      ],
+      "not": "Fonti: IDM Südtirol per i passi del Sella e il Valparola, Wikipedia (italiana e tedesca) per le altre quote, lunghezze, pendenze e tornanti."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sellaronda",
+   "h2": "Sellaronda in moto: quattro passi in un anello",
+   "icerik": [
+    {
+     "p": "La Sellaronda gira attorno al gruppo del Sella passando per Gardena, Sella, Pordoi e Campolongo. Alta Badia indica per il giro in bici da corsa, che usa le stesse strade, 50,7 km e 1.674 m di salita, in senso antiorario da Corvara. Le pendenze sono per lo più dell’8–10%, con punte del 13% sul Gardena."
+    },
+    {
+     "p": "Si può partire da qualunque valle: Corvara, Selva di Val Gardena, Canazei o Arabba. L’anello sta in una mattinata e lascia il pomeriggio libero per uno dei giri che seguono."
+    },
+    {
+     "h3": "A che ora c’è meno traffico?"
+    },
+    {
+     "p": "D’estate IDM Südtirol consiglia di evitare Sella e Pordoi tra le 9 e le 12, e il Campolongo tra le 10 e le 12. Le code restano possibili a ogni ora nei mesi estivi, i parcheggi sui passi sono pochi e la sosta a bordo strada viene multata. Conviene quindi partire presto."
+    }
+   ]
+  },
+  {
+   "id": "anelli",
+   "h2": "Altri tre anelli: Giau, Valparola e Fedaia",
+   "icerik": [
+    {
+     "p": "I tre giri tornano al punto di partenza e hanno alcune strade in comune, per cui si possono anche combinare."
+    },
+    {
+     "h3": "Da Cortina: Giau e Falzarego"
+    },
+    {
+     "p": "Da Cortina si prende la strada del Falzarego e a Pocol si devia per il Giau. Oltre il passo si scende a Selva di Cadore, poi si va verso ovest fino alla strada del Falzarego a Cernadoi e si rientra a Cortina dal passo. Così i 29 tornanti si fanno in discesa; per affrontarli in salita basta invertire il giro."
+    },
+    {
+     "h3": "Da Corvara: Valparola, Falzarego e Campolongo"
+    },
+    {
+     "p": "Da La Villa si sale al Valparola, dove il Forte Tre Sassi ospita oggi un museo della Grande Guerra. Il Falzarego è poco più avanti. Si scende verso ovest per Cernadoi fino ad Arabba e si torna a Corvara dal Campolongo."
+    },
+    {
+     "h3": "Da Canazei: Fedaia e Pordoi"
+    },
+    {
+     "p": "La strada del Fedaia costeggia il lago artificiale ai piedi della Marmolada; il versante trentino ha una pendenza media di circa il 5%. Dopo il passo la discesa verso Malga Ciapela è ripida: meglio una marcia bassa, per non affaticare i freni. Per Caprile e Arabba si raggiunge poi il Pordoi e si rientra a Canazei."
+    }
+   ]
+  },
+  {
+   "id": "stagione",
+   "h2": "Stagione, dotazioni invernali e Bike Day 2027",
+   "icerik": [
+    {
+     "p": "Per sette degli otto passi Wikipedia non indica una chiusura invernale fissa; sul Valparola non dice nulla. D’inverno restano comunque strade impegnative: sul Giau le valanghe bloccano spesso i tratti esposti, e Arabba Fodom Turismo avverte che con il maltempo i passi dolomitici possono chiudere temporaneamente senza preavviso. Dal 15 novembre al 15 aprile i veicoli sulla rete dei passi devono avere pneumatici invernali o mezzi antisdrucciolevoli adatti a bordo."
+    },
+    {
+     "p": "Due date del 2027 sono già fissate. <strong>Sabato 5 giugno</strong> e <strong>sabato 11 settembre 2027</strong>, per il Sellaronda Bike Day, Gardena, Sella, Pordoi e Campolongo sono chiusi al traffico dalle 9 alle 16. Se ci sono ancora molti ciclisti, precisa Alta Badia, la polizia può riaprire più tardi."
+    },
+    {
+     "p": "Negli altri giorni controlla la situazione la mattina stessa. La Provincia di Bolzano segue Gardena, Sella e Campolongo; Viaggiare in Trentino segue Sella, Pordoi e Fedaia; ANAS Pordoi e Falzarego; Veneto Strade Campolongo, Valparola, Fedaia e Giau."
+    }
+   ]
+  },
+  {
+   "id": "regole",
+   "h2": "I passi dolomitici sono chiusi alle moto?",
+   "icerik": [
+    {
+     "p": "Nei comunicati provinciali che abbiamo consultato a dicembre 2026 non c’è un divieto generale per le moto. Sul versante altoatesino, però, ci sono due novità da seguire."
+    },
+    {
+     "liste": [
+      "<strong>Passo Gardena.</strong> La Provincia di Bolzano prepara una zona a traffico limitato. Dal 1° settembre 2026 era prevista una limitazione del traffico in prova; il 12 agosto 2026 la Giunta ha invece comunicato che nel 2026 non ci sono limitazioni e che da settembre parte una fase di test digitale. Il test simula permessi e limiti di accesso, e i risultati serviranno ai comuni per definire il livello delle restrizioni. Prima di un viaggio nell’estate 2027 verifica le novità.",
+      "<strong>Eventi organizzati.</strong> Con la delibera del 19 giugno 2026 la Provincia non ammette più manifestazioni motoristiche organizzate su determinate strade nelle aree protette e oltre i 1.600 m, comprese strade che portano ai passi dolomitici. La regola vale per le gare e anche per gli eventi di intrattenimento. Il traffico individuale non è limitato, secondo la Provincia. Per un’uscita di moto club o un tour guidato, chiedi prima conferma."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "organizzare",
+   "h2": "Organizzare il viaggio",
+   "icerik": [
+    {
+     "liste": [
+      "Scegli una base per due o tre notti: Corvara e Arabba sono sulla Sellaronda, Cortina è più vicina a Giau e Falzarego.",
+      "Fai la Sellaronda di primo mattino e lascia i passi orientali per le ore centrali.",
+      "Non guardare solo i chilometri: tre passi pieni di tornanti richiedono più tempo di quanto la distanza faccia pensare.",
+      "Prepara un secondo anello, nel caso un passo sia chiuso."
+     ]
+    },
+    {
+     "p": "Per gli altri grandi passi lombardi e altoatesini leggi <a href=\"{@it-passi}\">Stelvio, Gavia e Sellaronda</a>; l’elenco completo è nella pagina dei <a href=\"/it/passi/italia/\">passi italiani</a>, quelli degli altri paesi nell’<a href=\"{@gecitler}\">indice dei passi</a>."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "Quanti chilometri è la Sellaronda in moto?",
+   "c": "Alta Badia indica 50,7 km e 1.674 m di salita per l’anello stradale sui passi Gardena, Sella, Pordoi e Campolongo."
+  },
+  {
+   "s": "Qual è il più alto di questi passi dolomitici?",
+   "c": "Il Pordoi, con 2.239 m, di poco sopra il Giau a 2.236 m. La strada del Sella tocca 2.240 m nel punto più alto, mentre per il passo si indicano 2.218 m."
+  },
+  {
+   "s": "Quando chiude la Sellaronda alle moto nel 2027?",
+   "c": "Nei due Sellaronda Bike Day, sabato 5 giugno e sabato 11 settembre 2027, dalle 9 alle 16. In quelle ore i quattro passi sono chiusi al traffico."
+  },
+  {
+   "s": "Quanti tornanti ha il Passo Giau?",
+   "c": "Dal lato di Selva di Cadore sono 29, con tre gallerie paravalanghe, secondo Wikipedia. Sullo stesso versante c’è anche il tratto più ripido, al 14%."
+  },
+  {
+   "s": "Serve un permesso per il Passo Gardena?",
+   "c": "Nel 2026 no: la Provincia di Bolzano ha escluso limitazioni per l’anno e svolge solo un test digitale. Per il 2027, a dicembre 2026, non era ancora stata annunciata una regola."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Alta Badia: Sellaronda su strada (lunghezza, dislivello, pendenze)",
+   "url": "https://www.altabadia.org/en/bike/cycling-tours-dolomites/detail/oa/sellaronda-road-bike-tour"
+  },
+  {
+   "ad": "Alta Badia: Sellaronda Bike Day (date e orari 2027)",
+   "url": "https://www.altabadia.org/de/events/sellaronda-bike-day.html"
+  },
+  {
+   "ad": "IDM Südtirol: passi di montagna in Alto Adige",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol"
+  },
+  {
+   "ad": "IDM Südtirol: Passo Sella",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/sellajoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Passo Pordoi",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/pordoijoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Passo Campolongo",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/campolongo-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Passo Valparola",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/valparola"
+  },
+  {
+   "ad": "Arabba Fodom Turismo: traffico sui passi dolomitici",
+   "url": "https://www.arabba.it/en/info-events/infrastructure-useful-information/traffic-mountain-passes/80-0.html"
+  },
+  {
+   "ad": "Provincia di Bolzano: test digitale al Passo Gardena (12 agosto 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/verkehrsberuhigung-am-grodner-joch-ab-september-digitale-testphase"
+  },
+  {
+   "ad": "ORF Südtirol: test digitale al posto della limitazione al Passo Gardena (22 settembre 2026)",
+   "url": "https://suedtirol.orf.at/stories/3372185"
+  },
+  {
+   "ad": "Provincia di Bolzano: manifestazioni motoristiche nelle aree protette (19 giugno 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/kunftig-keine-motorsportveranstaltungen-in-geschutzten-gebieten"
+  },
+  {
+   "ad": "Passo Gardena, Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Passo_Gardena"
+  },
+  {
+   "ad": "Sellajoch, Wikipedia (tedesco)",
+   "url": "https://de.wikipedia.org/wiki/Sellajoch"
+  },
+  {
+   "ad": "Passo di Campolongo, Wikipedia (tedesco)",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Campolongo"
+  },
+  {
+   "ad": "Passo Giau, Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Passo_Giau"
+  },
+  {
+   "ad": "Passo di Giau, Wikipedia (tedesco)",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Giau"
+  },
+  {
+   "ad": "Passo di Falzarego, Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Falzarego"
+  },
+  {
+   "ad": "Falzaregopass, Wikipedia (tedesco)",
+   "url": "https://de.wikipedia.org/wiki/Falzaregopass"
+  },
+  {
+   "ad": "Passo di Valparola, Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Valparola"
+  },
+  {
+   "ad": "Passo Fedaia, Wikipedia",
+   "url": "https://it.wikipedia.org/wiki/Passo_Fedaia"
+  },
+  {
+   "ad": "Fedaiapass, Wikipedia (tedesco)",
+   "url": "https://de.wikipedia.org/wiki/Fedaiapass"
+  }
+ ],
+ "urun": {
+  "h2": "Unisci i passi nel tuo anello",
+  "p": [
+   "Inserisci l’alloggio come partenza e arrivo, poi metti i passi come tappe e spostali finché il giro va nella direzione che preferisci. Se un passo è chiuso, togli la tappa dal giro. Un belvedere senza nome si aggiunge con una pressione lunga sulla mappa."
+  ],
+  "adimlar": [
+   "In I miei tour crea un giro con la tua base come partenza e arrivo.",
+   "In Leggendarie → Passi di montagna cerca i passi dolomitici e aggiungili.",
+   "Ordina le tappe in senso orario o antiorario.",
+   "Tocca Avvia e segui le tappe una dopo l’altra."
+  ],
+  "ikincil": "Se vuoi solo l’anello classico, la Sellaronda si trova anche tra i percorsi già pronti della scheda Leggendarie.",
+  "gorsel": "gecit",
+  "gorsel_alt": "La mappa dei passi di montagna di Motoseyir con la quota di ogni passo"
+ }
+}

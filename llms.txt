@@ -45,6 +45,7 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - [RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature](https://motoseyir-app.com/en/guides/riser-alternative/): The RISER app is now Cardo Ride. Here it is scored against Motoseyir on 12 published criteria, from free navigation to group rides. Checked 14 December 2026. Updated 2026-12-14.
 - [Detecht alternative: Detecht and Motoseyir compared, feature by feature](https://motoseyir-app.com/en/guides/detecht-alternative/): Detecht and Motoseyir scored on 12 published criteria: curvy routes, free navigation, group rides, CarPlay, speed cameras. Detecht facts checked 14 Dec 2026. Updated 2026-12-14.
 - [Best motorcycle roads in Colorado](https://motoseyir-app.com/en/guides/best-motorcycle-roads-colorado/): Colorado motorcycle roads: Trail Ridge Road at 12,183 ft, Independence Pass, the Million Dollar Highway and Mount Blue Sky, with seasons, permits and fees. Updated 2026-12-16.
+- [Dolomites by motorcycle: the Sellaronda, Giau and three more passes](https://motoseyir-app.com/en/guides/dolomites-motorcycle/): Dolomites by motorcycle: the four Sellaronda passes plus Giau, Falzarego, Valparola and Fedaia, with heights, gradients, loops and 2027 closure days. Updated 2026-12-23.
 
 ## App comparisons
 

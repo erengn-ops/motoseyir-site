@@ -1,0 +1,300 @@
+{
+ "slug": "dolomites-motorcycle",
+ "sira": 13,
+ "baslik": "Dolomites by Motorcycle: Sellaronda, Giau, Fedaia",
+ "aciklama": "Dolomites by motorcycle: the four Sellaronda passes plus Giau, Falzarego, Valparola and Fedaia, with heights, gradients, loops and 2027 closure days.",
+ "h1": "Dolomites by motorcycle: the Sellaronda, Giau and three more passes",
+ "eyebrow": "Passes · Italy",
+ "lead": "The Dolomites pack their passes close together, so a day here is less about one big climb and more about choosing which passes to join up. This guide covers the four around the Sella massif and four more to the east and south: how high they are, how steep, how they connect, and which days and rules to know about before a 2027 trip.",
+ "yayin": "2026-12-23",
+ "guncelleme": "2026-12-23",
+ "ozet": "Eight Dolomite passes for riders: heights and gradients, four loops from Corvara, Cortina and Canazei, busy hours, closure days and the traffic plans.",
+ "bolumler": [
+  {
+   "id": "passes",
+   "h2": "Eight Dolomite passes at a glance",
+   "icerik": [
+    {
+     "p": "Sources disagree on some of these heights, usually because one gives the watershed and another the highest point of the road. Where that happens, both figures are shown."
+    },
+    {
+     "tablo": {
+      "baslik_metni": "Dolomite passes by motorcycle",
+      "baslik": [
+       "Pass",
+       "Height",
+       "Connects",
+       "What the climb is like"
+      ],
+      "satirlar": [
+       [
+        "<a href=\"/en/passes/passo-gardena/\">Passo Gardena</a>",
+        "2,121 m",
+        "Val Gardena and Val Badia",
+        "About 11 km from either side; average 5.3% from Selva, 6.3% from Corvara"
+       ],
+       [
+        "<a href=\"/en/passes/passo-sella/\">Passo Sella</a>",
+        "2,218 m (highest point of the road: 2,240 m)",
+        "Val Gardena and Val di Fassa",
+        "Average 7.3–7.4%"
+       ],
+       [
+        "<a href=\"/en/passes/passo-pordoi/\">Passo Pordoi</a>",
+        "2,239 m",
+        "Val di Fassa and Livinallongo",
+        "Part of the Great Dolomites Road"
+       ],
+       [
+        "<a href=\"/en/passes/passo-campolongo/\">Passo Campolongo</a>",
+        "1,875 m",
+        "Val Badia and Livinallongo",
+        "Short: 5.8 km from Corvara, 3.9 km from Arabba, up to 12%"
+       ],
+       [
+        "<a href=\"/en/passes/passo-falzarego/\">Passo Falzarego</a>",
+        "2,105 m or 2,117 m",
+        "Cortina d’Ampezzo and the upper Agordino",
+        "38 hairpins in total"
+       ],
+       [
+        "<a href=\"/en/passes/passo-valparola/\">Passo Valparola</a>",
+        "2,168 m or 2,192 m",
+        "Val Badia and Falzarego",
+        "14 km from La Villa, average 5.4%, up to 11%"
+       ],
+       [
+        "<a href=\"/en/passes/passo-di-giau/\">Passo Giau</a>",
+        "2,236 m",
+        "Cortina d’Ampezzo and Selva di Cadore",
+        "29 hairpins on the Selva di Cadore side, up to 14%"
+       ],
+       [
+        "<a href=\"/en/passes/passo-fedaia/\">Passo Fedaia</a>",
+        "2,057 m",
+        "Val di Fassa and the Agordino",
+        "Steepest near Malga Ciapela: 15%, 16% or 18% depending on the source"
+       ]
+      ],
+      "not": "Sources: IDM Südtirol for the Sella passes and Valparola, Wikipedia (Italian and German) for the other heights, lengths, gradients and hairpins."
+     }
+    }
+   ]
+  },
+  {
+   "id": "sellaronda",
+   "h2": "The Sellaronda: four passes in one loop",
+   "icerik": [
+    {
+     "p": "The Sellaronda circles the Sella massif over Gardena, Sella, Pordoi and Campolongo. Alta Badia measures its road cycling version at 50.7 km with 1,674 m of climbing, anti-clockwise from Corvara, and the loop uses the same pass roads you would ride. The tourist board puts most gradients at 8–10%, with up to 13% on the Gardena."
+    },
+    {
+     "p": "You can start in any of the valleys: Corvara, Selva di Val Gardena, Canazei or Arabba. At this length it fits into a morning, which leaves the afternoon for one of the loops below."
+    },
+    {
+     "h3": "When is the Sellaronda least busy?"
+    },
+    {
+     "p": "IDM Südtirol advises visiting the Sella and Pordoi passes outside 9 a.m. to noon in summer, and Campolongo outside 10 a.m. to noon. It also warns that jams are possible at any time in the summer months, that parking on the passes is limited, and that parking on the roadside is fined. An early start solves most of this."
+    }
+   ]
+  },
+  {
+   "id": "loops",
+   "h2": "Three more loops: Giau, Valparola and Fedaia",
+   "icerik": [
+    {
+     "p": "Each of these loops starts and ends in the same place, and each shares a road with the next, so you can swap parts on the day."
+    },
+    {
+     "h3": "From Cortina: Giau and Falzarego"
+    },
+    {
+     "p": "Leave Cortina on the road to Falzarego, turn off at Pocol for the Giau and ride down to Selva di Cadore. From there head west to the Falzarego road at Cernadoi and return to Cortina over the pass. In this direction you ride the 29 hairpins of the Giau downhill; turn the loop round if you would rather climb them."
+    },
+    {
+     "h3": "From Corvara: Valparola, Falzarego and Campolongo"
+    },
+    {
+     "p": "Ride through La Villa and up to the Valparola, where the Tre Sassi fort now houses a museum of the First World War. The Falzarego is only a little further on. Descend west through Cernadoi to Arabba, then cross the Campolongo back to Corvara."
+    },
+    {
+     "h3": "From Canazei: Fedaia and Pordoi"
+    },
+    {
+     "p": "The Fedaia runs past its reservoir at the foot of the Marmolada, the Trentino side averaging about 5%. Beyond the pass the road drops steeply to Malga Ciapela, so save your brakes and use a low gear. Continue through Caprile to Arabba and come home over the Pordoi."
+    }
+   ]
+  },
+  {
+   "id": "season",
+   "h2": "Season, winter tyres and the two bike days",
+   "icerik": [
+    {
+     "p": "Wikipedia lists no fixed winter closure for seven of the eight passes and says nothing on the Valparola. That does not make them easy winter roads: avalanches often block the Giau, and Arabba Fodom Turismo warns that the Dolomite passes can close temporarily and without notice when the weather turns. From 15 November to 15 April, vehicles on the Dolomite pass network must have winter tyres or carry suitable anti-skid devices."
+    },
+    {
+     "p": "Two dates in 2027 are already fixed. On <strong>Saturday 5 June</strong> and <strong>Saturday 11 September 2027</strong>, the Sellaronda Bike Day closes the Gardena, Sella, Pordoi and Campolongo to motor traffic from 9 a.m. to 4 p.m. Alta Badia adds that the police may reopen the roads later if many cyclists are still on them."
+    },
+    {
+     "p": "On any other day, check the status in the morning. The Province of Bolzano covers Gardena, Sella and Campolongo, Viaggiare in Trentino covers Sella, Pordoi and Fedaia, ANAS covers Pordoi and Falzarego, and Veneto Strade covers Campolongo, Valparola, Fedaia and Giau."
+    }
+   ]
+  },
+  {
+   "id": "rules",
+   "h2": "Are the Dolomite passes closed to motorcycles?",
+   "icerik": [
+    {
+     "p": "No general motorcycle ban turned up in the provincial announcements we checked in December 2026, but two things are in motion on the South Tyrol side."
+    },
+    {
+     "liste": [
+      "<strong>Passo Gardena.</strong> The provincial government is preparing a traffic-calmed zone. A trial limit on traffic had been planned from 1 September 2026; instead, the province stated on 12 August 2026 that there would be no restrictions in 2026 and that a digital test phase would start in September. It simulates access permits and limits, and the results are meant to help the municipalities settle the level of restriction. Check for news before a summer 2027 trip.",
+      "<strong>Organised events.</strong> Since 19 June 2026 the province no longer allows organised motorsport events on certain roads in protected areas and above 1,600 m, including roads to the Dolomite passes. The rule covers events held for entertainment as well as races. Individual traffic is not restricted, according to the province. If you are planning a club ride or a guided tour, ask the province first."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "h2": "Planning a Dolomites trip",
+   "icerik": [
+    {
+     "liste": [
+      "Pick one base for two or three nights. Corvara and Arabba sit on the Sellaronda; Cortina is closer to the Giau and Falzarego.",
+      "Ride the Sellaronda first thing in the morning and keep the eastern passes for the middle of the day.",
+      "Count passes and hairpins as well as kilometres: a short loop over three passes takes longer than the distance suggests.",
+      "Have a second loop ready in case a pass is closed."
+     ]
+    },
+    {
+     "p": "To lay a round trip over a pass from your own start point, use the <a href=\"{@arac}\">route generator</a>. The <a href=\"/en/passes/italy/\">Italian pass list</a> shows what else is nearby, <a href=\"{@stelvio}\">the Stelvio guide</a> covers the big pass further west, and <a href=\"{@alpler}\">Alpine passes by motorcycle</a> compares the Dolomites with the rest of the range. Other countries are in the <a href=\"{@gecitler}\">pass index</a>."
+    }
+   ]
+  }
+ ],
+ "sss": [
+  {
+   "s": "How long is the Sellaronda by motorcycle?",
+   "c": "Alta Badia lists the road loop at 50.7 km with 1,674 m of climbing, over the Gardena, Sella, Pordoi and Campolongo passes."
+  },
+  {
+   "s": "Which is the highest of these Dolomite passes?",
+   "c": "The Pordoi at 2,239 m, just ahead of the Giau at 2,236 m. The road over the Sella reaches 2,240 m at its highest point, while the pass itself is given as 2,218 m."
+  },
+  {
+   "s": "When is the Sellaronda closed to motorcycles in 2027?",
+   "c": "On the two Sellaronda Bike Days, Saturday 5 June and Saturday 11 September 2027, from 9 a.m. to 4 p.m. All four passes are then closed to motor traffic."
+  },
+  {
+   "s": "How many hairpins does the Passo Giau have?",
+   "c": "The side from Selva di Cadore has 29, according to Wikipedia, along with three avalanche tunnels. The steepest section, 14%, is on the same side."
+  },
+  {
+   "s": "Do you need a permit for the Passo Gardena?",
+   "c": "Not in 2026: the province of South Tyrol ruled out restrictions for the year and is running a digital test only. Rules for 2027 had not been announced when this guide was written in December 2026."
+  }
+ ],
+ "kaynaklar": [
+  {
+   "ad": "Alta Badia: Sellaronda road tour (length, climb, gradients)",
+   "url": "https://www.altabadia.org/en/bike/cycling-tours-dolomites/detail/oa/sellaronda-road-bike-tour"
+  },
+  {
+   "ad": "Alta Badia: Sellaronda Bike Day (2027 dates and hours)",
+   "url": "https://www.altabadia.org/de/events/sellaronda-bike-day.html"
+  },
+  {
+   "ad": "IDM Südtirol: mountain passes in South Tyrol",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol"
+  },
+  {
+   "ad": "IDM Südtirol: Sellajoch",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/sellajoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Pordoijoch",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/pordoijoch-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Campolongo",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/campolongo-pass"
+  },
+  {
+   "ad": "IDM Südtirol: Valparola",
+   "url": "https://www.suedtirol.info/en/en/information/mobility/mountain-passes-in-south-tyrol/valparola"
+  },
+  {
+   "ad": "Arabba Fodom Turismo: traffic on the Dolomite passes",
+   "url": "https://www.arabba.it/en/info-events/infrastructure-useful-information/traffic-mountain-passes/80-0.html"
+  },
+  {
+   "ad": "Province of South Tyrol: digital test phase on the Gardena pass (12 August 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/verkehrsberuhigung-am-grodner-joch-ab-september-digitale-testphase"
+  },
+  {
+   "ad": "ORF Südtirol: digital test instead of a trial limit on the Gardena pass (22 September 2026)",
+   "url": "https://suedtirol.orf.at/stories/3372185"
+  },
+  {
+   "ad": "Province of South Tyrol: motorsport events in protected areas (19 June 2026)",
+   "url": "https://landesregierung.provinz.bz.it/de/news/kunftig-keine-motorsportveranstaltungen-in-geschutzten-gebieten"
+  },
+  {
+   "ad": "Passo Gardena, Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Gardena"
+  },
+  {
+   "ad": "Sellajoch, Wikipedia (German)",
+   "url": "https://de.wikipedia.org/wiki/Sellajoch"
+  },
+  {
+   "ad": "Passo di Campolongo, Wikipedia (German)",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Campolongo"
+  },
+  {
+   "ad": "Passo Giau, Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Giau"
+  },
+  {
+   "ad": "Passo di Giau, Wikipedia (German)",
+   "url": "https://de.wikipedia.org/wiki/Passo_di_Giau"
+  },
+  {
+   "ad": "Passo di Falzarego, Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Falzarego"
+  },
+  {
+   "ad": "Falzaregopass, Wikipedia (German)",
+   "url": "https://de.wikipedia.org/wiki/Falzaregopass"
+  },
+  {
+   "ad": "Passo di Valparola, Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Passo_di_Valparola"
+  },
+  {
+   "ad": "Passo Fedaia, Wikipedia (Italian)",
+   "url": "https://it.wikipedia.org/wiki/Passo_Fedaia"
+  },
+  {
+   "ad": "Fedaiapass, Wikipedia (German)",
+   "url": "https://de.wikipedia.org/wiki/Fedaiapass"
+  }
+ ],
+ "urun": {
+  "h2": "Join up the passes you want",
+  "p": [
+   "Put your hotel in as both start and end, then add the passes as stops and drag them until the loop runs the way you want to ride it. If a pass turns out to be closed, take that stop out of the tour. For a viewpoint or a lay-by with no name, press and hold on the map."
+  ],
+  "adimlar": [
+   "Create a tour under My Tours and set your base as the start and the end.",
+   "Under Legendary → Mountain passes, look up each Dolomite pass and add it to the tour.",
+   "Change the order to ride the loop clockwise or anti-clockwise.",
+   "Tap Start and follow the stops one after another."
+  ],
+  "ikincil": "If you only want the classic loop, the Sellaronda is also in the Legendary tab as a ready-made route.",
+  "gorsel": "gecit",
+  "gorsel_alt": "Motoseyir’s mountain pass map with the height of each pass"
+ }
+}
