@@ -131,7 +131,7 @@
   "g2": "To calculate your route, your location and search queries are passed to map services only; none of them store anything.",
   "g3": "Your tours, ride recordings, journal notes and photos stay only on your device — unless you share them in Community.",
   "g4": "An irreversible, anonymous identity hash of your device is sent to our server to stop trial and campaign entitlements being abused; that hash does not identify you.",
-  "g5": "If you turn on group riding, your last location is shared only while the ride is running and is deleted when it ends. Intercom audio is never recorded, only passed to whoever is in the room at that moment.",
+  "g5": "If you turn on group riding, your last location is shared only while navigation or ride recording is running. If you turn on the switch on the group card, it’s shared until you turn it off (24 hours at most). Either way it’s deleted when sharing ends. Intercom audio is never recorded, only passed to whoever is in the room at that moment.",
   "g6": "No ads; no data is shared with any advertising network.",
   "gizlilik_baglanti": "Read the privacy summary in English →",
 

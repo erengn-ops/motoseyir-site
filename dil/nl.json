@@ -131,7 +131,7 @@
   "g2": "Om je route te berekenen gaan je locatie en je zoekopdrachten alleen naar kaartdiensten; geen van die diensten bewaart ze.",
   "g3": "Je toertochten, ritregistraties, dagboeknotities en foto's blijven alleen op je apparaat — tenzij je ze in Community deelt.",
   "g4": "Om misbruik van proefperiodes en acties tegen te gaan gaat er een onomkeerbare, anonieme identiteitshash van je apparaat naar onze server; die hash identificeert je niet.",
-  "g5": "Zet je de groepsrit aan, dan wordt je laatste locatie alleen tijdens de rit gedeeld en daarna gewist. Intercomgeluid wordt nooit opgenomen, het gaat alleen naar wie op dat moment in de ruimte zit.",
+  "g5": "Zet je de groepsrit aan, dan wordt je laatste locatie alleen gedeeld zolang de navigatie of de opname loopt. Zet je de schakelaar op de groepskaart aan, dan wordt je locatie gedeeld tot je hem uitzet (hoogstens 24 uur). In beide gevallen wordt ze daarna gewist. Intercomgeluid wordt nooit opgenomen, het gaat alleen naar wie op dat moment in de ruimte zit.",
   "g6": "Geen advertenties; er worden geen gegevens met advertentienetwerken gedeeld.",
   "gizlilik_baglanti": "Lees de volledige privacyverklaring (in het Turks) →",
 

@@ -911,7 +911,7 @@ You do not have to give a name, an email address or a phone number to use Motose
 
 - An irreversible, anonymous identity hash of your device is sent to our server to stop trial and campaign entitlements being abused; that hash does not identify you.
 
-- If you turn on group riding, your last location is shared only while the ride is running and is deleted when it ends. Intercom audio is never recorded, only passed to whoever is in the room at that moment.
+- If you turn on group riding, your last location is shared only while navigation or ride recording is running. If you turn on the switch on the group card, it’s shared until you turn it off (24 hours at most). Either way it’s deleted when sharing ends. Intercom audio is never recorded, only passed to whoever is in the room at that moment.
 
 - No ads; no data is shared with any advertising network.
 
@@ -3120,7 +3120,7 @@ Motoseyir’i kullanmak için ad, e-posta ya da telefon vermen gerekmez. Aşağ�
 
 - Deneme ve kampanya haklarının kötüye kullanılmasını önlemek için cihazının geri döndürülemez, anonim bir kimlik özeti sunucumuza gönderilir; bu özet seni tanımlamaz.
 
-- Grup sürüşünü açtığında son konumun yalnız sürüş sürerken paylaşılır ve bitince silinir. İnterkomda ses kaydedilmez, yalnız o an odadakilere aktarılır.
+- Grup sürüşünü açtığında son konumun yalnız navigasyon ya da kayıt sürerken paylaşılır. Grup kartındaki anahtarı açarsan sen kapatana kadar (en çok 24 saat) paylaşılır. İkisinde de paylaşım bitince silinir. İnterkomda ses kaydedilmez, yalnız o an odadakilere aktarılır.
 
 - Reklam yok; hiçbir reklam ağıyla veri paylaşılmaz.
 

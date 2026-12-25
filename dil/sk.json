@@ -131,7 +131,7 @@
   "g2": "Na výpočet trasy idú tvoja poloha a hľadané výrazy len do mapových služieb; žiadna z nich ich neukladá.",
   "g3": "Tvoje výlety, záznamy jázd, poznámky z denníka a fotky zostávajú len v tvojom zariadení — kým ich nezdieľaš v Community.",
   "g4": "Aby sa nedalo zneužívať skúšobné obdobie a kampane, ide na náš server nezvratný anonymný odtlačok identity tvojho zariadenia; ten odtlačok ťa neidentifikuje.",
-  "g5": "Keď zapneš jazdu v skupine, tvoja posledná poloha sa zdieľa len počas jazdy a po jej konci sa maže. Zvuk z intercomu sa nikdy nenahráva, ide len k tým, ktorí sú v tej chvíli v miestnosti.",
+  "g5": "Keď zapneš jazdu v skupine, tvoja posledná poloha sa zdieľa len počas navigácie alebo záznamu jazdy. Keď zapneš prepínač na karte skupiny, zdieľa sa, kým ho nevypneš (najviac 24 hodín). V oboch prípadoch sa potom zmaže. Zvuk z intercomu sa nikdy nenahráva, ide len k tým, ktorí sú v tej chvíli v miestnosti.",
   "g6": "Žiadne reklamy; žiadne údaje sa nezdieľajú s reklamnými sieťami.",
   "gizlilik_baglanti": "Prečítať celé zásady ochrany súkromia (v turečtine) →",
 

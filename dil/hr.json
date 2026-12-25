@@ -131,7 +131,7 @@
   "g2": "Za izračun rute tvoja lokacija i upiti idu samo kartografskim servisima; nijedan ih ne pohranjuje.",
   "g3": "Tvoje ture, snimke vožnji, bilješke iz dnevnika i fotografije ostaju samo na tvom uređaju — dok ih ne podijeliš u Communityju.",
   "g4": "Da se probno razdoblje i kampanje ne mogu zloupotrijebiti, na naš server ide nepovratni anonimni sažetak identiteta tvog uređaja; taj sažetak te ne identificira.",
-  "g5": "Ako uključiš vožnju u grupi, tvoja zadnja lokacija dijeli se samo dok vožnja traje i briše se na kraju. Zvuk interfona nikad se ne snima, ide samo onima koji su u tom trenutku u sobi.",
+  "g5": "Ako uključiš vožnju u grupi, tvoja zadnja lokacija dijeli se samo dok traje navigacija ili snimanje vožnje. Ako uključiš prekidač na kartici grupe, dijeli se dok ga ne isključiš (najviše 24 sata). U oba slučaja nakon toga se briše. Zvuk interfona nikad se ne snima, ide samo onima koji su u tom trenutku u sobi.",
   "g6": "Bez reklama; nikakvi podaci ne dijele se s reklamnim mrežama.",
   "gizlilik_baglanti": "Pročitaj cijela pravila privatnosti (na turskom) →",
 

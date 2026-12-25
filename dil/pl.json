@@ -131,7 +131,7 @@
   "g2": "Do wyznaczenia trasy Twoja lokalizacja i zapytania idą tylko do serwisów mapowych; żaden z nich ich nie zapisuje.",
   "g3": "Twoje wycieczki, zapisy jazd, notatki z dziennika i zdjęcia zostają tylko na Twoim urządzeniu — chyba że udostępnisz je w Community.",
   "g4": "Aby zapobiec nadużywaniu okresu próbnego i promocji, na nasz serwer trafia nieodwracalny, anonimowy skrót tożsamości urządzenia; ten skrót Cię nie identyfikuje.",
-  "g5": "Gdy włączysz jazdę w grupie, Twoja ostatnia lokalizacja jest udostępniana tylko w czasie jazdy i po jej końcu zostaje usunięta. Dźwięk z interkomu nie jest nagrywany, idzie tylko do osób obecnych w pokoju.",
+  "g5": "Gdy włączysz jazdę w grupie, Twoja ostatnia lokalizacja jest udostępniana tylko wtedy, gdy działa nawigacja lub nagrywanie trasy. Jeśli włączysz przełącznik na karcie grupy, jest udostępniana, dopóki go nie wyłączysz (najwyżej 24 godziny). W obu przypadkach potem zostaje usunięta. Dźwięk z interkomu nie jest nagrywany, idzie tylko do osób obecnych w pokoju.",
   "g6": "Bez reklam; żadne dane nie są udostępniane sieciom reklamowym.",
   "gizlilik_baglanti": "Przeczytaj pełną politykę prywatności (po turecku) →",
 

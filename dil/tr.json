@@ -131,7 +131,7 @@
   "g2": "Rotanı hesaplamak için konumun ve arama sorguların yalnızca harita servislerine iletilir; hiçbirinde kaydedilmez.",
   "g3": "Turların, sürüş kayıtların, günlük notların ve fotoğrafların yalnızca cihazında kalır — Topluluk’ta paylaşmadığın sürece.",
   "g4": "Deneme ve kampanya haklarının kötüye kullanılmasını önlemek için cihazının geri döndürülemez, anonim bir kimlik özeti sunucumuza gönderilir; bu özet seni tanımlamaz.",
-  "g5": "Grup sürüşünü açtığında son konumun yalnız sürüş sürerken paylaşılır ve bitince silinir. İnterkomda ses kaydedilmez, yalnız o an odadakilere aktarılır.",
+  "g5": "Grup sürüşünü açtığında son konumun yalnız navigasyon ya da kayıt sürerken paylaşılır. Grup kartındaki anahtarı açarsan sen kapatana kadar (en çok 24 saat) paylaşılır. İkisinde de paylaşım bitince silinir. İnterkomda ses kaydedilmez, yalnız o an odadakilere aktarılır.",
   "g6": "Reklam yok; hiçbir reklam ağıyla veri paylaşılmaz.",
   "gizlilik_baglanti": "Gizlilik politikasının tamamını oku →",
 

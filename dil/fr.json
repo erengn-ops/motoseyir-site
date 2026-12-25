@@ -131,7 +131,7 @@
   "g2": "Pour calculer ton itinéraire, ta position et tes recherches ne sont transmises qu’aux services de cartographie ; aucun ne les conserve.",
   "g3": "Tes tours, tes enregistrements de sortie, tes notes de carnet et tes photos restent uniquement sur ton appareil — sauf si tu les partages dans la Communauté.",
   "g4": "Pour empêcher l’abus des périodes d’essai et des campagnes, une empreinte d’identité anonyme et irréversible de ton appareil est envoyée à notre serveur ; cette empreinte ne t’identifie pas.",
-  "g5": "Si tu actives la sortie en groupe, ta dernière position n’est partagée que pendant la sortie et elle est supprimée à la fin. Le son de l’intercom n’est jamais enregistré, il est seulement transmis aux personnes présentes.",
+  "g5": "Si tu actives la sortie en groupe, ta dernière position n’est partagée que pendant la navigation ou l’enregistrement. Si tu actives l’interrupteur sur la fiche du groupe, elle est partagée jusqu’à ce que tu le désactives (24 heures au maximum). Dans les deux cas, elle est ensuite supprimée. Le son de l’intercom n’est jamais enregistré, il est seulement transmis aux personnes présentes.",
   "g6": "Aucune publicité ; aucune donnée n’est partagée avec un réseau publicitaire.",
   "gizlilik_baglanti": "Lire la politique de confidentialité complète (en turc) →",
 
