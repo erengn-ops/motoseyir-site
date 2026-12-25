@@ -273,6 +273,9 @@
   "oz33_etiket": "Después de un accidente",
   "oz33_h3": "Paso a paso tras un accidente",
   "oz33_p": "Si eliges «I’ve had a crash», al final de la pantalla tienes una lista de seis pasos, entre ellos ponerte a salvo, llamar al número de emergencias, hacer fotos, intercambiar datos y avisar al seguro. Vas marcando los que ya están.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "Aviso por WhatsApp si no respondes",
+  "oz34_p": "Si no respondes a «Are you OK?», Motoseyir envía por WhatsApp tu última ubicación conocida a los contactos que elegiste. Tras una parada brusca tarda unos cinco minutos. Pasada tu hora límite de llegada, el mensaje sale aunque tu móvil esté apagado. Tus contactos aceptan antes una invitación y pueden escribir STOP cuando quieran. Si luego tocas «I’m OK», reciben un segundo mensaje. Los números de los contactos que aceptaron y tu última ubicación se guardan en nuestro servidor hasta que termina la navegación. Solo funciona durante la navegación y nunca llama a emergencias. El mensaje está en inglés.",
   "oz28_alt": "Pantalla de emergencia: qué ha pasado, dirección, coordenadas y grupo sanguíneo, botones de mensaje y llamada",
   "oz30_alt": "Pregunta «Are you OK?» en pantalla roja completa, cuenta atrás de dos minutos y botones «I’m OK» y «Get help»",
 

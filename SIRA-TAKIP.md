@@ -188,6 +188,18 @@ Sorun: geçit sayfaları çok gösteriliyor, az tıklanıyor. Varsayım: eski ba
 
 Aynı gün: üç tur aracı sayfasına (TR/EN/DE) "geçitten tur" tablosu ve çevrimdışı kullanım cevabı, `/en/guides/rever-alternative/` sayfasına motosiklet ekranları bölümü eklendi. Taban (tık/gösterim/konum): DE araç 8/401/29,2 · EN araç 3/228/15,6 · TR araç 4/112/6,4 · rever 92 gösterim, konum 9,3.
 
+## SOS ve WhatsApp bildirimi (25 Ara 2026)
+
+Google sırası ölçülmedi: sayfalar yeni ve WhatsApp bildirimi açılana kadar yayında değil. "Üstteki 3" sütunu genel web araması sonucu,
+Google sırası değil. Yayından iki hafta sonra Search Console'dan doldur.
+
+| Sorgu | Niyet | Hedef sayfa | 25 Ara sırası | Üstteki 3 (web araması) | Yapılan | Sonraki kontrol |
+|---|---|---|---|---|---|---|
+| motosiklet acil durum uygulaması / motosiklet sos | uygulama | `/rehber/sos-whatsapp-bildirimi/` | sayfa yok | App Store marka uygulamaları (Triumph SOS, REALRIDER SOS), log.com.tr (2016) | yazı + özellikler sayfasında Güvenlik kümesi | yayından 14 gün sonra |
+| iphone kaza algılama motosiklet | bilgi | `/rehber/sos-whatsapp-bildirimi/#telefonun` | sayfa yok | ölçülmedi | Apple'ın kendi açıklamasıyla soru başlığı | yayından 14 gün sonra |
+| motorcycle sos app | uygulama | `/en/guides/sos-whatsapp-alerts/` | sayfa yok | Triumph SOS, REALRIDER (App Store), RevZilla | EN yazı | yayından 14 gün sonra |
+| does iphone crash detection work on motorcycles | bilgi | `/en/guides/sos-whatsapp-alerts/#iphone-crash-detection` | sayfa yok | ölçülmedi | soru başlığı + kaynak | yayından 14 gün sonra |
+
 ## Kazanılabilir / zor / şimdilik imkânsız
 
 - **Kazanılabilir:** TR geçit adları ("<geçit>", "<geçit> nerede", "<geçit> rakım"). Sıramız 7–11; üstte Vikipedi, haber

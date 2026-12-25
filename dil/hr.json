@@ -273,6 +273,9 @@
   "oz33_etiket": "Nakon nesreće",
   "oz33_h3": "Korak po korak nakon nesreće",
   "oz33_p": "Kad odabereš „I’ve had a crash”, na dnu zaslona je popis od šest koraka, među njima sigurno mjesto, poziv na broj za hitne slučajeve, fotografije, razmjena podataka i prijava osiguranju. Gotovo označiš.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "WhatsApp poruka ako ne odgovoriš",
+  "oz34_p": "Ako ne odgovoriš na „Are you OK?”, Motoseyir odabranim kontaktima na WhatsApp šalje tvoju zadnju poznatu lokaciju. Nakon naglog zaustavljanja to traje oko pet minuta. Kad prođe najkasnije vrijeme dolaska, poruka odlazi i ako je telefon ugašen. Kontakti prije toga prihvate pozivnicu i u svakom trenutku mogu napisati STOP. Ako poslije dodirneš „I’m OK”, dobiju drugu poruku. Brojevi kontakata koji su prihvatili i tvoja zadnja lokacija ostaju na našem poslužitelju do kraja navigacije. Radi samo tijekom navigacije i nikad ne zove broj za hitne slučajeve. Poruka je na engleskom.",
   "oz28_alt": "Zaslon za hitne slučajeve: što se dogodilo, adresa, koordinate i krvna grupa, tipke za poruku i poziv",
   "oz30_alt": "Crveno pitanje „Are you OK?” preko cijelog zaslona, odbrojavanje od dvije minute, tipke „I’m OK” i „Get help”",
 

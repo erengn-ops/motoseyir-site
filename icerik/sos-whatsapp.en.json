@@ -1,0 +1,258 @@
+{
+  "slug": "sos-whatsapp-alerts",
+  "sira": 12,
+  "baslik": "SOS and WhatsApp Alerts for Motorcycle Riders",
+  "aciklama": "Hold SOS to send your location after a motorcycle crash. If you can’t answer, a WhatsApp alert goes to your contacts. Timing, message, setup and limits.",
+  "h1": "SOS and WhatsApp alerts: how your contacts find out after a crash",
+  "eyebrow": "Safety · Emergency",
+  "lead": "If you crash and can reach your phone, you hold SOS and send your location to people you trust. When you can’t, the WhatsApp alert takes over: Motoseyir asks if you’re OK, gets no answer, and messages the contacts you chose with your last known location. This guide covers how both work, what the message says word for word, and when they won’t help.",
+  "yayin": "2026-12-29",
+  "guncelleme": "2026-12-29",
+  "ozet": "What happens when you hold SOS, and when you don’t answer “Are you OK?”: the timing, the exact message, how contacts opt in, and when it doesn’t work.",
+  "bolumler": [
+    {
+      "id": "difference",
+      "h2": "SOS and the WhatsApp alert, side by side",
+      "icerik": [
+        {
+          "p": "You start an SOS yourself, and the text goes out from your own phone. Motoseyir starts the WhatsApp alert: if you’re navigating and don’t answer the “Are you OK?” question, it sends the message from its own number. One doesn’t replace the other, so set up both."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "SOS and WhatsApp alert compared",
+            "dar": true,
+            "baslik": [
+              "",
+              "SOS",
+              "WhatsApp alert"
+            ],
+            "satirlar": [
+              [
+                "Who starts it",
+                "You, by holding the button",
+                "Motoseyir, when the question goes unanswered"
+              ],
+              [
+                "Where the message comes from",
+                "Your phone’s messaging app; you tap Send",
+                "Motoseyir’s WhatsApp number"
+              ],
+              [
+                "Who gets it",
+                "Your emergency contacts (up to four)",
+                "The emergency contacts who opted in"
+              ],
+              [
+                "What it needs",
+                "Phone signal; internet isn’t required",
+                "Internet on the road; WhatsApp on their phone"
+              ],
+              [
+                "When it works",
+                "Any time",
+                "Only while you’re navigating"
+              ],
+              [
+                "Price",
+                "Free",
+                "Motoseyir Pro"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sos",
+      "h2": "What happens when you hold SOS",
+      "icerik": [
+        {
+          "p": "While you’re navigating there’s a red SOS button on the right side of the map. Hold it for just over a second and the emergency screen opens. A quick tap only shows “Press and hold for SOS”, so a glove is unlikely to open it by accident. When you’re not navigating, open the same screen from Settings → Safety. If AI CoRider (Pro) is on, saying “I crashed” works too."
+        },
+        {
+          "p": "First you pick what happened: “I’ve had a crash”, “I’m stranded” or “Another emergency”. Below that, in large text, are the details to read out on the phone: your address, your coordinates and, if you’ve added them, your blood type and allergies. One button prepares a message to your contacts with your location. The other calls the emergency number of the country you’re in. Neither does anything until you tap it."
+        },
+        {
+          "p": "On a group ride, SOS counts down five seconds first. If you don’t cancel, everyone in the group sees your name and location. You can alert your emergency contacts from the same screen."
+        }
+      ]
+    },
+    {
+      "id": "are-you-ok",
+      "h2": "When the app asks “Are you OK?”",
+      "icerik": [
+        {
+          "p": "The question is free and on by default. It comes up in three situations while you’re navigating:"
+        },
+        {
+          "liste": [
+            "<strong>Sudden stop.</strong> You were doing at least 25 km/h (about 16 mph), stopped within a few seconds and haven’t moved for a minute. The screen turns red, the phone vibrates and asks out loud, and a two-minute countdown starts.",
+            "<strong>Late arrival.</strong> When you set off, Motoseyir works out a latest arrival time: the time left, plus a quarter of it, plus 20 minutes. For a two-hour ride that’s two hours and fifty minutes. If that time passes and you’re not there, the question comes as a notification.",
+            "<strong>Long stop.</strong> You haven’t moved for ten minutes and you’re not near your destination. This one is a notification too."
+          ]
+        },
+        {
+          "p": "Tap I’m OK or ride on, and the question closes. If you’re still moving, even slowly in traffic, the latest arrival time moves later too."
+        },
+        {
+          "p": "The phone goes by GPS speed. It doesn’t measure the force of an impact, so braking hard and then waiting by the road can set it off for no reason."
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-message",
+      "h2": "When the WhatsApp message goes out",
+      "icerik": [
+        {
+          "p": "With the alert on and the question unanswered, the message goes to the contacts who opted in. How long that takes depends on what happened:"
+        },
+        {
+          "liste": [
+            "<strong>Sudden stop, about five minutes:</strong> one minute without moving, two minutes of countdown, then two more after a last warning.",
+            "<strong>Late arrival, about seven minutes after the question:</strong> it waits five minutes for an answer, warns you once more and sends two minutes later.",
+            "<strong>Phone gone silent, 15 minutes after your latest arrival time:</strong> a phone that’s dead, broken or out of coverage can’t answer, so our server sends the message by itself."
+          ]
+        },
+        {
+          "p": "This is the message for a sudden stop (the name and link are examples):"
+        },
+        {
+          "p": "<em>“Motoseyir safety alert: Alex stopped suddenly on the road and isn’t answering the app. Last known location: [map link] (3 min ago). Call them first. If you can’t reach them, call 911 for help.”</em>"
+        },
+        {
+          "p": "For a late arrival it says “is past their arrival time” instead. The minutes in brackets tell them how old the location is. If you tap I’m OK after the message has gone out, your contacts get a second one saying you’re OK, and if you reach your destination, one saying you’ve arrived."
+        },
+        {
+          "p": "Motoseyir never calls 911, 112 or 999 by itself. You make that call, or the person who got the message does."
+        }
+      ]
+    },
+    {
+      "id": "opt-in",
+      "h2": "How your contacts opt in",
+      "icerik": [
+        {
+          "p": "The WhatsApp message only goes to people who agreed to get it. Adding someone to your list isn’t enough; they have to confirm once:"
+        },
+        {
+          "adimlar": [
+            "Add your emergency contacts in Settings → Safety.",
+            "Turn on “WhatsApp my contacts if I don’t answer” and type the name you want in the message.",
+            "Tap Invite next to a contact. The invite goes out from your own WhatsApp.",
+            "Your contact taps the link, sends the ready-made message with the code and gets a short confirmation back.",
+            "The list says “Accepted” under their name. While it says “Waiting for their OK”, that person won’t get alerts."
+          ]
+        },
+        {
+          "p": "To stop, they write STOP in the same chat. An invite nobody answers is deleted after 30 days, and you’d have to send a new one."
+        },
+        {
+          "p": "While you navigate, our server holds the name you typed, the phone numbers of the contacts who opted in, your latest arrival time and your last location. It keeps no location history, and the record is deleted when navigation ends. Details are in the <a href=\"/gizlilik/en/\">privacy policy</a>."
+        }
+      ]
+    },
+    {
+      "id": "limits",
+      "h2": "When it won’t work",
+      "icerik": [
+        {
+          "p": "So you know how far to rely on it, here’s what it doesn’t cover:"
+        },
+        {
+          "liste": [
+            "There’s no question and no message unless you’re navigating. Recording a ride isn’t enough.",
+            "If your phone has no signal after a sudden stop, the alert goes out once it’s back online. If the phone is broken or never reconnects, your contacts hear 15 minutes after your latest arrival time. Early in a long ride, that can be hours.",
+            "Our server has to hear from your phone at least once. Start navigating without internet and never get any on the way, and no message goes out.",
+            "An unanswered long-stop question brings a reminder on your phone, but no message to your contacts.",
+            "If your contact’s phone is off, the message arrives when it’s back on. If it can’t be delivered within twelve hours, it’s cancelled.",
+            "Alerts go out for at most three events a day.",
+            "For now, messages are in English or Turkish."
+          ]
+        },
+        {
+          "p": "If someone is with you, don’t wait for the WhatsApp message. Have them call for help right away."
+        }
+      ]
+    },
+    {
+      "id": "iphone-crash-detection",
+      "h2": "Does iPhone Crash Detection cover motorcycles?",
+      "icerik": [
+        {
+          "p": "Apple says Crash Detection, on iPhone 14 and later, is designed for severe crashes involving sedans, minivans, SUVs, pickup trucks and other passenger cars. Motorcycles aren’t on that list. Leave it on, but don’t plan around it when you ride."
+        },
+        {
+          "p": "Your phone’s emergency call shortcut doesn’t depend on the vehicle, and it works without Motoseyir:"
+        },
+        {
+          "liste": [
+            "<strong>iPhone:</strong> hold the side button and either volume button until the countdown ends, and it calls emergency services. After the call, unless you cancel, it texts your location to the emergency contacts saved on your phone.",
+            "<strong>Android 12 and later:</strong> set up Emergency SOS under Settings → Safety &amp; emergency. It doesn’t work in airplane mode or with Battery Saver on."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "emergency-call",
+      "h2": "What to say on the emergency call",
+      "icerik": [
+        {
+          "p": "The UK’s NHS lists what the call handler will ask for: where you are, with a postcode or landmarks, what has happened, and a number they can call you back on. The same details help on a 911 or 112 call."
+        },
+        {
+          "p": "On a road between towns there’s often no postcode to give. The emergency screen shows your address and coordinates; add the road number and the direction you were riding."
+        }
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "How does Motoseyir know I’ve crashed?",
+      "c": "It doesn’t know for sure. While you navigate it watches your GPS speed. If you stop within a few seconds from riding speed and don’t move for a minute, it asks “Are you OK?”. If there’s no answer and the WhatsApp alert is on, your contacts get a message."
+    },
+    {
+      "s": "Does my contact need the Motoseyir app?",
+      "c": "No. They need WhatsApp, and they have to send the ready-made message from your invite once."
+    },
+    {
+      "s": "What if my contact doesn’t use WhatsApp?",
+      "c": "Use SOS. That message is a regular text, so they don’t need WhatsApp or internet. You do have to tap Send yourself."
+    },
+    {
+      "s": "What if an alert goes out by mistake?",
+      "c": "Tap I’m OK in the app. Everyone who got the alert receives a second message saying you’re fine. It’s still worth giving them a call."
+    },
+    {
+      "s": "Can I turn off the “Are you OK?” question?",
+      "c": "Yes, in Settings → Safety. The WhatsApp alert depends on it, so it stops as well. The SOS button keeps working."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "NHS: When to call 999",
+      "url": "https://www.nhs.uk/nhs-services/urgent-and-emergency-care-services/when-to-call-999/"
+    },
+    {
+      "ad": "Apple Support: Use Crash Detection on iPhone or Apple Watch",
+      "url": "https://support.apple.com/en-us/104959"
+    },
+    {
+      "ad": "Apple, iPhone User Guide: Use SOS to contact emergency services",
+      "url": "https://support.apple.com/guide/iphone/contact-emergency-services-iph3c99374c/ios"
+    },
+    {
+      "ad": "Google: Get help in an emergency using your Android phone",
+      "url": "https://support.google.com/android/answer/9319337?hl=en"
+    }
+  ],
+  "urun": {
+    "h2": "Add your emergency contacts before you ride",
+    "p": [
+      "Pick up to four people from your phone’s contacts in Settings → Safety. If you add your blood type and allergies, they show on the emergency screen and in the crash message. SOS, emergency contacts and the “Are you OK?” check are free. The WhatsApp alert is part of Pro."
+    ],
+    "ikincil": "Once your list is ready, send a test message from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.",
+    "gorsel": "acil",
+    "gorsel_alt": "Motoseyir emergency screen: what happened, address, coordinates, blood type, message and call buttons"
+  },
+  "kaynaklar_not": "The details about emergency calls and your phone’s own features come from the pages below, checked on 25 December 2026. Motoseyir’s timings are from the current version of the app."
+}

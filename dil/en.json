@@ -273,6 +273,9 @@
   "oz33_etiket": "After a crash",
   "oz33_h3": "Step by step after a crash",
   "oz33_p": "When you choose “I’ve had a crash”, a six-step list sits at the bottom of the screen. It covers things like moving somewhere safe, calling the emergency number, taking photos, exchanging details and telling your insurer. Check off each step as you go.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "WhatsApp alert if you don’t answer",
+  "oz34_p": "If you don’t answer “Are you OK?”, Motoseyir sends your last known location on WhatsApp to the contacts you chose. After a sudden stop that takes about five minutes. Once your latest arrival time has passed, the message goes out even if your phone is off. Your contacts accept an invite first and can write STOP at any time. If you tap I’m OK later, they get a second message. The numbers of the contacts who accepted and your last location stay on our server until navigation ends. It only works while you’re navigating, and it never calls emergency services. <a href=\"/en/guides/sos-whatsapp-alerts/\">See how it works</a>.",
   "oz28_alt": "Emergency screen: what happened, address, coordinates and blood type, with message and call buttons",
   "oz30_alt": "Full-screen red “Are you OK?” question with a two-minute countdown and the I’m OK and Get help buttons",
 

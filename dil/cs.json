@@ -273,6 +273,9 @@
   "oz33_etiket": "Po nehodě",
   "oz33_h3": "Krok za krokem po nehodě",
   "oz33_p": "Když vybereš „I’ve had a crash“, dole na obrazovce je seznam šesti kroků, například přesun na bezpečné místo, volání na tísňové číslo, fotky, výměna údajů a zpráva pojišťovně. Hotové si odškrtneš.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "Zpráva na WhatsApp, když neodpovíš",
+  "oz34_p": "Když neodpovíš na „Are you OK?“, Motoseyir pošle vybraným kontaktům na WhatsApp tvou poslední známou polohu. Po náhlém zastavení to trvá asi pět minut. Jakmile uplyne nejzazší čas příjezdu, zpráva odejde, i když je telefon vypnutý. Kontakty nejdřív přijmou pozvánku a kdykoli můžou napsat STOP. Když pak klepneš na „I’m OK“, dostanou druhou zprávu. Čísla kontaktů, které souhlasily, a tvá poslední poloha zůstávají na našem serveru do konce navigace. Funguje to jen při navigaci a nikdy nevolá na tísňovou linku. Zpráva je v angličtině.",
   "oz28_alt": "Nouzová obrazovka: co se stalo, adresa, souřadnice a krevní skupina, tlačítka pro zprávu a hovor",
   "oz30_alt": "Červená otázka „Are you OK?“ přes celou obrazovku, dvouminutový odpočet, tlačítka „I’m OK“ a „Get help“",
 

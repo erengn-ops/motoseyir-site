@@ -273,6 +273,9 @@
   "oz33_etiket": "Po wypadku",
   "oz33_h3": "Krok po kroku po wypadku",
   "oz33_p": "Gdy wybierzesz „I’ve had a crash”, na dole ekranu masz listę sześciu kroków, a wśród nich zjechanie w bezpieczne miejsce, telefon pod numer alarmowy, zdjęcia, wymianę danych i zgłoszenie do ubezpieczyciela. Odhaczasz to, co już zrobione.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "Wiadomość na WhatsAppie, gdy nie odpowiadasz",
+  "oz34_p": "Jeśli nie odpowiesz na „Are you OK?”, Motoseyir wyśle wybranym kontaktom na WhatsAppie Twoją ostatnią znaną lokalizację. Po nagłym zatrzymaniu trwa to około pięciu minut. Gdy minie najpóźniejsza godzina przyjazdu, wiadomość wyjdzie nawet przy wyłączonym telefonie. Kontakty najpierw przyjmują zaproszenie i w każdej chwili mogą napisać STOP. Jeśli potem dotkniesz „I’m OK”, dostaną drugą wiadomość. Numery kontaktów, które przyjęły zaproszenie, i Twoja ostatnia lokalizacja są na naszym serwerze do końca nawigacji. Działa tylko podczas nawigacji i nigdy nie dzwoni na numer alarmowy. Wiadomość jest po angielsku.",
   "oz28_alt": "Ekran alarmowy: co się stało, adres, współrzędne i grupa krwi, przyciski wiadomości i połączenia",
   "oz30_alt": "Czerwony pełny ekran z pytaniem „Are you OK?”, dwie minuty odliczania, przyciski „I’m OK” i „Get help”",
 

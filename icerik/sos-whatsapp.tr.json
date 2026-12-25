@@ -1,0 +1,263 @@
+{
+  "slug": "sos-whatsapp-bildirimi",
+  "sira": 10,
+  "baslik": "SOS ve WhatsApp Bildirimi: Motosiklet Kazasında Yardım",
+  "aciklama": "Motosiklet kazasında SOS’u basılı tutup konumunu gönderiyorsun; cevap veremezsen WhatsApp bildirimi gidiyor. Süreler, giden mesaj, kurulum ve sınırlar.",
+  "h1": "SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor",
+  "eyebrow": "Güvenlik · Acil durum",
+  "lead": "Kaza yaptığında telefonuna uzanabiliyorsan SOS’u basılı tutup yakınlarına konumunu gönderiyorsun. Uzanamıyorsan WhatsApp bildirimi devreye giriyor: Motoseyir’in sorusuna cevap vermediğinde, seçtiğin kişilere son konumunla mesaj gidiyor. Bu yazıda ikisinin nasıl çalıştığını, kişine tam olarak ne yazdığını ve hangi durumda işe yaramadığını bulacaksın.",
+  "yayin": "2026-12-29",
+  "guncelleme": "2026-12-29",
+  "ozet": "SOS’u basılı tutunca ve “İyi misin?” sorusuna cevap gelmeyince ne oluyor: süreler, kişine giden mesaj, onay adımları ve özelliğin çalışmadığı durumlar.",
+  "bolumler": [
+    {
+      "id": "fark",
+      "h2": "SOS ile WhatsApp bildirimi arasındaki fark",
+      "icerik": [
+        {
+          "p": "SOS’u sen başlatıyorsun ve mesaj kendi telefonundan SMS olarak gidiyor. WhatsApp bildirimini Motoseyir başlatıyor; navigasyon açıkken “İyi misin?” sorusuna cevap gelmezse mesajı kendi numarasından gönderiyor. Biri ötekinin yerini tutmuyor, ikisini de kurman iyi olur."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "SOS ve WhatsApp bildirimi yan yana",
+            "dar": true,
+            "baslik": [
+              "",
+              "SOS",
+              "WhatsApp bildirimi"
+            ],
+            "satirlar": [
+              [
+                "Kim başlatıyor",
+                "Sen, düğmeyi basılı tutarak",
+                "Motoseyir, soruya cevap gelmeyince"
+              ],
+              [
+                "Mesaj nereden gidiyor",
+                "Telefonunun mesaj uygulamasından; Gönder’e sen basıyorsun",
+                "Motoseyir’in WhatsApp numarasından"
+              ],
+              [
+                "Kime gidiyor",
+                "Acil kişilerine (en çok dört)",
+                "Acil kişilerinden onay verenlere"
+              ],
+              [
+                "Ne gerekiyor",
+                "Telefonun çekmesi; internet şart değil",
+                "Yolda internet; kişinin telefonunda WhatsApp"
+              ],
+              [
+                "Ne zaman çalışıyor",
+                "Her zaman",
+                "Yalnız navigasyon açıkken"
+              ],
+              [
+                "Ücret",
+                "Ücretsiz",
+                "Motoseyir Pro"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "sos",
+      "h2": "SOS’u basılı tutunca ne oluyor",
+      "icerik": [
+        {
+          "p": "Navigasyon açıkken haritanın sağında kırmızı bir SOS düğmesi duruyor. Bir saniyeden biraz uzun basılı tutunca acil durum ekranı açılıyor. Kısa dokunuşta yalnız “SOS için basılı tut” yazısı çıkıyor, bu yüzden eldivenle kazara açılması zor. Navigasyon kapalıyken aynı ekranı Ayarlar → Güvenlik’ten açıyorsun. AI CoRider açıksa (Pro) “kaza yaptım” demen de yetiyor."
+        },
+        {
+          "p": "Ekranda önce ne olduğunu seçiyorsun: kaza yaptım, yolda kaldım ya da başka bir acil durum. Altında telefonda okuyacağın bilgiler büyük yazıyla duruyor: adresin, koordinatın, yazdıysan kan grubun ve alerjin. Sonraki iki düğmeden biri kişilerine konumunla mesaj hazırlıyor, öteki bulunduğun ülkenin acil numarasını arıyor. İkisi de sen basmadan çalışmıyor."
+        },
+        {
+          "p": "Grupla sürüyorsan SOS önce beş saniye geri sayıyor. İptal etmezsen adın ve konumun gruptaki herkesin ekranında görünüyor. Aynı ekrandan acil kişilerine de haber verebiliyorsun."
+        }
+      ]
+    },
+    {
+      "id": "iyi-misin",
+      "h2": "“İyi misin?” sorusu ne zaman geliyor",
+      "icerik": [
+        {
+          "p": "Bu soru ücretsiz ve ilk kurulumda açık geliyor. Navigasyon sürerken üç durumda soruyor:"
+        },
+        {
+          "liste": [
+            "<strong>Ani duruş.</strong> En az 25 km/sa hızla giderken birkaç saniyede durup bir dakika kıpırdamadıysan ekran kırmızıya dönüyor, telefon titriyor ve soru sesli okunuyor. Ardından iki dakikalık geri sayım başlıyor.",
+            "<strong>Geç varış.</strong> Motoseyir yola çıkarken bir en geç varış saati hesaplıyor: kalan süre, bu sürenin dörtte biri ve üstüne 20 dakika. İki saatlik yolda iki saat elli dakika ediyor. Bu saat geçtiği hâlde varmadıysan soru bildirim olarak geliyor.",
+            "<strong>Uzun duruş.</strong> Varış noktasından uzakta on dakika kıpırdamadıysan soru yine bildirimle geliyor."
+          ]
+        },
+        {
+          "p": "İyiyim’e dokunduğunda ya da yola devam ettiğinde soru kapanıyor. Trafikte yavaş da olsa ilerliyorsan en geç varış saati ileri kayıyor."
+        },
+        {
+          "p": "Telefon burada GPS hızına bakıyor, çarpmanın şiddetini ölçmüyor. Sert bir frenden sonra kenara çekip beklediğinde soru boşuna da gelebilir."
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-mesaji",
+      "h2": "Cevap vermezsen WhatsApp mesajı ne zaman gidiyor",
+      "icerik": [
+        {
+          "p": "WhatsApp bildirimini açtıysan ve soru cevapsız kaldıysa mesaj, onay veren kişilerine gidiyor. Ne kadar süre geçeceği duruma bağlı:"
+        },
+        {
+          "liste": [
+            "<strong>Ani duruşta yaklaşık beş dakika:</strong> bir dakika bekleme, iki dakika geri sayım, son uyarıdan sonra iki dakika daha.",
+            "<strong>Geç varışta sorudan yaklaşık yedi dakika sonra:</strong> beş dakika cevap bekliyor, son bir uyarı veriyor ve iki dakika sonra gönderiyor.",
+            "<strong>Telefonun sustuysa en geç varış saatinden 15 dakika sonra:</strong> şarjı bitmiş, kırılmış ya da çekmeyen bir telefon cevap gönderemeyeceği için mesajı sunucu kendiliğinden gönderiyor."
+          ]
+        },
+        {
+          "p": "Aniden durduğunda kişine giden mesaj şöyle (ad ve bağlantı örnek):"
+        },
+        {
+          "p": "<em>“Motoseyir güvenlik uyarısı: Deniz yolda aniden durdu ve uygulamanın sorularına cevap vermiyor. Son bilinen konumu: [harita bağlantısı] (3 dk önce). Önce onu ara. Ulaşamazsan 112 numarasını ara.”</em>"
+        },
+        {
+          "p": "Geç varışta “yolda aniden durdu” yerine “varış saatini geçti” yazıyor. Parantez içindeki süre, konumun kaç dakika önce alındığını gösteriyor. Mesaj gittikten sonra İyiyim’e dokunursan kişilerine iyi olduğunu, varış noktasına ulaşırsan vardığını söyleyen ikinci bir mesaj gidiyor."
+        },
+        {
+          "p": "Motoseyir 112’yi kendiliğinden aramıyor. Aramayı sen ya da mesajı alan kişi yapıyor."
+        }
+      ]
+    },
+    {
+      "id": "onay",
+      "h2": "Kişilerin nasıl onay veriyor",
+      "icerik": [
+        {
+          "p": "WhatsApp mesajı yalnız kabul eden kişiye gidiyor. Kişini listeye eklemen yetmiyor, onun da bir kez onaylaması gerekiyor:"
+        },
+        {
+          "adimlar": [
+            "Ayarlar → Güvenlik’te acil kişilerini ekliyorsun.",
+            "“Cevap vermezsem kişilerime WhatsApp’tan haber ver” anahtarını açıp mesajda görünecek adını yazıyorsun.",
+            "Kişinin yanındaki Davet et’e dokunuyorsun. Davet senin WhatsApp hesabından gidiyor.",
+            "Kişin bağlantıya dokunup hazır gelen kodlu mesajı gönderiyor, karşılığında kısa bir onay yazısı alıyor.",
+            "Listede adının altında Onayladı yazıyor. Onayı bekleniyor yazdığı sürece o kişiye uyarı gitmiyor."
+          ]
+        },
+        {
+          "p": "Kişin vazgeçerse aynı sohbete DUR yazıyor ve uyarılar kesiliyor. Cevaplanmayan davet 30 gün sonra siliniyor, o zaman yeniden göndermen gerekiyor."
+        },
+        {
+          "p": "Navigasyon sürerken sunucumuzda mesajda görünecek adın, onay veren kişilerinin telefon numaraları, en geç varış saatin ve son konumun duruyor. Konum geçmişi tutulmuyor; navigasyon bitince kayıt siliniyor. Ayrıntılar <a href=\"/gizlilik/\">gizlilik politikasında</a>."
+        }
+      ]
+    },
+    {
+      "id": "sinirlar",
+      "h2": "Hangi durumda işe yaramıyor",
+      "icerik": [
+        {
+          "p": "Bu özelliğe ne kadar güveneceğini bilmen için çalışmadığı durumları da yazıyoruz:"
+        },
+        {
+          "liste": [
+            "Navigasyon kapalıysa soru da gelmiyor, mesaj da gitmiyor. Yalnız sürüş kaydının açık olması yetmiyor.",
+            "Durduğun yerde telefonun çekmiyorsa uyarı, telefon yeniden internete bağlanınca çıkıyor. Telefon kırıldıysa ya da hiç bağlanamıyorsa kişilerin en geç varış saatinden 15 dakika sonra haber alıyor; uzun bir yolun başındaysan bu saatler sürebiliyor.",
+            "Navigasyonu internet olmayan bir yerde başlattıysan ve yol boyunca hiç çekmediyse sunucu yolda olduğunu bilmiyor, mesaj gitmiyor.",
+            "Uzun duruş sorusu cevapsız kalırsa telefonun yeniden hatırlatıyor ama kişilerine mesaj gitmiyor.",
+            "Kişinin telefonu kapalıysa mesaj telefon açılınca ulaşıyor. On iki saat içinde ulaşmazsa iptal oluyor.",
+            "Bir günde en çok üç olay için mesaj gidiyor.",
+            "Mesajlar şimdilik Türkçe ya da İngilizce."
+          ]
+        },
+        {
+          "p": "Yanında biri varsa WhatsApp mesajını beklemesin, 112’yi hemen arasın."
+        }
+      ]
+    },
+    {
+      "id": "telefonun",
+      "h2": "iPhone’un kaza algılaması motosikleti kapsıyor mu",
+      "icerik": [
+        {
+          "p": "Apple, iPhone 14 ve sonrasındaki Trafik Kazası Algılama’yı sedan, minivan, SUV, kamyonet ve diğer binek arabaların karıştığı ciddi kazalar için tasarladığını yazıyor. Motosiklet bu açıklamada geçmiyor. Özelliği kapatma, yalnız motorda ona güvenerek plan yapma."
+        },
+        {
+          "p": "Telefonunun acil arama kısayolu ise araçtan bağımsız çalışıyor, Motoseyir açık olmasa da işine yarıyor:"
+        },
+        {
+          "liste": [
+            "<strong>iPhone:</strong> yan düğmeyle ses düğmelerinden birini birlikte basılı tutup geri sayımı beklediğinde acil servisi arıyor. Arama bitince, vazgeçmediysen, telefonunda kayıtlı acil durum kişilerine konumunla mesaj gönderiyor.",
+            "<strong>Android 12 ve sonrası:</strong> Ayarlar → Güvenlik ve acil durum → Acil Yardım’dan kuruluyor. Uçak modunda ve Pil Tasarrufu açıkken çalışmıyor.",
+            "<strong>Hayat 112 Acil:</strong> Türkiye’deki 112 merkezlerinin kendi uygulaması; ihbarı konumunla birlikte doğrudan merkeze iletiyor."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "112",
+      "h2": "112’yi ararken ne söylemen gerekiyor",
+      "icerik": [
+        {
+          "p": "Sağlık Bakanlığı’na bağlı Burdur İl Ambulans Servisi’nin önerdiği sıra şöyle: önce il, ilçe ve semt, sonra adres ve yakındaki bilinen bir yer. Olayı ve yaralı sayısını, hangi numaradan aradığını da söylüyorsun; geri arayabilecekleri için hattı meşgul etmemen gerekiyor."
+        },
+        {
+          "p": "Bölünmüş yoldaysan hangi istikamette olduğunu da mutlaka belirtmen isteniyor, örneğin “Burdur–Isparta yolunun Isparta istikameti”. Motoseyir’in acil ekranı adresi ve koordinatı yazıyor, gittiğin yönü sen ekliyorsun."
+        }
+      ]
+    }
+  ],
+  "sss": [
+    {
+      "s": "Motoseyir kaza yaptığımı nereden biliyor?",
+      "c": "Kesin olarak bilmiyor. Navigasyon açıkken GPS hızına bakıyor; hızla giderken birkaç saniyede durup bir dakika kıpırdamazsan “İyi misin?” diye soruyor. Cevap gelmezse ve WhatsApp bildirimi açıksa kişilerine haber gidiyor."
+    },
+    {
+      "s": "Kişimin Motoseyir’i kurması gerekiyor mu?",
+      "c": "Gerekmiyor. WhatsApp kullanması ve davetindeki hazır mesajı bir kez göndermesi yetiyor."
+    },
+    {
+      "s": "WhatsApp kullanmayan birine nasıl haber gidiyor?",
+      "c": "SOS’la. Acil kişilerine giden mesaj SMS olduğu için karşı tarafta WhatsApp ya da internet gerekmiyor. Yalnız Gönder’e senin basman gerekiyor."
+    },
+    {
+      "s": "Uyarı yanlışlıkla giderse ne yapmalıyım?",
+      "c": "Uygulamada İyiyim’e dokun. Mesajı alan kişilere iyi olduğunu yazan ikinci bir mesaj gidiyor. Yine de arayıp haber vermen iyi olur."
+    },
+    {
+      "s": "“İyi misin?” sorusunu kapatabilir miyim?",
+      "c": "Ayarlar → Güvenlik’ten kapatıyorsun. WhatsApp bildirimi bu soruya bağlı olduğu için onunla birlikte duruyor. SOS düğmesi çalışmaya devam ediyor."
+    }
+  ],
+  "kaynaklar": [
+    {
+      "ad": "Burdur İl Ambulans Servisi, T.C. Sağlık Bakanlığı: 112 arandığında yapılması gerekenler",
+      "url": "https://burduriasb.saglik.gov.tr/TR-181921/112-arandiginda-dikkat-edilmesi-ve-yapilmasi-gerekenler.html"
+    },
+    {
+      "ad": "T.C. İçişleri Bakanlığı, 112 Genel Müdürlüğü: Hayat 112 Acil mobil uygulaması",
+      "url": "https://www.112.gov.tr/hayat-112-acil-mobil-uygulamasi"
+    },
+    {
+      "ad": "Apple Destek: iPhone ve Apple Watch’ta Trafik Kazası Algılama",
+      "url": "https://support.apple.com/tr-tr/104959"
+    },
+    {
+      "ad": "Apple, iPhone Kullanma Kılavuzu: SOS ile acil servise ulaşma",
+      "url": "https://support.apple.com/tr-tr/guide/iphone/iph3c99374c/ios"
+    },
+    {
+      "ad": "Google Yardım: Android telefonda Acil Yardım",
+      "url": "https://support.google.com/android/answer/9319337?hl=tr"
+    }
+  ],
+  "urun": {
+    "h2": "Acil kişilerini yola çıkmadan ekle",
+    "p": [
+      "Ayarlar → Güvenlik’te rehberinden en çok dört kişi seçiyorsun. Kan grubunu ve alerjini de yazarsan acil ekranında ve kaza mesajında görünüyor. SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, WhatsApp bildirimi Pro’da."
+    ],
+    "ikincil": "Listeni kurduktan sonra aynı ekrandan bir deneme mesajı gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.",
+    "gorsel": "acil",
+    "gorsel_alt": "Motoseyir acil durum ekranı: ne olduğu, adres, koordinat, kan grubu, mesaj ve arama düğmeleri"
+  },
+  "kaynaklar_not": "112 çağrısı ve telefonların kendi acil durum özellikleri aşağıdaki sayfalardan alındı (25 Aralık 2026’da bakıldı). Motoseyir’e ait süreler uygulamanın bugünkü sürümünden."
+}

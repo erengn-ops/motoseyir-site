@@ -47,6 +47,7 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - [RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature](https://motoseyir-app.com/en/guides/riser-alternative/): The RISER app is now Cardo Ride. Here it is scored against Motoseyir on 12 published criteria, from free navigation to group rides. Checked 14 December 2026. Updated 2026-12-14.
 - [Detecht alternative: Detecht and Motoseyir compared, feature by feature](https://motoseyir-app.com/en/guides/detecht-alternative/): Detecht and Motoseyir scored on 12 published criteria: curvy routes, free navigation, group rides, CarPlay, speed cameras. Detecht facts checked 14 Dec 2026. Updated 2026-12-14.
 - [Best motorcycle roads in Colorado](https://motoseyir-app.com/en/guides/best-motorcycle-roads-colorado/): Colorado motorcycle roads: Trail Ridge Road at 12,183 ft, Independence Pass, the Million Dollar Highway and Mount Blue Sky, with seasons, permits and fees. Updated 2026-12-16.
+- [SOS and WhatsApp alerts: how your contacts find out after a crash](https://motoseyir-app.com/en/guides/sos-whatsapp-alerts/): Hold SOS to send your location after a motorcycle crash. If you can’t answer, a WhatsApp alert goes to your contacts. Timing, message, setup and limits. Updated 2026-12-29.
 - [Dolomites by motorcycle: the Sellaronda, Giau and three more passes](https://motoseyir-app.com/en/guides/dolomites-motorcycle/): Dolomites by motorcycle: the four Sellaronda passes plus Giau, Falzarego, Valparola and Fedaia, with heights, gradients, loops and 2027 closure days. Updated 2026-12-23.
 
 ## App comparisons
@@ -1313,6 +1314,12 @@ Arrival
 ### It also asks if you’re running late
 
 Navigation already knows when you should arrive. If that time is well past and you’re not there, or you haven’t moved for ten minutes away from your destination, the same question comes as a notification, with a reminder if you don’t answer. If you’re still moving, even slowly in traffic, the time shifts on its own.
+
+WhatsApp · Pro
+
+### WhatsApp alert if you don’t answer
+
+If you don’t answer “Are you OK?”, Motoseyir sends your last known location on WhatsApp to the contacts you chose. After a sudden stop that takes about five minutes. Once your latest arrival time has passed, the message goes out even if your phone is off. Your contacts accept an invite first and can write STOP at any time. If you tap I’m OK later, they get a second message. The numbers of the contacts who accepted and your last location stay on our server until navigation ends. It only works while you’re navigating, and it never calls emergency services. See how it works.
 
 Group
 
@@ -3718,6 +3725,12 @@ Varış
 ### Varış gecikirse de soruyor
 
 Navigasyon tahmini varış saatini zaten biliyor. Bu saat epey geçtiği hâlde varmadıysan ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru bildirim olarak geliyor, cevap vermezsen yeniden hatırlatıyor. Trafikte yavaş da olsa ilerliyorsan saat kendiliğinden ileri kayıyor.
+
+WhatsApp · Pro
+
+### Cevap vermezsen WhatsApp bildirimi
+
+“İyi misin?” sorusuna cevap vermezsen Motoseyir seçtiğin kişilere WhatsApp’tan son bilinen konumunu gönderiyor. Ani duruşta bu yaklaşık beş dakika sürüyor. En geç varış saatin geçtiyse mesaj telefonun kapalıyken de gidiyor. Kişilerin önce davetini onaylıyor, istedikleri zaman DUR yazıp çıkıyor. Sonradan İyiyim’e dokunursan ikinci bir mesaj alıyorlar. Onaylayan kişilerinin numarası ve son konumun navigasyon bitene kadar sunucumuzda duruyor. Yalnız navigasyon açıkken çalışıyor ve 112’yi aramıyor. Ayrıntılı anlatım.
 
 Grup
 
@@ -6236,6 +6249,8 @@ No. Motoseyir runs on Android phones, but its car-screen support is Apple CarPla
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -6409,6 +6424,8 @@ Up to 26 stops in a single tour. On a multi-stop route, Best order (Pro) rearran
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -6575,6 +6592,8 @@ On some. In 2026 the Großglockner High Alpine Road charges €36.50 for a motor
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -6734,6 +6753,8 @@ The Furka, at 2,429 m. The Grimsel is at 2,164 m, and the Susten road reaches 2,
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -6882,6 +6903,8 @@ Usually from late May to early November according to Bormio Turismo, depending o
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
 - Best motorcycle roads in Colorado
+
+- SOS and WhatsApp alerts: how your contacts find out after a crash
 
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
@@ -7051,6 +7074,8 @@ It is 48 km long with 36 bends, according to the operator. The Hochtor pass is a
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -7185,6 +7210,8 @@ In Turkey and Greece the route is calculated on Motoseyir's own server. On big p
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
 - Best motorcycle roads in Colorado
+
+- SOS and WhatsApp alerts: how your contacts find out after a crash
 
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
@@ -7357,6 +7384,8 @@ No. The National Park Service says there are no gas stations along the Parkway, 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
 - Best motorcycle roads in Colorado
+
+- SOS and WhatsApp alerts: how your contacts find out after a crash
 
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
@@ -7573,6 +7602,8 @@ Yes, if the app on your phone has the map stored. The screen only displays the p
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -7778,6 +7809,8 @@ Yes, with Pro, on iPhone and Android: you download the map of a tour or of an ar
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -7981,6 +8014,8 @@ No. It runs on Android phones, and its car screen support is Apple CarPlay on iP
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -8182,6 +8217,8 @@ No. Motoseyir runs on Android phones, but its car screen support is Apple CarPla
 
 - Best motorcycle roads in Colorado
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -8366,6 +8403,8 @@ It is kept open all year, but snow often closes it in winter and chains may be r
 
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
+- SOS and WhatsApp alerts: how your contacts find out after a crash
+
 - Dolomites by motorcycle: the Sellaronda, Giau and three more passes
 
 All guides →
@@ -8393,6 +8432,204 @@ Figures were taken from the pages below and from Motoseyir’s own data. Opening
 - U.S. Route 550 (Million Dollar Highway), Wikipedia
 
 - Mount Blue Sky byway, Wikipedia
+
+
+================================================================================
+## SOS and WhatsApp alerts: how your contacts find out after a crash (English)
+URL: https://motoseyir-app.com/en/guides/sos-whatsapp-alerts/
+
+Safety · Emergency
+
+# SOS and WhatsApp alerts: how your contacts find out after a crash
+
+If you crash and can reach your phone, you hold SOS and send your location to people you trust. When you can’t, the WhatsApp alert takes over: Motoseyir asks if you’re OK, gets no answer, and messages the contacts you chose with your last known location. This guide covers how both work, what the message says word for word, and when they won’t help.
+
+Published: 29 December 2026 · Updated: 29 December 2026
+
+## SOS and the WhatsApp alert, side by side
+
+You start an SOS yourself, and the text goes out from your own phone. Motoseyir starts the WhatsApp alert: if you’re navigating and don’t answer the “Are you OK?” question, it sends the message from its own number. One doesn’t replace the other, so set up both.
+
+|  | SOS | WhatsApp alert |
+|---|---|---|
+| Who starts it | You, by holding the button | Motoseyir, when the question goes unanswered |
+| Where the message comes from | Your phone’s messaging app; you tap Send | Motoseyir’s WhatsApp number |
+| Who gets it | Your emergency contacts (up to four) | The emergency contacts who opted in |
+| What it needs | Phone signal; internet isn’t required | Internet on the road; WhatsApp on their phone |
+| When it works | Any time | Only while you’re navigating |
+| Price | Free | Motoseyir Pro |
+
+## What happens when you hold SOS
+
+While you’re navigating there’s a red SOS button on the right side of the map. Hold it for just over a second and the emergency screen opens. A quick tap only shows “Press and hold for SOS”, so a glove is unlikely to open it by accident. When you’re not navigating, open the same screen from Settings → Safety. If AI CoRider (Pro) is on, saying “I crashed” works too.
+
+First you pick what happened: “I’ve had a crash”, “I’m stranded” or “Another emergency”. Below that, in large text, are the details to read out on the phone: your address, your coordinates and, if you’ve added them, your blood type and allergies. One button prepares a message to your contacts with your location. The other calls the emergency number of the country you’re in. Neither does anything until you tap it.
+
+On a group ride, SOS counts down five seconds first. If you don’t cancel, everyone in the group sees your name and location. You can alert your emergency contacts from the same screen.
+
+## When the app asks “Are you OK?”
+
+The question is free and on by default. It comes up in three situations while you’re navigating:
+
+- Sudden stop. You were doing at least 25 km/h (about 16 mph), stopped within a few seconds and haven’t moved for a minute. The screen turns red, the phone vibrates and asks out loud, and a two-minute countdown starts.
+
+- Late arrival. When you set off, Motoseyir works out a latest arrival time: the time left, plus a quarter of it, plus 20 minutes. For a two-hour ride that’s two hours and fifty minutes. If that time passes and you’re not there, the question comes as a notification.
+
+- Long stop. You haven’t moved for ten minutes and you’re not near your destination. This one is a notification too.
+
+Tap I’m OK or ride on, and the question closes. If you’re still moving, even slowly in traffic, the latest arrival time moves later too.
+
+The phone goes by GPS speed. It doesn’t measure the force of an impact, so braking hard and then waiting by the road can set it off for no reason.
+
+## When the WhatsApp message goes out
+
+With the alert on and the question unanswered, the message goes to the contacts who opted in. How long that takes depends on what happened:
+
+- Sudden stop, about five minutes: one minute without moving, two minutes of countdown, then two more after a last warning.
+
+- Late arrival, about seven minutes after the question: it waits five minutes for an answer, warns you once more and sends two minutes later.
+
+- Phone gone silent, 15 minutes after your latest arrival time: a phone that’s dead, broken or out of coverage can’t answer, so our server sends the message by itself.
+
+This is the message for a sudden stop (the name and link are examples):
+
+“Motoseyir safety alert: Alex stopped suddenly on the road and isn’t answering the app. Last known location: [map link] (3 min ago). Call them first. If you can’t reach them, call 911 for help.”
+
+For a late arrival it says “is past their arrival time” instead. The minutes in brackets tell them how old the location is. If you tap I’m OK after the message has gone out, your contacts get a second one saying you’re OK, and if you reach your destination, one saying you’ve arrived.
+
+Motoseyir never calls 911, 112 or 999 by itself. You make that call, or the person who got the message does.
+
+## How your contacts opt in
+
+The WhatsApp message only goes to people who agreed to get it. Adding someone to your list isn’t enough; they have to confirm once:
+
+- Add your emergency contacts in Settings → Safety.
+
+- Turn on “WhatsApp my contacts if I don’t answer” and type the name you want in the message.
+
+- Tap Invite next to a contact. The invite goes out from your own WhatsApp.
+
+- Your contact taps the link, sends the ready-made message with the code and gets a short confirmation back.
+
+- The list says “Accepted” under their name. While it says “Waiting for their OK”, that person won’t get alerts.
+
+To stop, they write STOP in the same chat. An invite nobody answers is deleted after 30 days, and you’d have to send a new one.
+
+While you navigate, our server holds the name you typed, the phone numbers of the contacts who opted in, your latest arrival time and your last location. It keeps no location history, and the record is deleted when navigation ends. Details are in the privacy policy.
+
+## When it won’t work
+
+So you know how far to rely on it, here’s what it doesn’t cover:
+
+- There’s no question and no message unless you’re navigating. Recording a ride isn’t enough.
+
+- If your phone has no signal after a sudden stop, the alert goes out once it’s back online. If the phone is broken or never reconnects, your contacts hear 15 minutes after your latest arrival time. Early in a long ride, that can be hours.
+
+- Our server has to hear from your phone at least once. Start navigating without internet and never get any on the way, and no message goes out.
+
+- An unanswered long-stop question brings a reminder on your phone, but no message to your contacts.
+
+- If your contact’s phone is off, the message arrives when it’s back on. If it can’t be delivered within twelve hours, it’s cancelled.
+
+- Alerts go out for at most three events a day.
+
+- For now, messages are in English or Turkish.
+
+If someone is with you, don’t wait for the WhatsApp message. Have them call for help right away.
+
+## Does iPhone Crash Detection cover motorcycles?
+
+Apple says Crash Detection, on iPhone 14 and later, is designed for severe crashes involving sedans, minivans, SUVs, pickup trucks and other passenger cars. Motorcycles aren’t on that list. Leave it on, but don’t plan around it when you ride.
+
+Your phone’s emergency call shortcut doesn’t depend on the vehicle, and it works without Motoseyir:
+
+- iPhone: hold the side button and either volume button until the countdown ends, and it calls emergency services. After the call, unless you cancel, it texts your location to the emergency contacts saved on your phone.
+
+- Android 12 and later: set up Emergency SOS under Settings → Safety & emergency. It doesn’t work in airplane mode or with Battery Saver on.
+
+## What to say on the emergency call
+
+The UK’s NHS lists what the call handler will ask for: where you are, with a postcode or landmarks, what has happened, and a number they can call you back on. The same details help on a 911 or 112 call.
+
+On a road between towns there’s often no postcode to give. The emergency screen shows your address and coordinates; add the road number and the direction you were riding.
+
+## Add your emergency contacts before you ride
+
+Pick up to four people from your phone’s contacts in Settings → Safety. If you add your blood type and allergies, they show on the emergency screen and in the crash message. SOS, emergency contacts and the “Are you OK?” check are free. The WhatsApp alert is part of Pro.
+
+Once your list is ready, send a test message from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.
+
+Download on the App StoreGet it on Google Play
+
+## Frequently asked questions
+
+### How does Motoseyir know I’ve crashed?
+
+It doesn’t know for sure. While you navigate it watches your GPS speed. If you stop within a few seconds from riding speed and don’t move for a minute, it asks “Are you OK?”. If there’s no answer and the WhatsApp alert is on, your contacts get a message.
+
+### Does my contact need the Motoseyir app?
+
+No. They need WhatsApp, and they have to send the ready-made message from your invite once.
+
+### What if my contact doesn’t use WhatsApp?
+
+Use SOS. That message is a regular text, so they don’t need WhatsApp or internet. You do have to tap Send yourself.
+
+### What if an alert goes out by mistake?
+
+Tap I’m OK in the app. Everyone who got the alert receives a second message saying you’re fine. It’s still worth giving them a call.
+
+### Can I turn off the “Are you OK?” question?
+
+Yes, in Settings → Safety. The WhatsApp alert depends on it, so it stops as well. The SOS button keeps working.
+
+## More guides
+
+- Looking for a calimoto alternative? Five motorcycle navigation apps, scored feature by feature
+
+- How to plan a motorcycle trip, step by step
+
+- Alpine passes by motorcycle: heights, seasons and tolls
+
+- Furka, Grimsel and Susten: the Swiss three-pass loop by motorcycle
+
+- Stelvio Pass by motorcycle: the two sides, the season and the plan
+
+- Grossglockner High Alpine Road by motorcycle: toll, hours and season
+
+- How to plan a motorcycle route without motorways
+
+- Tail of the Dragon, Beartooth Highway and Blue Ridge Parkway by motorcycle
+
+- Looking for a REVER alternative? REVER and Motoseyir compared, feature by feature
+
+- Kurviger alternative: Kurviger and Motoseyir, compared criterion by criterion
+
+- RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature
+
+- Detecht alternative: Detecht and Motoseyir compared, feature by feature
+
+- Best motorcycle roads in Colorado
+
+- Dolomites by motorcycle: the Sellaronda, Giau and three more passes
+
+All guides →
+
+Plan your own ride: motorcycle route planner →
+
+Mountain passes in numbers
+
+## Sources
+
+The details about emergency calls and your phone’s own features come from the pages below, checked on 25 December 2026. Motoseyir’s timings are from the current version of the app.
+
+- NHS: When to call 999
+
+- Apple Support: Use Crash Detection on iPhone or Apple Watch
+
+- Apple, iPhone User Guide: Use SOS to contact emergency services
+
+- Google: Get help in an emergency using your Android phone
 
 
 ================================================================================
@@ -8543,6 +8780,8 @@ Not in 2026: the province of South Tyrol ruled out restrictions for the year and
 - Detecht alternative: Detecht and Motoseyir compared, feature by feature
 
 - Best motorcycle roads in Colorado
+
+- SOS and WhatsApp alerts: how your contacts find out after a crash
 
 All guides →
 
@@ -9385,6 +9624,8 @@ Hayır. Motoseyir Android telefonlarda çalışıyor ama araç ekranı desteği 
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
 
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
 Bütün rehberler →
 
 Kendi turunu çiz: motosiklet rota oluşturucu →
@@ -9545,6 +9786,8 @@ Tek turda 26 durağa kadar eklenebiliyor. Çok duraklı rotada “En uygun sıra
 - Karadeniz motosiklet rotası: Ayder’den Kop’a
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
+
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
 
 Bütün rehberler →
 
@@ -9709,6 +9952,8 @@ Doğu Karadeniz’deki Zigana Geçidi’nde kar yılda yaklaşık beş ay yerde 
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
 
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
 Bütün rehberler →
 
 Kendi turunu çiz: motosiklet rota oluşturucu →
@@ -9828,6 +10073,8 @@ Tur üret’te otoyolu, gişeyi ve toprak yolu ayrı ayrı dışarıda bırakabi
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
 
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
 Bütün rehberler →
 
 Kendi turunu çiz: motosiklet rota oluşturucu →
@@ -9936,6 +10183,8 @@ Geçit listesinden bir geçidi seçip turuna durak olarak ekleyebilirsin. Liste 
 - Karadeniz motosiklet rotası: Ayder’den Kop’a
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
+
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
 
 Bütün rehberler →
 
@@ -10103,6 +10352,8 @@ Bazılarında ödüyor. 2026’da Großglockner Alp Yolu’nda motosiklet günl�
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
 
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
 Bütün rehberler →
 
 Kendi turunu çiz: motosiklet rota oluşturucu →
@@ -10264,6 +10515,8 @@ Karayolları Genel Müdürlüğü’nün yol.kgm.gov.tr/kapaliyollar sayfasında
 - Alp geçitleri motosikletle: rakım, sezon ve geçiş ücreti
 
 - İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
+
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
 
 Bütün rehberler →
 
@@ -10428,6 +10681,8 @@ Bakanlığın 2026 tarifesinde Bolu’daki birinci kategori alanlar için motosi
 
 - Karadeniz motosiklet rotası: Ayder’den Kop’a
 
+- SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
 Bütün rehberler →
 
 Kendi turunu çiz: motosiklet rota oluşturucu →
@@ -10465,6 +10720,196 @@ Sayılar aşağıdaki sayfalardan ve Motoseyir’in kendi verisinden alındı. G
 - Karayolları Genel Müdürlüğü, trafiğe kapalı yollar
 
 - Motoseyir hazır rotaları (Şile–Ağva, Sapanca–Maşukiye–Kartepe, Abant–Yedigöller uzunlukları)
+
+
+================================================================================
+## SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor (Türkçe)
+URL: https://motoseyir-app.com/rehber/sos-whatsapp-bildirimi/
+
+Güvenlik · Acil durum
+
+# SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor
+
+Kaza yaptığında telefonuna uzanabiliyorsan SOS’u basılı tutup yakınlarına konumunu gönderiyorsun. Uzanamıyorsan WhatsApp bildirimi devreye giriyor: Motoseyir’in sorusuna cevap vermediğinde, seçtiğin kişilere son konumunla mesaj gidiyor. Bu yazıda ikisinin nasıl çalıştığını, kişine tam olarak ne yazdığını ve hangi durumda işe yaramadığını bulacaksın.
+
+Yayın: 29 Aralık 2026 · Güncelleme: 29 Aralık 2026
+
+## SOS ile WhatsApp bildirimi arasındaki fark
+
+SOS’u sen başlatıyorsun ve mesaj kendi telefonundan SMS olarak gidiyor. WhatsApp bildirimini Motoseyir başlatıyor; navigasyon açıkken “İyi misin?” sorusuna cevap gelmezse mesajı kendi numarasından gönderiyor. Biri ötekinin yerini tutmuyor, ikisini de kurman iyi olur.
+
+|  | SOS | WhatsApp bildirimi |
+|---|---|---|
+| Kim başlatıyor | Sen, düğmeyi basılı tutarak | Motoseyir, soruya cevap gelmeyince |
+| Mesaj nereden gidiyor | Telefonunun mesaj uygulamasından; Gönder’e sen basıyorsun | Motoseyir’in WhatsApp numarasından |
+| Kime gidiyor | Acil kişilerine (en çok dört) | Acil kişilerinden onay verenlere |
+| Ne gerekiyor | Telefonun çekmesi; internet şart değil | Yolda internet; kişinin telefonunda WhatsApp |
+| Ne zaman çalışıyor | Her zaman | Yalnız navigasyon açıkken |
+| Ücret | Ücretsiz | Motoseyir Pro |
+
+## SOS’u basılı tutunca ne oluyor
+
+Navigasyon açıkken haritanın sağında kırmızı bir SOS düğmesi duruyor. Bir saniyeden biraz uzun basılı tutunca acil durum ekranı açılıyor. Kısa dokunuşta yalnız “SOS için basılı tut” yazısı çıkıyor, bu yüzden eldivenle kazara açılması zor. Navigasyon kapalıyken aynı ekranı Ayarlar → Güvenlik’ten açıyorsun. AI CoRider açıksa (Pro) “kaza yaptım” demen de yetiyor.
+
+Ekranda önce ne olduğunu seçiyorsun: kaza yaptım, yolda kaldım ya da başka bir acil durum. Altında telefonda okuyacağın bilgiler büyük yazıyla duruyor: adresin, koordinatın, yazdıysan kan grubun ve alerjin. Sonraki iki düğmeden biri kişilerine konumunla mesaj hazırlıyor, öteki bulunduğun ülkenin acil numarasını arıyor. İkisi de sen basmadan çalışmıyor.
+
+Grupla sürüyorsan SOS önce beş saniye geri sayıyor. İptal etmezsen adın ve konumun gruptaki herkesin ekranında görünüyor. Aynı ekrandan acil kişilerine de haber verebiliyorsun.
+
+## “İyi misin?” sorusu ne zaman geliyor
+
+Bu soru ücretsiz ve ilk kurulumda açık geliyor. Navigasyon sürerken üç durumda soruyor:
+
+- Ani duruş. En az 25 km/sa hızla giderken birkaç saniyede durup bir dakika kıpırdamadıysan ekran kırmızıya dönüyor, telefon titriyor ve soru sesli okunuyor. Ardından iki dakikalık geri sayım başlıyor.
+
+- Geç varış. Motoseyir yola çıkarken bir en geç varış saati hesaplıyor: kalan süre, bu sürenin dörtte biri ve üstüne 20 dakika. İki saatlik yolda iki saat elli dakika ediyor. Bu saat geçtiği hâlde varmadıysan soru bildirim olarak geliyor.
+
+- Uzun duruş. Varış noktasından uzakta on dakika kıpırdamadıysan soru yine bildirimle geliyor.
+
+İyiyim’e dokunduğunda ya da yola devam ettiğinde soru kapanıyor. Trafikte yavaş da olsa ilerliyorsan en geç varış saati ileri kayıyor.
+
+Telefon burada GPS hızına bakıyor, çarpmanın şiddetini ölçmüyor. Sert bir frenden sonra kenara çekip beklediğinde soru boşuna da gelebilir.
+
+## Cevap vermezsen WhatsApp mesajı ne zaman gidiyor
+
+WhatsApp bildirimini açtıysan ve soru cevapsız kaldıysa mesaj, onay veren kişilerine gidiyor. Ne kadar süre geçeceği duruma bağlı:
+
+- Ani duruşta yaklaşık beş dakika: bir dakika bekleme, iki dakika geri sayım, son uyarıdan sonra iki dakika daha.
+
+- Geç varışta sorudan yaklaşık yedi dakika sonra: beş dakika cevap bekliyor, son bir uyarı veriyor ve iki dakika sonra gönderiyor.
+
+- Telefonun sustuysa en geç varış saatinden 15 dakika sonra: şarjı bitmiş, kırılmış ya da çekmeyen bir telefon cevap gönderemeyeceği için mesajı sunucu kendiliğinden gönderiyor.
+
+Aniden durduğunda kişine giden mesaj şöyle (ad ve bağlantı örnek):
+
+“Motoseyir güvenlik uyarısı: Deniz yolda aniden durdu ve uygulamanın sorularına cevap vermiyor. Son bilinen konumu: [harita bağlantısı] (3 dk önce). Önce onu ara. Ulaşamazsan 112 numarasını ara.”
+
+Geç varışta “yolda aniden durdu” yerine “varış saatini geçti” yazıyor. Parantez içindeki süre, konumun kaç dakika önce alındığını gösteriyor. Mesaj gittikten sonra İyiyim’e dokunursan kişilerine iyi olduğunu, varış noktasına ulaşırsan vardığını söyleyen ikinci bir mesaj gidiyor.
+
+Motoseyir 112’yi kendiliğinden aramıyor. Aramayı sen ya da mesajı alan kişi yapıyor.
+
+## Kişilerin nasıl onay veriyor
+
+WhatsApp mesajı yalnız kabul eden kişiye gidiyor. Kişini listeye eklemen yetmiyor, onun da bir kez onaylaması gerekiyor:
+
+- Ayarlar → Güvenlik’te acil kişilerini ekliyorsun.
+
+- “Cevap vermezsem kişilerime WhatsApp’tan haber ver” anahtarını açıp mesajda görünecek adını yazıyorsun.
+
+- Kişinin yanındaki Davet et’e dokunuyorsun. Davet senin WhatsApp hesabından gidiyor.
+
+- Kişin bağlantıya dokunup hazır gelen kodlu mesajı gönderiyor, karşılığında kısa bir onay yazısı alıyor.
+
+- Listede adının altında Onayladı yazıyor. Onayı bekleniyor yazdığı sürece o kişiye uyarı gitmiyor.
+
+Kişin vazgeçerse aynı sohbete DUR yazıyor ve uyarılar kesiliyor. Cevaplanmayan davet 30 gün sonra siliniyor, o zaman yeniden göndermen gerekiyor.
+
+Navigasyon sürerken sunucumuzda mesajda görünecek adın, onay veren kişilerinin telefon numaraları, en geç varış saatin ve son konumun duruyor. Konum geçmişi tutulmuyor; navigasyon bitince kayıt siliniyor. Ayrıntılar gizlilik politikasında.
+
+## Hangi durumda işe yaramıyor
+
+Bu özelliğe ne kadar güveneceğini bilmen için çalışmadığı durumları da yazıyoruz:
+
+- Navigasyon kapalıysa soru da gelmiyor, mesaj da gitmiyor. Yalnız sürüş kaydının açık olması yetmiyor.
+
+- Durduğun yerde telefonun çekmiyorsa uyarı, telefon yeniden internete bağlanınca çıkıyor. Telefon kırıldıysa ya da hiç bağlanamıyorsa kişilerin en geç varış saatinden 15 dakika sonra haber alıyor; uzun bir yolun başındaysan bu saatler sürebiliyor.
+
+- Navigasyonu internet olmayan bir yerde başlattıysan ve yol boyunca hiç çekmediyse sunucu yolda olduğunu bilmiyor, mesaj gitmiyor.
+
+- Uzun duruş sorusu cevapsız kalırsa telefonun yeniden hatırlatıyor ama kişilerine mesaj gitmiyor.
+
+- Kişinin telefonu kapalıysa mesaj telefon açılınca ulaşıyor. On iki saat içinde ulaşmazsa iptal oluyor.
+
+- Bir günde en çok üç olay için mesaj gidiyor.
+
+- Mesajlar şimdilik Türkçe ya da İngilizce.
+
+Yanında biri varsa WhatsApp mesajını beklemesin, 112’yi hemen arasın.
+
+## iPhone’un kaza algılaması motosikleti kapsıyor mu
+
+Apple, iPhone 14 ve sonrasındaki Trafik Kazası Algılama’yı sedan, minivan, SUV, kamyonet ve diğer binek arabaların karıştığı ciddi kazalar için tasarladığını yazıyor. Motosiklet bu açıklamada geçmiyor. Özelliği kapatma, yalnız motorda ona güvenerek plan yapma.
+
+Telefonunun acil arama kısayolu ise araçtan bağımsız çalışıyor, Motoseyir açık olmasa da işine yarıyor:
+
+- iPhone: yan düğmeyle ses düğmelerinden birini birlikte basılı tutup geri sayımı beklediğinde acil servisi arıyor. Arama bitince, vazgeçmediysen, telefonunda kayıtlı acil durum kişilerine konumunla mesaj gönderiyor.
+
+- Android 12 ve sonrası: Ayarlar → Güvenlik ve acil durum → Acil Yardım’dan kuruluyor. Uçak modunda ve Pil Tasarrufu açıkken çalışmıyor.
+
+- Hayat 112 Acil: Türkiye’deki 112 merkezlerinin kendi uygulaması; ihbarı konumunla birlikte doğrudan merkeze iletiyor.
+
+## 112’yi ararken ne söylemen gerekiyor
+
+Sağlık Bakanlığı’na bağlı Burdur İl Ambulans Servisi’nin önerdiği sıra şöyle: önce il, ilçe ve semt, sonra adres ve yakındaki bilinen bir yer. Olayı ve yaralı sayısını, hangi numaradan aradığını da söylüyorsun; geri arayabilecekleri için hattı meşgul etmemen gerekiyor.
+
+Bölünmüş yoldaysan hangi istikamette olduğunu da mutlaka belirtmen isteniyor, örneğin “Burdur–Isparta yolunun Isparta istikameti”. Motoseyir’in acil ekranı adresi ve koordinatı yazıyor, gittiğin yönü sen ekliyorsun.
+
+## Acil kişilerini yola çıkmadan ekle
+
+Ayarlar → Güvenlik’te rehberinden en çok dört kişi seçiyorsun. Kan grubunu ve alerjini de yazarsan acil ekranında ve kaza mesajında görünüyor. SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, WhatsApp bildirimi Pro’da.
+
+Listeni kurduktan sonra aynı ekrandan bir deneme mesajı gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.
+
+App Store’da İndirGoogle Play’den Alın
+
+## Sık sorulanlar
+
+### Motoseyir kaza yaptığımı nereden biliyor?
+
+Kesin olarak bilmiyor. Navigasyon açıkken GPS hızına bakıyor; hızla giderken birkaç saniyede durup bir dakika kıpırdamazsan “İyi misin?” diye soruyor. Cevap gelmezse ve WhatsApp bildirimi açıksa kişilerine haber gidiyor.
+
+### Kişimin Motoseyir’i kurması gerekiyor mu?
+
+Gerekmiyor. WhatsApp kullanması ve davetindeki hazır mesajı bir kez göndermesi yetiyor.
+
+### WhatsApp kullanmayan birine nasıl haber gidiyor?
+
+SOS’la. Acil kişilerine giden mesaj SMS olduğu için karşı tarafta WhatsApp ya da internet gerekmiyor. Yalnız Gönder’e senin basman gerekiyor.
+
+### Uyarı yanlışlıkla giderse ne yapmalıyım?
+
+Uygulamada İyiyim’e dokun. Mesajı alan kişilere iyi olduğunu yazan ikinci bir mesaj gidiyor. Yine de arayıp haber vermen iyi olur.
+
+### “İyi misin?” sorusunu kapatabilir miyim?
+
+Ayarlar → Güvenlik’ten kapatıyorsun. WhatsApp bildirimi bu soruya bağlı olduğu için onunla birlikte duruyor. SOS düğmesi çalışmaya devam ediyor.
+
+## Diğer rehberler
+
+- Motosiklet navigasyon uygulamaları karşılaştırma: beş uygulama, puanlı ve fiyatlı
+
+- Motor turu nasıl planlanır?
+
+- Türkiye’nin motosiklet rotaları, bölge bölge
+
+- Köy yoluyla motosiklet rotası nasıl çıkarılır?
+
+- Türkiye’nin dağ geçitleri: motosikletle yedi geçit
+
+- Alp geçitleri motosikletle: rakım, sezon ve geçiş ücreti
+
+- Karadeniz motosiklet rotası: Ayder’den Kop’a
+
+- İstanbul çevresinde motosiklet rotaları: Şile’den Yedigöller’e
+
+Bütün rehberler →
+
+Kendi turunu çiz: motosiklet rota oluşturucu →
+
+Dağ geçitleri sayılarla
+
+## Kaynaklar
+
+112 çağrısı ve telefonların kendi acil durum özellikleri aşağıdaki sayfalardan alındı (25 Aralık 2026’da bakıldı). Motoseyir’e ait süreler uygulamanın bugünkü sürümünden.
+
+- Burdur İl Ambulans Servisi, T.C. Sağlık Bakanlığı: 112 arandığında yapılması gerekenler
+
+- T.C. İçişleri Bakanlığı, 112 Genel Müdürlüğü: Hayat 112 Acil mobil uygulaması
+
+- Apple Destek: iPhone ve Apple Watch’ta Trafik Kazası Algılama
+
+- Apple, iPhone Kullanma Kılavuzu: SOS ile acil servise ulaşma
+
+- Google Yardım: Android telefonda Acil Yardım
 
 
 ================================================================================

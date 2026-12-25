@@ -50,8 +50,8 @@ YIL = "2026"
 # Rehber/araç/tanıtım sayfalarında tarih kendi içerik dosyasındaki `guncelleme` alanında; aşağıdakiler elle tutulan sayfalar.
 # Bir sayfanın METNİ gerçekten değişince ilgili satırı o günün tarihine çek.
 STATIK_GUNCELLEME = {
-    "index.html": "2026-12-25",         # 25 Ara: Güvenlik bölümü (SOS, "İyi misin?"), 1.3.1–1.5.0 sürüm notları
-    "ozellikler.html": "2026-12-25",    # 25 Ara: Güvenlik kümesi (SOS, acil kişiler, ani duruş, varış, grupta SOS)
+    "index.html": "2026-12-29",         # 29 Ara: gizlilik özetinde WhatsApp uyarısı; 25 Ara: Güvenlik bölümü, 1.3.1–1.5.0 sürüm notları
+    "ozellikler.html": "2026-12-29",    # 29 Ara: Güvenlik kümesinde WhatsApp uyarısı (Pro); 25 Ara: SOS, acil kişiler, ani duruş
     "nasil-yapilir.html": "2026-11-22",  # 22 Kas: abo4 — Pro'yla 5 dk CoRider tadımı
     "corider.html": "2026-11-22",        # 22 Kas: Pro'da 5 dk tadım, sonrası paket (1.2.2'den beri)
 }
@@ -1489,6 +1489,12 @@ def r_liste(ogeler: list, sirali: bool = False) -> str:
     return f"<{etiket}>" + "".join(f"<li>{o}</li>" for o in ogeler) + f"</{etiket}>"
 
 
+# Az sütunlu kısa tablo ("dar": true) telefonda yana kaydırmadan sığar. Kural style.css'te DEĞİL, yalnız o yazının <head>'inde:
+# geçit sayfaları style.css'in özetini (?v=) taşıyor, ona dokunmak 3000'den çok sayfayı değiştirir.
+TABLO_DAR_CSS = ("\n<style>.rehber-tablo-dar table{min-width:0}@media (max-width:40rem){.rehber-tablo-dar table{font-size:.86rem}"
+                 ".rehber-tablo-dar th,.rehber-tablo-dar td{padding:.55rem}.rehber-tablo-dar caption{padding:.8rem .55rem .2rem}}</style>")
+
+
 def r_tablo(t: dict, ui: dict) -> str:
     bas = "".join(f'<th scope="col">{h}</th>' for h in t["baslik"])
     govde = ""
@@ -1496,7 +1502,8 @@ def r_tablo(t: dict, ui: dict) -> str:
         govde += f'<tr><th scope="row">{satir[0]}</th>' + "".join(f"<td>{h}</td>" for h in satir[1:]) + "</tr>"
     cap = t.get("baslik_metni", "")
     etiket = _html.escape(duz(cap) or ui["tablo_etiket"], quote=True)
-    cikti = (f'<div class="rehber-tablo" role="region" aria-label="{etiket}" tabindex="0"><table>'
+    dar = " rehber-tablo-dar" if t.get("dar") else ""
+    cikti = (f'<div class="rehber-tablo{dar}" role="region" aria-label="{etiket}" tabindex="0"><table>'
              + (f"<caption>{cap}</caption>" if cap else "") + f"<thead><tr>{bas}</tr></thead><tbody>{govde}</tbody></table></div>")
     if t.get("not"):
         cikti += f'<p class="kucuk">{t["not"]}</p>'
@@ -1868,7 +1875,7 @@ def r_makale_govde(kod: str, grup: str, v: dict, ui: dict, metin: dict) -> str:
                      + '</section>')
     kaynak_liste = "".join(f'<li><a href="{k["url"]}" rel="noopener">{k["ad"]}</a></li>' for k in v["kaynaklar"])
     parca.append(f'<section id="kaynaklar" class="rehber-bolum rehber-kaynaklar"><h2>{ui["kaynaklar"]}</h2>'
-                 f'<p class="kucuk">{ui["kaynaklar_not"]}</p><ul>{kaynak_liste}</ul></section>')
+                 f'<p class="kucuk">{v.get("kaynaklar_not") or ui["kaynaklar_not"]}</p><ul>{kaynak_liste}</ul></section>')
     parca.append("</div></div></section>")
     return "\n".join(parca)
 
@@ -2032,7 +2039,8 @@ def rehber_yaz() -> int:
             "aciklama_nitelik": _html.escape(aciklama, quote=True), "kanonik": url,
             "alternatifler": rehber_alternatifler(grup),
             "seo_head": rehber_seo_head(v, baslik_tam, aciklama, url, d["og"], grup != "hub"),
-            "json_ld": rehber_json_ld(kod, grup, v, ui, metin, baslik_tam, aciklama, url),
+            "json_ld": rehber_json_ld(kod, grup, v, ui, metin, baslik_tam, aciklama, url)
+                       + (TABLO_DAR_CSS if "rehber-tablo-dar" in govde else ""),
             "dil_secici": dil_secici(kod, "", metin, rehber_dil_yolu(grup)),
             "dil_altbilgi": dil_altbilgi(kod, "", rehber_dil_yolu(grup)),
             "store": rehber_magaza(kod, v), "gizlilik_url": gizlilik_url(kod),

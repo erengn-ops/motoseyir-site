@@ -273,6 +273,9 @@
   "oz33_etiket": "După un accident",
   "oz33_h3": "Pas cu pas după un accident",
   "oz33_p": "Dacă alegi „I’ve had a crash”, în josul ecranului ai o listă cu șase pași, printre care un loc sigur, apelul la numărul de urgență, pozele, schimbul de date și anunțarea asigurării. Bifezi ce ai făcut.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "Mesaj pe WhatsApp dacă nu răspunzi",
+  "oz34_p": "Dacă nu răspunzi la „Are you OK?”, Motoseyir trimite pe WhatsApp ultima ta locație cunoscută contactelor alese de tine. După o oprire bruscă durează cam cinci minute. După ce trece ora limită de sosire, mesajul pleacă chiar dacă telefonul tău e închis. Contactele acceptă mai întâi o invitație și pot scrie STOP oricând. Dacă apoi atingi „I’m OK”, primesc un al doilea mesaj. Numerele contactelor care au acceptat și ultima ta locație rămân pe serverul nostru până la finalul navigației. Funcționează doar în timpul navigației și nu sună niciodată la numărul de urgență. Mesajul este în engleză.",
   "oz28_alt": "Ecranul de urgență: ce s-a întâmplat, adresa, coordonatele și grupa de sânge, butoane pentru mesaj și apel",
   "oz30_alt": "Întrebarea „Are you OK?” pe ecran roșu, numărătoare inversă de două minute, butoanele „I’m OK” și „Get help”",
 

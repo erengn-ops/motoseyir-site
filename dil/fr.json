@@ -273,6 +273,9 @@
   "oz33_etiket": "Après un accident",
   "oz33_h3": "Étape par étape après un accident",
   "oz33_p": "Quand tu choisis « J’ai eu un accident », une liste de six étapes t’attend en bas de l’écran. On y trouve par exemple la mise en sécurité, l’appel au numéro d’urgence, les photos, l’échange des coordonnées et l’assurance. Tu coches au fur et à mesure.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "Message WhatsApp si tu ne réponds pas",
+  "oz34_p": "Si tu ne réponds pas à « Tout va bien ? », Motoseyir envoie sur WhatsApp ta dernière position connue aux contacts que tu as choisis. Après un arrêt brutal, il faut compter environ cinq minutes. Une fois ton heure d’arrivée limite dépassée, le message part même si ton téléphone est éteint. Tes contacts acceptent d’abord une invitation et peuvent écrire STOP à tout moment. Si tu touches « Ça va » ensuite, ils reçoivent un second message. Les numéros des contacts qui ont accepté et ta dernière position restent sur notre serveur jusqu’à la fin de la navigation. Cela ne marche que pendant la navigation, et l’appli n’appelle jamais les secours toute seule. Le message est en anglais.",
   "oz28_alt": "Écran d’urgence : ce qui s’est passé, adresse, coordonnées et groupe sanguin, boutons message et appel",
   "oz30_alt": "Question « Tout va bien ? » en plein écran rouge, compte à rebours de deux minutes, boutons pour répondre ou demander de l’aide",
 

@@ -273,6 +273,9 @@
   "oz33_etiket": "Baleset után",
   "oz33_h3": "Lépésről lépésre baleset után",
   "oz33_p": "Ha az „I’ve had a crash” lehetőséget választod, a képernyő alján hatlépéses lista vár. Szerepel benne többek között a biztonságos hely, a segélyhívás, a fotók, az adatcsere és a biztosító értesítése. Ami kész, azt kipipálod.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "WhatsApp-üzenet, ha nem válaszolsz",
+  "oz34_p": "Ha nem válaszolsz az „Are you OK?” kérdésre, a Motoseyir WhatsAppon elküldi az utolsó ismert helyzeted a kiválasztott kontaktjaidnak. Hirtelen megállás után ez körülbelül öt perc. Ha a legkésőbbi érkezési idő elmúlt, az üzenet kikapcsolt telefon mellett is elmegy. A kontaktjaid előbb elfogadnak egy meghívót, és bármikor írhatják, hogy STOP. Ha később az „I’m OK” gombra koppintasz, második üzenetet kapnak. Az elfogadó kontaktok száma és az utolsó helyzeted a navigáció végéig a szerverünkön marad. Csak navigálás közben működik, és sosem hívja a segélyhívót. Az üzenet angol nyelvű.",
   "oz28_alt": "Vészhelyzeti képernyő: mi történt, cím, koordináták és vércsoport, üzenet és hívás gomb",
   "oz30_alt": "Piros, teljes képernyős „Are you OK?” kérdés kétperces visszaszámlálással, „I’m OK” és „Get help” gombbal",
 

@@ -273,6 +273,9 @@
   "oz33_etiket": "Nach einem Unfall",
   "oz33_h3": "Schritt für Schritt nach einem Unfall",
   "oz33_p": "Wählst du „Ich hatte einen Unfall“, steht unten auf dem Bildschirm eine Liste mit sechs Schritten. Dazu gehören ein sicherer Platz, der Notruf, Fotos, der Austausch der Daten und die Meldung an die Versicherung. Erledigtes hakst du ab.",
+  "oz34_etiket": "WhatsApp · Pro",
+  "oz34_h3": "WhatsApp-Nachricht, wenn du nicht antwortest",
+  "oz34_p": "Antwortest du nicht auf „Alles in Ordnung?“, schickt Motoseyir den Kontakten, die du ausgewählt hast, per WhatsApp deinen letzten bekannten Standort. Nach einem plötzlichen Halt dauert das etwa fünf Minuten. Ist deine späteste Ankunftszeit vorbei, geht die Nachricht auch bei ausgeschaltetem Telefon raus. Deine Kontakte nehmen vorher eine Einladung an und können jederzeit STOP schreiben. Tippst du danach auf „Alles gut“, bekommen sie eine zweite Nachricht. Die Nummern der Kontakte, die zugestimmt haben, und dein letzter Standort liegen bis zum Ende der Navigation auf unserem Server. Das funktioniert nur bei laufender Navigation. Den Notruf wählt die App nie von selbst. Die Nachricht ist auf Englisch.",
   "oz28_alt": "Notfallbildschirm: was passiert ist, Adresse, Koordinaten und Blutgruppe, Tasten für Nachricht und Anruf",
   "oz30_alt": "Rote Vollbildfrage „Alles in Ordnung?“ mit zwei Minuten Countdown und Tasten zum Antworten oder Hilfeholen",
 
