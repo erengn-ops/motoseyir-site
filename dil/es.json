@@ -133,6 +133,7 @@
   "g4": "Para evitar abusos de la prueba y de las campañas, a nuestro servidor llega un resumen de identidad anónimo e irreversible de tu dispositivo; ese resumen no te identifica.",
   "g5": "Si activas las salidas en grupo, tu última ubicación solo se comparte mientras la navegación o la grabación está en marcha. Si activas el interruptor de la tarjeta del grupo, se comparte hasta que lo apagues (24 horas como máximo). En los dos casos se borra al terminar. El audio del intercomunicador no se graba: solo llega a quien está en la sala en ese momento.",
   "g6": "Sin publicidad; no se comparten datos con ninguna red publicitaria.",
+  "g7": "Si activas el aviso por WhatsApp, el nombre que aparece en el mensaje, los números de los contactos que aceptaron y tu última ubicación se guardan en nuestro servidor hasta que termina la navegación.",
   "gizlilik_baglanti": "Leer la política de privacidad completa (en turco) →",
 
   "yeni_eyebrow": "Notas de versión",

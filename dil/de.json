@@ -133,6 +133,7 @@
   "g4": "Damit Test- und Aktionszeiträume nicht missbraucht werden, geht ein nicht umkehrbarer, anonymer Identitäts-Hash deines Geräts an unseren Server; dieser Hash identifiziert dich nicht.",
   "g5": "Schaltest du die Gruppenfahrt ein, wird dein letzter Standort nur geteilt, solange Navigation oder Aufzeichnung läuft. Schaltest du den Schalter auf der Gruppenkarte ein, wird er geteilt, bis du ihn ausschaltest (höchstens 24 Stunden). In beiden Fällen wird er danach gelöscht. Intercom-Ton wird nicht aufgezeichnet, sondern nur an die im Raum Anwesenden weitergegeben.",
   "g6": "Keine Werbung; mit keinem Werbenetzwerk werden Daten geteilt.",
+  "g7": "Schaltest du die WhatsApp-Nachricht ein, liegen der Name für die Nachricht, die Nummern der Kontakte, die zugestimmt haben, und dein letzter Standort bis zum Ende der Navigation auf unserem Server.",
   "gizlilik_baglanti": "Vollständige Datenschutzerklärung online lesen →",
 
   "yeni_eyebrow": "Versionshinweise",

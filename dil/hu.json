@@ -133,6 +133,7 @@
   "g4": "Hogy a próbaidőt és a kampányokat ne lehessen visszaélésre használni, a készülékedről visszafordíthatatlan, anonim azonosítólenyomat kerül a szerverünkre; ez a lenyomat nem azonosít téged.",
   "g5": "Ha bekapcsolod a csoportos menetet, az utolsó helyzeted csak addig oszlik meg, amíg a navigáció vagy a rögzítés fut. Ha bekapcsolod a kapcsolót a csoport kártyáján, addig oszlik meg, amíg ki nem kapcsolod (legfeljebb 24 óráig). Utána mindkét esetben törlődik. Az intercom hangja soha nem kerül rögzítésre, csak azokhoz megy, akik éppen a szobában vannak.",
   "g6": "Nincs reklám; egyetlen reklámhálózattal sem osztunk meg adatot.",
+  "g7": "Ha bekapcsolod a WhatsApp-üzenetet, az üzenetben szereplő név, az elfogadó kontaktok száma és az utolsó helyzeted a navigáció végéig a szerverünkön marad.",
   "gizlilik_baglanti": "A teljes adatvédelmi tájékoztató elolvasása (törökül) →",
 
   "yeni_eyebrow": "Verziójegyzetek",

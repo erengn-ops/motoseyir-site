@@ -133,6 +133,7 @@
   "g4": "Aby sa nedalo zneužívať skúšobné obdobie a kampane, ide na náš server nezvratný anonymný odtlačok identity tvojho zariadenia; ten odtlačok ťa neidentifikuje.",
   "g5": "Keď zapneš jazdu v skupine, tvoja posledná poloha sa zdieľa len počas navigácie alebo záznamu jazdy. Keď zapneš prepínač na karte skupiny, zdieľa sa, kým ho nevypneš (najviac 24 hodín). V oboch prípadoch sa potom zmaže. Zvuk z intercomu sa nikdy nenahráva, ide len k tým, ktorí sú v tej chvíli v miestnosti.",
   "g6": "Žiadne reklamy; žiadne údaje sa nezdieľajú s reklamnými sieťami.",
+  "g7": "Keď si zapneš správu na WhatsApp, meno uvedené v správe, čísla kontaktov, ktoré súhlasili, a tvoja posledná poloha zostávajú na našom serveri do konca navigácie.",
   "gizlilik_baglanti": "Prečítať celé zásady ochrany súkromia (v turečtine) →",
 
   "yeni_eyebrow": "Poznámky k verzii",

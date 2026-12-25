@@ -133,6 +133,7 @@
   "g4": "Ca să nu se abuzeze de perioada de probă și de campanii, la serverul nostru ajunge o amprentă anonimă și ireversibilă a dispozitivului tău; acea amprentă nu te identifică.",
   "g5": "Dacă pornești mersul în grup, ultima ta locație se împarte doar cât timp merge navigația sau înregistrarea. Dacă pornești comutatorul de pe cardul grupului, se împarte până când îl oprești (cel mult 24 de ore). În ambele cazuri se șterge la final. Sunetul interfonului nu se înregistrează niciodată, merge doar la cei prezenți în cameră.",
   "g6": "Fără reclame; nu se împart date cu nicio rețea de publicitate.",
+  "g7": "Dacă activezi mesajul pe WhatsApp, numele afișat în mesaj, numerele contactelor care au acceptat și ultima ta locație rămân pe serverul nostru până la finalul navigației.",
   "gizlilik_baglanti": "Citește politica de confidențialitate completă (în turcă) →",
 
   "yeni_eyebrow": "Note de versiune",

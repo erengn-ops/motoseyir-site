@@ -952,6 +952,8 @@ You do not have to give a name, an email address or a phone number to use Motose
 
 - If you turn on group riding, your last location is shared only while navigation or ride recording is running. If you turn on the switch on the group card, it’s shared until you turn it off (24 hours at most). Either way it’s deleted when sharing ends. Intercom audio is never recorded, only passed to whoever is in the room at that moment.
 
+- If you turn on the WhatsApp alert, the name shown in the message, the numbers of the contacts who accepted and your last location stay on our server until navigation ends.
+
 - No ads; no data is shared with any advertising network.
 
 Read the privacy summary in English →
@@ -3362,6 +3364,8 @@ Motoseyir’i kullanmak için ad, e-posta ya da telefon vermen gerekmez. Aşağ�
 - Deneme ve kampanya haklarının kötüye kullanılmasını önlemek için cihazının geri döndürülemez, anonim bir kimlik özeti sunucumuza gönderilir; bu özet seni tanımlamaz.
 
 - Grup sürüşünü açtığında son konumun yalnız navigasyon ya da kayıt sürerken paylaşılır. Grup kartındaki anahtarı açarsan sen kapatana kadar (en çok 24 saat) paylaşılır. İkisinde de paylaşım bitince silinir. İnterkomda ses kaydedilmez, yalnız o an odadakilere aktarılır.
+
+- WhatsApp bildirimini açarsan mesajda görünecek adın, onaylayan kişilerinin numarası ve son konumun navigasyon bitene kadar sunucumuzda durur.
 
 - Reklam yok; hiçbir reklam ağıyla veri paylaşılmaz.
 

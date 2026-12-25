@@ -133,6 +133,7 @@
   "g4": "Aby zapobiec nadużywaniu okresu próbnego i promocji, na nasz serwer trafia nieodwracalny, anonimowy skrót tożsamości urządzenia; ten skrót Cię nie identyfikuje.",
   "g5": "Gdy włączysz jazdę w grupie, Twoja ostatnia lokalizacja jest udostępniana tylko wtedy, gdy działa nawigacja lub nagrywanie trasy. Jeśli włączysz przełącznik na karcie grupy, jest udostępniana, dopóki go nie wyłączysz (najwyżej 24 godziny). W obu przypadkach potem zostaje usunięta. Dźwięk z interkomu nie jest nagrywany, idzie tylko do osób obecnych w pokoju.",
   "g6": "Bez reklam; żadne dane nie są udostępniane sieciom reklamowym.",
+  "g7": "Jeśli włączysz wiadomość na WhatsAppie, imię widoczne w wiadomości, numery kontaktów, które przyjęły zaproszenie, i Twoja ostatnia lokalizacja są na naszym serwerze do końca nawigacji.",
   "gizlilik_baglanti": "Przeczytaj pełną politykę prywatności (po turecku) →",
 
   "yeni_eyebrow": "Historia wersji",

@@ -133,6 +133,7 @@
   "g4": "Pour empêcher l’abus des périodes d’essai et des campagnes, une empreinte d’identité anonyme et irréversible de ton appareil est envoyée à notre serveur ; cette empreinte ne t’identifie pas.",
   "g5": "Si tu actives la sortie en groupe, ta dernière position n’est partagée que pendant la navigation ou l’enregistrement. Si tu actives l’interrupteur sur la fiche du groupe, elle est partagée jusqu’à ce que tu le désactives (24 heures au maximum). Dans les deux cas, elle est ensuite supprimée. Le son de l’intercom n’est jamais enregistré, il est seulement transmis aux personnes présentes.",
   "g6": "Aucune publicité ; aucune donnée n’est partagée avec un réseau publicitaire.",
+  "g7": "Si tu actives le message WhatsApp, le nom affiché dans le message, les numéros des contacts qui ont accepté et ta dernière position restent sur notre serveur jusqu’à la fin de la navigation.",
   "gizlilik_baglanti": "Lire la politique de confidentialité complète (en turc) →",
 
   "yeni_eyebrow": "Notes de version",
