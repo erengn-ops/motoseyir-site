@@ -153,6 +153,87 @@
  "yeni_onceki": "Starije verzije",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "prosinac 2026.",
+   "maddeler": [
+    "Sigurnost: uvod sada prikazuje gumb SOS i pitanje „Jesi li dobro?” nakon naglog zaustavljanja. Kontakte za hitne slučajeve dodaj u Postavke › Sigurnost.",
+    "Brzina: aplikacija se brže otvara, a duge rute su prije gotove.",
+    "Generiranje ture: tura koja većinom vodi makadamom više nije prvi prijedlog.",
+    "Pretraga adresa: upiši ulicu i kućni broj, a točna adresa češće je na vrhu.",
+    "Ispravljeno: brisanje podataka s telefona sada uklanja i kontakte za hitne slučajeve i zdravstvene podatke."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "prosinac 2026.",
+   "maddeler": [
+    "Karta: pri udaljavanju više nema praznih sivih polja, a pregled rute ispunjava zaslon.",
+    "Pretraga: pronađi planinske prijevoje i bez signala ili upiši koordinate. Više od 460 novih prijevoja u Europi.",
+    "Ispravljeno: ako se aplikacija zatvori na putu, navigacija se nakon ponovnog otvaranja nastavlja gdje je stala. Ako tijekom vožnje promijeniš grupu, nova grupa te vidi, a poruke u klupskom chatu više se ne gube.",
+    "Baterija: dok je zaslon ugašen, karta radi manje."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "prosinac 2026.",
+   "maddeler": [
+    "Grupne vožnje: grupa te vidi i bez navigacije. Na kartici grupe uključi slanje lokacije tijekom vožnje. Radi i s ugašenim zaslonom, a lokacija se briše kad ga isključiš. Ako se ne šalje, na kartici piše zašto.",
+    "Sigurnost: ako tijekom navigacije naglo staneš i minutu se ne pomakneš, telefon te naglas pita jesi li dobro."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "prosinac 2026.",
+   "maddeler": [
+    "Sigurnost: dodaj kontakte za hitne slučajeve u Postavke › Sigurnost. Drži SOS i otvara se SMS s tvojom lokacijom spreman za slanje, uz adresu koju daješ na 112. Ako znatno kasniš u odnosu na vrijeme dolaska ili dugo stojiš na osamljenom mjestu, telefon te pita jesi li dobro.",
+    "Grupna vožnja: zadrži SOS i cijela grupa odmah vidi da trebaš pomoć i gdje si. Brze poruke sada su na jednom zaslonu, a linija grupe pokazuje koliko tko zaostaje.",
+    "Klubovi: stalno mjesto za tvoj klub ili motorističku ekipu. Obavijesti, chat, fotografije te planirane vožnje i vožnje uživo na jednoj stranici. Pridruži se klubovima u svom gradu ili osnuj vlastiti.",
+    "Karta: okolica tvoje lokacije učitava se unaprijed pa karta prati svako približavanje i udaljavanje."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "prosinac 2026.",
+   "maddeler": [
+    "Ispravci: glazba se utiša dok Motoseyir govori i vraća se na uobičajenu glasnoću čim završi. Pretraga adrese sada i kućni broj pronalazi češće."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "studeni 2026.",
+   "maddeler": [
+    "Kad kućnog broja nema na karti, pretraga adrese sada pokazuje približno mjesto prema susjednim brojevima u istoj ulici, a uz rezultat ulice piše da broj nedostaje.",
+    "Nova legendarna cesta u Europi: Leqet e Hotit u Albaniji.",
+    "Preglednije kartice u Communityju.",
+    "Sitni popravci."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "studeni 2026.",
+   "maddeler": [
+    "Kad se u Community pojavi nešto novo, pokraj kartice se pokaže točkica koja nestane čim pogledaš.",
+    "Objave motorista o putovanjima, događajima i vijestima sada su u Feedu. U „From us” su samo objave Motoseyira.",
+    "Manji popravci."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "studeni 2026.",
+   "maddeler": [
+    "Tri opcije glasovnog navođenja: Detaljno, Normalno i Tiho. U opciji Detaljno izlazi i skretanja ponavljaju se još jednom na 250 m. Kad završi telefonski poziv, sljedeća uputa izgovara se odmah.",
+    "Bolja ruta tijekom vožnje: ako je pred tobom nesreća ili zatvorena cesta ili se pojavi izrazito brži put, Motoseyir te pita naglas. Dovoljno je odgovoriti glasom.",
+    "Zavojite ceste: pod „Sporedne ceste\" sada postoje razine Opušteno, Zavojito i Vrlo zavojito.",
+    "Dijeljenje iz Google karata: otvori mjesto u Google kartama, dodirni Podijeli › Motoseyir i mjesto se otvara izravno u Motoseyiru.",
+    "Na izlazima s autoceste i na račvanjima zaslon prikazuje smjer napisan na putokazu umjesto naziva raskrižja.",
+    "Upozorenja na cesti u Turskoj: jednim dodirom prijavi nesreću, ulje, rupu ili radove na cesti, a upozorenja na ruti vidjet ćeš i čuti.",
+    "Vrijeme duž rute, izravno na karti: male kartice pokazuju vrijeme, temperaturu i kada ćeš stići. Kartice s očekivanom kišom su plave.",
+    "Prozirna ruta u prometu: kad je uključen sloj prometa, ruta postaje prozirna pa se vidi promet na njoj.",
+    "Polazište dugim pritiskom: dugo pritisni mjesto na karti da ga postaviš kao polazište.",
+    "Ispravci: nakon prelaska na alternativnu rutu stara linija rute više ne ostaje na karti."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "studeni 2026.",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Voditelj na karti označi mjesto okupljanja, a po želji i vrijeme. Točka se vidi na svačijoj karti, a „Go” složi rutu.",
  "a5_9_t": "Brza upozorenja grupi",
  "a5_9_d": "Tijekom grupne vožnje tipke „I’m behind”, „Break”, „Hazard” i „Fuel” šalju upozorenje grupi, vidljivo 10 minuta. Ništa se ne šalje dok ne dodirneš.",
+ "kg_ad": "Sigurnost",
+ "kg_h2": "Nakon nesreće <i>tvoja je lokacija spremna za slanje.</i>",
+ "kg_p": "Ako tijekom navigacije naglo staneš i minutu se ne pomakneš, telefon pita „Are you OK?”. Drži SOS i tvoja je adresa spremna, za 112 i za tvoje kontakte. Oboje je besplatno.",
+ "kg_alt": "Pitanje „Are you OK?” preko cijelog zaslona s odbrojavanjem, nakon naglog zaustavljanja",
+ "kg_a_t": "Pitanje „Are you OK?”",
+ "kg_a_d": "Dvominutno odbrojavanje, vibracija i pitanje naglas. Dodirni „I’m OK” i nestaje.",
+ "kg_b_t": "Tipka SOS",
+ "kg_b_d": "Drži je i adresa, koordinate i krvna grupa pojave se velikim slovima, spremne da ih pročitaš telefonom.",
+ "kg_c_t": "Poruka tvojim kontaktima",
+ "kg_c_d": "Aplikacija za poruke otvara se s upisanim kontaktima i lokacijom. Šalješ je ti.",
+ "kg_etiket": "Pojedinosti o sigurnosti",
+ "kg_1_t": "Do četiri kontakta za hitne slučajeve",
+ "kg_1_d": "Biraš ih iz imenika u „Settings → Safety”. Popis ostaje na tvom telefonu, a prije vožnje možeš poslati probnu poruku.",
+ "kg_2_t": "Krvna grupa i alergije",
+ "kg_2_d": "Ako ih upišeš, vide se na zaslonu za hitne slučajeve i u poruci o nesreći. I oni ostaju na tvom telefonu.",
+ "kg_3_t": "SOS u grupi",
+ "kg_3_d": "U grupnoj vožnji drži SOS: kreće odbrojavanje od pet sekundi, a zatim cijela grupa vidi tvoje ime i lokaciju.",
+ "kg_4_t": "Ako kasniš",
+ "kg_4_d": "Ako je očekivano vrijeme dolaska odavno prošlo ili daleko od cilja deset minuta stojiš, pojavi se isto pitanje.",
+ "kg_5_t": "SOS glasom",
+ "kg_5_d": "Kad je AI CoRider (Pro) uključen, reci „I crashed” i otvara se zaslon za hitne slučajeve.",
+ "kg_6_t": "Korak po korak nakon nesreće",
+ "kg_6_d": "Šest koraka, od sigurnog mjesta do fotografija i osiguranja. Označavaš ih redom.",
  "a6_etiket": "Discover u detalje",
  "a6_s1_b": "9.668",
  "a6_s1_t": "uvala i plaža u Turskoj",

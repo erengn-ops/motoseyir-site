@@ -109,7 +109,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "breadcrumb": {
         "@id": "https://motoseyir-app.com/ozellikler.html#ekmek"
       }
@@ -224,7 +224,7 @@
     <div class="wrap">
       <span class="eyebrow">Özellikler · ayrıntılı</span>
       <h1 style="font-family:var(--serif); font-size:clamp(1.9rem,4.4vw,2.7rem); line-height:1.14; margin:0 0 1rem; max-width:22ch;">Motoseyir motosiklet navigasyonu: bütün özellikler</h1>
-      <p class="section-lead">Bu sayfa büyüyor. Yeni bir özellik geldiğinde önce buraya, ilgili başlığın altına ekleniyor. Aşağıda beş grup var: şehir içi ve kurye, gezginler, sürüş ve sonrası, birlikte sürmek, dağlarda ve araçta.</p>
+      <p class="section-lead">Bu sayfa büyüyor. Yeni bir özellik geldiğinde önce buraya, ilgili başlığın altına ekleniyor. Aşağıda altı grup var: şehir içi ve kurye, gezginler, sürüş ve sonrası, birlikte sürmek, güvenlik, dağlarda ve araçta.</p>
     </div>
   </section>
 
@@ -421,9 +421,62 @@
     </div>
   </section>
 
+  <!-- KÜME 6 — Güvenlik (25 Ara 2026, 1.4.0–1.5.0): hepsi ücretsiz, Pro ve hesap istemez (AcilDurum.tsx, guvenliVaris.ts). -->
+  <section class="section section-2" id="guvenlik">
+    <div class="wrap">
+      <h2>Güvenlik</h2>
+      <p class="section-lead">SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, hesap da istemiyor.</p>
+
+      <div class="ozellik-satir">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">SOS</span>
+          <h3>SOS düğmesi ve acil ekranı</h3>
+          <p>Navigasyondaki kırmızı SOS düğmesine dokunmak yetmiyor, basılı tutman gerekiyor; böylece eldivenle kazara açılmıyor. Açılan ekranda ne olduğunu seçiyorsun: kaza yaptım, yolda kaldım ya da başka bir acil durum. Altında adresin, koordinatın ve girdiysen kan grubunla alerjin büyük yazıyla duruyor, aramada okuyorsun. Numara bulunduğun ülkeye göre geliyor (112, 911, 999). Aramayı sen başlatıyorsun, uygulama kendiliğinden aramıyor.</p>
+        </div>
+        <div class="ozellik-gorsel"><img src="img/guvenlik-acil.jpg" width="414" height="900" alt="Acil durum ekranı: ne olduğu, adres, koordinat ve kan grubu, mesaj ve arama düğmeleri" loading="lazy"></div>
+      </div>
+      <div class="ozellik-satir tek">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">Acil kişiler</span>
+          <h3>Yakınlarına konumunla mesaj</h3>
+          <p>Ayarlar → Güvenlik’te en çok dört acil kişi ekliyorsun. SOS’ta mesaj uygulaman bu kişiler ve konumunla dolu açılıyor, Gönder’e sen basıyorsun. SMS olduğu için internet yokken de gidiyor, ama telefonun çekmesi gerekiyor. Kişi listen ve sağlık bilgin yalnız telefonunda duruyor. Yola çıkmadan önce bir deneme mesajı gönder ki kişilerin bu mesajı tanısın.</p>
+        </div>
+      </div>
+      <div class="ozellik-satir">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">Ani duruş</span>
+          <h3>“İyi misin?” sorusu</h3>
+          <p>Navigasyon açıkken hızdan aniden durup bir dakika kıpırdamazsan ekran kırmızıya dönüyor, telefon sesli olarak “İyi misin?” diye soruyor ve iki dakika geri sayıyor. İyiyim’e dokununca kapanıyor, Yardım iste acil ekranını açıyor. Yola devam edersen soru kendiliğinden kapanıyor. Telefon GPS hızına bakıyor, çarpmayı ölçmüyor; bu yüzden bazen gereksiz yere de sorabilir. İstemezsen Ayarlar → Güvenlik’ten kapatıyorsun.</p>
+        </div>
+        <div class="ozellik-gorsel"><img src="img/guvenlik-soru.jpg" width="414" height="900" alt="Kırmızı tam ekran “İyi misin?” sorusu, iki dakikalık geri sayım, İyiyim ve Yardım iste düğmeleri" loading="lazy"></div>
+      </div>
+      <div class="ozellik-satir tek">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">Varış</span>
+          <h3>Varış gecikirse de soruyor</h3>
+          <p>Navigasyon tahmini varış saatini zaten biliyor. Bu saat epey geçtiği hâlde varmadıysan ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru bildirim olarak geliyor, cevap vermezsen yeniden hatırlatıyor. Trafikte yavaş da olsa ilerliyorsan saat kendiliğinden ileri kayıyor.</p>
+        </div>
+      </div>
+      <div class="ozellik-satir tek">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">Grup</span>
+          <h3>Grup sürüşünde SOS</h3>
+          <p>Grupla sürerken SOS’u basılı tutunca beş saniyelik geri sayım başlıyor, vazgeçersen iptal ediyorsun. Süre dolunca adın ve konumun gruptaki herkese gidiyor. SOS’u bitirmek için yine basılı tutuyorsun. Aynı yerden acil kişilerine de haber verebilirsin. Gruba katılmak ücretsiz, grup kurmak Pro gerektiriyor.</p>
+        </div>
+      </div>
+      <div class="ozellik-satir tek" style="border-bottom:none; padding-bottom:0;">
+        <div class="ozellik-metin">
+          <span class="ozellik-etiket">Kazadan sonra</span>
+          <h3>Kazadan sonra adım adım</h3>
+          <p>“Kaza yaptım”ı seçince ekranın altında altı adımlık bir liste açılıyor; güvenli yere geçmek, acil numarayı aramak, fotoğraf çekmek, bilgileri paylaşmak ve sigortaya haber vermek bunların arasında. Yaptığını işaretliyorsun.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- KÜME 5 — Dağlarda, yolda ve araçta (19 Eki 2026; 22 Kas 2026'da 1.3.0'a göre güncellendi): anasayfadaki ayrıntı bölümlerinin kısa hâli.
        Yalnız iPhone'da olanlar (CarPlay, kilit ekranı) metinde belirtilir. -->
-  <section class="section section-2">
+  <section class="section">
     <div class="wrap">
       <h2>Dağlarda, yolda ve araçta</h2>
 
@@ -517,7 +570,7 @@
     </div>
   </section>
 
-  <section class="section">
+  <section class="section section-2">
     <div class="wrap" style="text-align:left;">
       <p class="magaza-dugmeleri"><a class="btn" href="https://apps.apple.com/tr/app/id6792549131?pt=128439797&amp;ct=site-tr&amp;mt=8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.15-2.8.85-3.5.85s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.700 2.400 2.900 2.300 1.200 0 1.600-.7 3-.7s1.800.7 3 .7 2-1.100 2.800-2.300c.9-1.300 1.200-2.500 1.300-2.600-.1 0-2.500-1-2.500-3.600zM14.200 5.500c.6-.8 1.100-1.800.9-2.900-.9 0-2 .6-2.700 1.400-.6.700-1.100 1.800-1 2.800 1 .1 2.100-.5 2.800-1.300z"/></svg>App Store’da İndir</a>
       <a class="btn" href="https://play.google.com/store/apps/details?id=com.batuhanengin.motorota&amp;hl=tr&amp;referrer=utm_source%3Dsite-tr"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.61 1.81 13.79 12 3.61 22.19a1 1 0 0 1-.61-.92V2.73a1 1 0 0 1 .61-.92zm10.89 10.9 2.3 2.3-10.94 6.33 8.64-8.63zm3.2-3.2 2.8 1.62a1 1 0 0 1 0 1.73l-2.8 1.63L15.2 12l2.5-2.49zM5.86 2.66 16.8 8.99l-2.3 2.3-8.64-8.63z"/></svg>Google Play’den Alın</a>

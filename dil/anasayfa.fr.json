@@ -153,6 +153,87 @@
  "yeni_onceki": "Versions précédentes",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "décembre 2026",
+   "maddeler": [
+    "Sécurité : la présentation montre maintenant le bouton SOS et la question « Tout va bien ? » posée après un arrêt brutal. Ajoute tes contacts d'urgence dans Réglages › Sécurité.",
+    "Rapidité : l'app s'ouvre plus vite et les longs itinéraires sont prêts plus tôt.",
+    "Générer un circuit : un circuit surtout en terre n'est plus proposé en premier.",
+    "Recherche d'adresse : tape la rue et le numéro, la bonne adresse arrive plus souvent en tête.",
+    "Corrigé : « Supprimer mes données » efface aussi du téléphone tes contacts d'urgence et tes informations de santé."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "décembre 2026",
+   "maddeler": [
+    "Carte : plus de carrés gris vides quand tu dézoomes, et l'aperçu de l'itinéraire remplit l'écran.",
+    "Recherche : trouve les cols même sans réseau, ou saisis des coordonnées. Plus de 460 nouveaux cols en Europe.",
+    "Corrigé : si l'app se ferme en route, la navigation reprend là où tu en étais à la réouverture. Si tu changes de groupe en route, le nouveau groupe te voit, et les messages du club ne se perdent plus.",
+    "Batterie : la carte travaille moins quand l'écran est éteint."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "décembre 2026",
+   "maddeler": [
+    "Sorties en groupe : ton groupe te voit même sans navigation. Active l'envoi de ta position pendant le trajet sur la carte du groupe. Il fonctionne écran éteint, et ta position est supprimée quand tu le désactives. Si elle ne part pas, la carte t'explique pourquoi.",
+    "Sécurité : si tu t'arrêtes brusquement pendant la navigation et ne bouges plus pendant une minute, ton téléphone te demande à voix haute si tout va bien."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "décembre 2026",
+   "maddeler": [
+    "Sécurité : ajoute tes contacts d'urgence dans Réglages › Sécurité. Maintiens SOS ou dis à CoRider « J'ai eu un accident », et un SMS avec ta position s'ouvre, prêt à partir, avec l'adresse à donner au 112. Si tu dépasses nettement ton heure d'arrivée ou restes longtemps arrêté dans un endroit isolé, ton téléphone te demande « Tout va bien ? »",
+    "Sorties en groupe : maintiens le bouton SOS et tout ton groupe voit aussitôt ton urgence et ta position. Les messages rapides sont réunis sur un seul écran, et la ligne du groupe montre qui est à la traîne, et de combien.",
+    "Clubs : un lieu durable pour ton club ou ta bande de motards. Annonces, chat, photos, sorties planifiées et en direct sur une seule page. Trouve les clubs près de chez toi dans Communauté › Mon groupe, ou crée le tien.",
+    "Carte : les alentours de ta position se chargent à l'avance, la carte suit sans attendre quand tu zoomes ou dézoomes."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "décembre 2026",
+   "maddeler": [
+    "Corrigé : la musique baisse pendant que Motoseyir parle et retrouve son volume normal dès qu'il a fini. La recherche d'adresse trouve aussi plus souvent le numéro de rue."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Si un numéro de rue n'est pas sur la carte, la recherche d'adresse affiche maintenant une position approximative d'après les numéros voisins de la même rue, et le résultat de la rue indique que le numéro manque.",
+    "Nouvelle route légendaire en Europe : Leqet e Hotit en Albanie.",
+    "Onglets de Communauté plus clairs.",
+    "Petites corrections."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Quand il y a du nouveau dans Communauté, un point apparaît à côté de l'onglet et disparaît dès que tu y jettes un œil.",
+    "Les récits de voyage, événements et actus des motards sont maintenant dans le Fil. « De nous » ne contient plus que les publications de Motoseyir.",
+    "Petites corrections."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Trois options de guidage vocal : Détaillé, Normal et Muet. En mode Détaillé, les sorties et les virages sont annoncés une fois de plus à 250 m. À la fin d'un appel, la prochaine indication est annoncée tout de suite.",
+    "Un meilleur itinéraire en route : s'il y a un accident ou une route fermée devant vous, ou si un trajet nettement plus rapide apparaît, Motoseyir vous le demande à voix haute. Répondez simplement « oui » ou « non ».",
+    "Routes sinueuses : sous « Petites routes », vous trouvez maintenant les niveaux « Tranquille », « Sinueux » et « Très sinueux ».",
+    "Partager depuis Google Maps : ouvrez un lieu dans Google Maps, touchez Partager › Motoseyir et il s'ouvre directement dans Motoseyir.",
+    "Aux sorties d'autoroute et aux embranchements, l'écran affiche la direction inscrite sur le panneau plutôt que le nom du carrefour.",
+    "Alertes routières en Turquie : signalez un accident, de l'huile, un nid-de-poule ou des travaux d'un seul geste, et voyez et entendez les alertes sur votre itinéraire.",
+    "La météo le long de votre itinéraire, directement sur la carte : de petites cartes indiquent le temps, la température et votre heure d'arrivée. Celles où la pluie est prévue sont bleues.",
+    "Itinéraire translucide dans le trafic : avec la couche trafic activée, votre itinéraire devient translucide pour laisser voir le trafic.",
+    "Départ par appui long : appuyez longuement sur un point de la carte pour en faire votre point de départ.",
+    "Corrections : l'ancien tracé ne reste plus sur la carte quand vous passez à un itinéraire alternatif."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "novembre 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "L’ouvreur place un point de rendez-vous sur la carte, avec une heure si besoin. Tout le monde le voit, et « Y aller » construit l’itinéraire.",
  "a5_9_t": "Alertes rapides au groupe",
  "a5_9_d": "En sortie de groupe, les boutons « À la traîne », « Pause », « Danger » et « Carburant » envoient une alerte au groupe, visible 10 minutes. Rien n’est envoyé sans ton appui.",
+ "kg_ad": "Sécurité",
+ "kg_h2": "Après un accident, <i>ta position est prête à envoyer.</i>",
+ "kg_p": "Si tu t’arrêtes brutalement pendant la navigation et que tu ne bouges plus pendant une minute, le téléphone te demande « Tout va bien ? ». Maintiens SOS et ton adresse est prête, pour le 112 comme pour tes proches. Les deux sont gratuits.",
+ "kg_alt": "La question « Tout va bien ? » en plein écran avec compte à rebours, après un arrêt brutal",
+ "kg_a_t": "Question « Tout va bien ? »",
+ "kg_a_d": "Compte à rebours de deux minutes, vibration et question à voix haute. Touche « Ça va » et elle se ferme.",
+ "kg_b_t": "Bouton SOS",
+ "kg_b_d": "Maintiens-le : ton adresse, tes coordonnées et ton groupe sanguin s’affichent en grand, à lire au téléphone.",
+ "kg_c_t": "Message à tes proches",
+ "kg_c_d": "Ton appli de messages s’ouvre avec tes contacts et ta position déjà remplis. C’est toi qui appuies sur Envoyer.",
+ "kg_etiket": "Détails sur la sécurité",
+ "kg_1_t": "Jusqu’à quatre contacts d’urgence",
+ "kg_1_d": "Tu les choisis dans ton répertoire, sous Réglages → Sécurité. La liste reste sur ton téléphone, et tu peux envoyer un message de test avant de partir.",
+ "kg_2_t": "Groupe sanguin et allergies",
+ "kg_2_d": "Si tu les indiques, ils apparaissent sur l’écran d’urgence et dans le message d’accident. Eux aussi restent sur ton téléphone.",
+ "kg_3_t": "SOS en groupe",
+ "kg_3_d": "En sortie de groupe, maintiens SOS : un compte à rebours de cinq secondes démarre, puis tout le groupe voit ton nom et ta position.",
+ "kg_4_t": "Si tu tardes à arriver",
+ "kg_4_d": "Si l’heure d’arrivée prévue est largement dépassée, ou si tu restes immobile dix minutes loin de l’arrivée, la même question revient.",
+ "kg_5_t": "SOS à la voix",
+ "kg_5_d": "Quand AI CoRider (Pro) est actif, dis « j’ai eu un accident » et l’écran d’urgence s’ouvre.",
+ "kg_6_t": "Étape par étape après un accident",
+ "kg_6_d": "Six étapes, de la mise en sécurité aux photos et à l’assurance. Tu les coches au fur et à mesure.",
  "a6_etiket": "Détails d’Explorer",
  "a6_s1_b": "9 668",
  "a6_s1_t": "criques et plages en Turquie",

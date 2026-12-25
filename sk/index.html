@@ -133,7 +133,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/sk/#sss"
       }
@@ -583,7 +583,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-guvenlik-en.webp" alt="Otázka „Are you OK?“ na celú obrazovku s odpočtom, po náhlom zastavení" width="540" height="1174" loading="lazy"></div></div>
+      <div data-r>
+        <p class="km">Bezpečnosť</p>
+        <h2>Po nehode <i>je tvoja poloha pripravená na odoslanie.</i></h2>
+        <p class="metin">Keď pri navigácii náhle zastavíš a minútu sa nepohneš, telefón sa opýta „Are you OK?“. Podrž SOS a tvoja adresa je pripravená pre 112 aj pre tvoje kontakty. Oboje je zadarmo.</p>
+        <ul class="liste">
+          <li><strong>Otázka „Are you OK?“</strong><span class="a">Dvojminútový odpočet, vibrácie a otázka nahlas. Ťukni na „I’m OK“ a zmizne.</span></li>
+          <li><strong>Tlačidlo SOS</strong><span class="a">Podrž ho a adresa, súradnice a krvná skupina sa ukážu veľkým písmom, do telefónu ich len prečítaš.</span></li>
+          <li><strong>Správa tvojim kontaktom</strong><span class="a">Aplikácia na správy sa otvorí s vyplnenými kontaktmi a polohou. Odošleš ju ty.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Podrobnosti o bezpečnosti">
+      <ul class="izgara">
+        <li><h3>Až štyri núdzové kontakty</h3><p>Vyberieš ich z adresára v „Settings → Safety“. Zoznam zostáva v telefóne a pred jazdou môžeš poslať skúšobnú správu.</p></li>
+        <li><h3>Krvná skupina a alergie</h3><p>Keď ich vyplníš, ukážu sa na núdzovej obrazovke aj v správe o nehode. Aj tie zostávajú v telefóne.</p></li>
+        <li><h3>SOS v skupine</h3><p>Pri skupinovej jazde podrž SOS: spustí sa päťsekundový odpočet a potom celá skupina vidí tvoje meno a polohu.</p></li>
+        <li><h3>Keď meškáš</h3><p>Keď je očakávaný čas príchodu dávno preč alebo ďaleko od cieľa desať minút stojíš, objaví sa rovnaká otázka.</p></li>
+        <li><h3>SOS hlasom</h3><p>So zapnutým AI CoRiderom (Pro) povedz „I crashed“ a otvorí sa núdzová obrazovka.</p></li>
+        <li><h3>Krok za krokom po nehode</h3><p>Šesť krokov od bezpečného miesta po fotky a poistenie. Postupne ich odškrtávaš.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Obrazovka „Discover“: zastávky pozdĺž trasy a ich zoznam" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -610,7 +639,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">Po jazde</p>
@@ -836,15 +865,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>november 2026</time></header>
-        <ul class="d"><li>Nová karta Novinky v Komunite: veľtrhy, zrazy, nová výbava a preteky, vybrané podľa tvojej krajiny.</li><li>Hotely priateľské k motorkárom: v Objavovať vyber Hotel a zaškrtni „Pre motorkárov“, na mape potom uvidíš hotely s garážou alebo parkovaním pre motorky. Môžeš navrhnúť aj tie, kde si nocoval.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>november 2026</time></header>
-        <ul class="d"><li>Opravy: odbočky hneď po zmene názvu cesty sa teraz ohlasujú a zobrazujú včas.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>november 2026</time></header>
-        <ul class="d"><li>Vyber si cestu: ťukni na úsek medzi dvoma zastávkami a zvoľ inú cestu, alebo podrž prst na mape a ťukni na „Prejsť tadiaľto“, aby trasa viedla, kade chceš. Funguje aj vo webovom generátore výletov.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>november 2026</time></header>
-        <ul class="d"><li>Viac možností trasy: pri navigácii teraz dostaneš až tri rôzne cesty; navrhnutá je stále tá najkratšia.</li><li>Austrália a Nový Zéland: 200 horských priesmykov a 7 legendárnych ciest vrátane Great Ocean Road a Milford Road.</li><li>Plánuj na počítači: v Nastaveniach otvor generátor trás na našom webe a naplánuj trasu na veľkej obrazovke.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>december 2026</time></header>
+        <ul class="d"><li>Bezpečnosť: úvod teraz ukazuje tlačidlo SOS a otázku „Si v poriadku?“ po náhlom zastavení. Núdzové kontakty pridáš v Nastavenia › Bezpečnosť.</li><li>Rýchlosť: aplikácia sa otvára rýchlejšie a dlhé trasy sú skôr hotové.</li><li>Generovanie trasy: trasa vedúca prevažne po nespevnených cestách už nie je prvý návrh.</li><li>Hľadanie adresy: napíš ulicu a číslo a správna adresa je častejšie navrchu.</li><li>Opravené: vymazanie údajov teraz odstráni z telefónu aj núdzové kontakty a zdravotné údaje.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>december 2026</time></header>
+        <ul class="d"><li>Mapa: pri oddialení už nevidíš prázdne sivé štvorce a náhľad trasy vyplní obrazovku.</li><li>Hľadanie: horské priesmyky nájdeš aj bez signálu, alebo zadaj súradnice. Vyše 460 nových priesmykov v Európe.</li><li>Opravené: keď sa aplikácia na ceste zavrie, po otvorení navigácia pokračuje tam, kde skončila. Keď počas jazdy zmeníš skupinu, nová skupina ťa vidí, a správy v klubovom čete sa nestrácajú.</li><li>Batéria: pri zhasnutom displeji mapa pracuje menej.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>december 2026</time></header>
+        <ul class="d"><li>Skupinové jazdy: skupina ťa vidí aj bez navigácie. Na karte skupiny zapni odosielanie polohy počas jazdy. Funguje aj so zhasnutým displejom a po vypnutí sa poloha vymaže. Ak sa neodosiela, karta ukáže dôvod.</li><li>Bezpečnosť: ak pri navigácii náhle zastavíš a minútu sa nepohneš, telefón sa nahlas opýta, či si v poriadku.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>december 2026</time></header>
+        <ul class="d"><li>Bezpečnosť: pridaj núdzové kontakty v Nastavenia › Bezpečnosť. Podrž SOS a otvorí sa SMS s tvojou polohou pripravená na odoslanie, spolu s adresou, ktorú nahlásiš na 112. Keď výrazne prekročíš čas príchodu alebo dlho stojíš na odľahlom mieste, telefón sa opýta, či si v poriadku.</li><li>Skupinové jazdy: podrž SOS a celá skupina hneď uvidí, že potrebuješ pomoc, a kde si. Rýchle správy sú teraz na jednej obrazovke a čiara skupiny ukazuje, kto ako ďaleko zaostáva.</li><li>Kluby: trvalé miesto pre tvoj klub alebo partiu jazdcov. Oznámenia, chat, fotky, plánované aj živé jazdy na jednej stránke. Pridaj sa ku klubom vo svojom meste alebo si založ vlastný.</li><li>Mapa: okolie tvojej polohy sa načítava vopred, takže mapa stíha pri približovaní aj odďaľovaní.</li></ul></article>
       <details class="surum-eski"><summary>Staršie verzie</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>december 2026</time></header>
+        <ul class="d"><li>Opravy: hudba sa stíši, keď Motoseyir hovorí, a hneď potom sa vráti na bežnú hlasitosť. Hľadanie adresy teraz aj častejšie nájde číslo domu.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>november 2026</time></header>
+        <ul class="d"><li>Keď číslo domu nie je na mape, hľadanie adresy teraz ukáže približné miesto podľa susedných čísel na tej istej ulici a pri výsledku ulice uvidíš, že číslo chýba.</li><li>Nová legendárna cesta v Európe: Leqet e Hotit v Albánsku.</li><li>Prehľadnejšie karty v Community.</li><li>Drobné opravy.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>november 2026</time></header>
+        <ul class="d"><li>Keď je v Community niečo nové, pri karte sa objaví bodka, ktorá zmizne, len čo sa tam pozrieš.</li><li>Príspevky motorkárov o výletoch, podujatiach a novinkách sú teraz vo Feed. V „From us” sú už len príspevky od Motoseyir.</li><li>Drobné opravy.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>november 2026</time></header>
+        <ul class="d"><li>Tri možnosti hlasového navádzania: Podrobné, Normálne a Tiché. V režime Podrobné sa výjazdy a odbočky ozvú ešte raz na 250 m. Keď sa skončí telefonický hovor, ďalší pokyn sa povie hneď.</li><li>Lepšia trasa počas jazdy: ak je pred tebou nehoda alebo uzavretá cesta, alebo sa objaví výrazne rýchlejšia cesta, Motoseyir sa opýta nahlas. Stačí odpovedať hlasom.</li><li>Kľukaté cesty: pri voľbe „Vedľajšie cesty" sú nové úrovne Pokojné, Kľukaté a Veľmi kľukaté.</li><li>Zdieľanie z Máp Google: otvor miesto v Mapách Google, ťukni na Zdieľať › Motoseyir a miesto sa otvorí rovno v Motoseyir.</li><li>Na diaľničných výjazdoch a rázcestiach sa na displeji namiesto názvu križovatky zobrazuje smer napísaný na tabuli.</li><li>Dopravné upozornenia v Turecku: jedným ťuknutím nahlás nehodu, olej, výtlk alebo práce na ceste a upozornenia na svojej trase uvidíš aj počuješ.</li><li>Počasie pozdĺž trasy priamo na mape: malé karty ukazujú počasie, teplotu a kedy tam dorazíš. Karty s očakávaným dažďom sú modré.</li><li>Priesvitná trasa v premávke: pri zapnutej vrstve dopravy je trasa priesvitná, takže na nej vidno premávku.</li><li>Štart podržaním: podržaním prsta na mieste v mape z neho urobíš východiskový bod.</li><li>Opravy: po prechode na alternatívnu trasu už na mape nezostáva čiara starej trasy.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>november 2026</time></header>
+        <ul class="d"><li>Nová karta Novinky v Komunite: veľtrhy, zrazy, nová výbava a preteky, vybrané podľa tvojej krajiny.</li><li>Hotely priateľské k motorkárom: v Objavovať vyber Hotel a zaškrtni „Pre motorkárov“, na mape potom uvidíš hotely s garážou alebo parkovaním pre motorky. Môžeš navrhnúť aj tie, kde si nocoval.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>november 2026</time></header>
+        <ul class="d"><li>Opravy: odbočky hneď po zmene názvu cesty sa teraz ohlasujú a zobrazujú včas.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>november 2026</time></header>
+        <ul class="d"><li>Vyber si cestu: ťukni na úsek medzi dvoma zastávkami a zvoľ inú cestu, alebo podrž prst na mape a ťukni na „Prejsť tadiaľto“, aby trasa viedla, kade chceš. Funguje aj vo webovom generátore výletov.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>november 2026</time></header>
+        <ul class="d"><li>Viac možností trasy: pri navigácii teraz dostaneš až tri rôzne cesty; navrhnutá je stále tá najkratšia.</li><li>Austrália a Nový Zéland: 200 horských priesmykov a 7 legendárnych ciest vrátane Great Ocean Road a Milford Road.</li><li>Plánuj na počítači: v Nastaveniach otvor generátor trás na našom webe a naplánuj trasu na veľkej obrazovke.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>november 2026</time></header>
         <ul class="d"><li>Uhol náklonu: prehraj si nahranú jazdu a pozri sa, ako hlboko si sa naklonil v každej zákrute. Najväčší náklon beží spomalene, presne tam, kde sa pneumatika dotýka asfaltu, a mapa pneumatiky ukazuje, koľko rezervy ostalo na okrajoch.</li><li>Moja mapa: všetky nahrané jazdy a dokončené túry na jednej mape, hore v Mojich jazdách.</li><li>Možnosti trasy: variant bez diaľnice sa teraz zobrazuje osobitne a rovnaká cesta sa už neponúka dvakrát.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>október 2026</time></header>

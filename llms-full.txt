@@ -14,8 +14,8 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - Platform: iPhone (iOS 16.4 or later; App Store id 6792549131) and Android (Google Play, package com.batuhanengin.motorota). Apple CarPlay support is on iPhone. https://motoseyir-app.com/en/ has both download links.
 - Price: the app and its routing are free to download and use; Pro is an auto-renewing in-app subscription. In the US Pro costs $8.99 a month, $22.99 for 3 months or $39.99 a year; prices differ by country and are shown in the app before purchase. There is no free trial.
 - Data: routes and maps are based on OpenStreetMap; sources and credits at https://motoseyir-app.com/veri-kaynaklari/.
-- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about passes that may be closed this month); group rides with live positions and a group intercom; AI CoRider, a voice assistant you talk to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding.
-- Latest version listed on the site: 1.3.0 (November 2026); release notes at https://motoseyir-app.com/en/#yenilikler.
+- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about passes that may be closed this month); group rides with live positions and a group intercom; AI CoRider, a voice assistant you talk to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding. Safety, free: a press-and-hold SOS screen with your address, coordinates and blood type, a prefilled text to your emergency contacts, and an "Are you OK?" question after a sudden stop during navigation. The app does not call emergency services by itself.
+- Latest version listed on the site: 1.5.0 (December 2026); release notes at https://motoseyir-app.com/en/#yenilikler.
 
 ## Main pages
 
@@ -513,6 +513,42 @@ The leader sets a meeting point on the map, with a time if you like. It shows on
 
 During a group ride the I’m behind, Break, Hazard and Fuel buttons send an alert to the group, visible for 10 minutes. Nothing is sent unless you tap.
 
+Safety
+
+## After a crash, your location is ready to send.
+
+If you stop suddenly while navigating and don’t move for a minute, your phone asks “Are you OK?” Press and hold SOS, and your address is ready for 911 or 112 and for your contacts. Both are free.
+
+- “Are you OK?” checkA two-minute countdown with vibration and a spoken question. Tap I’m OK and it closes.
+
+- SOS buttonHold it and your address, coordinates and blood type come up on screen, ready to read out on the call.
+
+- Message your contactsYour messaging app opens with your contacts and location filled in. You tap Send.
+
+### Up to four emergency contacts
+
+Pick them from your phone’s contacts in Settings → Safety. The list stays on your phone, and you can send a test message before you ride.
+
+### Blood type and allergies
+
+Add them and they show on the emergency screen and in the crash message. They stay on your phone too.
+
+### SOS in a group
+
+On a group ride, hold SOS and a five-second countdown starts. Then everyone in the group sees your name and location.
+
+### If you’re running late
+
+If you’re well past your expected arrival, or haven’t moved for ten minutes away from your destination, the same question comes up.
+
+### SOS by voice
+
+With AI CoRider (Pro) on, say “I crashed” and the emergency screen opens.
+
+### Step by step after a crash
+
+Six steps, from getting somewhere safe to photos and insurance. Check them off as you go.
+
 Discover
 
 ## Discover things along the way. Pro
@@ -923,6 +959,90 @@ Release notes
 
 Recent updates, newest first.
 
+1.5.0December 2026
+
+- Safety: the intro now shows how SOS works and how the app asks "Are you OK?" after a sudden stop. Add your emergency contacts in Settings › Safety.
+
+- Speed: the app opens faster, and long routes are ready sooner.
+
+- Generate a tour: a tour that's mostly dirt is no longer the first suggestion.
+
+- Address search: type a street and number, and the right address comes up first more often.
+
+- Fixed: Delete my data now also removes your emergency contacts and health information from your phone.
+
+1.4.2December 2026
+
+- Map: no more blank gray squares when you zoom out, and the route preview now fills the screen.
+
+- Search: find mountain passes with no signal, or type coordinates to go straight to a point.
+
+- Fixed: if the app closes mid-ride, navigation picks up where you left off when you reopen it. You show up in your new group when you switch mid-ride, and club chat messages don't go missing.
+
+- Battery: the map does less work while your screen is off.
+
+1.4.1December 2026
+
+- Group rides: show up on your group's map without starting navigation. Turn on "Send my location to the group during the ride" on the group card. It works with the screen off, and your location is deleted when you turn it off. If it isn't being sent, the card tells you why.
+
+- Safety: if you stop suddenly while navigating and don't move for a minute, your phone asks "Are you OK?" out loud.
+
+1.4.0December 2026
+
+- Safety: add emergency contacts in Settings › Safety. Hold SOS, or tell CoRider "I crashed", and a text with your location opens ready to send, with the address to give 911 on screen. If you're well past your arrival time or stopped somewhere remote for a while, your phone asks "Are you OK?"
+
+- Group rides: hold SOS and your whole group instantly sees your emergency and where you are. Quick messages now sit on one screen, and the group line shows how far behind each rider is.
+
+- Clubs: a lasting home for your club or riding crew. Announcements, chat, photos, planned and live rides on one page. Find clubs near you in Community › My Ride Group, or start your own.
+
+- Map: the area around you now loads ahead of time, so the map keeps up as you zoom in and out.
+
+Earlier versions
+
+1.3.4December 2026
+
+- Fixes: your music is turned down while Motoseyir speaks and goes back to its normal volume as soon as it finishes. Address search also finds house numbers more often.
+
+1.3.3November 2026
+
+- Seven new legendary roads in the US: Tioga Road, Independence Pass, Mount Blue Sky and more, plus new mountain passes across the West.
+
+- House numbers: if one isn't on the map, search now shows an approximate spot based on neighboring numbers on the same street.
+
+- Tidier Community tabs.
+
+- Small fixes.
+
+1.3.2November 2026
+
+- When there's something new in Community, a dot appears next to the tab and goes away once you look.
+
+- Riders' trip, event and news posts now appear in Feed. From us is just for posts from Motoseyir.
+
+- Small fixes.
+
+1.3.1November 2026
+
+- Three voice guidance options: Detailed, Normal and Silent. In Detailed, exits and turns are repeated once more at 250 m. When a phone call ends, the next direction is spoken right away.
+
+- Better routes while you ride: if there is a crash or a closed road ahead, or a clearly faster way appears, Motoseyir asks you out loud — just say "yes" or "no".
+
+- Twisty roads: "Back roads" now has three levels: Relaxed, Twisty and Very twisty.
+
+- Share from Google Maps: open a place in Google Maps, tap Share › Motoseyir and it opens straight in Motoseyir.
+
+- At highway exits and forks, the screen now shows the direction written on the sign instead of the junction's name.
+
+- Road alerts in Türkiye: report a crash, oil, a pothole or roadworks with one tap, and see and hear the alerts on your route.
+
+- Weather along your route, right on the map: small cards show the conditions, the temperature and when you'll get there. Cards with rain expected are blue.
+
+- See-through route in traffic: with the traffic layer on, your route turns see-through so you can see the traffic along it.
+
+- Long-press to start: long-press anywhere on the map to make it your starting point.
+
+- Fixes: the old route line no longer stays on the map after you switch to an alternative route.
+
 1.3.0November 2026
 
 - New News tab in Community: shows, meetups, new gear and racing, picked for the country you're in.
@@ -944,8 +1064,6 @@ Recent updates, newest first.
 - Australia and New Zealand: 200 mountain passes and 7 legendary roads, including the Great Ocean Road and Milford Road.
 
 - Plan on your laptop: open the tour generator on our website from Settings and plan your tour on the big screen.
-
-Earlier versions
 
 1.2.6November 2026
 
@@ -1054,7 +1172,7 @@ Features · in detail
 
 # Motoseyir motorcycle navigation: every feature
 
-This page grows. When a new feature arrives it goes here first, under the heading it belongs to. There are five groups below: city and courier riding, touring, on the road and after the ride, riding together, and in the mountains and in the car.
+This page grows. When a new feature arrives it goes here first, under the heading it belongs to. There are six groups below: city and courier riding, touring, on the road and after the ride, riding together, safety, and in the mountains and in the car.
 
 ## For city and courier riding
 
@@ -1165,6 +1283,46 @@ Group recordings · Community
 ### Ride recordings in the group, and the Community feed
 
 Send a finished ride to your group and the track, distance and time stay there for 14 days; around 400 metres near the start and the end are never sent. You can take a recording you sent back whenever you like. The Community feed, on the other hand, is public to riders in your region: a tour you share appears with its name, stops, distance, time and your note, and others can like and comment on it. A new member’s first post is reviewed before it goes live and later ones are published straight away; you can filter the feed by country, and you can remove a post, a comment or your membership whenever you want. The News tab in Community brings shows, meetups, new gear and racing, picked for the country you’re in.
+
+## Safety
+
+SOS, emergency contacts and the “Are you OK?” check are free, and you don’t need an account.
+
+SOS
+
+### SOS button and emergency screen
+
+A tap on the red SOS button in navigation isn’t enough; you have to hold it, so a glove won’t set it off by accident. On the screen that opens you choose what happened: “I’ve had a crash”, “I’m stranded” or “Another emergency”. Below it are your address, your coordinates and, if you’ve added them, your blood type and allergies, in large text you can read out on the call. The number matches the country you’re in (112, 911, 999). You start the call yourself; the app never dials on its own.
+
+Emergency contacts
+
+### A message with your location
+
+Add up to four emergency contacts in Settings → Safety. In an SOS your messaging app opens with those contacts and your location filled in, and you tap Send. It’s a text message, so it goes through without internet, but your phone does need signal. Your contact list and health details stay on your phone. Send a test message before you ride so your contacts recognize it.
+
+Sudden stop
+
+### The “Are you OK?” check
+
+If you stop suddenly from speed while navigating and don’t move for a minute, the screen turns red, your phone asks “Are you OK?” out loud and a two-minute countdown starts. Tap I’m OK to close it, or Get help to open the emergency screen. Ride on and it closes by itself. Your phone goes by GPS speed and doesn’t measure an impact, so it may sometimes ask for no reason. You can turn it off in Settings → Safety.
+
+Arrival
+
+### It also asks if you’re running late
+
+Navigation already knows when you should arrive. If that time is well past and you’re not there, or you haven’t moved for ten minutes away from your destination, the same question comes as a notification, with a reminder if you don’t answer. If you’re still moving, even slowly in traffic, the time shifts on its own.
+
+Group
+
+### SOS on a group ride
+
+When you ride with a group, holding SOS starts a five-second countdown you can cancel. When it ends, everyone in the group gets your name and location. To end the SOS you press and hold again. You can alert your emergency contacts from the same place. Joining a group is free; creating one needs Pro.
+
+After a crash
+
+### Step by step after a crash
+
+When you choose “I’ve had a crash”, a six-step list sits at the bottom of the screen. It covers things like moving somewhere safe, calling the emergency number, taking photos, exchanging details and telling your insurer. Check off each step as you go.
 
 ## In the mountains, on the road and in the car
 
@@ -2722,6 +2880,42 @@ Lider haritada bir yeri toplanma noktası yapar, istersen saat de seçer. Nokta 
 
 Grupla navigasyondayken Geride kaldım, Mola, Tehlike ve Benzin düğmeleri uyarıyı gruba yollar ve 10 dakika görünür. Sen dokunmadan hiçbir uyarı gitmez.
 
+Güvenlik
+
+## Kaza yaparsan konumunla yardım iste.
+
+Navigasyonda aniden durup bir dakika kıpırdamazsan telefon “İyi misin?” diye sorar. SOS’u basılı tutunca adresin 112 için de yakınların için de hazır olur. İkisi de ücretsiz.
+
+- “İyi misin?” sorusuİki dakikalık geri sayım, titreşim ve sesli soru. İyiyim’e dokununca kapanır.
+
+- SOS düğmesiBasılı tutunca adresin, koordinatın ve kan grubun ekrana gelir; 112’yi ararken okursun.
+
+- Acil kişilerine mesajMesaj uygulaman kişilerin ve konumunla dolu açılır, Gönder’e sen basarsın.
+
+### En çok dört acil kişi
+
+Ayarlar → Güvenlik’te rehberden seçersin. Liste yalnız telefonunda durur; yola çıkmadan deneme mesajı gönderebilirsin.
+
+### Kan grubu ve alerji
+
+Yazarsan acil ekranında ve kaza mesajında görünür. Bu bilgi de yalnız telefonunda durur.
+
+### Grupta SOS
+
+Grup sürüşünde SOS’u basılı tutunca beş saniye geri sayar, sonra gruptaki herkes adını ve konumunu görür.
+
+### Varış gecikirse
+
+Tahmini varış saatin epey geçtiyse ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru gelir.
+
+### Sesle SOS
+
+AI CoRider (Pro) açıkken “kaza yaptım” dersen acil ekranı açılır.
+
+### Kazadan sonra adım adım
+
+Güvenli yere geçmekten fotoğraf ve sigortaya kadar altı adım; yaptıkça işaretlersin.
+
 Keşfet
 
 ## Yol üstünde keşfet. Pro
@@ -3132,6 +3326,90 @@ Sürüm notları
 
 Son güncellemeler, en yenisi en üstte.
 
+1.5.0Aralık 2026
+
+- Güvenlik: ilk açılış tanıtımında SOS düğmesini ve ani duruştan sonra gelen "İyi misin?" sorusunu gösteren bir sayfa var. Acil kişilerini Ayarlar › Güvenlik'ten ekleyebilirsin.
+
+- Adres arama: sokak adını ve kapı numarasını yazınca doğru kapı daha sık ilk sırada çıkıyor.
+
+- Hız: uygulama daha çabuk açılıyor, uzun rotalar daha çabuk hazırlanıyor.
+
+- Tur üret: çoğu toprak olan tur artık ilk öneri değil.
+
+- Düzeltme: Ayarlar'daki "Verilerimi sil" telefondaki acil kişilerini ve sağlık bilgini de siliyor.
+
+1.4.2Aralık 2026
+
+- Harita: uzaklaşırken boş gri kareler yerine harita görünüyor, rota önizlemesinde rota ekranı dolduruyor.
+
+- Arama: geçitleri ve Abant, Anıtkabir gibi bilinen yerleri internet yokken de bul. Koordinat da yazabilirsin. Sakar ve Çuhadaroğlu gibi yeni geçitler eklendi.
+
+- Düzeltme: yolda kapanan uygulamayı açınca navigasyon kaldığın yerden sürüyor, sürüşte grup değiştirince yeni grupta görünüyorsun, kulüp sohbetinde mesaj kaybolmuyor.
+
+- Pil: ekran kapalıyken harita daha az çalışıyor.
+
+1.4.1Aralık 2026
+
+- Grup sürüşü: navigasyon açmadan da grupta görün. Grup kartındaki "Sürüş boyunca konumum gruba gitsin" anahtarını aç; ekran kapalıyken de çalışır, kapatınca konumun silinir. Konumun gitmiyorsa nedeni kartta yazar.
+
+- Güvenlik: navigasyonda aniden durup bir dakika kıpırdamazsan telefon sesli olarak "İyi misin?" diye soruyor.
+
+1.4.0Aralık 2026
+
+- Güvenlik: Ayarlar › Güvenlik'e acil kişilerini ekle. SOS'u basılı tutunca ya da CoRider'a "kaza yaptım" deyince konumunla dolu mesaj hazır açılıyor, 112'ye söyleyeceğin adres de ekranda. Navigasyonda varış saatin çok geçerse ya da ıssız bir yerde uzun süre durursan telefon "İyi misin?" diye soruyor.
+
+- Grup sürüşü: SOS'u basılı tuttuğunda bütün grup acil durumunu ve konumunu hemen görüyor. Hızlı mesajlar artık tek ekranda, grubun çizgisi de kimin ne kadar geride kaldığını gösteriyor. Türkiye'de radar bildirimleri geri döndü.
+
+- Kulüpler: kulübün ya da sürüş ekibin için kalıcı bir yer. Duyurular, sohbet, fotoğraflar, planlı ve canlı sürüşler tek sayfada. Topluluk › Sürüş Grubum'da şehrindeki kulüpleri bul ya da kendi kulübünü kur.
+
+- Harita: konumunun çevresi açılışta önceden yükleniyor; yakınlaşıp uzaklaşırken harita beklemeden çiziliyor.
+
+Önceki sürümler
+
+1.3.4Aralık 2026
+
+- Adres araması: haritada kapı numarası olmayan adreslerde doğru sokak ve numara artık daha sık bulunuyor.
+
+- Düzeltmeler: hız kamerası gibi sesli uyarılarda müzik kısılıyor, uyarı biter bitmez eski sesine dönüyor.
+
+1.3.3Kasım 2026
+
+- Kapı numarası: haritada yoksa artık aynı sokaktaki komşu numaralardan yaklaşık yeri gösteriliyor; sokak satırında da numaranın haritada olmadığı yazıyor.
+
+- Topluluk sekmeleri daha derli toplu.
+
+- Küçük düzeltmeler.
+
+1.3.2Kasım 2026
+
+- Topluluk'ta yeni bir şey olunca sekmenin yanında nokta çıkıyor; sekmeye bakınca kayboluyor.
+
+- Sürücülerin gezi, etkinlik ve haber yazıları artık Akış'ta. Bizden'de yalnız Motoseyir'in yazıları var.
+
+- Küçük düzeltmeler.
+
+1.3.1Kasım 2026
+
+- Sesli yönlendirmede üç seçenek: Ayrıntılı, Normal ve Sessiz. Ayrıntılı seçenekte çıkışlar ve dönüşler 250 metre kala bir kez daha söyleniyor. Telefon görüşmesi bitince sıradaki yön hemen sesli söyleniyor.
+
+- Sürüşte daha iyi rota: yolunun önünde kaza ya da kapalı yol varsa, ya da belirgin biçimde daha hızlı bir yol çıkarsa Motoseyir sesle soruyor; "evet" ya da "hayır" demen yeterli.
+
+- Virajlı yollar: "Ara yollar"ın altında artık Rahat, Virajlı ve Çok virajlı seviyeleri var.
+
+- Google Maps'ten paylaş: Google Maps'te bir yeri açıp Paylaş › Motoseyir'e dokununca yer doğrudan Motoseyir'de açılıyor.
+
+- Otoyol çıkışlarında ve yol ayrımlarında ekranda kavşağın adı yerine levhada yazan yön görünüyor.
+
+- Türkiye'de yol uyarıları: yoldaki kaza, yağ, çukur ya da yol çalışmasını tek dokunuşla bildirebilirsin. Rotandaki uyarıları haritada görür, sesli duyarsın.
+
+- Rota boyunca hava artık haritada: küçük kartlarda hava, sıcaklık ve oraya kaçta varacağın yazıyor. Yağış beklenen kartlar mavi.
+
+- Trafikte yarı saydam rota: trafik katmanı açıkken rota yarı saydam görünüyor, böylece çizdiğin yoldaki trafik seçilebiliyor.
+
+- Uzun basınca başlangıç: haritada bir yere uzun basınca o noktayı başlangıç yapabilirsin.
+
+- Düzeltmeler: alternatif rotaya geçince eski rota çizgisi haritada kalmıyor.
+
 1.3.0Kasım 2026
 
 - Topluluk'ta yeni Haberler sekmesi: fuarlar, buluşmalar, yeni ekipman ve yarışlar. Haberler bulunduğun ülkeye göre seçiliyor.
@@ -3153,8 +3431,6 @@ Son güncellemeler, en yenisi en üstte.
 - Avustralya ve Yeni Zelanda: 200 dağ geçidi ile Great Ocean Road ve Milford Road gibi 7 efsane yol eklendi.
 
 - Bilgisayarında tur üret: Ayarlar'dan sitedeki tur üreticiye geç, turunu büyük ekranda planla.
-
-Önceki sürümler
 
 1.2.6Kasım 2026
 
@@ -3263,7 +3539,7 @@ URL: https://motoseyir-app.com/ozellikler.html
 
 # Motoseyir motosiklet navigasyonu: bütün özellikler
 
-Bu sayfa büyüyor. Yeni bir özellik geldiğinde önce buraya, ilgili başlığın altına ekleniyor. Aşağıda beş grup var: şehir içi ve kurye, gezginler, sürüş ve sonrası, birlikte sürmek, dağlarda ve araçta.
+Bu sayfa büyüyor. Yeni bir özellik geldiğinde önce buraya, ilgili başlığın altına ekleniyor. Aşağıda altı grup var: şehir içi ve kurye, gezginler, sürüş ve sonrası, birlikte sürmek, güvenlik, dağlarda ve araçta.
 
 ## Şehir içi ve kurye için
 
@@ -3374,6 +3650,46 @@ Gruba kayıt · Topluluk
 ### Gruba sürüş kaydı ve topluluk akışı
 
 Bitirdiğin bir sürüşü grubuna gönderdiğinde iz, mesafe ve süre 14 gün grupta duruyor; başlangıç ve bitişe yakın yaklaşık 400 metre gönderilmiyor. Gönderdiğin kaydı istediğin an geri çekiyorsun. Topluluk akışı ise bölgendeki herkese açık: paylaştığın bir tur adı, durakları, mesafesi, süresi ve notunla görünüyor, beğenilip yorumlanabiliyor. Yeni bir üyenin ilk gönderisi yayına girmeden önce onaydan geçiyor, sonrakiler hemen yayınlanıyor; akışı ülkeye göre süzebiliyorsun ve bir paylaşımı, yorumu ya da üyeliğini istediğin an kaldırabiliyorsun. Topluluk’taki Haberler sekmesi de bulunduğun ülkeye göre fuarları, buluşmaları, yeni ekipmanı ve yarışları getiriyor.
+
+## Güvenlik
+
+SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, hesap da istemiyor.
+
+SOS
+
+### SOS düğmesi ve acil ekranı
+
+Navigasyondaki kırmızı SOS düğmesine dokunmak yetmiyor, basılı tutman gerekiyor; böylece eldivenle kazara açılmıyor. Açılan ekranda ne olduğunu seçiyorsun: kaza yaptım, yolda kaldım ya da başka bir acil durum. Altında adresin, koordinatın ve girdiysen kan grubunla alerjin büyük yazıyla duruyor, aramada okuyorsun. Numara bulunduğun ülkeye göre geliyor (112, 911, 999). Aramayı sen başlatıyorsun, uygulama kendiliğinden aramıyor.
+
+Acil kişiler
+
+### Yakınlarına konumunla mesaj
+
+Ayarlar → Güvenlik’te en çok dört acil kişi ekliyorsun. SOS’ta mesaj uygulaman bu kişiler ve konumunla dolu açılıyor, Gönder’e sen basıyorsun. SMS olduğu için internet yokken de gidiyor, ama telefonun çekmesi gerekiyor. Kişi listen ve sağlık bilgin yalnız telefonunda duruyor. Yola çıkmadan önce bir deneme mesajı gönder ki kişilerin bu mesajı tanısın.
+
+Ani duruş
+
+### “İyi misin?” sorusu
+
+Navigasyon açıkken hızdan aniden durup bir dakika kıpırdamazsan ekran kırmızıya dönüyor, telefon sesli olarak “İyi misin?” diye soruyor ve iki dakika geri sayıyor. İyiyim’e dokununca kapanıyor, Yardım iste acil ekranını açıyor. Yola devam edersen soru kendiliğinden kapanıyor. Telefon GPS hızına bakıyor, çarpmayı ölçmüyor; bu yüzden bazen gereksiz yere de sorabilir. İstemezsen Ayarlar → Güvenlik’ten kapatıyorsun.
+
+Varış
+
+### Varış gecikirse de soruyor
+
+Navigasyon tahmini varış saatini zaten biliyor. Bu saat epey geçtiği hâlde varmadıysan ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru bildirim olarak geliyor, cevap vermezsen yeniden hatırlatıyor. Trafikte yavaş da olsa ilerliyorsan saat kendiliğinden ileri kayıyor.
+
+Grup
+
+### Grup sürüşünde SOS
+
+Grupla sürerken SOS’u basılı tutunca beş saniyelik geri sayım başlıyor, vazgeçersen iptal ediyorsun. Süre dolunca adın ve konumun gruptaki herkese gidiyor. SOS’u bitirmek için yine basılı tutuyorsun. Aynı yerden acil kişilerine de haber verebilirsin. Gruba katılmak ücretsiz, grup kurmak Pro gerektiriyor.
+
+Kazadan sonra
+
+### Kazadan sonra adım adım
+
+“Kaza yaptım”ı seçince ekranın altında altı adımlık bir liste açılıyor; güvenli yere geçmek, acil numarayı aramak, fotoğraf çekmek, bilgileri paylaşmak ve sigortaya haber vermek bunların arasında. Yaptığını işaretliyorsun.
 
 ## Dağlarda, yolda ve araçta
 

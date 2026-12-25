@@ -138,7 +138,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/#sss"
       }
@@ -588,7 +588,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><video data-demo muted loop playsinline preload="none" data-poster="/m/demo-guvenlik-tr.webp" width="1320" height="2868" aria-label="Motoseyir’de ani duruştan sonra çıkan tam ekran “İyi misin?” sorusu ve geri sayım"><source data-src="/m/demo-guvenlik-tr-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L150.B0"'><source data-src="/m/demo-guvenlik-tr.mp4" type="video/mp4"></video><noscript><img src="/m/ekran-guvenlik-tr.webp" alt="Motoseyir’de ani duruştan sonra çıkan tam ekran “İyi misin?” sorusu ve geri sayım" width="540" height="1174" loading="lazy"></noscript></div></div>
+      <div data-r>
+        <p class="km">Güvenlik</p>
+        <h2>Kaza yaparsan <i>konumunla yardım iste.</i></h2>
+        <p class="metin">Navigasyonda aniden durup bir dakika kıpırdamazsan telefon “İyi misin?” diye sorar. SOS’u basılı tutunca adresin 112 için de yakınların için de hazır olur. İkisi de ücretsiz.</p>
+        <ul class="liste">
+          <li><strong>“İyi misin?” sorusu</strong><span class="a">İki dakikalık geri sayım, titreşim ve sesli soru. İyiyim’e dokununca kapanır.</span></li>
+          <li><strong>SOS düğmesi</strong><span class="a">Basılı tutunca adresin, koordinatın ve kan grubun ekrana gelir; 112’yi ararken okursun.</span></li>
+          <li><strong>Acil kişilerine mesaj</strong><span class="a">Mesaj uygulaman kişilerin ve konumunla dolu açılır, Gönder’e sen basarsın.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Güvenlik ayrıntıları">
+      <ul class="izgara">
+        <li><h3>En çok dört acil kişi</h3><p>Ayarlar → Güvenlik’te rehberden seçersin. Liste yalnız telefonunda durur; yola çıkmadan deneme mesajı gönderebilirsin.</p></li>
+        <li><h3>Kan grubu ve alerji</h3><p>Yazarsan acil ekranında ve kaza mesajında görünür. Bu bilgi de yalnız telefonunda durur.</p></li>
+        <li><h3>Grupta SOS</h3><p>Grup sürüşünde SOS’u basılı tutunca beş saniye geri sayar, sonra gruptaki herkes adını ve konumunu görür.</p></li>
+        <li><h3>Varış gecikirse</h3><p>Tahmini varış saatin epey geçtiyse ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru gelir.</p></li>
+        <li><h3>Sesle SOS</h3><p>AI CoRider (Pro) açıkken “kaza yaptım” dersen acil ekranı açılır.</p></li>
+        <li><h3>Kazadan sonra adım adım</h3><p>Güvenli yere geçmekten fotoğraf ve sigortaya kadar altı adım; yaptıkça işaretlersin.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-tr.webp" alt="Keşfet ekranı: rota üstündeki duraklar ve listesi" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -615,7 +644,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">Sürüşten sonra</p>
@@ -841,15 +870,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>Kasım 2026</time></header>
-        <ul class="d"><li>Topluluk'ta yeni Haberler sekmesi: fuarlar, buluşmalar, yeni ekipman ve yarışlar. Haberler bulunduğun ülkeye göre seçiliyor.</li><li>Motorcu dostu oteller: Keşfet'te Otel'i seçip "Motorcu dostu" işaretini açınca motor garajı ya da parkı olan oteller haritada ayrı görünüyor. Kaldığın oteli sen de önerebilirsin.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>Kasım 2026</time></header>
-        <ul class="d"><li>Düzeltmeler: Yol adı değiştikten hemen sonra gelen dönüşler artık zamanında söyleniyor ve ekranda görünüyor.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>Kasım 2026</time></header>
-        <ul class="d"><li>Yolu sen seç: iki durak arasındaki bölüme dokunup başka bir yolu seçebilir ya da haritaya uzun basıp "Buradan geç" diyerek rotayı istediğin yoldan geçirebilirsin. Web tur oluşturucuda da var.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>Kasım 2026</time></header>
-        <ul class="d"><li>Daha fazla rota seçeneği: tarif istediğinde artık üç seçeneğe kadar farklı yol çıkıyor; önerilen yine en kısası.</li><li>Avustralya ve Yeni Zelanda: 200 dağ geçidi ile Great Ocean Road ve Milford Road gibi 7 efsane yol eklendi.</li><li>Bilgisayarında tur üret: Ayarlar'dan sitedeki tur üreticiye geç, turunu büyük ekranda planla.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>Aralık 2026</time></header>
+        <ul class="d"><li>Güvenlik: ilk açılış tanıtımında SOS düğmesini ve ani duruştan sonra gelen "İyi misin?" sorusunu gösteren bir sayfa var. Acil kişilerini Ayarlar › Güvenlik'ten ekleyebilirsin.</li><li>Adres arama: sokak adını ve kapı numarasını yazınca doğru kapı daha sık ilk sırada çıkıyor.</li><li>Hız: uygulama daha çabuk açılıyor, uzun rotalar daha çabuk hazırlanıyor.</li><li>Tur üret: çoğu toprak olan tur artık ilk öneri değil.</li><li>Düzeltme: Ayarlar'daki "Verilerimi sil" telefondaki acil kişilerini ve sağlık bilgini de siliyor.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>Aralık 2026</time></header>
+        <ul class="d"><li>Harita: uzaklaşırken boş gri kareler yerine harita görünüyor, rota önizlemesinde rota ekranı dolduruyor.</li><li>Arama: geçitleri ve Abant, Anıtkabir gibi bilinen yerleri internet yokken de bul. Koordinat da yazabilirsin. Sakar ve Çuhadaroğlu gibi yeni geçitler eklendi.</li><li>Düzeltme: yolda kapanan uygulamayı açınca navigasyon kaldığın yerden sürüyor, sürüşte grup değiştirince yeni grupta görünüyorsun, kulüp sohbetinde mesaj kaybolmuyor.</li><li>Pil: ekran kapalıyken harita daha az çalışıyor.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>Aralık 2026</time></header>
+        <ul class="d"><li>Grup sürüşü: navigasyon açmadan da grupta görün. Grup kartındaki "Sürüş boyunca konumum gruba gitsin" anahtarını aç; ekran kapalıyken de çalışır, kapatınca konumun silinir. Konumun gitmiyorsa nedeni kartta yazar.</li><li>Güvenlik: navigasyonda aniden durup bir dakika kıpırdamazsan telefon sesli olarak "İyi misin?" diye soruyor.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>Aralık 2026</time></header>
+        <ul class="d"><li>Güvenlik: Ayarlar › Güvenlik'e acil kişilerini ekle. SOS'u basılı tutunca ya da CoRider'a "kaza yaptım" deyince konumunla dolu mesaj hazır açılıyor, 112'ye söyleyeceğin adres de ekranda. Navigasyonda varış saatin çok geçerse ya da ıssız bir yerde uzun süre durursan telefon "İyi misin?" diye soruyor.</li><li>Grup sürüşü: SOS'u basılı tuttuğunda bütün grup acil durumunu ve konumunu hemen görüyor. Hızlı mesajlar artık tek ekranda, grubun çizgisi de kimin ne kadar geride kaldığını gösteriyor. Türkiye'de radar bildirimleri geri döndü.</li><li>Kulüpler: kulübün ya da sürüş ekibin için kalıcı bir yer. Duyurular, sohbet, fotoğraflar, planlı ve canlı sürüşler tek sayfada. Topluluk › Sürüş Grubum'da şehrindeki kulüpleri bul ya da kendi kulübünü kur.</li><li>Harita: konumunun çevresi açılışta önceden yükleniyor; yakınlaşıp uzaklaşırken harita beklemeden çiziliyor.</li></ul></article>
       <details class="surum-eski"><summary>Önceki sürümler</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>Aralık 2026</time></header>
+        <ul class="d"><li>Adres araması: haritada kapı numarası olmayan adreslerde doğru sokak ve numara artık daha sık bulunuyor.</li><li>Düzeltmeler: hız kamerası gibi sesli uyarılarda müzik kısılıyor, uyarı biter bitmez eski sesine dönüyor.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Kapı numarası: haritada yoksa artık aynı sokaktaki komşu numaralardan yaklaşık yeri gösteriliyor; sokak satırında da numaranın haritada olmadığı yazıyor.</li><li>Topluluk sekmeleri daha derli toplu.</li><li>Küçük düzeltmeler.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Topluluk'ta yeni bir şey olunca sekmenin yanında nokta çıkıyor; sekmeye bakınca kayboluyor.</li><li>Sürücülerin gezi, etkinlik ve haber yazıları artık Akış'ta. Bizden'de yalnız Motoseyir'in yazıları var.</li><li>Küçük düzeltmeler.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Sesli yönlendirmede üç seçenek: Ayrıntılı, Normal ve Sessiz. Ayrıntılı seçenekte çıkışlar ve dönüşler 250 metre kala bir kez daha söyleniyor. Telefon görüşmesi bitince sıradaki yön hemen sesli söyleniyor.</li><li>Sürüşte daha iyi rota: yolunun önünde kaza ya da kapalı yol varsa, ya da belirgin biçimde daha hızlı bir yol çıkarsa Motoseyir sesle soruyor; "evet" ya da "hayır" demen yeterli.</li><li>Virajlı yollar: "Ara yollar"ın altında artık Rahat, Virajlı ve Çok virajlı seviyeleri var.</li><li>Google Maps'ten paylaş: Google Maps'te bir yeri açıp Paylaş › Motoseyir'e dokununca yer doğrudan Motoseyir'de açılıyor.</li><li>Otoyol çıkışlarında ve yol ayrımlarında ekranda kavşağın adı yerine levhada yazan yön görünüyor.</li><li>Türkiye'de yol uyarıları: yoldaki kaza, yağ, çukur ya da yol çalışmasını tek dokunuşla bildirebilirsin. Rotandaki uyarıları haritada görür, sesli duyarsın.</li><li>Rota boyunca hava artık haritada: küçük kartlarda hava, sıcaklık ve oraya kaçta varacağın yazıyor. Yağış beklenen kartlar mavi.</li><li>Trafikte yarı saydam rota: trafik katmanı açıkken rota yarı saydam görünüyor, böylece çizdiğin yoldaki trafik seçilebiliyor.</li><li>Uzun basınca başlangıç: haritada bir yere uzun basınca o noktayı başlangıç yapabilirsin.</li><li>Düzeltmeler: alternatif rotaya geçince eski rota çizgisi haritada kalmıyor.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Topluluk'ta yeni Haberler sekmesi: fuarlar, buluşmalar, yeni ekipman ve yarışlar. Haberler bulunduğun ülkeye göre seçiliyor.</li><li>Motorcu dostu oteller: Keşfet'te Otel'i seçip "Motorcu dostu" işaretini açınca motor garajı ya da parkı olan oteller haritada ayrı görünüyor. Kaldığın oteli sen de önerebilirsin.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Düzeltmeler: Yol adı değiştikten hemen sonra gelen dönüşler artık zamanında söyleniyor ve ekranda görünüyor.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Yolu sen seç: iki durak arasındaki bölüme dokunup başka bir yolu seçebilir ya da haritaya uzun basıp "Buradan geç" diyerek rotayı istediğin yoldan geçirebilirsin. Web tur oluşturucuda da var.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>Kasım 2026</time></header>
+        <ul class="d"><li>Daha fazla rota seçeneği: tarif istediğinde artık üç seçeneğe kadar farklı yol çıkıyor; önerilen yine en kısası.</li><li>Avustralya ve Yeni Zelanda: 200 dağ geçidi ile Great Ocean Road ve Milford Road gibi 7 efsane yol eklendi.</li><li>Bilgisayarında tur üret: Ayarlar'dan sitedeki tur üreticiye geç, turunu büyük ekranda planla.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>Kasım 2026</time></header>
         <ul class="d"><li>Yatış açısı: kaydettiğin sürüşü yeniden oynat, her virajda ne kadar yattığını gör. En yatık an yavaş çekimde, lastiğin asfalta değdiği yerle geliyor; lastik haritası kenarda ne kadar pay kaldığını gösteriyor.</li><li>Haritam: kaydettiğin bütün sürüşler ve tamamladığın turlar tek haritada, Sürüşlerim'in en üstünde.</li><li>Rota seçenekleri: otoyolsuz bir alternatif varsa ayrıca gösteriliyor, aynı yol iki kez önerilmiyor.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>Ekim 2026</time></header>

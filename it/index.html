@@ -133,7 +133,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/it/#sss"
       }
@@ -583,7 +583,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-guvenlik-en.webp" alt="La domanda «Tutto bene?» a schermo intero con conto alla rovescia, dopo una fermata improvvisa" width="540" height="1174" loading="lazy"></div></div>
+      <div data-r>
+        <p class="km">Sicurezza</p>
+        <h2>Dopo un incidente <i>la tua posizione è pronta da inviare.</i></h2>
+        <p class="metin">Se durante la navigazione ti fermi di colpo e non ti muovi per un minuto, il telefono chiede «Tutto bene?». Tieni premuto SOS e il tuo indirizzo è pronto, per il 112 e per i tuoi contatti. Sono gratis tutti e due.</p>
+        <ul class="liste">
+          <li><strong>Domanda «Tutto bene?»</strong><span class="a">Conto alla rovescia di due minuti, vibrazione e domanda a voce. Tocca «Sto bene» e si chiude.</span></li>
+          <li><strong>Pulsante SOS</strong><span class="a">Tienilo premuto: indirizzo, coordinate e gruppo sanguigno compaiono in grande, da leggere al telefono.</span></li>
+          <li><strong>Messaggio ai tuoi contatti</strong><span class="a">L’app dei messaggi si apre con i contatti e la posizione già inseriti. A premere Invia sei tu.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Dettagli sulla sicurezza">
+      <ul class="izgara">
+        <li><h3>Fino a quattro contatti di emergenza</h3><p>Li scegli dalla rubrica in Impostazioni → Sicurezza. L’elenco resta sul tuo telefono e prima di partire puoi inviare un messaggio di prova.</p></li>
+        <li><h3>Gruppo sanguigno e allergie</h3><p>Se li inserisci, compaiono nella schermata di emergenza e nel messaggio di incidente. Anche questi restano sul tuo telefono.</p></li>
+        <li><h3>SOS nel gruppo</h3><p>In un giro di gruppo tieni premuto SOS: parte un conto alla rovescia di cinque secondi, poi tutti vedono il tuo nome e la tua posizione.</p></li>
+        <li><h3>Se sei in ritardo</h3><p>Se l’orario di arrivo previsto è passato da un pezzo, o non ti muovi per dieci minuti lontano dall’arrivo, torna la stessa domanda.</p></li>
+        <li><h3>SOS a voce</h3><p>Con AI CoRider (Pro) attivo, di’ «ho avuto un incidente» e si apre la schermata di emergenza.</p></li>
+        <li><h3>Passo dopo passo dopo un incidente</h3><p>Sei passi, dal mettersi al sicuro alle foto e all’assicurazione. Li spunti man mano.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Schermata Esplora: le tappe lungo il percorso e il loro elenco" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -610,7 +639,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">Dopo il giro</p>
@@ -836,15 +865,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Nuova scheda Notizie nella Community: fiere, raduni, nuova attrezzatura e gare, scelte in base al tuo paese.</li><li>Hotel amici dei motociclisti: in Esplora scegli Hotel e spunta «Amico dei motociclisti» per vedere sulla mappa gli hotel con garage o parcheggio moto. Puoi anche segnalare quelli in cui hai dormito.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Corretto: le svolte subito dopo un cambio di nome della strada ora vengono annunciate e mostrate in tempo.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Scegli la tua strada: tocca il tratto tra due tappe per prendere un'altra strada, oppure tieni premuto sulla mappa e tocca «Passa da qui» per far passare il percorso dove vuoi. Anche nel generatore di giri sul web.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Più opzioni di percorso: chiedi indicazioni e ora ricevi fino a tre strade diverse; quella proposta resta la più corta.</li><li>Australia e Nuova Zelanda: 200 passi di montagna e 7 strade leggendarie, tra cui la Great Ocean Road e la Milford Road.</li><li>Pianifica dal computer: dalle Impostazioni apri il generatore di giri sul nostro sito e prepara il giro sul grande schermo.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>dicembre 2026</time></header>
+        <ul class="d"><li>Sicurezza: la presentazione ora mostra il pulsante SOS e la domanda "Tutto bene?" dopo un arresto improvviso. Aggiungi i contatti di emergenza in Impostazioni › Sicurezza.</li><li>Velocità: l'app si apre prima e i percorsi lunghi sono pronti più in fretta.</li><li>Genera un giro: un giro quasi tutto su sterrato non è più il primo suggerimento.</li><li>Ricerca indirizzi: scrivi via e numero civico e l'indirizzo giusto compare più spesso in cima.</li><li>Corretto: "Elimina i miei dati" cancella dal telefono anche i contatti di emergenza e i dati sanitari.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>dicembre 2026</time></header>
+        <ul class="d"><li>Mappa: niente più riquadri grigi vuoti quando riduci lo zoom, e l'anteprima del percorso riempie lo schermo.</li><li>Ricerca: trova i valichi anche senza rete o inserisci le coordinate. Oltre 460 nuovi valichi in Europa.</li><li>Risolto: se l'app si chiude durante il giro, alla riapertura la navigazione riprende da dove eri. Se cambi gruppo durante il giro, il nuovo gruppo ti vede, e i messaggi del club non si perdono più.</li><li>Batteria: a schermo spento la mappa lavora meno.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>dicembre 2026</time></header>
+        <ul class="d"><li>Giri di gruppo: il gruppo ti vede anche senza navigazione. Attiva l'invio della posizione durante il giro nella scheda del gruppo. Funziona a schermo spento e, quando lo disattivi, la posizione viene eliminata. Se non arriva, la scheda ti dice perché.</li><li>Sicurezza: se durante la navigazione ti fermi di colpo e non ti muovi per un minuto, il telefono ti chiede ad alta voce se stai bene.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>dicembre 2026</time></header>
+        <ul class="d"><li>Sicurezza: aggiungi i contatti di emergenza in Impostazioni › Sicurezza. Tieni premuto SOS o di' a CoRider "Ho avuto un incidente": si apre un SMS con la tua posizione pronto da inviare, con l'indirizzo da dare al 112. Se sei molto in ritardo sull'arrivo o fermo a lungo in un posto isolato, il telefono ti chiede "Tutto bene?"</li><li>Giri in gruppo: tieni premuto SOS e tutto il gruppo vede subito la tua emergenza e la tua posizione. I messaggi rapidi ora sono in un'unica schermata e la linea del gruppo mostra quanto è indietro ciascuno.</li><li>Club: un posto stabile per il tuo club o la tua compagnia di giro. Annunci, chat, foto, giri pianificati e in diretta in un'unica pagina. Trova i club vicino a te in Community › Il mio gruppo, oppure crea il tuo.</li><li>Mappa: la zona intorno a te viene caricata in anticipo, così la mappa è subito pronta quando ingrandisci o rimpicciolisci.</li></ul></article>
       <details class="surum-eski"><summary>Versioni precedenti</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>dicembre 2026</time></header>
+        <ul class="d"><li>Corretto: la musica si abbassa mentre Motoseyir parla e torna subito al volume normale quando ha finito. La ricerca indirizzi trova anche più spesso il numero civico.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Se un numero civico non è sulla mappa, la ricerca indirizzi ora mostra una posizione approssimativa in base ai numeri vicini della stessa via, e il risultato della via segnala che il numero manca.</li><li>Nuova strada leggendaria in Europa: Leqet e Hotit in Albania.</li><li>Schede della Community più ordinate.</li><li>Piccole correzioni.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Quando c'è qualcosa di nuovo nella Community, accanto alla scheda compare un punto che sparisce appena la apri.</li><li>I post di viaggi, eventi e notizie dei motociclisti ora sono nel Feed. In «Da noi» ci sono solo i post di Motoseyir.</li><li>Piccole correzioni.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Tre opzioni per la guida vocale: Dettagliato, Normale e Silenzioso. Con Dettagliato, uscite e svolte vengono ripetute ancora una volta a 250 m. Quando finisce una telefonata, l'indicazione successiva viene detta subito.</li><li>Un percorso migliore mentre guidi: se davanti a te c'è un incidente o una strada chiusa, o compare una via nettamente più veloce, Motoseyir te lo chiede a voce. Ti basta rispondere "sì" o "no".</li><li>Strade tortuose: in "Strade secondarie" ci sono ora i livelli "Tranquillo", "Tortuoso" e "Molto tortuoso".</li><li>Condividi da Google Maps: apri un luogo in Google Maps, tocca Condividi › Motoseyir e si apre direttamente in Motoseyir.</li><li>Alle uscite autostradali e ai bivi, lo schermo mostra la direzione scritta sul cartello invece del nome dell'incrocio.</li><li>Avvisi stradali in Turchia: segnala con un tocco un incidente, olio, una buca o dei lavori, e vedi e ascolta gli avvisi sul tuo percorso.</li><li>Il meteo lungo il percorso, direttamente sulla mappa: piccole schede mostrano condizioni, temperatura e l'ora in cui arriverai. Le schede con pioggia prevista sono blu.</li><li>Percorso semitrasparente nel traffico: con il livello del traffico attivo, il percorso diventa semitrasparente e il traffico si vede meglio.</li><li>Partenza con pressione lunga: tieni premuto un punto della mappa per usarlo come partenza.</li><li>Correzioni: passando a un percorso alternativo, la vecchia linea non resta più sulla mappa.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Nuova scheda Notizie nella Community: fiere, raduni, nuova attrezzatura e gare, scelte in base al tuo paese.</li><li>Hotel amici dei motociclisti: in Esplora scegli Hotel e spunta «Amico dei motociclisti» per vedere sulla mappa gli hotel con garage o parcheggio moto. Puoi anche segnalare quelli in cui hai dormito.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Corretto: le svolte subito dopo un cambio di nome della strada ora vengono annunciate e mostrate in tempo.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Scegli la tua strada: tocca il tratto tra due tappe per prendere un'altra strada, oppure tieni premuto sulla mappa e tocca «Passa da qui» per far passare il percorso dove vuoi. Anche nel generatore di giri sul web.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Più opzioni di percorso: chiedi indicazioni e ora ricevi fino a tre strade diverse; quella proposta resta la più corta.</li><li>Australia e Nuova Zelanda: 200 passi di montagna e 7 strade leggendarie, tra cui la Great Ocean Road e la Milford Road.</li><li>Pianifica dal computer: dalle Impostazioni apri il generatore di giri sul nostro sito e prepara il giro sul grande schermo.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>novembre 2026</time></header>
         <ul class="d"><li>Angolo di piega: riguarda un'uscita registrata e scopri quanto hai piegato in ogni curva. La piega massima va al rallentatore, proprio dove la gomma tocca l'asfalto, e la mappa della gomma mostra quanto margine ti resta sui bordi.</li><li>La mia mappa: tutte le uscite registrate e i giri completati su un'unica mappa, in cima a Le mie uscite.</li><li>Opzioni di percorso: un'alternativa senza autostrada ora compare a parte e la stessa strada non viene più proposta due volte.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>ottobre 2026</time></header>

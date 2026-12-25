@@ -153,6 +153,87 @@
  "yeni_onceki": "Korábbi verziók",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "2026. december",
+   "maddeler": [
+    "Biztonság: a bemutató mostantól megmutatja az SOS gombot és a hirtelen megállás utáni „Jól vagy?” kérdést. Vészhelyzeti kapcsolataidat a Beállítások › Biztonság menüben adhatod meg.",
+    "Sebesség: az app gyorsabban nyílik, a hosszú útvonalak hamarabb elkészülnek.",
+    "Túra készítése: a nagyrészt földúton vezető túra már nem az első javaslat.",
+    "Címkeresés: írd be az utcát és a házszámot, és a helyes cím gyakrabban kerül az első helyre.",
+    "Javítva: az adataid törlésekor a vészhelyzeti kapcsolatok és az egészségügyi adatok is törlődnek a telefonról."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "2026. december",
+   "maddeler": [
+    "Térkép: kicsinyítéskor nincsenek többé üres szürke négyzetek, és az útvonal előnézete kitölti a képernyőt.",
+    "Keresés: térerő nélkül is megtalálod a hágókat, vagy írj be koordinátákat. Több mint 460 új hágó Európában.",
+    "Javítva: ha az app útközben bezárul, újranyitáskor a navigáció onnan folytatódik, ahol abbamaradt. Ha túra közben csoportot váltasz, az új csoport lát téged, és a klub csevegésében nem vesznek el üzenetek.",
+    "Akkumulátor: kikapcsolt képernyőnél a térkép kevesebbet dolgozik."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "2026. december",
+   "maddeler": [
+    "Csoportos túrák: a csoport navigáció nélkül is lát téged. A csoport kártyáján kapcsold be a helyzeted küldését a túra idejére. Kikapcsolt képernyővel is működik, és kikapcsoláskor a helyzeted törlődik. Ha nem megy el, a kártya megírja, miért.",
+    "Biztonság: ha navigáció közben hirtelen megállsz, és egy percig nem mozdulsz, a telefon hangosan megkérdezi, jól vagy-e."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "2026. december",
+   "maddeler": [
+    "Biztonság: add meg vészhelyzeti kapcsolataidat a Beállítások › Biztonság menüben. Tartsd lenyomva az SOS-t, és megnyílik egy küldésre kész SMS a helyzeteddel, a 112-nek megadandó címmel együtt. Ha jócskán túllépted az érkezési időt, vagy sokáig állsz egy félreeső helyen, a telefon megkérdezi, jól vagy-e.",
+    "Csoportos túrák: tartsd nyomva az SOS gombot, és az egész csoport azonnal látja, hogy bajban vagy, és hol vagy. A gyors üzenetek most egy képernyőn vannak, a csoportvonal pedig megmutatja, ki mennyire maradt le.",
+    "Klubok: állandó hely a klubodnak vagy a motoros csapatodnak. Hirdetmények, csevegés, fotók, tervezett és élő túrák egy oldalon. Csatlakozz a városod klubjaihoz, vagy alapítsd meg a sajátodat.",
+    "Térkép: a környéked előre betöltődik, így a térkép lépést tart, amikor nagyítasz vagy kicsinyítesz."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "2026. december",
+   "maddeler": [
+    "Javítások: a zene halkabb lesz, amíg a Motoseyir beszél, és utána azonnal visszaáll a szokásos hangerőre. A címkeresés a házszámot is gyakrabban megtalálja."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "2026. november",
+   "maddeler": [
+    "Ha egy házszám nincs a térképen, a címkeresés most a szomszédos számok alapján közelítő helyet mutat ugyanabban az utcában, az utca találatánál pedig jelzi, hogy a szám hiányzik.",
+    "Új legendás út Európában: Leqet e Hotit Albániában.",
+    "Áttekinthetőbb fülek a Community-ben.",
+    "Kisebb javítások."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "2026. november",
+   "maddeler": [
+    "Ha a Community-ben valami új történik, a fül mellett egy pont jelenik meg, ami eltűnik, amint megnézed.",
+    "A motorosok túra-, esemény- és hírbejegyzései mostantól a Feedben vannak. A „From us” alatt már csak a Motoseyir bejegyzései szerepelnek.",
+    "Kisebb javítások."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "2026. november",
+   "maddeler": [
+    "Háromféle hangos navigáció: Részletes, Normál és Néma. A Részletes módban a kijáratokat és a kanyarokat 250 m-nél még egyszer bemondja. Ha véget ér egy telefonhívás, a következő irányt azonnal bemondja.",
+    "Jobb útvonal vezetés közben: ha baleset vagy lezárt út van előtted, vagy kiderül, hogy van egy határozottan gyorsabb út, a Motoseyir hangosan megkérdezi. Elég hangosan válaszolnod.",
+    "Kanyargós utak: a „Mellékutak\" alatt mostantól három szint van: Nyugodt, Kanyargós és Nagyon kanyargós.",
+    "Megosztás a Google Térképről: nyiss meg egy helyet a Google Térképen, koppints a Megosztás › Motoseyir elemre, és a hely rögtön a Motoseyirben nyílik meg.",
+    "Autópálya-kijáratoknál és elágazásoknál a képernyőn a kereszteződés neve helyett a táblán olvasható irány látszik.",
+    "Útfigyelmeztetések Törökországban: egy koppintással jelezhetsz balesetet, olajat, kátyút vagy útépítést, és látod, hallod az útvonaladon lévő figyelmeztetéseket.",
+    "Az időjárás az útvonalad mentén, a térképen: kis kártyák mutatják az időjárást, a hőmérsékletet és azt, hogy mikor érsz oda. Az esős kártyák kékek.",
+    "Áttetsző útvonal a forgalomban: bekapcsolt forgalmi rétegnél az útvonal áttetszővé válik, így látszik rajta a forgalom.",
+    "Kiindulópont nyomva tartással: tarts nyomva egy pontot a térképen, hogy az legyen a kiindulópont.",
+    "Javítások: alternatív útvonalra váltás után a régi útvonal vonala már nem marad a térképen."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "2026. november",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "A vezető megjelöl egy találkozási pontot a térképen, kívánság szerint időponttal. Mindenkinek látszik a térképén, a „Go” pedig kiszámolja hozzá az útvonalat.",
  "a5_9_t": "Gyors jelzés a csoportnak",
  "a5_9_d": "Csoportos menet közben az „I’m behind”, „Break”, „Hazard” és „Fuel” gombok figyelmeztetést küldenek a csoportnak, amely 10 percig látszik. Amíg te nem koppintasz, semmi nem megy el.",
+ "kg_ad": "Biztonság",
+ "kg_h2": "Baleset után <i>a helyzeted küldésre kész.</i>",
+ "kg_p": "Ha navigálás közben hirtelen megállsz, és egy percig nem mozdulsz, a telefon megkérdezi: „Are you OK?”. Tartsd nyomva az SOS-t, és a címed készen áll a 112-nek és a kontaktjaidnak is. Mindkettő ingyenes.",
+ "kg_alt": "Az „Are you OK?” kérdés teljes képernyőn, visszaszámlálással, hirtelen megállás után",
+ "kg_a_t": "„Are you OK?” kérdés",
+ "kg_a_d": "Kétperces visszaszámlálás, rezgés és hangos kérdés. Koppints az „I’m OK” gombra, és eltűnik.",
+ "kg_b_t": "SOS gomb",
+ "kg_b_d": "Tartsd nyomva, és a címed, a koordinátáid és a vércsoportod nagy betűkkel megjelenik, hogy telefonon felolvashasd.",
+ "kg_c_t": "Üzenet a kontaktjaidnak",
+ "kg_c_d": "Az üzenetküldő a kontaktjaiddal és a helyzeteddel kitöltve nyílik meg. A küldést te nyomod meg.",
+ "kg_etiket": "Biztonsági részletek",
+ "kg_1_t": "Legfeljebb négy vészhelyzeti kontakt",
+ "kg_1_d": "A névjegyeidből választod ki őket a „Settings → Safety” alatt. A lista a telefonodon marad, és indulás előtt próbaüzenetet is küldhetsz.",
+ "kg_2_t": "Vércsoport és allergia",
+ "kg_2_d": "Ha megadod, megjelenik a vészhelyzeti képernyőn és a baleseti üzenetben. Ez is a telefonodon marad.",
+ "kg_3_t": "SOS a csoportban",
+ "kg_3_d": "Csoportos menetben tartsd nyomva az SOS-t: öt másodperces visszaszámlálás indul, aztán az egész csoport látja a neved és a helyzeted.",
+ "kg_4_t": "Ha késel",
+ "kg_4_d": "Ha a várható érkezés ideje jócskán elmúlt, vagy a céltól távol tíz percig nem mozdulsz, ugyanez a kérdés jön.",
+ "kg_5_t": "SOS hanggal",
+ "kg_5_d": "Bekapcsolt AI CoRider (Pro) mellett mondd azt, hogy „I crashed”, és megnyílik a vészhelyzeti képernyő.",
+ "kg_6_t": "Lépésről lépésre baleset után",
+ "kg_6_d": "Hat lépés a biztonságos helytől a fotókon át a biztosításig. Sorban kipipálod őket.",
  "a6_etiket": "A Discover részletesen",
  "a6_s1_b": "9 668",
  "a6_s1_t": "öböl és strand Törökországban",

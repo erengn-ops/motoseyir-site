@@ -133,7 +133,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/pl/#sss"
       }
@@ -583,7 +583,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-guvenlik-en.webp" alt="Pytanie „Are you OK?” na pełnym ekranie z odliczaniem, po nagłym zatrzymaniu" width="540" height="1174" loading="lazy"></div></div>
+      <div data-r>
+        <p class="km">Bezpieczeństwo</p>
+        <h2>Po wypadku <i>Twoja lokalizacja jest gotowa do wysłania.</i></h2>
+        <p class="metin">Jeśli podczas nawigacji nagle się zatrzymasz i przez minutę nie ruszysz, telefon zapyta „Are you OK?”. Przytrzymaj SOS, a Twój adres będzie gotowy, dla 112 i dla Twoich kontaktów. Jedno i drugie jest bezpłatne.</p>
+        <ul class="liste">
+          <li><strong>Pytanie „Are you OK?”</strong><span class="a">Dwie minuty odliczania, wibracje i pytanie na głos. Dotknij „I’m OK”, a zniknie.</span></li>
+          <li><strong>Przycisk SOS</strong><span class="a">Przytrzymaj go, a adres, współrzędne i grupa krwi pojawią się dużym drukiem, gotowe do odczytania przez telefon.</span></li>
+          <li><strong>Wiadomość do Twoich kontaktów</strong><span class="a">Aplikacja wiadomości otwiera się z wpisanymi kontaktami i lokalizacją. Wysyłasz ją Ty.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Szczegóły o bezpieczeństwie">
+      <ul class="izgara">
+        <li><h3>Do czterech kontaktów alarmowych</h3><p>Wybierasz je z książki telefonicznej w „Settings → Safety”. Lista zostaje w Twoim telefonie, a przed wyjazdem możesz wysłać wiadomość próbną.</p></li>
+        <li><h3>Grupa krwi i alergie</h3><p>Jeśli je wpiszesz, widać je na ekranie alarmowym i w wiadomości o wypadku. One też zostają w Twoim telefonie.</p></li>
+        <li><h3>SOS w grupie</h3><p>Podczas jazdy w grupie przytrzymaj SOS: rusza pięciosekundowe odliczanie, a potem cała grupa widzi Twoje imię i lokalizację.</p></li>
+        <li><h3>Gdy się spóźniasz</h3><p>Jeśli planowana godzina przyjazdu dawno minęła albo od dziesięciu minut stoisz daleko od celu, pojawia się to samo pytanie.</p></li>
+        <li><h3>SOS głosem</h3><p>Gdy AI CoRider (Pro) jest włączony, powiedz „I crashed”, a otworzy się ekran alarmowy.</p></li>
+        <li><h3>Krok po kroku po wypadku</h3><p>Sześć kroków, od zjechania w bezpieczne miejsce po zdjęcia i ubezpieczenie. Odhaczasz je po kolei.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Ekran „Discover”: przystanki przy trasie i ich lista" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -610,7 +639,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">Po jeździe</p>
@@ -836,15 +865,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>listopad 2026</time></header>
-        <ul class="d"><li>Nowa karta Wiadomości w Społeczności: targi, zloty, nowy sprzęt i wyścigi, dobrane do Twojego kraju.</li><li>Hotele przyjazne motocyklistom: w Odkrywaj wybierz Hotel i zaznacz „Przyjazne motocyklistom”, aby zobaczyć na mapie hotele z garażem lub parkingiem dla motocykli. Możesz też polecać miejsca, w których nocowałeś.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>listopad 2026</time></header>
-        <ul class="d"><li>Poprawki: skręty tuż po zmianie nazwy drogi są teraz zapowiadane i pokazywane na czas.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>listopad 2026</time></header>
-        <ul class="d"><li>Wybierz własną drogę: dotknij odcinka między dwoma przystankami, by wybrać inną drogę, albo przytrzymaj mapę i dotknij „Przejedź tędy”, by poprowadzić trasę tam, gdzie chcesz. Działa też w generatorze tras w sieci.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>listopad 2026</time></header>
-        <ul class="d"><li>Więcej opcji trasy: po zapytaniu o drogę dostajesz teraz do trzech różnych tras; proponowana nadal jest najkrótsza.</li><li>Australia i Nowa Zelandia: 200 przełęczy i 7 legendarnych dróg, w tym Great Ocean Road i Milford Road.</li><li>Planuj na komputerze: w Ustawieniach otwórz generator tras na naszej stronie i zaplanuj trasę na dużym ekranie.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>grudzień 2026</time></header>
+        <ul class="d"><li>Bezpieczeństwo: wprowadzenie pokazuje teraz przycisk SOS i pytanie „Wszystko w porządku?” po nagłym zatrzymaniu. Kontakty alarmowe dodasz w Ustawienia › Bezpieczeństwo.</li><li>Szybkość: aplikacja otwiera się szybciej, a długie trasy są szybciej gotowe.</li><li>Generowanie trasy: trasa prowadząca głównie drogami gruntowymi nie jest już pierwszą propozycją.</li><li>Wyszukiwanie adresów: wpisz ulicę i numer, a właściwy adres częściej pojawi się na górze.</li><li>Poprawka: usunięcie danych kasuje z telefonu także kontakty alarmowe i informacje o zdrowiu.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>grudzień 2026</time></header>
+        <ul class="d"><li>Mapa: przy oddalaniu nie ma już pustych szarych pól, a podgląd trasy wypełnia ekran.</li><li>Wyszukiwanie: znajdziesz przełęcze także bez zasięgu, możesz też wpisać współrzędne. Ponad 460 nowych przełęczy w Europie.</li><li>Poprawki: jeśli aplikacja zamknie się w trasie, po ponownym otwarciu nawigacja jest kontynuowana. Gdy w trasie zmienisz grupę, nowa grupa cię widzi, a wiadomości na czacie klubu nie giną.</li><li>Bateria: przy wygaszonym ekranie mapa pracuje mniej.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>grudzień 2026</time></header>
+        <ul class="d"><li>Jazda w grupie: grupa widzi cię także bez włączonej nawigacji. Włącz na karcie grupy wysyłanie lokalizacji podczas jazdy. Działa przy wygaszonym ekranie, a po wyłączeniu lokalizacja jest usuwana. Jeśli nie jest wysyłana, karta podaje powód.</li><li>Bezpieczeństwo: jeśli podczas nawigacji nagle się zatrzymasz i przez minutę się nie ruszysz, telefon zapyta na głos, czy wszystko w porządku.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>grudzień 2026</time></header>
+        <ul class="d"><li>Bezpieczeństwo: dodaj kontakty alarmowe w Ustawienia › Bezpieczeństwo. Przytrzymaj SOS, a otworzy się SMS z Twoją lokalizacją gotowy do wysłania, razem z adresem do podania pod 112. Jeśli mocno przekroczysz czas dotarcia albo długo stoisz w odludnym miejscu, telefon zapyta, czy wszystko w porządku.</li><li>Jazda w grupie: przytrzymaj SOS, a cała grupa od razu zobaczy, że potrzebujesz pomocy, i gdzie jesteś. Szybkie wiadomości są teraz na jednym ekranie, a linia grupy pokazuje, jak daleko w tyle jest każdy.</li><li>Kluby: stałe miejsce dla twojego klubu lub ekipy. Ogłoszenia, czat, zdjęcia oraz planowane i bieżące przejazdy na jednej stronie. Dołącz do klubów w swoim mieście albo załóż własny.</li><li>Mapa: okolica twojej lokalizacji ładuje się z wyprzedzeniem, więc mapa nadąża przy przybliżaniu i oddalaniu.</li></ul></article>
       <details class="surum-eski"><summary>Wcześniejsze wersje</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>grudzień 2026</time></header>
+        <ul class="d"><li>Poprawki: muzyka cichnie, gdy Motoseyir mówi, i zaraz potem wraca do zwykłej głośności. Wyszukiwanie adresu częściej znajduje też numer domu.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Gdy numeru domu nie ma na mapie, wyszukiwanie adresu pokazuje teraz przybliżone miejsce na podstawie sąsiednich numerów na tej samej ulicy, a przy wyniku ulicy widać, że numeru brakuje.</li><li>Nowa legendarna droga w Europie: Leqet e Hotit w Albanii.</li><li>Bardziej uporządkowane karty w Community.</li><li>Drobne poprawki.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Gdy w Community pojawi się coś nowego, obok karty widać kropkę, która znika, gdy tylko tam zajrzysz.</li><li>Wpisy motocyklistów o wyjazdach, wydarzeniach i newsach są teraz w Feed. W „From us” zostały tylko wpisy od Motoseyir.</li><li>Drobne poprawki.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Trzy opcje komunikatów głosowych: Szczegółowe, Normalne i Ciche. W trybie Szczegółowe zjazdy i skręty są powtarzane jeszcze raz 250 m przed manewrem. Po zakończeniu rozmowy telefonicznej kolejna wskazówka jest podawana od razu.</li><li>Lepsza trasa w czasie jazdy: jeśli przed tobą jest wypadek lub zamknięta droga albo pojawi się wyraźnie szybsza trasa, Motoseyir zapyta o to na głos. Wystarczy odpowiedzieć głosem.</li><li>Kręte drogi: w ustawieniu „Drogi boczne" są teraz poziomy Spokojnie, Kręto i Bardzo kręto.</li><li>Udostępnij z Map Google: otwórz miejsce w Mapach Google, dotknij Udostępnij › Motoseyir, a miejsce otworzy się od razu w Motoseyir.</li><li>Na zjazdach z autostrady i na rozwidleniach ekran pokazuje kierunek z tablicy zamiast nazwy skrzyżowania.</li><li>Ostrzeżenia drogowe w Turcji: zgłoś jednym dotknięciem wypadek, olej, dziurę lub roboty drogowe, a ostrzeżenia na trasie zobaczysz i usłyszysz.</li><li>Pogoda wzdłuż trasy na mapie: małe karty pokazują pogodę, temperaturę i godzinę dotarcia. Karty z prognozowanym deszczem są niebieskie.</li><li>Półprzezroczysta trasa w ruchu: po włączeniu warstwy ruchu trasa staje się półprzezroczysta, więc widać na niej ruch.</li><li>Start przytrzymaniem: przytrzymaj punkt na mapie, aby ustawić go jako start.</li><li>Poprawki: po przejściu na trasę alternatywną stara linia trasy nie zostaje już na mapie.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Nowa karta Wiadomości w Społeczności: targi, zloty, nowy sprzęt i wyścigi, dobrane do Twojego kraju.</li><li>Hotele przyjazne motocyklistom: w Odkrywaj wybierz Hotel i zaznacz „Przyjazne motocyklistom”, aby zobaczyć na mapie hotele z garażem lub parkingiem dla motocykli. Możesz też polecać miejsca, w których nocowałeś.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Poprawki: skręty tuż po zmianie nazwy drogi są teraz zapowiadane i pokazywane na czas.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Wybierz własną drogę: dotknij odcinka między dwoma przystankami, by wybrać inną drogę, albo przytrzymaj mapę i dotknij „Przejedź tędy”, by poprowadzić trasę tam, gdzie chcesz. Działa też w generatorze tras w sieci.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>listopad 2026</time></header>
+        <ul class="d"><li>Więcej opcji trasy: po zapytaniu o drogę dostajesz teraz do trzech różnych tras; proponowana nadal jest najkrótsza.</li><li>Australia i Nowa Zelandia: 200 przełęczy i 7 legendarnych dróg, w tym Great Ocean Road i Milford Road.</li><li>Planuj na komputerze: w Ustawieniach otwórz generator tras na naszej stronie i zaplanuj trasę na dużym ekranie.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>listopad 2026</time></header>
         <ul class="d"><li>Kąt złożenia: odtwórz nagraną jazdę i zobacz, jak mocno złożyłeś się w każdym zakręcie. Największe złożenie leci w zwolnionym tempie, dokładnie tam, gdzie opona dotyka asfaltu, a mapa opony pokazuje, ile zapasu zostało na krawędziach.</li><li>Moja mapa: wszystkie nagrane jazdy i ukończone wycieczki na jednej mapie, na górze Moich jazd.</li><li>Opcje trasy: wariant bez autostrady pojawia się osobno, a ta sama droga nie jest już proponowana dwa razy.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>październik 2026</time></header>

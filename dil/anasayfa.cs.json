@@ -153,6 +153,87 @@
  "yeni_onceki": "Starší verze",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "prosinec 2026",
+   "maddeler": [
+    "Bezpečnost: úvod teď ukazuje tlačítko SOS a otázku „Jsi v pořádku?“ po náhlém zastavení. Nouzové kontakty přidáš v Nastavení › Bezpečnost.",
+    "Rychlost: aplikace se otevírá rychleji a dlouhé trasy jsou dřív hotové.",
+    "Generování trasy: trasa vedoucí převážně po nezpevněných cestách už není první návrh.",
+    "Hledání adres: napiš ulici a číslo a správná adresa je častěji nahoře.",
+    "Opraveno: smazání dat teď odstraní z telefonu i nouzové kontakty a zdravotní údaje."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "prosinec 2026",
+   "maddeler": [
+    "Mapa: při oddalování už nevidíš prázdné šedé čtverce a náhled trasy vyplní obrazovku.",
+    "Hledání: horské průsmyky najdeš i bez signálu, nebo zadej souřadnice. Přes 460 nových průsmyků v Evropě.",
+    "Opraveno: když se aplikace na cestě zavře, po otevření navigace pokračuje tam, kde skončila. Když za jízdy změníš skupinu, nová skupina tě vidí, a zprávy v klubovém chatu se neztrácejí.",
+    "Baterie: při zhasnutém displeji mapa pracuje méně."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "prosinec 2026",
+   "maddeler": [
+    "Skupinové jízdy: skupina tě vidí i bez navigace. Na kartě skupiny zapni odesílání polohy během jízdy. Funguje i se zhasnutým displejem a po vypnutí se poloha smaže. Pokud se neodesílá, karta ukáže důvod.",
+    "Bezpečnost: když při navigaci náhle zastavíš a minutu se nepohneš, telefon se nahlas zeptá, jestli jsi v pořádku."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "prosinec 2026",
+   "maddeler": [
+    "Bezpečnost: přidej nouzové kontakty v Nastavení › Bezpečnost. Podrž SOS a otevře se SMS s tvou polohou připravená k odeslání, spolu s adresou, kterou nahlásíš na 112. Když výrazně překročíš čas příjezdu nebo dlouho stojíš na odlehlém místě, telefon se zeptá, jestli jsi v pořádku.",
+    "Skupinové jízdy: podrž SOS a celá skupina hned uvidí, že potřebuješ pomoc, a kde jsi. Rychlé zprávy jsou teď na jedné obrazovce a čára skupiny ukazuje, kdo jak daleko zaostává.",
+    "Kluby: trvalé místo pro tvůj klub nebo partu jezdců. Oznámení, chat, fotky, plánované i živé jízdy na jedné stránce. Přidej se ke klubům ve svém městě, nebo založ vlastní.",
+    "Mapa: okolí tvé polohy se načítá předem, takže mapa stíhá při přibližování i oddalování."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "prosinec 2026",
+   "maddeler": [
+    "Opravy: hudba se ztiší, když Motoseyir mluví, a hned potom se vrátí na běžnou hlasitost. Hledání adresy teď také častěji najde číslo domu."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Když číslo domu není na mapě, hledání adresy teď ukáže přibližné místo podle sousedních čísel ve stejné ulici a u výsledku ulice uvidíš, že číslo chybí.",
+    "Nová legendární silnice v Evropě: Leqet e Hotit v Albánii.",
+    "Přehlednější karty v Community.",
+    "Drobné opravy."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Když je v Community něco nového, u karty se objeví tečka, která zmizí, jakmile se tam podíváš.",
+    "Příspěvky motorkářů o výletech, akcích a novinkách jsou teď ve Feed. V „From us” jsou už jen příspěvky od Motoseyir.",
+    "Drobné opravy."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Tři možnosti hlasového navádění: Podrobné, Normální a Tiché. V režimu Podrobné se výjezdy a odbočky ozvou ještě jednou na 250 m. Když skončí telefonní hovor, další pokyn se řekne hned.",
+    "Lepší trasa za jízdy: pokud před tebou je nehoda nebo uzavřená silnice, nebo se objeví výrazně rychlejší cesta, Motoseyir se zeptá nahlas. Stačí odpovědět hlasem.",
+    "Klikaté silnice: u volby „Vedlejší silnice\" jsou nově úrovně Klidné, Klikaté a Velmi klikaté.",
+    "Sdílení z Map Google: otevři místo v Mapách Google, klepni na Sdílet › Motoseyir a místo se otevře rovnou v Motoseyiru.",
+    "Na dálničních výjezdech a rozcestích se na displeji místo názvu křižovatky zobrazuje směr napsaný na ceduli.",
+    "Dopravní upozornění v Turecku: jedním klepnutím nahlas nehodu, olej, výmol nebo práce na silnici a upozornění na své trase uvidíš i uslyšíš.",
+    "Počasí podél trasy přímo na mapě: malé karty ukazují počasí, teplotu a kdy tam dorazíš. Karty s očekávaným deštěm jsou modré.",
+    "Průsvitná trasa v provozu: při zapnuté vrstvě dopravy je trasa průsvitná, takže je na ní vidět provoz.",
+    "Start podržením: podržením prstu na místě v mapě z něj uděláš výchozí bod.",
+    "Opravy: po přechodu na alternativní trasu už na mapě nezůstává čára staré trasy."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "listopad 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Vedoucí určí na mapě místo setkání, případně i čas. Zobrazí se na mapě všem a „Go“ sestaví trasu.",
  "a5_9_t": "Rychlá upozornění skupině",
  "a5_9_d": "Při jízdě ve skupině pošlou tlačítka „I’m behind“, „Break“, „Hazard“ a „Fuel“ skupině upozornění, které je vidět 10 minut. Bez tvého klepnutí se nic neodešle.",
+ "kg_ad": "Bezpečnost",
+ "kg_h2": "Po nehodě <i>je tvoje poloha připravená k odeslání.</i>",
+ "kg_p": "Když při navigaci náhle zastavíš a minutu se nepohneš, telefon se zeptá „Are you OK?“. Podrž SOS a tvoje adresa je připravená pro 112 i pro tvoje kontakty. Obojí je zdarma.",
+ "kg_alt": "Otázka „Are you OK?“ přes celou obrazovku s odpočtem, po náhlém zastavení",
+ "kg_a_t": "Otázka „Are you OK?“",
+ "kg_a_d": "Dvouminutový odpočet, vibrace a otázka nahlas. Klepni na „I’m OK“ a zmizí.",
+ "kg_b_t": "Tlačítko SOS",
+ "kg_b_d": "Podrž ho a adresa, souřadnice a krevní skupina se ukážou velkým písmem, do telefonu je jen přečteš.",
+ "kg_c_t": "Zpráva tvým kontaktům",
+ "kg_c_d": "Aplikace na zprávy se otevře s vyplněnými kontakty a polohou. Odešleš ji ty.",
+ "kg_etiket": "Podrobnosti o bezpečnosti",
+ "kg_1_t": "Až čtyři nouzové kontakty",
+ "kg_1_d": "Vybereš je z adresáře v „Settings → Safety“. Seznam zůstává v telefonu a před jízdou můžeš poslat zkušební zprávu.",
+ "kg_2_t": "Krevní skupina a alergie",
+ "kg_2_d": "Když je vyplníš, ukážou se na nouzové obrazovce i ve zprávě o nehodě. I ty zůstávají v telefonu.",
+ "kg_3_t": "SOS ve skupině",
+ "kg_3_d": "Při skupinové jízdě podrž SOS: spustí se pětisekundový odpočet a pak celá skupina vidí tvoje jméno a polohu.",
+ "kg_4_t": "Když máš zpoždění",
+ "kg_4_d": "Když je očekávaný čas příjezdu dávno pryč nebo daleko od cíle deset minut stojíš, objeví se stejná otázka.",
+ "kg_5_t": "SOS hlasem",
+ "kg_5_d": "Se zapnutým AI CoRiderem (Pro) řekni „I crashed“ a otevře se nouzová obrazovka.",
+ "kg_6_t": "Krok za krokem po nehodě",
+ "kg_6_d": "Šest kroků od bezpečného místa po fotky a pojištění. Postupně je odškrtáváš.",
  "a6_etiket": "Podrobnosti o Discover",
  "a6_s1_b": "9 668",
  "a6_s1_t": "zátok a pláží v Turecku",

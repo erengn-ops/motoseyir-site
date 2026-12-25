@@ -138,7 +138,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/en/#sss"
       }
@@ -588,7 +588,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><video data-demo muted loop playsinline preload="none" data-poster="/m/demo-guvenlik-en.webp" width="1320" height="2868" aria-label="The full-screen “Are you OK?” question Motoseyir shows after a sudden stop, with a countdown"><source data-src="/m/demo-guvenlik-en-hevc.mp4" type='video/mp4; codecs="hvc1.1.6.L150.B0"'><source data-src="/m/demo-guvenlik-en.mp4" type="video/mp4"></video><noscript><img src="/m/ekran-guvenlik-en.webp" alt="The full-screen “Are you OK?” question Motoseyir shows after a sudden stop, with a countdown" width="540" height="1174" loading="lazy"></noscript></div></div>
+      <div data-r>
+        <p class="km">Safety</p>
+        <h2>After a crash, <i>your location is ready to send.</i></h2>
+        <p class="metin">If you stop suddenly while navigating and don’t move for a minute, your phone asks “Are you OK?” Press and hold SOS, and your address is ready for 911 or 112 and for your contacts. Both are free.</p>
+        <ul class="liste">
+          <li><strong>“Are you OK?” check</strong><span class="a">A two-minute countdown with vibration and a spoken question. Tap I’m OK and it closes.</span></li>
+          <li><strong>SOS button</strong><span class="a">Hold it and your address, coordinates and blood type come up on screen, ready to read out on the call.</span></li>
+          <li><strong>Message your contacts</strong><span class="a">Your messaging app opens with your contacts and location filled in. You tap Send.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Safety details">
+      <ul class="izgara">
+        <li><h3>Up to four emergency contacts</h3><p>Pick them from your phone’s contacts in Settings → Safety. The list stays on your phone, and you can send a test message before you ride.</p></li>
+        <li><h3>Blood type and allergies</h3><p>Add them and they show on the emergency screen and in the crash message. They stay on your phone too.</p></li>
+        <li><h3>SOS in a group</h3><p>On a group ride, hold SOS and a five-second countdown starts. Then everyone in the group sees your name and location.</p></li>
+        <li><h3>If you’re running late</h3><p>If you’re well past your expected arrival, or haven’t moved for ten minutes away from your destination, the same question comes up.</p></li>
+        <li><h3>SOS by voice</h3><p>With AI CoRider (Pro) on, say “I crashed” and the emergency screen opens.</p></li>
+        <li><h3>Step by step after a crash</h3><p>Six steps, from getting somewhere safe to photos and insurance. Check them off as you go.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Discover screen: stops along the route and their list" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -615,7 +644,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">After the ride</p>
@@ -841,15 +870,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>November 2026</time></header>
-        <ul class="d"><li>New News tab in Community: shows, meetups, new gear and racing, picked for the country you're in.</li><li>Biker-friendly hotels: in Discover, pick Hotel and tick "Biker-friendly" to see hotels with a bike garage or parking on the map. You can suggest the ones you've stayed at, too.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>November 2026</time></header>
-        <ul class="d"><li>Fixes: Turns that come right after a road changes name are now announced and shown on time.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>November 2026</time></header>
-        <ul class="d"><li>Choose your own road: tap the stretch between two stops to pick a different road, or long-press the map and tap "Pass through here" to send the route along the road you want. Works on the web tour generator too.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>November 2026</time></header>
-        <ul class="d"><li>More route options: ask for directions and you now get up to three different roads; the suggested one is still the shortest.</li><li>Australia and New Zealand: 200 mountain passes and 7 legendary roads, including the Great Ocean Road and Milford Road.</li><li>Plan on your laptop: open the tour generator on our website from Settings and plan your tour on the big screen.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>December 2026</time></header>
+        <ul class="d"><li>Safety: the intro now shows how SOS works and how the app asks "Are you OK?" after a sudden stop. Add your emergency contacts in Settings › Safety.</li><li>Speed: the app opens faster, and long routes are ready sooner.</li><li>Generate a tour: a tour that's mostly dirt is no longer the first suggestion.</li><li>Address search: type a street and number, and the right address comes up first more often.</li><li>Fixed: Delete my data now also removes your emergency contacts and health information from your phone.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>December 2026</time></header>
+        <ul class="d"><li>Map: no more blank gray squares when you zoom out, and the route preview now fills the screen.</li><li>Search: find mountain passes with no signal, or type coordinates to go straight to a point.</li><li>Fixed: if the app closes mid-ride, navigation picks up where you left off when you reopen it. You show up in your new group when you switch mid-ride, and club chat messages don't go missing.</li><li>Battery: the map does less work while your screen is off.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>December 2026</time></header>
+        <ul class="d"><li>Group rides: show up on your group's map without starting navigation. Turn on "Send my location to the group during the ride" on the group card. It works with the screen off, and your location is deleted when you turn it off. If it isn't being sent, the card tells you why.</li><li>Safety: if you stop suddenly while navigating and don't move for a minute, your phone asks "Are you OK?" out loud.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>December 2026</time></header>
+        <ul class="d"><li>Safety: add emergency contacts in Settings › Safety. Hold SOS, or tell CoRider "I crashed", and a text with your location opens ready to send, with the address to give 911 on screen. If you're well past your arrival time or stopped somewhere remote for a while, your phone asks "Are you OK?"</li><li>Group rides: hold SOS and your whole group instantly sees your emergency and where you are. Quick messages now sit on one screen, and the group line shows how far behind each rider is.</li><li>Clubs: a lasting home for your club or riding crew. Announcements, chat, photos, planned and live rides on one page. Find clubs near you in Community › My Ride Group, or start your own.</li><li>Map: the area around you now loads ahead of time, so the map keeps up as you zoom in and out.</li></ul></article>
       <details class="surum-eski"><summary>Earlier versions</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>December 2026</time></header>
+        <ul class="d"><li>Fixes: your music is turned down while Motoseyir speaks and goes back to its normal volume as soon as it finishes. Address search also finds house numbers more often.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>November 2026</time></header>
+        <ul class="d"><li>Seven new legendary roads in the US: Tioga Road, Independence Pass, Mount Blue Sky and more, plus new mountain passes across the West.</li><li>House numbers: if one isn't on the map, search now shows an approximate spot based on neighboring numbers on the same street.</li><li>Tidier Community tabs.</li><li>Small fixes.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>November 2026</time></header>
+        <ul class="d"><li>When there's something new in Community, a dot appears next to the tab and goes away once you look.</li><li>Riders' trip, event and news posts now appear in Feed. From us is just for posts from Motoseyir.</li><li>Small fixes.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>November 2026</time></header>
+        <ul class="d"><li>Three voice guidance options: Detailed, Normal and Silent. In Detailed, exits and turns are repeated once more at 250 m. When a phone call ends, the next direction is spoken right away.</li><li>Better routes while you ride: if there is a crash or a closed road ahead, or a clearly faster way appears, Motoseyir asks you out loud — just say "yes" or "no".</li><li>Twisty roads: "Back roads" now has three levels: Relaxed, Twisty and Very twisty.</li><li>Share from Google Maps: open a place in Google Maps, tap Share › Motoseyir and it opens straight in Motoseyir.</li><li>At highway exits and forks, the screen now shows the direction written on the sign instead of the junction's name.</li><li>Road alerts in Türkiye: report a crash, oil, a pothole or roadworks with one tap, and see and hear the alerts on your route.</li><li>Weather along your route, right on the map: small cards show the conditions, the temperature and when you'll get there. Cards with rain expected are blue.</li><li>See-through route in traffic: with the traffic layer on, your route turns see-through so you can see the traffic along it.</li><li>Long-press to start: long-press anywhere on the map to make it your starting point.</li><li>Fixes: the old route line no longer stays on the map after you switch to an alternative route.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>November 2026</time></header>
+        <ul class="d"><li>New News tab in Community: shows, meetups, new gear and racing, picked for the country you're in.</li><li>Biker-friendly hotels: in Discover, pick Hotel and tick "Biker-friendly" to see hotels with a bike garage or parking on the map. You can suggest the ones you've stayed at, too.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>November 2026</time></header>
+        <ul class="d"><li>Fixes: Turns that come right after a road changes name are now announced and shown on time.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>November 2026</time></header>
+        <ul class="d"><li>Choose your own road: tap the stretch between two stops to pick a different road, or long-press the map and tap "Pass through here" to send the route along the road you want. Works on the web tour generator too.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>November 2026</time></header>
+        <ul class="d"><li>More route options: ask for directions and you now get up to three different roads; the suggested one is still the shortest.</li><li>Australia and New Zealand: 200 mountain passes and 7 legendary roads, including the Great Ocean Road and Milford Road.</li><li>Plan on your laptop: open the tour generator on our website from Settings and plan your tour on the big screen.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>November 2026</time></header>
         <ul class="d"><li>Lean angle: replay a recorded ride and see how far you leaned in every corner. Your deepest lean plays in slow motion, right where the tire meets the pavement, and the tire map shows how much edge you have left.</li><li>My map: every ride you've recorded and every tour you've finished on one map, at the top of My Rides.</li><li>Route options: a highway-free alternative now shows up on its own, and the same road is never suggested twice.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>October 2026</time></header>

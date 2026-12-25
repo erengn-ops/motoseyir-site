@@ -153,6 +153,87 @@
  "yeni_onceki": "Önceki sürümler",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "Aralık 2026",
+   "maddeler": [
+    "Güvenlik: ilk açılış tanıtımında SOS düğmesini ve ani duruştan sonra gelen \"İyi misin?\" sorusunu gösteren bir sayfa var. Acil kişilerini Ayarlar › Güvenlik'ten ekleyebilirsin.",
+    "Adres arama: sokak adını ve kapı numarasını yazınca doğru kapı daha sık ilk sırada çıkıyor.",
+    "Hız: uygulama daha çabuk açılıyor, uzun rotalar daha çabuk hazırlanıyor.",
+    "Tur üret: çoğu toprak olan tur artık ilk öneri değil.",
+    "Düzeltme: Ayarlar'daki \"Verilerimi sil\" telefondaki acil kişilerini ve sağlık bilgini de siliyor."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "Aralık 2026",
+   "maddeler": [
+    "Harita: uzaklaşırken boş gri kareler yerine harita görünüyor, rota önizlemesinde rota ekranı dolduruyor.",
+    "Arama: geçitleri ve Abant, Anıtkabir gibi bilinen yerleri internet yokken de bul. Koordinat da yazabilirsin. Sakar ve Çuhadaroğlu gibi yeni geçitler eklendi.",
+    "Düzeltme: yolda kapanan uygulamayı açınca navigasyon kaldığın yerden sürüyor, sürüşte grup değiştirince yeni grupta görünüyorsun, kulüp sohbetinde mesaj kaybolmuyor.",
+    "Pil: ekran kapalıyken harita daha az çalışıyor."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "Aralık 2026",
+   "maddeler": [
+    "Grup sürüşü: navigasyon açmadan da grupta görün. Grup kartındaki \"Sürüş boyunca konumum gruba gitsin\" anahtarını aç; ekran kapalıyken de çalışır, kapatınca konumun silinir. Konumun gitmiyorsa nedeni kartta yazar.",
+    "Güvenlik: navigasyonda aniden durup bir dakika kıpırdamazsan telefon sesli olarak \"İyi misin?\" diye soruyor."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "Aralık 2026",
+   "maddeler": [
+    "Güvenlik: Ayarlar › Güvenlik'e acil kişilerini ekle. SOS'u basılı tutunca ya da CoRider'a \"kaza yaptım\" deyince konumunla dolu mesaj hazır açılıyor, 112'ye söyleyeceğin adres de ekranda. Navigasyonda varış saatin çok geçerse ya da ıssız bir yerde uzun süre durursan telefon \"İyi misin?\" diye soruyor.",
+    "Grup sürüşü: SOS'u basılı tuttuğunda bütün grup acil durumunu ve konumunu hemen görüyor. Hızlı mesajlar artık tek ekranda, grubun çizgisi de kimin ne kadar geride kaldığını gösteriyor. Türkiye'de radar bildirimleri geri döndü.",
+    "Kulüpler: kulübün ya da sürüş ekibin için kalıcı bir yer. Duyurular, sohbet, fotoğraflar, planlı ve canlı sürüşler tek sayfada. Topluluk › Sürüş Grubum'da şehrindeki kulüpleri bul ya da kendi kulübünü kur.",
+    "Harita: konumunun çevresi açılışta önceden yükleniyor; yakınlaşıp uzaklaşırken harita beklemeden çiziliyor."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "Aralık 2026",
+   "maddeler": [
+    "Adres araması: haritada kapı numarası olmayan adreslerde doğru sokak ve numara artık daha sık bulunuyor.",
+    "Düzeltmeler: hız kamerası gibi sesli uyarılarda müzik kısılıyor, uyarı biter bitmez eski sesine dönüyor."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "Kasım 2026",
+   "maddeler": [
+    "Kapı numarası: haritada yoksa artık aynı sokaktaki komşu numaralardan yaklaşık yeri gösteriliyor; sokak satırında da numaranın haritada olmadığı yazıyor.",
+    "Topluluk sekmeleri daha derli toplu.",
+    "Küçük düzeltmeler."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "Kasım 2026",
+   "maddeler": [
+    "Topluluk'ta yeni bir şey olunca sekmenin yanında nokta çıkıyor; sekmeye bakınca kayboluyor.",
+    "Sürücülerin gezi, etkinlik ve haber yazıları artık Akış'ta. Bizden'de yalnız Motoseyir'in yazıları var.",
+    "Küçük düzeltmeler."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "Kasım 2026",
+   "maddeler": [
+    "Sesli yönlendirmede üç seçenek: Ayrıntılı, Normal ve Sessiz. Ayrıntılı seçenekte çıkışlar ve dönüşler 250 metre kala bir kez daha söyleniyor. Telefon görüşmesi bitince sıradaki yön hemen sesli söyleniyor.",
+    "Sürüşte daha iyi rota: yolunun önünde kaza ya da kapalı yol varsa, ya da belirgin biçimde daha hızlı bir yol çıkarsa Motoseyir sesle soruyor; \"evet\" ya da \"hayır\" demen yeterli.",
+    "Virajlı yollar: \"Ara yollar\"ın altında artık Rahat, Virajlı ve Çok virajlı seviyeleri var.",
+    "Google Maps'ten paylaş: Google Maps'te bir yeri açıp Paylaş › Motoseyir'e dokununca yer doğrudan Motoseyir'de açılıyor.",
+    "Otoyol çıkışlarında ve yol ayrımlarında ekranda kavşağın adı yerine levhada yazan yön görünüyor.",
+    "Türkiye'de yol uyarıları: yoldaki kaza, yağ, çukur ya da yol çalışmasını tek dokunuşla bildirebilirsin. Rotandaki uyarıları haritada görür, sesli duyarsın.",
+    "Rota boyunca hava artık haritada: küçük kartlarda hava, sıcaklık ve oraya kaçta varacağın yazıyor. Yağış beklenen kartlar mavi.",
+    "Trafikte yarı saydam rota: trafik katmanı açıkken rota yarı saydam görünüyor, böylece çizdiğin yoldaki trafik seçilebiliyor.",
+    "Uzun basınca başlangıç: haritada bir yere uzun basınca o noktayı başlangıç yapabilirsin.",
+    "Düzeltmeler: alternatif rotaya geçince eski rota çizgisi haritada kalmıyor."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "Kasım 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Lider haritada bir yeri toplanma noktası yapar, istersen saat de seçer. Nokta herkesin haritasında görünür; Git rotayı kurar.",
  "a5_9_t": "Gruba hızlı haber",
  "a5_9_d": "Grupla navigasyondayken Geride kaldım, Mola, Tehlike ve Benzin düğmeleri uyarıyı gruba yollar ve 10 dakika görünür. Sen dokunmadan hiçbir uyarı gitmez.",
+ "kg_ad": "Güvenlik",
+ "kg_h2": "Kaza yaparsan <i>konumunla yardım iste.</i>",
+ "kg_p": "Navigasyonda aniden durup bir dakika kıpırdamazsan telefon “İyi misin?” diye sorar. SOS’u basılı tutunca adresin 112 için de yakınların için de hazır olur. İkisi de ücretsiz.",
+ "kg_alt": "Motoseyir’de ani duruştan sonra çıkan tam ekran “İyi misin?” sorusu ve geri sayım",
+ "kg_a_t": "“İyi misin?” sorusu",
+ "kg_a_d": "İki dakikalık geri sayım, titreşim ve sesli soru. İyiyim’e dokununca kapanır.",
+ "kg_b_t": "SOS düğmesi",
+ "kg_b_d": "Basılı tutunca adresin, koordinatın ve kan grubun ekrana gelir; 112’yi ararken okursun.",
+ "kg_c_t": "Acil kişilerine mesaj",
+ "kg_c_d": "Mesaj uygulaman kişilerin ve konumunla dolu açılır, Gönder’e sen basarsın.",
+ "kg_etiket": "Güvenlik ayrıntıları",
+ "kg_1_t": "En çok dört acil kişi",
+ "kg_1_d": "Ayarlar → Güvenlik’te rehberden seçersin. Liste yalnız telefonunda durur; yola çıkmadan deneme mesajı gönderebilirsin.",
+ "kg_2_t": "Kan grubu ve alerji",
+ "kg_2_d": "Yazarsan acil ekranında ve kaza mesajında görünür. Bu bilgi de yalnız telefonunda durur.",
+ "kg_3_t": "Grupta SOS",
+ "kg_3_d": "Grup sürüşünde SOS’u basılı tutunca beş saniye geri sayar, sonra gruptaki herkes adını ve konumunu görür.",
+ "kg_4_t": "Varış gecikirse",
+ "kg_4_d": "Tahmini varış saatin epey geçtiyse ya da varıştan uzakta on dakika kıpırdamadıysan aynı soru gelir.",
+ "kg_5_t": "Sesle SOS",
+ "kg_5_d": "AI CoRider (Pro) açıkken “kaza yaptım” dersen acil ekranı açılır.",
+ "kg_6_t": "Kazadan sonra adım adım",
+ "kg_6_d": "Güvenli yere geçmekten fotoğraf ve sigortaya kadar altı adım; yaptıkça işaretlersin.",
  "a6_etiket": "Keşfet ayrıntıları",
  "a6_s1_b": "9.668",
  "a6_s1_t": "koy ve plaj, Türkiye’de",

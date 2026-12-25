@@ -153,6 +153,87 @@
  "yeni_onceki": "Versiuni anterioare",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "decembrie 2026",
+   "maddeler": [
+    "Siguranță: prezentarea arată acum butonul SOS și întrebarea „Ești bine?” după o oprire bruscă. Adaugă-ți contactele de urgență în Setări › Siguranță.",
+    "Viteză: aplicația se deschide mai repede, iar traseele lungi sunt gata mai devreme.",
+    "Generare tur: un tur aflat în mare parte pe drum de pământ nu mai este prima sugestie.",
+    "Căutare adrese: scrie strada și numărul, iar adresa corectă apare mai des prima.",
+    "Remediat: ștergerea datelor elimină acum din telefon și contactele de urgență și informațiile de sănătate."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "decembrie 2026",
+   "maddeler": [
+    "Hartă: fără pătrate gri goale când micșorezi harta, iar previzualizarea traseului umple ecranul.",
+    "Căutare: găsești trecători montane și fără semnal sau poți introduce coordonate. Peste 460 de trecători noi în Europa.",
+    "Remediat: dacă aplicația se închide pe drum, la redeschidere navigația continuă de unde ai rămas. Dacă schimbi grupul în timpul turei, noul grup te vede, iar mesajele din chatul clubului nu se mai pierd.",
+    "Baterie: cu ecranul stins, harta lucrează mai puțin."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "decembrie 2026",
+   "maddeler": [
+    "Ture în grup: grupul te vede și fără navigație. Activează pe cardul grupului trimiterea locației în timpul turei. Funcționează cu ecranul stins, iar locația se șterge când o dezactivezi. Dacă nu se trimite, cardul îți spune de ce.",
+    "Siguranță: dacă te oprești brusc în timpul navigației și nu te miști un minut, telefonul te întreabă cu voce tare dacă ești bine."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "decembrie 2026",
+   "maddeler": [
+    "Siguranță: adaugă contactele de urgență în Setări › Siguranță. Ține apăsat SOS și se deschide un SMS cu locația ta, gata de trimis, plus adresa pe care o dai la 112. Dacă ai depășit mult ora de sosire sau stai mult timp oprit într-un loc izolat, telefonul te întreabă dacă ești bine.",
+    "Ture în grup: ține apăsat SOS și tot grupul îți vede imediat urgența și locația. Mesajele rapide sunt acum pe un singur ecran, iar linia grupului arată cât de în urmă a rămas fiecare.",
+    "Cluburi: un loc permanent pentru clubul tău sau gașca ta de motocicliști. Anunțuri, chat, fotografii, ture planificate și în direct pe o singură pagină. Alătură-te cluburilor din orașul tău sau creează-ți propriul club.",
+    "Hartă: zona din jurul tău se încarcă din timp, astfel încât harta ține pasul când mărești sau micșorezi."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "decembrie 2026",
+   "maddeler": [
+    "Remedieri: muzica se aude mai încet cât timp vorbește Motoseyir și revine la volumul normal imediat ce termină. Căutarea adreselor găsește și numărul casei mai des."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "noiembrie 2026",
+   "maddeler": [
+    "Dacă un număr de casă nu e pe hartă, căutarea adresei arată acum o poziție aproximativă după numerele vecine de pe aceeași stradă, iar la rezultatul străzii scrie că numărul lipsește.",
+    "Drum legendar nou în Europa: Leqet e Hotit în Albania.",
+    "File Community mai ordonate.",
+    "Mici remedieri."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "noiembrie 2026",
+   "maddeler": [
+    "Când apare ceva nou în Community, lângă filă apare un punct care dispare imediat ce te uiți.",
+    "Postările motocicliștilor despre ture, evenimente și noutăți sunt acum în Feed. La „From us” rămân doar postările Motoseyir.",
+    "Mici remedieri."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "noiembrie 2026",
+   "maddeler": [
+    "Trei opțiuni pentru ghidarea vocală: Detaliat, Normal și Silențios. La Detaliat, ieșirile și virajele sunt repetate încă o dată la 250 m. Când se termină o convorbire telefonică, următoarea indicație se aude imediat.",
+    "Traseu mai bun din mers: dacă în fața ta e un accident sau un drum închis, sau apare un drum clar mai rapid, Motoseyir te întreabă cu voce tare. E de ajuns să răspunzi cu vocea.",
+    "Drumuri cu curbe: la „Drumuri secundare\" ai acum nivelurile Relaxat, Șerpuit și Foarte șerpuit.",
+    "Distribuie din Google Maps: deschide un loc în Google Maps, atinge Distribuie › Motoseyir și locul se deschide direct în Motoseyir.",
+    "La ieșirile de pe autostradă și la bifurcații, ecranul arată direcția scrisă pe indicator, în loc de numele intersecției.",
+    "Alerte rutiere în Turcia: semnalează cu o atingere un accident, ulei, o groapă sau lucrări și vezi și auzi alertele de pe traseul tău.",
+    "Vremea de-a lungul traseului, direct pe hartă: carduri mici arată vremea, temperatura și ora la care ajungi. Cardurile cu ploaie prognozată sunt albastre.",
+    "Traseu semitransparent în trafic: cu stratul de trafic pornit, traseul devine semitransparent, ca să vezi traficul.",
+    "Plecare cu apăsare lungă: ține apăsat pe un punct de pe hartă ca să-l faci punct de plecare.",
+    "Remedieri: după trecerea la un traseu alternativ, linia vechiului traseu nu mai rămâne pe hartă."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "noiembrie 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Liderul pune pe hartă un punct de întâlnire, cu oră dacă vrea. Apare pe harta tuturor, iar „Go” construiește traseul.",
  "a5_9_t": "Alerte rapide pentru grup",
  "a5_9_d": "În timpul mersului în grup, butoanele „I’m behind”, „Break”, „Hazard” și „Fuel” trimit grupului o alertă, vizibilă 10 minute. Nu se trimite nimic dacă nu atingi tu.",
+ "kg_ad": "Siguranță",
+ "kg_h2": "După un accident, <i>locația ta e gata de trimis.</i>",
+ "kg_p": "Dacă te oprești brusc în timpul navigației și nu te miști un minut, telefonul te întreabă „Are you OK?”. Ține apăsat SOS și adresa ta e gata, pentru 112 și pentru contactele tale. Ambele sunt gratuite.",
+ "kg_alt": "Întrebarea „Are you OK?” pe tot ecranul, cu numărătoare inversă, după o oprire bruscă",
+ "kg_a_t": "Întrebarea „Are you OK?”",
+ "kg_a_d": "Numărătoare inversă de două minute, vibrații și întrebare rostită. Atinge „I’m OK” și dispare.",
+ "kg_b_t": "Butonul SOS",
+ "kg_b_d": "Ține-l apăsat și adresa, coordonatele și grupa de sânge apar cu litere mari, gata de citit la telefon.",
+ "kg_c_t": "Mesaj către contactele tale",
+ "kg_c_d": "Aplicația de mesaje se deschide cu contactele și locația deja completate. Tu apeși pe trimitere.",
+ "kg_etiket": "Detalii despre siguranță",
+ "kg_1_t": "Până la patru contacte de urgență",
+ "kg_1_d": "Le alegi din agendă, în „Settings → Safety”. Lista rămâne pe telefonul tău și poți trimite un mesaj de probă înainte de plecare.",
+ "kg_2_t": "Grupa de sânge și alergii",
+ "kg_2_d": "Dacă le completezi, apar pe ecranul de urgență și în mesajul de accident. Și ele rămân pe telefonul tău.",
+ "kg_3_t": "SOS în grup",
+ "kg_3_d": "Într-o tură de grup, ține apăsat SOS: pornește o numărătoare inversă de cinci secunde, apoi tot grupul îți vede numele și locația.",
+ "kg_4_t": "Dacă întârzii",
+ "kg_4_d": "Dacă ora estimată de sosire a trecut de mult sau stai pe loc zece minute departe de destinație, apare aceeași întrebare.",
+ "kg_5_t": "SOS cu vocea",
+ "kg_5_d": "Cu AI CoRider (Pro) pornit, spune „I crashed” și se deschide ecranul de urgență.",
+ "kg_6_t": "Pas cu pas după un accident",
+ "kg_6_d": "Șase pași, de la un loc sigur până la poze și asigurare. Îi bifezi pe rând.",
  "a6_etiket": "Detalii despre Discover",
  "a6_s1_b": "9.668",
  "a6_s1_t": "golfuri și plaje în Turcia",

@@ -153,6 +153,87 @@
  "yeni_onceki": "Versiones anteriores",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "diciembre de 2026",
+   "maddeler": [
+    "Seguridad: la presentación muestra ahora el botón SOS y la pregunta «¿Estás bien?» tras una parada brusca. Añade tus contactos de emergencia en Ajustes › Seguridad.",
+    "Velocidad: la app se abre antes y las rutas largas están listas más rápido.",
+    "Generar una ruta: una ruta casi toda de tierra ya no es la primera sugerencia.",
+    "Búsqueda de direcciones: escribe la calle y el número, y la dirección correcta sale primero más a menudo.",
+    "Corregido: al borrar tus datos también se eliminan del teléfono los contactos de emergencia y la información de salud."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "diciembre de 2026",
+   "maddeler": [
+    "Mapa: se acabaron los cuadros grises vacíos al alejar el mapa, y la vista previa de la ruta llena la pantalla.",
+    "Búsqueda: encuentra puertos de montaña incluso sin cobertura o escribe unas coordenadas. Más de 460 puertos nuevos en Europa.",
+    "Corregido: si la app se cierra en plena ruta, al volver a abrirla la navegación sigue donde la dejaste. Si cambias de grupo en marcha, el nuevo grupo te ve, y los mensajes del club ya no se pierden.",
+    "Batería: con la pantalla apagada, el mapa trabaja menos."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "diciembre de 2026",
+   "maddeler": [
+    "Rutas en grupo: tu grupo te ve aunque no uses la navegación. Activa el envío de tu ubicación durante la ruta en la tarjeta del grupo. Funciona con la pantalla apagada y, al desactivarlo, tu ubicación se borra. Si no se envía, la tarjeta te dice por qué.",
+    "Seguridad: si te detienes de golpe mientras navegas y no te mueves durante un minuto, el teléfono te pregunta en voz alta si estás bien."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "diciembre de 2026",
+   "maddeler": [
+    "Seguridad: añade tus contactos de emergencia en Ajustes › Seguridad. Mantén pulsado SOS y se abre un SMS con tu ubicación listo para enviar, con la dirección que debes dar al 112. Si llevas mucho retraso sobre tu hora de llegada o estás parado mucho tiempo en un lugar aislado, el teléfono te pregunta si estás bien.",
+    "Rutas en grupo: mantén pulsado SOS y todo tu grupo verá al instante tu emergencia y tu ubicación. Los mensajes rápidos están ahora en una sola pantalla y la línea del grupo muestra cuánto se ha quedado atrás cada uno.",
+    "Clubes: un lugar permanente para tu club o tu grupo de rutas. Anuncios, chat, fotos y rutas planificadas y en directo en una sola página. Únete a los clubes de tu ciudad o crea el tuyo.",
+    "Mapa: la zona que te rodea se carga por adelantado, así el mapa responde al momento cuando acercas o alejas."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "diciembre de 2026",
+   "maddeler": [
+    "Correcciones: la música baja mientras Motoseyir habla y vuelve a su volumen normal en cuanto termina. La búsqueda de direcciones también encuentra el número de portal más a menudo."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "noviembre de 2026",
+   "maddeler": [
+    "Si un número de portal no está en el mapa, la búsqueda de direcciones ahora muestra una posición aproximada según los números vecinos de la misma calle, y el resultado de la calle indica que falta el número.",
+    "Nueva carretera legendaria en Europa: Leqet e Hotit en Albania.",
+    "Pestañas de Community más ordenadas.",
+    "Pequeñas correcciones."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "noviembre de 2026",
+   "maddeler": [
+    "Cuando hay algo nuevo en Community, aparece un punto junto a la pestaña y desaparece en cuanto la miras.",
+    "Las publicaciones de viajes, eventos y noticias de los moteros ahora están en Feed. «From us» queda solo para las publicaciones de Motoseyir.",
+    "Pequeñas correcciones."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "noviembre de 2026",
+   "maddeler": [
+    "Tres opciones de guía por voz: Detallada, Normal y Silenciosa. En Detallada, las salidas y los giros se repiten una vez más a 250 m. Cuando termina una llamada, la siguiente indicación se dice enseguida.",
+    "Mejor ruta mientras conduces: si hay un accidente o una carretera cortada por delante, o aparece un camino claramente más rápido, Motoseyir te lo pregunta en voz alta. Solo tienes que responder por voz.",
+    "Carreteras con curvas: en «Carreteras secundarias» ahora hay tres niveles: Relajado, Con curvas y Muchas curvas.",
+    "Compartir desde Google Maps: abre un lugar en Google Maps, toca Compartir › Motoseyir y se abre directamente en Motoseyir.",
+    "En las salidas de autopista y en las bifurcaciones, la pantalla muestra la dirección que indica el cartel en lugar del nombre del cruce.",
+    "Avisos de carretera en Turquía: informa de un accidente, aceite, un bache u obras con un toque, y ve y escucha los avisos de tu ruta.",
+    "El tiempo a lo largo de tu ruta, en el mapa: unas tarjetas pequeñas muestran el tiempo, la temperatura y a qué hora llegarás. Las tarjetas con lluvia prevista son azules.",
+    "Ruta translúcida con tráfico: con la capa de tráfico activada, la ruta se vuelve translúcida para que veas el tráfico.",
+    "Salida con pulsación larga: mantén pulsado un punto del mapa para convertirlo en el punto de salida.",
+    "Correcciones: al cambiar a una ruta alternativa, la línea de la ruta anterior ya no se queda en el mapa."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "noviembre de 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "El líder marca un punto de encuentro en el mapa, con una hora si quiere. Aparece en el mapa de todos y «Go» prepara la ruta.",
  "a5_9_t": "Avisos rápidos al grupo",
  "a5_9_d": "En una salida en grupo, los botones «I’m behind», «Break», «Hazard» y «Fuel» envían un aviso al grupo, visible durante 10 minutos. No se envía nada si no tocas.",
+ "kg_ad": "Seguridad",
+ "kg_h2": "Tras un accidente, <i>tu ubicación está lista para enviar.</i>",
+ "kg_p": "Si te paras de golpe durante la navegación y no te mueves en un minuto, el móvil te pregunta «Are you OK?». Mantén pulsado SOS y tu dirección queda lista para el 112 y para tus contactos. Las dos cosas son gratis.",
+ "kg_alt": "La pregunta «Are you OK?» a pantalla completa con cuenta atrás, tras una parada brusca",
+ "kg_a_t": "Pregunta «Are you OK?»",
+ "kg_a_d": "Cuenta atrás de dos minutos, vibración y pregunta en voz alta. Toca «I’m OK» y se cierra.",
+ "kg_b_t": "Botón SOS",
+ "kg_b_d": "Mantenlo pulsado y verás en grande tu dirección, tus coordenadas y tu grupo sanguíneo, listos para leerlos por teléfono.",
+ "kg_c_t": "Mensaje a tus contactos",
+ "kg_c_d": "Tu app de mensajes se abre con los contactos y la ubicación ya puestos. El botón de enviar lo pulsas tú.",
+ "kg_etiket": "Detalles de seguridad",
+ "kg_1_t": "Hasta cuatro contactos de emergencia",
+ "kg_1_d": "Los eliges de tu agenda en «Settings → Safety». La lista se queda en tu móvil y puedes enviar un mensaje de prueba antes de salir.",
+ "kg_2_t": "Grupo sanguíneo y alergias",
+ "kg_2_d": "Si los añades, aparecen en la pantalla de emergencia y en el mensaje de accidente. También se quedan en tu móvil.",
+ "kg_3_t": "SOS en grupo",
+ "kg_3_d": "En una salida en grupo, mantén pulsado SOS: empieza una cuenta atrás de cinco segundos y luego todo el grupo ve tu nombre y tu ubicación.",
+ "kg_4_t": "Si te retrasas",
+ "kg_4_d": "Si ya pasó de sobra tu hora prevista de llegada, o llevas diez minutos sin moverte lejos del destino, vuelve la misma pregunta.",
+ "kg_5_t": "SOS por voz",
+ "kg_5_d": "Con AI CoRider (Pro) activo, di «I crashed» y se abre la pantalla de emergencia.",
+ "kg_6_t": "Paso a paso tras un accidente",
+ "kg_6_d": "Seis pasos, desde ponerte a salvo hasta las fotos y el seguro. Los vas marcando.",
  "a6_etiket": "Detalles de Descubrir",
  "a6_s1_b": "9.668",
  "a6_s1_t": "calas y playas en Turquía",

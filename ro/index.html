@@ -133,7 +133,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/ro/#sss"
       }
@@ -583,7 +583,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-guvenlik-en.webp" alt="Întrebarea „Are you OK?” pe tot ecranul, cu numărătoare inversă, după o oprire bruscă" width="540" height="1174" loading="lazy"></div></div>
+      <div data-r>
+        <p class="km">Siguranță</p>
+        <h2>După un accident, <i>locația ta e gata de trimis.</i></h2>
+        <p class="metin">Dacă te oprești brusc în timpul navigației și nu te miști un minut, telefonul te întreabă „Are you OK?”. Ține apăsat SOS și adresa ta e gata, pentru 112 și pentru contactele tale. Ambele sunt gratuite.</p>
+        <ul class="liste">
+          <li><strong>Întrebarea „Are you OK?”</strong><span class="a">Numărătoare inversă de două minute, vibrații și întrebare rostită. Atinge „I’m OK” și dispare.</span></li>
+          <li><strong>Butonul SOS</strong><span class="a">Ține-l apăsat și adresa, coordonatele și grupa de sânge apar cu litere mari, gata de citit la telefon.</span></li>
+          <li><strong>Mesaj către contactele tale</strong><span class="a">Aplicația de mesaje se deschide cu contactele și locația deja completate. Tu apeși pe trimitere.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Detalii despre siguranță">
+      <ul class="izgara">
+        <li><h3>Până la patru contacte de urgență</h3><p>Le alegi din agendă, în „Settings → Safety”. Lista rămâne pe telefonul tău și poți trimite un mesaj de probă înainte de plecare.</p></li>
+        <li><h3>Grupa de sânge și alergii</h3><p>Dacă le completezi, apar pe ecranul de urgență și în mesajul de accident. Și ele rămân pe telefonul tău.</p></li>
+        <li><h3>SOS în grup</h3><p>Într-o tură de grup, ține apăsat SOS: pornește o numărătoare inversă de cinci secunde, apoi tot grupul îți vede numele și locația.</p></li>
+        <li><h3>Dacă întârzii</h3><p>Dacă ora estimată de sosire a trecut de mult sau stai pe loc zece minute departe de destinație, apare aceeași întrebare.</p></li>
+        <li><h3>SOS cu vocea</h3><p>Cu AI CoRider (Pro) pornit, spune „I crashed” și se deschide ecranul de urgență.</p></li>
+        <li><h3>Pas cu pas după un accident</h3><p>Șase pași, de la un loc sigur până la poze și asigurare. Îi bifezi pe rând.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Ecranul Discover: opriri pe traseu și lista lor" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -610,7 +639,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">După cursă</p>
@@ -836,15 +865,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>noiembrie 2026</time></header>
-        <ul class="d"><li>Filă nouă Știri în Comunitate: târguri, întâlniri, echipament nou și curse, alese pentru țara ta.</li><li>Hoteluri prietenoase cu motocicliștii: în Explorează alege Hotel și bifează „Prietenos cu motocicliștii” ca să vezi pe hartă hotelurile cu garaj sau parcare pentru motociclete. Poți propune și tu locurile în care ai stat.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>noiembrie 2026</time></header>
-        <ul class="d"><li>Remedieri: virajele care urmează imediat după schimbarea numelui drumului sunt acum anunțate și afișate la timp.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>noiembrie 2026</time></header>
-        <ul class="d"><li>Alege-ți drumul: atinge porțiunea dintre două opriri ca să iei alt drum sau ține apăsat pe hartă și atinge „Treci pe aici” ca traseul să meargă pe unde vrei. Merge și în generatorul de ture de pe web.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>noiembrie 2026</time></header>
-        <ul class="d"><li>Mai multe opțiuni de traseu: când ceri indicații, primești acum până la trei drumuri diferite; cel propus rămâne cel mai scurt.</li><li>Australia și Noua Zeelandă: 200 de pasuri montane și 7 drumuri legendare, printre care Great Ocean Road și Milford Road.</li><li>Planifică pe laptop: din Setări deschide generatorul de ture de pe site-ul nostru și planifică pe ecran mare.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>decembrie 2026</time></header>
+        <ul class="d"><li>Siguranță: prezentarea arată acum butonul SOS și întrebarea „Ești bine?” după o oprire bruscă. Adaugă-ți contactele de urgență în Setări › Siguranță.</li><li>Viteză: aplicația se deschide mai repede, iar traseele lungi sunt gata mai devreme.</li><li>Generare tur: un tur aflat în mare parte pe drum de pământ nu mai este prima sugestie.</li><li>Căutare adrese: scrie strada și numărul, iar adresa corectă apare mai des prima.</li><li>Remediat: ștergerea datelor elimină acum din telefon și contactele de urgență și informațiile de sănătate.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>decembrie 2026</time></header>
+        <ul class="d"><li>Hartă: fără pătrate gri goale când micșorezi harta, iar previzualizarea traseului umple ecranul.</li><li>Căutare: găsești trecători montane și fără semnal sau poți introduce coordonate. Peste 460 de trecători noi în Europa.</li><li>Remediat: dacă aplicația se închide pe drum, la redeschidere navigația continuă de unde ai rămas. Dacă schimbi grupul în timpul turei, noul grup te vede, iar mesajele din chatul clubului nu se mai pierd.</li><li>Baterie: cu ecranul stins, harta lucrează mai puțin.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>decembrie 2026</time></header>
+        <ul class="d"><li>Ture în grup: grupul te vede și fără navigație. Activează pe cardul grupului trimiterea locației în timpul turei. Funcționează cu ecranul stins, iar locația se șterge când o dezactivezi. Dacă nu se trimite, cardul îți spune de ce.</li><li>Siguranță: dacă te oprești brusc în timpul navigației și nu te miști un minut, telefonul te întreabă cu voce tare dacă ești bine.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>decembrie 2026</time></header>
+        <ul class="d"><li>Siguranță: adaugă contactele de urgență în Setări › Siguranță. Ține apăsat SOS și se deschide un SMS cu locația ta, gata de trimis, plus adresa pe care o dai la 112. Dacă ai depășit mult ora de sosire sau stai mult timp oprit într-un loc izolat, telefonul te întreabă dacă ești bine.</li><li>Ture în grup: ține apăsat SOS și tot grupul îți vede imediat urgența și locația. Mesajele rapide sunt acum pe un singur ecran, iar linia grupului arată cât de în urmă a rămas fiecare.</li><li>Cluburi: un loc permanent pentru clubul tău sau gașca ta de motocicliști. Anunțuri, chat, fotografii, ture planificate și în direct pe o singură pagină. Alătură-te cluburilor din orașul tău sau creează-ți propriul club.</li><li>Hartă: zona din jurul tău se încarcă din timp, astfel încât harta ține pasul când mărești sau micșorezi.</li></ul></article>
       <details class="surum-eski"><summary>Versiuni anterioare</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>decembrie 2026</time></header>
+        <ul class="d"><li>Remedieri: muzica se aude mai încet cât timp vorbește Motoseyir și revine la volumul normal imediat ce termină. Căutarea adreselor găsește și numărul casei mai des.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Dacă un număr de casă nu e pe hartă, căutarea adresei arată acum o poziție aproximativă după numerele vecine de pe aceeași stradă, iar la rezultatul străzii scrie că numărul lipsește.</li><li>Drum legendar nou în Europa: Leqet e Hotit în Albania.</li><li>File Community mai ordonate.</li><li>Mici remedieri.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Când apare ceva nou în Community, lângă filă apare un punct care dispare imediat ce te uiți.</li><li>Postările motocicliștilor despre ture, evenimente și noutăți sunt acum în Feed. La „From us” rămân doar postările Motoseyir.</li><li>Mici remedieri.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Trei opțiuni pentru ghidarea vocală: Detaliat, Normal și Silențios. La Detaliat, ieșirile și virajele sunt repetate încă o dată la 250 m. Când se termină o convorbire telefonică, următoarea indicație se aude imediat.</li><li>Traseu mai bun din mers: dacă în fața ta e un accident sau un drum închis, sau apare un drum clar mai rapid, Motoseyir te întreabă cu voce tare. E de ajuns să răspunzi cu vocea.</li><li>Drumuri cu curbe: la „Drumuri secundare" ai acum nivelurile Relaxat, Șerpuit și Foarte șerpuit.</li><li>Distribuie din Google Maps: deschide un loc în Google Maps, atinge Distribuie › Motoseyir și locul se deschide direct în Motoseyir.</li><li>La ieșirile de pe autostradă și la bifurcații, ecranul arată direcția scrisă pe indicator, în loc de numele intersecției.</li><li>Alerte rutiere în Turcia: semnalează cu o atingere un accident, ulei, o groapă sau lucrări și vezi și auzi alertele de pe traseul tău.</li><li>Vremea de-a lungul traseului, direct pe hartă: carduri mici arată vremea, temperatura și ora la care ajungi. Cardurile cu ploaie prognozată sunt albastre.</li><li>Traseu semitransparent în trafic: cu stratul de trafic pornit, traseul devine semitransparent, ca să vezi traficul.</li><li>Plecare cu apăsare lungă: ține apăsat pe un punct de pe hartă ca să-l faci punct de plecare.</li><li>Remedieri: după trecerea la un traseu alternativ, linia vechiului traseu nu mai rămâne pe hartă.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Filă nouă Știri în Comunitate: târguri, întâlniri, echipament nou și curse, alese pentru țara ta.</li><li>Hoteluri prietenoase cu motocicliștii: în Explorează alege Hotel și bifează „Prietenos cu motocicliștii” ca să vezi pe hartă hotelurile cu garaj sau parcare pentru motociclete. Poți propune și tu locurile în care ai stat.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Remedieri: virajele care urmează imediat după schimbarea numelui drumului sunt acum anunțate și afișate la timp.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Alege-ți drumul: atinge porțiunea dintre două opriri ca să iei alt drum sau ține apăsat pe hartă și atinge „Treci pe aici” ca traseul să meargă pe unde vrei. Merge și în generatorul de ture de pe web.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>noiembrie 2026</time></header>
+        <ul class="d"><li>Mai multe opțiuni de traseu: când ceri indicații, primești acum până la trei drumuri diferite; cel propus rămâne cel mai scurt.</li><li>Australia și Noua Zeelandă: 200 de pasuri montane și 7 drumuri legendare, printre care Great Ocean Road și Milford Road.</li><li>Planifică pe laptop: din Setări deschide generatorul de ture de pe site-ul nostru și planifică pe ecran mare.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>noiembrie 2026</time></header>
         <ul class="d"><li>Unghi de înclinare: redă o tură înregistrată și vezi cât de mult te-ai înclinat în fiecare curbă. Înclinarea maximă rulează cu încetinitorul, exact unde anvelopa atinge asfaltul, iar harta anvelopei arată cât spațiu ți-a mai rămas pe margini.</li><li>Harta mea: toate turele înregistrate și traseele terminate pe o singură hartă, în partea de sus a Turelor mele.</li><li>Opțiuni de rută: o variantă fără autostradă apare separat, iar același drum nu mai e propus de două ori.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>octombrie 2026</time></header>

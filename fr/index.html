@@ -133,7 +133,7 @@
         "width": 1200,
         "height": 630
       },
-      "dateModified": "2026-11-22",
+      "dateModified": "2026-12-25",
       "mainEntity": {
         "@id": "https://motoseyir-app.com/fr/#sss"
       }
@@ -583,7 +583,36 @@
     </div>
   </section>
 
-  <section class="bolum ters" id="kesfet">
+  <!-- Güvenlik (25 Ara 2026, 1.5.0 ile): SOS, acil kişiler, ani duruş ve varış soruları; hepsi ücretsiz. Klip: ani duruşta gelen kırmızı soru
+       (tr + en; öteki dillerde uygulama İngilizce olduğundan en kareye düşer). Uygulama 112'yi kendiliğinden ARAMAZ, metinler bunu bozmasın. -->
+  <section class="bolum ters" id="guvenlik">
+    <div class="kap"><div class="bolum-ik">
+      <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-guvenlik-en.webp" alt="La question « Tout va bien ? » en plein écran avec compte à rebours, après un arrêt brutal" width="540" height="1174" loading="lazy"></div></div>
+      <div data-r>
+        <p class="km">Sécurité</p>
+        <h2>Après un accident, <i>ta position est prête à envoyer.</i></h2>
+        <p class="metin">Si tu t’arrêtes brutalement pendant la navigation et que tu ne bouges plus pendant une minute, le téléphone te demande « Tout va bien ? ». Maintiens SOS et ton adresse est prête, pour le 112 comme pour tes proches. Les deux sont gratuits.</p>
+        <ul class="liste">
+          <li><strong>Question « Tout va bien ? »</strong><span class="a">Compte à rebours de deux minutes, vibration et question à voix haute. Touche « Ça va » et elle se ferme.</span></li>
+          <li><strong>Bouton SOS</strong><span class="a">Maintiens-le : ton adresse, tes coordonnées et ton groupe sanguin s’affichent en grand, à lire au téléphone.</span></li>
+          <li><strong>Message à tes proches</strong><span class="a">Ton appli de messages s’ouvre avec tes contacts et ta position déjà remplis. C’est toi qui appuies sur Envoyer.</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ayrinti" data-r aria-label="Détails sur la sécurité">
+      <ul class="izgara">
+        <li><h3>Jusqu’à quatre contacts d’urgence</h3><p>Tu les choisis dans ton répertoire, sous Réglages → Sécurité. La liste reste sur ton téléphone, et tu peux envoyer un message de test avant de partir.</p></li>
+        <li><h3>Groupe sanguin et allergies</h3><p>Si tu les indiques, ils apparaissent sur l’écran d’urgence et dans le message d’accident. Eux aussi restent sur ton téléphone.</p></li>
+        <li><h3>SOS en groupe</h3><p>En sortie de groupe, maintiens SOS : un compte à rebours de cinq secondes démarre, puis tout le groupe voit ton nom et ta position.</p></li>
+        <li><h3>Si tu tardes à arriver</h3><p>Si l’heure d’arrivée prévue est largement dépassée, ou si tu restes immobile dix minutes loin de l’arrivée, la même question revient.</p></li>
+        <li><h3>SOS à la voix</h3><p>Quand AI CoRider (Pro) est actif, dis « j’ai eu un accident » et l’écran d’urgence s’ouvre.</p></li>
+        <li><h3>Étape par étape après un accident</h3><p>Six étapes, de la mise en sécurité aux photos et à l’assurance. Tu les coches au fur et à mesure.</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+
+  <section class="bolum" id="kesfet">
     <div class="kap"><div class="bolum-ik">
       <div data-r class="tel-alan"><div class="tel"><i class="tu" aria-hidden="true"></i><img src="/m/ekran-kesfet-en.webp" alt="Écran Explorer : les lieux le long de l’itinéraire et leur liste" width="540" height="1174" loading="lazy"></div></div>
       <div data-r>
@@ -610,7 +639,7 @@
     </div>
   </section>
 
-  <section class="bolum st" id="surus-sonrasi">
+  <section class="bolum" id="surus-sonrasi">
     <div class="kap"><div class="bolum-ik">
       <div data-r>
         <p class="km">Après la sortie</p>
@@ -836,15 +865,31 @@
       <!-- Sürüm notları (22 Kas 2026): dil/anasayfa.<kod>.json içindeki "surumler" listesinden uret.py yenilikler_html() ile
            üretilir (en yenisi başta; ilk YENILIK_GORUNUR (4) tanesi açık, kalanı "yeni_onceki" başlıklı katlanır kutuda).
            Kaynak: App Store Connect'teki o sürümün "Yenilikler" metni, her dilin kendi yereli. Yeni sürüm = listenin başına bir kayıt. -->
-      <article class="surum" data-g><header><b>1.3.0</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Nouvel onglet Actus dans la Communauté : salons, rassemblements, nouvel équipement et courses, choisis selon ton pays.</li><li>Hôtels amis des motards : dans Explorer, choisis Hôtel et coche « Ami des motards » pour voir sur la carte les hôtels avec garage ou parking moto. Tu peux aussi proposer ceux où tu as dormi.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.9</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Corrigé : les virages qui suivent de près un changement de nom de route sont désormais annoncés et affichés à temps.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.8</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Choisis ta route : touche le tronçon entre deux étapes pour prendre une autre route, ou appuie longuement sur la carte et touche « Passer par ici » pour faire passer l'itinéraire où tu veux. Aussi dans le générateur de tours sur le web.</li></ul></article>
-      <article class="surum" data-g><header><b>1.2.7</b><time>novembre 2026</time></header>
-        <ul class="d"><li>Plus d'options d'itinéraire : demande un trajet et tu obtiens jusqu'à trois routes différentes ; la proposée reste la plus courte.</li><li>Australie et Nouvelle-Zélande : 200 cols et 7 routes légendaires, dont la Great Ocean Road et la Milford Road.</li><li>Planifie sur ordinateur : depuis les Réglages, ouvre le générateur de tours sur notre site et prépare ton tour sur grand écran.</li></ul></article>
+      <article class="surum" data-g><header><b>1.5.0</b><time>décembre 2026</time></header>
+        <ul class="d"><li>Sécurité : la présentation montre maintenant le bouton SOS et la question « Tout va bien ? » posée après un arrêt brutal. Ajoute tes contacts d'urgence dans Réglages › Sécurité.</li><li>Rapidité : l'app s'ouvre plus vite et les longs itinéraires sont prêts plus tôt.</li><li>Générer un circuit : un circuit surtout en terre n'est plus proposé en premier.</li><li>Recherche d'adresse : tape la rue et le numéro, la bonne adresse arrive plus souvent en tête.</li><li>Corrigé : « Supprimer mes données » efface aussi du téléphone tes contacts d'urgence et tes informations de santé.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.2</b><time>décembre 2026</time></header>
+        <ul class="d"><li>Carte : plus de carrés gris vides quand tu dézoomes, et l'aperçu de l'itinéraire remplit l'écran.</li><li>Recherche : trouve les cols même sans réseau, ou saisis des coordonnées. Plus de 460 nouveaux cols en Europe.</li><li>Corrigé : si l'app se ferme en route, la navigation reprend là où tu en étais à la réouverture. Si tu changes de groupe en route, le nouveau groupe te voit, et les messages du club ne se perdent plus.</li><li>Batterie : la carte travaille moins quand l'écran est éteint.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.1</b><time>décembre 2026</time></header>
+        <ul class="d"><li>Sorties en groupe : ton groupe te voit même sans navigation. Active l'envoi de ta position pendant le trajet sur la carte du groupe. Il fonctionne écran éteint, et ta position est supprimée quand tu le désactives. Si elle ne part pas, la carte t'explique pourquoi.</li><li>Sécurité : si tu t'arrêtes brusquement pendant la navigation et ne bouges plus pendant une minute, ton téléphone te demande à voix haute si tout va bien.</li></ul></article>
+      <article class="surum" data-g><header><b>1.4.0</b><time>décembre 2026</time></header>
+        <ul class="d"><li>Sécurité : ajoute tes contacts d'urgence dans Réglages › Sécurité. Maintiens SOS ou dis à CoRider « J'ai eu un accident », et un SMS avec ta position s'ouvre, prêt à partir, avec l'adresse à donner au 112. Si tu dépasses nettement ton heure d'arrivée ou restes longtemps arrêté dans un endroit isolé, ton téléphone te demande « Tout va bien ? »</li><li>Sorties en groupe : maintiens le bouton SOS et tout ton groupe voit aussitôt ton urgence et ta position. Les messages rapides sont réunis sur un seul écran, et la ligne du groupe montre qui est à la traîne, et de combien.</li><li>Clubs : un lieu durable pour ton club ou ta bande de motards. Annonces, chat, photos, sorties planifiées et en direct sur une seule page. Trouve les clubs près de chez toi dans Communauté › Mon groupe, ou crée le tien.</li><li>Carte : les alentours de ta position se chargent à l'avance, la carte suit sans attendre quand tu zoomes ou dézoomes.</li></ul></article>
       <details class="surum-eski"><summary>Versions précédentes</summary>
+        <article class="surum" data-g><header><b>1.3.4</b><time>décembre 2026</time></header>
+        <ul class="d"><li>Corrigé : la musique baisse pendant que Motoseyir parle et retrouve son volume normal dès qu'il a fini. La recherche d'adresse trouve aussi plus souvent le numéro de rue.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.3</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Si un numéro de rue n'est pas sur la carte, la recherche d'adresse affiche maintenant une position approximative d'après les numéros voisins de la même rue, et le résultat de la rue indique que le numéro manque.</li><li>Nouvelle route légendaire en Europe : Leqet e Hotit en Albanie.</li><li>Onglets de Communauté plus clairs.</li><li>Petites corrections.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.2</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Quand il y a du nouveau dans Communauté, un point apparaît à côté de l'onglet et disparaît dès que tu y jettes un œil.</li><li>Les récits de voyage, événements et actus des motards sont maintenant dans le Fil. « De nous » ne contient plus que les publications de Motoseyir.</li><li>Petites corrections.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.1</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Trois options de guidage vocal : Détaillé, Normal et Muet. En mode Détaillé, les sorties et les virages sont annoncés une fois de plus à 250 m. À la fin d'un appel, la prochaine indication est annoncée tout de suite.</li><li>Un meilleur itinéraire en route : s'il y a un accident ou une route fermée devant vous, ou si un trajet nettement plus rapide apparaît, Motoseyir vous le demande à voix haute. Répondez simplement « oui » ou « non ».</li><li>Routes sinueuses : sous « Petites routes », vous trouvez maintenant les niveaux « Tranquille », « Sinueux » et « Très sinueux ».</li><li>Partager depuis Google Maps : ouvrez un lieu dans Google Maps, touchez Partager › Motoseyir et il s'ouvre directement dans Motoseyir.</li><li>Aux sorties d'autoroute et aux embranchements, l'écran affiche la direction inscrite sur le panneau plutôt que le nom du carrefour.</li><li>Alertes routières en Turquie : signalez un accident, de l'huile, un nid-de-poule ou des travaux d'un seul geste, et voyez et entendez les alertes sur votre itinéraire.</li><li>La météo le long de votre itinéraire, directement sur la carte : de petites cartes indiquent le temps, la température et votre heure d'arrivée. Celles où la pluie est prévue sont bleues.</li><li>Itinéraire translucide dans le trafic : avec la couche trafic activée, votre itinéraire devient translucide pour laisser voir le trafic.</li><li>Départ par appui long : appuyez longuement sur un point de la carte pour en faire votre point de départ.</li><li>Corrections : l'ancien tracé ne reste plus sur la carte quand vous passez à un itinéraire alternatif.</li></ul></article>
+        <article class="surum" data-g><header><b>1.3.0</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Nouvel onglet Actus dans la Communauté : salons, rassemblements, nouvel équipement et courses, choisis selon ton pays.</li><li>Hôtels amis des motards : dans Explorer, choisis Hôtel et coche « Ami des motards » pour voir sur la carte les hôtels avec garage ou parking moto. Tu peux aussi proposer ceux où tu as dormi.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.9</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Corrigé : les virages qui suivent de près un changement de nom de route sont désormais annoncés et affichés à temps.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.8</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Choisis ta route : touche le tronçon entre deux étapes pour prendre une autre route, ou appuie longuement sur la carte et touche « Passer par ici » pour faire passer l'itinéraire où tu veux. Aussi dans le générateur de tours sur le web.</li></ul></article>
+        <article class="surum" data-g><header><b>1.2.7</b><time>novembre 2026</time></header>
+        <ul class="d"><li>Plus d'options d'itinéraire : demande un trajet et tu obtiens jusqu'à trois routes différentes ; la proposée reste la plus courte.</li><li>Australie et Nouvelle-Zélande : 200 cols et 7 routes légendaires, dont la Great Ocean Road et la Milford Road.</li><li>Planifie sur ordinateur : depuis les Réglages, ouvre le générateur de tours sur notre site et prépare ton tour sur grand écran.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.6</b><time>novembre 2026</time></header>
         <ul class="d"><li>Angle d'inclinaison : rejoue un trajet enregistré et vois jusqu'où tu t'es penché dans chaque virage. Ton angle maximal passe au ralenti, là où le pneu touche le bitume, et la carte du pneu montre la marge qu'il te reste sur les bords.</li><li>Ma carte : tous tes trajets enregistrés et tes balades terminées sur une seule carte, en haut de Mes trajets.</li><li>Options d'itinéraire : une alternative sans autoroute s'affiche à part, et la même route n'est plus proposée deux fois.</li></ul></article>
         <article class="surum" data-g><header><b>1.2.5</b><time>octobre 2026</time></header>

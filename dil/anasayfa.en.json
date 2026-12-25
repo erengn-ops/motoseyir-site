@@ -153,6 +153,87 @@
  "yeni_onceki": "Earlier versions",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "December 2026",
+   "maddeler": [
+    "Safety: the intro now shows how SOS works and how the app asks \"Are you OK?\" after a sudden stop. Add your emergency contacts in Settings › Safety.",
+    "Speed: the app opens faster, and long routes are ready sooner.",
+    "Generate a tour: a tour that's mostly dirt is no longer the first suggestion.",
+    "Address search: type a street and number, and the right address comes up first more often.",
+    "Fixed: Delete my data now also removes your emergency contacts and health information from your phone."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "December 2026",
+   "maddeler": [
+    "Map: no more blank gray squares when you zoom out, and the route preview now fills the screen.",
+    "Search: find mountain passes with no signal, or type coordinates to go straight to a point.",
+    "Fixed: if the app closes mid-ride, navigation picks up where you left off when you reopen it. You show up in your new group when you switch mid-ride, and club chat messages don't go missing.",
+    "Battery: the map does less work while your screen is off."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "December 2026",
+   "maddeler": [
+    "Group rides: show up on your group's map without starting navigation. Turn on \"Send my location to the group during the ride\" on the group card. It works with the screen off, and your location is deleted when you turn it off. If it isn't being sent, the card tells you why.",
+    "Safety: if you stop suddenly while navigating and don't move for a minute, your phone asks \"Are you OK?\" out loud."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "December 2026",
+   "maddeler": [
+    "Safety: add emergency contacts in Settings › Safety. Hold SOS, or tell CoRider \"I crashed\", and a text with your location opens ready to send, with the address to give 911 on screen. If you're well past your arrival time or stopped somewhere remote for a while, your phone asks \"Are you OK?\"",
+    "Group rides: hold SOS and your whole group instantly sees your emergency and where you are. Quick messages now sit on one screen, and the group line shows how far behind each rider is.",
+    "Clubs: a lasting home for your club or riding crew. Announcements, chat, photos, planned and live rides on one page. Find clubs near you in Community › My Ride Group, or start your own.",
+    "Map: the area around you now loads ahead of time, so the map keeps up as you zoom in and out."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "December 2026",
+   "maddeler": [
+    "Fixes: your music is turned down while Motoseyir speaks and goes back to its normal volume as soon as it finishes. Address search also finds house numbers more often."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "November 2026",
+   "maddeler": [
+    "Seven new legendary roads in the US: Tioga Road, Independence Pass, Mount Blue Sky and more, plus new mountain passes across the West.",
+    "House numbers: if one isn't on the map, search now shows an approximate spot based on neighboring numbers on the same street.",
+    "Tidier Community tabs.",
+    "Small fixes."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "November 2026",
+   "maddeler": [
+    "When there's something new in Community, a dot appears next to the tab and goes away once you look.",
+    "Riders' trip, event and news posts now appear in Feed. From us is just for posts from Motoseyir.",
+    "Small fixes."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "November 2026",
+   "maddeler": [
+    "Three voice guidance options: Detailed, Normal and Silent. In Detailed, exits and turns are repeated once more at 250 m. When a phone call ends, the next direction is spoken right away.",
+    "Better routes while you ride: if there is a crash or a closed road ahead, or a clearly faster way appears, Motoseyir asks you out loud — just say \"yes\" or \"no\".",
+    "Twisty roads: \"Back roads\" now has three levels: Relaxed, Twisty and Very twisty.",
+    "Share from Google Maps: open a place in Google Maps, tap Share › Motoseyir and it opens straight in Motoseyir.",
+    "At highway exits and forks, the screen now shows the direction written on the sign instead of the junction's name.",
+    "Road alerts in Türkiye: report a crash, oil, a pothole or roadworks with one tap, and see and hear the alerts on your route.",
+    "Weather along your route, right on the map: small cards show the conditions, the temperature and when you'll get there. Cards with rain expected are blue.",
+    "See-through route in traffic: with the traffic layer on, your route turns see-through so you can see the traffic along it.",
+    "Long-press to start: long-press anywhere on the map to make it your starting point.",
+    "Fixes: the old route line no longer stays on the map after you switch to an alternative route."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "November 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "The leader sets a meeting point on the map, with a time if you like. It shows on everyone’s map, and Go builds the route.",
  "a5_9_t": "Quick alerts to the group",
  "a5_9_d": "During a group ride the I’m behind, Break, Hazard and Fuel buttons send an alert to the group, visible for 10 minutes. Nothing is sent unless you tap.",
+ "kg_ad": "Safety",
+ "kg_h2": "After a crash, <i>your location is ready to send.</i>",
+ "kg_p": "If you stop suddenly while navigating and don’t move for a minute, your phone asks “Are you OK?” Press and hold SOS, and your address is ready for 911 or 112 and for your contacts. Both are free.",
+ "kg_alt": "The full-screen “Are you OK?” question Motoseyir shows after a sudden stop, with a countdown",
+ "kg_a_t": "“Are you OK?” check",
+ "kg_a_d": "A two-minute countdown with vibration and a spoken question. Tap I’m OK and it closes.",
+ "kg_b_t": "SOS button",
+ "kg_b_d": "Hold it and your address, coordinates and blood type come up on screen, ready to read out on the call.",
+ "kg_c_t": "Message your contacts",
+ "kg_c_d": "Your messaging app opens with your contacts and location filled in. You tap Send.",
+ "kg_etiket": "Safety details",
+ "kg_1_t": "Up to four emergency contacts",
+ "kg_1_d": "Pick them from your phone’s contacts in Settings → Safety. The list stays on your phone, and you can send a test message before you ride.",
+ "kg_2_t": "Blood type and allergies",
+ "kg_2_d": "Add them and they show on the emergency screen and in the crash message. They stay on your phone too.",
+ "kg_3_t": "SOS in a group",
+ "kg_3_d": "On a group ride, hold SOS and a five-second countdown starts. Then everyone in the group sees your name and location.",
+ "kg_4_t": "If you’re running late",
+ "kg_4_d": "If you’re well past your expected arrival, or haven’t moved for ten minutes away from your destination, the same question comes up.",
+ "kg_5_t": "SOS by voice",
+ "kg_5_d": "With AI CoRider (Pro) on, say “I crashed” and the emergency screen opens.",
+ "kg_6_t": "Step by step after a crash",
+ "kg_6_d": "Six steps, from getting somewhere safe to photos and insurance. Check them off as you go.",
  "a6_etiket": "Explore details",
  "a6_s1_b": "9,668",
  "a6_s1_t": "bays and beaches in Türkiye",

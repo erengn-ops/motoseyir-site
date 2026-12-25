@@ -153,6 +153,87 @@
  "yeni_onceki": "Wcześniejsze wersje",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "grudzień 2026",
+   "maddeler": [
+    "Bezpieczeństwo: wprowadzenie pokazuje teraz przycisk SOS i pytanie „Wszystko w porządku?” po nagłym zatrzymaniu. Kontakty alarmowe dodasz w Ustawienia › Bezpieczeństwo.",
+    "Szybkość: aplikacja otwiera się szybciej, a długie trasy są szybciej gotowe.",
+    "Generowanie trasy: trasa prowadząca głównie drogami gruntowymi nie jest już pierwszą propozycją.",
+    "Wyszukiwanie adresów: wpisz ulicę i numer, a właściwy adres częściej pojawi się na górze.",
+    "Poprawka: usunięcie danych kasuje z telefonu także kontakty alarmowe i informacje o zdrowiu."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "grudzień 2026",
+   "maddeler": [
+    "Mapa: przy oddalaniu nie ma już pustych szarych pól, a podgląd trasy wypełnia ekran.",
+    "Wyszukiwanie: znajdziesz przełęcze także bez zasięgu, możesz też wpisać współrzędne. Ponad 460 nowych przełęczy w Europie.",
+    "Poprawki: jeśli aplikacja zamknie się w trasie, po ponownym otwarciu nawigacja jest kontynuowana. Gdy w trasie zmienisz grupę, nowa grupa cię widzi, a wiadomości na czacie klubu nie giną.",
+    "Bateria: przy wygaszonym ekranie mapa pracuje mniej."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "grudzień 2026",
+   "maddeler": [
+    "Jazda w grupie: grupa widzi cię także bez włączonej nawigacji. Włącz na karcie grupy wysyłanie lokalizacji podczas jazdy. Działa przy wygaszonym ekranie, a po wyłączeniu lokalizacja jest usuwana. Jeśli nie jest wysyłana, karta podaje powód.",
+    "Bezpieczeństwo: jeśli podczas nawigacji nagle się zatrzymasz i przez minutę się nie ruszysz, telefon zapyta na głos, czy wszystko w porządku."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "grudzień 2026",
+   "maddeler": [
+    "Bezpieczeństwo: dodaj kontakty alarmowe w Ustawienia › Bezpieczeństwo. Przytrzymaj SOS, a otworzy się SMS z Twoją lokalizacją gotowy do wysłania, razem z adresem do podania pod 112. Jeśli mocno przekroczysz czas dotarcia albo długo stoisz w odludnym miejscu, telefon zapyta, czy wszystko w porządku.",
+    "Jazda w grupie: przytrzymaj SOS, a cała grupa od razu zobaczy, że potrzebujesz pomocy, i gdzie jesteś. Szybkie wiadomości są teraz na jednym ekranie, a linia grupy pokazuje, jak daleko w tyle jest każdy.",
+    "Kluby: stałe miejsce dla twojego klubu lub ekipy. Ogłoszenia, czat, zdjęcia oraz planowane i bieżące przejazdy na jednej stronie. Dołącz do klubów w swoim mieście albo załóż własny.",
+    "Mapa: okolica twojej lokalizacji ładuje się z wyprzedzeniem, więc mapa nadąża przy przybliżaniu i oddalaniu."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "grudzień 2026",
+   "maddeler": [
+    "Poprawki: muzyka cichnie, gdy Motoseyir mówi, i zaraz potem wraca do zwykłej głośności. Wyszukiwanie adresu częściej znajduje też numer domu."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Gdy numeru domu nie ma na mapie, wyszukiwanie adresu pokazuje teraz przybliżone miejsce na podstawie sąsiednich numerów na tej samej ulicy, a przy wyniku ulicy widać, że numeru brakuje.",
+    "Nowa legendarna droga w Europie: Leqet e Hotit w Albanii.",
+    "Bardziej uporządkowane karty w Community.",
+    "Drobne poprawki."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Gdy w Community pojawi się coś nowego, obok karty widać kropkę, która znika, gdy tylko tam zajrzysz.",
+    "Wpisy motocyklistów o wyjazdach, wydarzeniach i newsach są teraz w Feed. W „From us” zostały tylko wpisy od Motoseyir.",
+    "Drobne poprawki."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "listopad 2026",
+   "maddeler": [
+    "Trzy opcje komunikatów głosowych: Szczegółowe, Normalne i Ciche. W trybie Szczegółowe zjazdy i skręty są powtarzane jeszcze raz 250 m przed manewrem. Po zakończeniu rozmowy telefonicznej kolejna wskazówka jest podawana od razu.",
+    "Lepsza trasa w czasie jazdy: jeśli przed tobą jest wypadek lub zamknięta droga albo pojawi się wyraźnie szybsza trasa, Motoseyir zapyta o to na głos. Wystarczy odpowiedzieć głosem.",
+    "Kręte drogi: w ustawieniu „Drogi boczne\" są teraz poziomy Spokojnie, Kręto i Bardzo kręto.",
+    "Udostępnij z Map Google: otwórz miejsce w Mapach Google, dotknij Udostępnij › Motoseyir, a miejsce otworzy się od razu w Motoseyir.",
+    "Na zjazdach z autostrady i na rozwidleniach ekran pokazuje kierunek z tablicy zamiast nazwy skrzyżowania.",
+    "Ostrzeżenia drogowe w Turcji: zgłoś jednym dotknięciem wypadek, olej, dziurę lub roboty drogowe, a ostrzeżenia na trasie zobaczysz i usłyszysz.",
+    "Pogoda wzdłuż trasy na mapie: małe karty pokazują pogodę, temperaturę i godzinę dotarcia. Karty z prognozowanym deszczem są niebieskie.",
+    "Półprzezroczysta trasa w ruchu: po włączeniu warstwy ruchu trasa staje się półprzezroczysta, więc widać na niej ruch.",
+    "Start przytrzymaniem: przytrzymaj punkt na mapie, aby ustawić go jako start.",
+    "Poprawki: po przejściu na trasę alternatywną stara linia trasy nie zostaje już na mapie."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "listopad 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Lider ustawia na mapie miejsce zbiórki, a jeśli chce, także godzinę. Widać je na mapie każdego, a „Go” układa trasę.",
  "a5_9_t": "Szybkie komunikaty dla grupy",
  "a5_9_d": "Podczas jazdy w grupie przyciski „I’m behind”, „Break”, „Hazard” i „Fuel” wysyłają do grupy komunikat, widoczny przez 10 minut. Nic nie jest wysyłane, dopóki nie dotkniesz.",
+ "kg_ad": "Bezpieczeństwo",
+ "kg_h2": "Po wypadku <i>Twoja lokalizacja jest gotowa do wysłania.</i>",
+ "kg_p": "Jeśli podczas nawigacji nagle się zatrzymasz i przez minutę nie ruszysz, telefon zapyta „Are you OK?”. Przytrzymaj SOS, a Twój adres będzie gotowy, dla 112 i dla Twoich kontaktów. Jedno i drugie jest bezpłatne.",
+ "kg_alt": "Pytanie „Are you OK?” na pełnym ekranie z odliczaniem, po nagłym zatrzymaniu",
+ "kg_a_t": "Pytanie „Are you OK?”",
+ "kg_a_d": "Dwie minuty odliczania, wibracje i pytanie na głos. Dotknij „I’m OK”, a zniknie.",
+ "kg_b_t": "Przycisk SOS",
+ "kg_b_d": "Przytrzymaj go, a adres, współrzędne i grupa krwi pojawią się dużym drukiem, gotowe do odczytania przez telefon.",
+ "kg_c_t": "Wiadomość do Twoich kontaktów",
+ "kg_c_d": "Aplikacja wiadomości otwiera się z wpisanymi kontaktami i lokalizacją. Wysyłasz ją Ty.",
+ "kg_etiket": "Szczegóły o bezpieczeństwie",
+ "kg_1_t": "Do czterech kontaktów alarmowych",
+ "kg_1_d": "Wybierasz je z książki telefonicznej w „Settings → Safety”. Lista zostaje w Twoim telefonie, a przed wyjazdem możesz wysłać wiadomość próbną.",
+ "kg_2_t": "Grupa krwi i alergie",
+ "kg_2_d": "Jeśli je wpiszesz, widać je na ekranie alarmowym i w wiadomości o wypadku. One też zostają w Twoim telefonie.",
+ "kg_3_t": "SOS w grupie",
+ "kg_3_d": "Podczas jazdy w grupie przytrzymaj SOS: rusza pięciosekundowe odliczanie, a potem cała grupa widzi Twoje imię i lokalizację.",
+ "kg_4_t": "Gdy się spóźniasz",
+ "kg_4_d": "Jeśli planowana godzina przyjazdu dawno minęła albo od dziesięciu minut stoisz daleko od celu, pojawia się to samo pytanie.",
+ "kg_5_t": "SOS głosem",
+ "kg_5_d": "Gdy AI CoRider (Pro) jest włączony, powiedz „I crashed”, a otworzy się ekran alarmowy.",
+ "kg_6_t": "Krok po kroku po wypadku",
+ "kg_6_d": "Sześć kroków, od zjechania w bezpieczne miejsce po zdjęcia i ubezpieczenie. Odhaczasz je po kolei.",
  "a6_etiket": "Szczegóły Discover",
  "a6_s1_b": "9 668",
  "a6_s1_t": "zatok i plaż w Turcji",

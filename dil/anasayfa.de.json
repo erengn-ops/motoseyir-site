@@ -161,6 +161,87 @@
  "yeni_onceki": "Frühere Versionen",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "Dezember 2026",
+   "maddeler": [
+    "Sicherheit: Die Einführung zeigt jetzt den SOS-Knopf und die Frage „Alles in Ordnung?“ nach einem plötzlichen Halt. Deine Notfallkontakte trägst du unter Einstellungen › Sicherheit ein.",
+    "Schneller: Die App öffnet sich zügiger, und lange Routen sind eher fertig.",
+    "Tour generieren: Eine Tour, die größtenteils über unbefestigte Wege führt, ist nicht mehr der erste Vorschlag.",
+    "Adresssuche: Gibst du Straße und Hausnummer ein, steht die richtige Adresse öfter ganz oben.",
+    "Behoben: „Meine Daten löschen“ entfernt jetzt auch Notfallkontakte und Gesundheitsdaten von deinem Telefon."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "Dezember 2026",
+   "maddeler": [
+    "Karte: Beim Herauszoomen siehst du keine leeren grauen Felder mehr, und die Routenvorschau füllt den Bildschirm.",
+    "Suche: Finde Pässe auch ohne Netz oder gib Koordinaten ein. Über 460 neue Pässe in Europa sind dabei.",
+    "Behoben: Schließt sich die App unterwegs, geht die Navigation beim Öffnen dort weiter, wo du warst. Wechselst du unterwegs die Gruppe, sieht dich die neue Gruppe, und im Club-Chat gehen keine Nachrichten verloren.",
+    "Akku: Bei ausgeschaltetem Bildschirm arbeitet die Karte weniger."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "Dezember 2026",
+   "maddeler": [
+    "Gruppenfahrten: Deine Gruppe sieht dich jetzt auch ohne Navigation. Schalte die Standortfreigabe während der Fahrt auf der Gruppenkarte ein. Sie läuft auch bei ausgeschaltetem Bildschirm, und beim Ausschalten wird dein Standort gelöscht. Kommt er nicht an, steht der Grund auf der Karte.",
+    "Sicherheit: Hältst du während der Navigation abrupt an und bewegst dich eine Minute nicht, fragt dein Handy laut, ob alles in Ordnung ist."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "Dezember 2026",
+   "maddeler": [
+    "Sicherheit: Lege unter Einstellungen › Sicherheit deine Notfallkontakte an. Halte SOS gedrückt oder sag CoRider \"Ich hatte einen Unfall\", und eine SMS mit deinem Standort öffnet sich versandbereit, dazu die Adresse für den Notruf 112. Bist du deutlich über der Ankunftszeit oder stehst lange an einem abgelegenen Ort, fragt dein Telefon \"Alles in Ordnung?\"",
+    "Gruppenfahrt: Halte SOS gedrückt, und deine ganze Gruppe sieht sofort deinen Notfall und deinen Standort. Schnellnachrichten liegen jetzt auf einem Bildschirm, und die Gruppenlinie zeigt, wie weit jeder zurückliegt.",
+    "Clubs: ein fester Ort für deinen Club oder deine Fahrrunde. Ankündigungen, Chat, Fotos, geplante und Live-Fahrten auf einer Seite. Unter Community › Meine Fahrgruppe findest du Clubs in deiner Nähe oder gründest deinen eigenen.",
+    "Karte: Die Umgebung deines Standorts wird vorab geladen, damit die Karte beim Hinein- und Herauszoomen sofort da ist."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "Dezember 2026",
+   "maddeler": [
+    "Behoben: Deine Musik wird leiser, während Motoseyir spricht, und kehrt danach sofort zur normalen Lautstärke zurück. Die Adresssuche findet Hausnummern jetzt öfter."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "November 2026",
+   "maddeler": [
+    "Steht eine Hausnummer nicht auf der Karte, zeigt die Adresssuche jetzt eine ungefähre Position anhand der Nachbarnummern in derselben Straße, und beim Straßentreffer steht, dass die Nummer fehlt.",
+    "Neue legendäre Straße in Europa: Leqet e Hotit in Albanien.",
+    "Aufgeräumtere Community-Tabs.",
+    "Kleine Korrekturen."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "November 2026",
+   "maddeler": [
+    "Gibt es in der Community etwas Neues, erscheint ein Punkt neben dem Tab. Sobald du hineinschaust, verschwindet er.",
+    "Reise-, Event- und News-Beiträge von Fahrern stehen jetzt im Feed. Unter „Von uns“ findest du nur noch Beiträge von Motoseyir.",
+    "Kleine Korrekturen."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "November 2026",
+   "maddeler": [
+    "Drei Optionen für die Sprachführung: Ausführlich, Normal und Stumm. Bei „Ausführlich\" werden Ausfahrten und Abbiegungen 250 m vorher noch einmal angesagt. Wenn ein Telefonat endet, wird die nächste Anweisung sofort gesprochen.",
+    "Bessere Route während der Fahrt: Liegt ein Unfall oder eine gesperrte Straße vor dir oder gibt es einen deutlich schnelleren Weg, fragt Motoseyir dich per Sprache. Antworte einfach mit „Ja\" oder „Nein\".",
+    "Kurvige Strecken: Unter „Nebenstraßen\" gibt es jetzt die Stufen „Entspannt\", „Kurvig\" und „Sehr kurvig\".",
+    "Aus Google Maps teilen: Öffne in Google Maps einen Ort und tippe auf „Teilen › Motoseyir\". Der Ort öffnet sich direkt in Motoseyir.",
+    "An Autobahnausfahrten und Abzweigen zeigt der Bildschirm jetzt die Richtung vom Schild statt des Namens der Kreuzung.",
+    "Straßenwarnungen in der Türkei: Unfall, Öl, Schlagloch oder Baustelle mit einem Tippen melden und die Warnungen auf deiner Route sehen und hören.",
+    "Das Wetter entlang deiner Route jetzt auf der Karte: Kleine Karten zeigen Wetter, Temperatur und wann du dort ankommst. Karten mit erwartetem Regen sind blau.",
+    "Durchscheinende Route im Verkehr: bei eingeschalteter Verkehrsebene wird deine Route durchscheinend, damit du den Verkehr darauf erkennst.",
+    "Start per Gedrückthalten: halte einen Punkt auf der Karte gedrückt, um ihn als Startpunkt zu wählen.",
+    "Korrekturen: Nach dem Wechsel auf eine Alternativroute bleibt die alte Routenlinie nicht mehr auf der Karte."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "November 2026",
    "maddeler": [
@@ -426,6 +507,29 @@
  "a5_8_d": "Der Guide legt auf der Karte einen Treffpunkt fest, auf Wunsch mit Uhrzeit. Er ist bei allen auf der Karte zu sehen, und „Hinfahren“ baut die Route.",
  "a5_9_t": "Schnelle Meldung an die Gruppe",
  "a5_9_d": "Bei einer Gruppenfahrt schicken die Tasten „Hänge hinterher“, „Pause“, „Gefahr“ und „Tanken“ eine Meldung an die Gruppe, die 10 Minuten sichtbar bleibt. Ohne deinen Tipp wird nichts gesendet.",
+ "kg_ad": "Sicherheit",
+ "kg_h2": "Nach einem Sturz <i>ist dein Standort sendebereit.</i>",
+ "kg_p": "Hältst du bei laufender Navigation plötzlich an und bewegst dich eine Minute nicht, fragt das Telefon „Alles in Ordnung?“. Halte SOS gedrückt, und deine Adresse ist bereit: für die 112 und für deine Kontakte. Beides ist kostenlos.",
+ "kg_alt": "Vollbildfrage „Alles in Ordnung?“ mit Countdown, die Motoseyir nach einem plötzlichen Halt zeigt",
+ "kg_a_t": "Frage „Alles in Ordnung?“",
+ "kg_a_d": "Zwei Minuten Countdown mit Vibration und Sprachfrage. Tippst du auf „Alles gut“, schließt sie sich.",
+ "kg_b_t": "SOS-Taste",
+ "kg_b_d": "Gedrückt halten, und Adresse, Koordinaten und Blutgruppe stehen groß auf dem Display. Am Telefon liest du sie vor.",
+ "kg_c_t": "Nachricht an deine Kontakte",
+ "kg_c_d": "Deine Nachrichten-App öffnet sich mit Kontakten und Standort. Auf Senden tippst du selbst.",
+ "kg_etiket": "Details zur Sicherheit",
+ "kg_1_t": "Bis zu vier Notfallkontakte",
+ "kg_1_d": "Du wählst sie unter Einstellungen → Sicherheit aus deinem Adressbuch. Die Liste bleibt auf deinem Telefon, und vor der Fahrt kannst du eine Testnachricht schicken.",
+ "kg_2_t": "Blutgruppe und Allergien",
+ "kg_2_d": "Trägst du sie ein, stehen sie auf dem Notfallbildschirm und in der Unfallnachricht. Auch sie bleiben auf deinem Telefon.",
+ "kg_3_t": "SOS in der Gruppe",
+ "kg_3_d": "In einer Gruppenfahrt startet SOS einen Countdown von fünf Sekunden. Danach sehen alle in der Gruppe deinen Namen und deinen Standort.",
+ "kg_4_t": "Wenn du dich verspätest",
+ "kg_4_d": "Ist deine erwartete Ankunftszeit deutlich überschritten oder stehst du fern vom Ziel zehn Minuten still, kommt dieselbe Frage.",
+ "kg_5_t": "SOS per Stimme",
+ "kg_5_d": "Bei eingeschaltetem AI CoRider (Pro) sagst du „Ich hatte einen Unfall“, und der Notfallbildschirm öffnet sich.",
+ "kg_6_t": "Schritt für Schritt nach einem Unfall",
+ "kg_6_d": "Sechs Schritte, vom sicheren Platz bis zu Fotos und Versicherung. Erledigtes hakst du ab.",
  "a6_etiket": "Details zu Entdecken",
  "a6_s1_b": "9.668",
  "a6_s1_t": "Buchten und Strände in der Türkei",

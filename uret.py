@@ -50,13 +50,14 @@ YIL = "2026"
 # Rehber/araç/tanıtım sayfalarında tarih kendi içerik dosyasındaki `guncelleme` alanında; aşağıdakiler elle tutulan sayfalar.
 # Bir sayfanın METNİ gerçekten değişince ilgili satırı o günün tarihine çek.
 STATIK_GUNCELLEME = {
-    "index.html": "2026-11-22",         # 22 Kas: Google Play düğmesi; 1.1.9–1.3.0 sürüm notları ve özellikleri
-    "ozellikler.html": "2026-11-22",    # 22 Kas: 1.1.9–1.3.0 özellikleri (çevrimdışı harita, yatış açısı, yolu sen seç, dokuz işaretçi)
+    "index.html": "2026-12-25",         # 25 Ara: Güvenlik bölümü (SOS, "İyi misin?"), 1.3.1–1.5.0 sürüm notları
+    "ozellikler.html": "2026-12-25",    # 25 Ara: Güvenlik kümesi (SOS, acil kişiler, ani duruş, varış, grupta SOS)
     "nasil-yapilir.html": "2026-11-22",  # 22 Kas: abo4 — Pro'yla 5 dk CoRider tadımı
     "corider.html": "2026-11-22",        # 22 Kas: Pro'da 5 dk tadım, sonrası paket (1.2.2'den beri)
 }
 # Tek dilde metin değişince yalnız o dilin tarihi ilerler (5 Ara 2026: DE anasayfa "Motorrad Navi App" SSS'si).
-STATIK_DIL_GUNCELLEME = {("de", "index.html"): "2026-12-05"}
+# 25 Ara 2026: bütün dillerin anasayfası değişti, DE satırı (5 Ara) düştü.
+STATIK_DIL_GUNCELLEME: dict[tuple[str, str], str] = {}
 
 
 def statik_tarih(dosya: str, kod: str) -> str:
@@ -486,6 +487,9 @@ def gorselleri_yerelle(html: str, kod: str) -> str:
         on, yol, ad, kapa = m.groups()
         if (KOK / "img" / kod / ad).exists():
             return f"{on}{yol}{kod}/{ad}{kapa}"
+        # Kendi karesi olmayan dilde uygulama İngilizce açılıyor (arayüz tr/en/de/fr/it), o yüzden önce İngilizce kare (25 Ara 2026).
+        if (KOK / "img" / "en" / ad).exists():
+            return f"{on}{yol}en/{ad}{kapa}"
         return m.group(0)
 
     return GORSEL.sub(degistir, html)
@@ -3499,7 +3503,9 @@ def llms_txt() -> str:
             "- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, "
             "direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about "
             "passes that may be closed this month); group rides with live positions and a group intercom; AI CoRider, a voice assistant you talk "
-            "to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding.",
+            "to through your helmet (Pro); Apple CarPlay (iPhone, Pro); a tour journal with 3D replay and a live-location link you can share while riding. "
+            "Safety, free: a press-and-hold SOS screen with your address, coordinates and blood type, a prefilled text to your emergency contacts, "
+            "and an \"Are you OK?\" question after a sudden stop during navigation. The app does not call emergency services by itself.",
             f"- Latest version listed on the site: {json.loads((DIL / 'anasayfa.en.json').read_text(encoding='utf-8'))['surumler'][0]['no']} "
             f"({duz(json.loads((DIL / 'anasayfa.en.json').read_text(encoding='utf-8'))['surumler'][0]['tarih'])}); release notes at {ALAN}/en/#yenilikler.", ""]
     sat += ["## Main pages", ""]

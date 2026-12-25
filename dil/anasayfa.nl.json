@@ -153,6 +153,87 @@
  "yeni_onceki": "Eerdere versies",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "december 2026",
+   "maddeler": [
+    "Veiligheid: de introductie laat nu de SOS-knop zien en de vraag of het gaat na een plotselinge stop. Voeg je noodcontacten toe via Instellingen › Veiligheid.",
+    "Snelheid: de app opent sneller en lange routes zijn eerder klaar.",
+    "Tour genereren: een tour die grotendeels onverhard is, is niet meer de eerste suggestie.",
+    "Adres zoeken: typ straat en huisnummer en het juiste adres staat vaker bovenaan.",
+    "Opgelost: als je je gegevens wist, verdwijnen nu ook je noodcontacten en gezondheidsgegevens van je telefoon."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "december 2026",
+   "maddeler": [
+    "Kaart: geen lege grijze vlakken meer als je uitzoomt, en het routevoorbeeld vult het scherm.",
+    "Zoeken: vind bergpassen ook zonder bereik of typ coördinaten in. Meer dan 460 nieuwe passen in Europa.",
+    "Opgelost: wordt de app onderweg afgesloten, dan gaat de navigatie bij het heropenen verder waar je was. Wissel je onderweg van groep, dan ziet de nieuwe groep je, en clubberichten raken niet meer kwijt.",
+    "Batterij: met het scherm uit doet de kaart minder werk."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "december 2026",
+   "maddeler": [
+    "Groepsritten: je groep ziet je ook zonder navigatie. Zet op de groepskaart het delen van je locatie tijdens de rit aan. Het werkt met het scherm uit, en je locatie wordt verwijderd zodra je het uitzet. Komt je locatie niet door, dan staat de reden op de kaart.",
+    "Veiligheid: stop je plotseling tijdens het navigeren en beweeg je een minuut niet, dan vraagt je telefoon hardop of alles goed gaat."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "december 2026",
+   "maddeler": [
+    "Veiligheid: voeg je noodcontacten toe via Instellingen › Veiligheid. Houd SOS ingedrukt en er opent een sms met je locatie, klaar om te versturen, met het adres dat je aan 112 doorgeeft. Ben je ruim over je aankomsttijd of sta je lang stil op een afgelegen plek, dan vraagt je telefoon of alles goed is.",
+    "Groepsritten: houd SOS ingedrukt en je hele groep ziet meteen je noodgeval en je locatie. Snelle berichten staan nu op één scherm en de groepslijn laat zien hoe ver iedereen achterligt.",
+    "Clubs: een vaste plek voor je club of rijgroep. Aankondigingen, chat, foto's en geplande en live ritten op één pagina. Sluit je aan bij clubs in je stad of begin je eigen club.",
+    "Kaart: de omgeving van je locatie wordt vooraf geladen, zodat de kaart direct meekomt als je in- en uitzoomt."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "december 2026",
+   "maddeler": [
+    "Opgelost: je muziek gaat zachter terwijl Motoseyir spreekt en komt meteen daarna terug op het normale volume. Zoeken op adres vindt het huisnummer nu ook vaker."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "november 2026",
+   "maddeler": [
+    "Staat een huisnummer niet op de kaart, dan toont het zoeken op adres nu een geschatte plek op basis van de buurnummers in dezelfde straat, en bij de straat staat dat het nummer ontbreekt.",
+    "Nieuwe legendarische weg in Europa: Leqet e Hotit in Albanië.",
+    "Overzichtelijkere tabbladen in Community.",
+    "Kleine verbeteringen."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "november 2026",
+   "maddeler": [
+    "Is er iets nieuws in Community, dan verschijnt er een stip naast het tabblad. Zodra je kijkt, verdwijnt hij.",
+    "Reis-, evenement- en nieuwsberichten van motorrijders staan nu in Feed. Onder „From us” staan alleen nog berichten van Motoseyir.",
+    "Kleine verbeteringen."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "november 2026",
+   "maddeler": [
+    "Drie opties voor gesproken navigatie: Uitgebreid, Normaal en Stil. Bij Uitgebreid worden afritten en bochten op 250 m nog een keer genoemd. Als een telefoongesprek eindigt, hoor je meteen de volgende aanwijzing.",
+    "Betere route onderweg: ligt er een ongeluk of een afgesloten weg voor je, of komt er een duidelijk snellere weg beschikbaar, dan vraagt Motoseyir het hardop. Je antwoordt gewoon met je stem.",
+    "Bochtige wegen: onder \"Binnenwegen\" vind je nu de niveaus Rustig, Bochtig en Heel bochtig.",
+    "Delen vanuit Google Maps: open een plek in Google Maps, tik op Delen › Motoseyir en de plek opent direct in Motoseyir.",
+    "Bij afritten en splitsingen toont het scherm nu de richting die op het bord staat in plaats van de naam van het knooppunt.",
+    "Wegmeldingen in Turkije: meld met één tik een ongeluk, olie, een gat in de weg of wegwerkzaamheden, en zie en hoor de meldingen op je route.",
+    "Het weer langs je route, gewoon op de kaart: kleine kaartjes tonen het weer, de temperatuur en hoe laat je er bent. Kaartjes met verwachte regen zijn blauw.",
+    "Doorzichtige route bij verkeer: met de verkeerslaag aan wordt je route doorzichtig, zodat je het verkeer erop ziet.",
+    "Startpunt via ingedrukt houden: houd een plek op de kaart ingedrukt om er je startpunt van te maken.",
+    "Verbeteringen: na het overstappen op een alternatieve route blijft de oude routelijn niet meer op de kaart staan."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "november 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "De leider zet op de kaart een verzamelpunt, desgewenst met een tijd. Het staat op ieders kaart en “Go” bouwt de route.",
  "a5_9_t": "Snelle meldingen aan de groep",
  "a5_9_d": "Tijdens een groepsrit sturen de knoppen “I’m behind”, “Break”, “Hazard” en “Fuel” een melding naar de groep, die 10 minuten zichtbaar blijft. Er gaat niets weg zonder dat je tikt.",
+ "kg_ad": "Veiligheid",
+ "kg_h2": "Na een ongeluk <i>staat je locatie klaar om te versturen.</i>",
+ "kg_p": "Stop je tijdens het navigeren plotseling en beweeg je een minuut niet, dan vraagt je telefoon “Are you OK?”. Houd SOS ingedrukt en je adres staat klaar, voor 112 en voor je contacten. Allebei gratis.",
+ "kg_alt": "De vraag “Are you OK?” op volledig scherm met aftelklok, na een plotselinge stop",
+ "kg_a_t": "Vraag “Are you OK?”",
+ "kg_a_d": "Twee minuten aftellen, met trillen en een gesproken vraag. Tik op “I’m OK” en hij verdwijnt.",
+ "kg_b_t": "SOS-knop",
+ "kg_b_d": "Ingedrukt houden, en je adres, coördinaten en bloedgroep staan groot op het scherm om voor te lezen aan de telefoon.",
+ "kg_c_t": "Bericht aan je contacten",
+ "kg_c_d": "Je berichtenapp opent met je contacten en locatie al ingevuld. Op versturen tik je zelf.",
+ "kg_etiket": "Details over veiligheid",
+ "kg_1_t": "Tot vier noodcontacten",
+ "kg_1_d": "Je kiest ze uit je contactenlijst in “Settings → Safety”. De lijst blijft op je telefoon en je kunt voor de rit een testbericht sturen.",
+ "kg_2_t": "Bloedgroep en allergieën",
+ "kg_2_d": "Vul je ze in, dan staan ze op het noodscherm en in het ongevalsbericht. Ook die blijven op je telefoon.",
+ "kg_3_t": "SOS in de groep",
+ "kg_3_d": "Houd tijdens een groepsrit SOS ingedrukt: er wordt vijf seconden afgeteld en daarna ziet de hele groep je naam en locatie.",
+ "kg_4_t": "Als je later aankomt",
+ "kg_4_d": "Is je verwachte aankomsttijd ruim voorbij of sta je ver van je bestemming tien minuten stil, dan komt dezelfde vraag.",
+ "kg_5_t": "SOS met je stem",
+ "kg_5_d": "Staat AI CoRider (Pro) aan, zeg dan “I crashed” en het noodscherm opent.",
+ "kg_6_t": "Stap voor stap na een ongeluk",
+ "kg_6_d": "Zes stappen, van een veilige plek tot foto’s en verzekering. Je vinkt ze één voor één af.",
  "a6_etiket": "Details Discover",
  "a6_s1_b": "9.668",
  "a6_s1_t": "baaien en stranden in Turkije",

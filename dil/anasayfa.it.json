@@ -153,6 +153,87 @@
  "yeni_onceki": "Versioni precedenti",
  "surumler": [
   {
+   "no": "1.5.0",
+   "tarih": "dicembre 2026",
+   "maddeler": [
+    "Sicurezza: la presentazione ora mostra il pulsante SOS e la domanda \"Tutto bene?\" dopo un arresto improvviso. Aggiungi i contatti di emergenza in Impostazioni › Sicurezza.",
+    "Velocità: l'app si apre prima e i percorsi lunghi sono pronti più in fretta.",
+    "Genera un giro: un giro quasi tutto su sterrato non è più il primo suggerimento.",
+    "Ricerca indirizzi: scrivi via e numero civico e l'indirizzo giusto compare più spesso in cima.",
+    "Corretto: \"Elimina i miei dati\" cancella dal telefono anche i contatti di emergenza e i dati sanitari."
+   ]
+  },
+  {
+   "no": "1.4.2",
+   "tarih": "dicembre 2026",
+   "maddeler": [
+    "Mappa: niente più riquadri grigi vuoti quando riduci lo zoom, e l'anteprima del percorso riempie lo schermo.",
+    "Ricerca: trova i valichi anche senza rete o inserisci le coordinate. Oltre 460 nuovi valichi in Europa.",
+    "Risolto: se l'app si chiude durante il giro, alla riapertura la navigazione riprende da dove eri. Se cambi gruppo durante il giro, il nuovo gruppo ti vede, e i messaggi del club non si perdono più.",
+    "Batteria: a schermo spento la mappa lavora meno."
+   ]
+  },
+  {
+   "no": "1.4.1",
+   "tarih": "dicembre 2026",
+   "maddeler": [
+    "Giri di gruppo: il gruppo ti vede anche senza navigazione. Attiva l'invio della posizione durante il giro nella scheda del gruppo. Funziona a schermo spento e, quando lo disattivi, la posizione viene eliminata. Se non arriva, la scheda ti dice perché.",
+    "Sicurezza: se durante la navigazione ti fermi di colpo e non ti muovi per un minuto, il telefono ti chiede ad alta voce se stai bene."
+   ]
+  },
+  {
+   "no": "1.4.0",
+   "tarih": "dicembre 2026",
+   "maddeler": [
+    "Sicurezza: aggiungi i contatti di emergenza in Impostazioni › Sicurezza. Tieni premuto SOS o di' a CoRider \"Ho avuto un incidente\": si apre un SMS con la tua posizione pronto da inviare, con l'indirizzo da dare al 112. Se sei molto in ritardo sull'arrivo o fermo a lungo in un posto isolato, il telefono ti chiede \"Tutto bene?\"",
+    "Giri in gruppo: tieni premuto SOS e tutto il gruppo vede subito la tua emergenza e la tua posizione. I messaggi rapidi ora sono in un'unica schermata e la linea del gruppo mostra quanto è indietro ciascuno.",
+    "Club: un posto stabile per il tuo club o la tua compagnia di giro. Annunci, chat, foto, giri pianificati e in diretta in un'unica pagina. Trova i club vicino a te in Community › Il mio gruppo, oppure crea il tuo.",
+    "Mappa: la zona intorno a te viene caricata in anticipo, così la mappa è subito pronta quando ingrandisci o rimpicciolisci."
+   ]
+  },
+  {
+   "no": "1.3.4",
+   "tarih": "dicembre 2026",
+   "maddeler": [
+    "Corretto: la musica si abbassa mentre Motoseyir parla e torna subito al volume normale quando ha finito. La ricerca indirizzi trova anche più spesso il numero civico."
+   ]
+  },
+  {
+   "no": "1.3.3",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Se un numero civico non è sulla mappa, la ricerca indirizzi ora mostra una posizione approssimativa in base ai numeri vicini della stessa via, e il risultato della via segnala che il numero manca.",
+    "Nuova strada leggendaria in Europa: Leqet e Hotit in Albania.",
+    "Schede della Community più ordinate.",
+    "Piccole correzioni."
+   ]
+  },
+  {
+   "no": "1.3.2",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Quando c'è qualcosa di nuovo nella Community, accanto alla scheda compare un punto che sparisce appena la apri.",
+    "I post di viaggi, eventi e notizie dei motociclisti ora sono nel Feed. In «Da noi» ci sono solo i post di Motoseyir.",
+    "Piccole correzioni."
+   ]
+  },
+  {
+   "no": "1.3.1",
+   "tarih": "novembre 2026",
+   "maddeler": [
+    "Tre opzioni per la guida vocale: Dettagliato, Normale e Silenzioso. Con Dettagliato, uscite e svolte vengono ripetute ancora una volta a 250 m. Quando finisce una telefonata, l'indicazione successiva viene detta subito.",
+    "Un percorso migliore mentre guidi: se davanti a te c'è un incidente o una strada chiusa, o compare una via nettamente più veloce, Motoseyir te lo chiede a voce. Ti basta rispondere \"sì\" o \"no\".",
+    "Strade tortuose: in \"Strade secondarie\" ci sono ora i livelli \"Tranquillo\", \"Tortuoso\" e \"Molto tortuoso\".",
+    "Condividi da Google Maps: apri un luogo in Google Maps, tocca Condividi › Motoseyir e si apre direttamente in Motoseyir.",
+    "Alle uscite autostradali e ai bivi, lo schermo mostra la direzione scritta sul cartello invece del nome dell'incrocio.",
+    "Avvisi stradali in Turchia: segnala con un tocco un incidente, olio, una buca o dei lavori, e vedi e ascolta gli avvisi sul tuo percorso.",
+    "Il meteo lungo il percorso, direttamente sulla mappa: piccole schede mostrano condizioni, temperatura e l'ora in cui arriverai. Le schede con pioggia prevista sono blu.",
+    "Percorso semitrasparente nel traffico: con il livello del traffico attivo, il percorso diventa semitrasparente e il traffico si vede meglio.",
+    "Partenza con pressione lunga: tieni premuto un punto della mappa per usarlo come partenza.",
+    "Correzioni: passando a un percorso alternativo, la vecchia linea non resta più sulla mappa."
+   ]
+  },
+  {
    "no": "1.3.0",
    "tarih": "novembre 2026",
    "maddeler": [
@@ -418,6 +499,29 @@
  "a5_8_d": "Il capofila fissa un punto di ritrovo sulla mappa, con un orario se vuole. Il punto compare sulla mappa di tutti e Vai prepara il percorso.",
  "a5_9_t": "Avvisi rapidi al gruppo",
  "a5_9_d": "In navigazione con il gruppo, i pulsanti Sono indietro, Sosta, Pericolo e Carburante mandano un avviso al gruppo, visibile per 10 minuti. Senza il tuo tocco non parte nulla.",
+ "kg_ad": "Sicurezza",
+ "kg_h2": "Dopo un incidente <i>la tua posizione è pronta da inviare.</i>",
+ "kg_p": "Se durante la navigazione ti fermi di colpo e non ti muovi per un minuto, il telefono chiede «Tutto bene?». Tieni premuto SOS e il tuo indirizzo è pronto, per il 112 e per i tuoi contatti. Sono gratis tutti e due.",
+ "kg_alt": "La domanda «Tutto bene?» a schermo intero con conto alla rovescia, dopo una fermata improvvisa",
+ "kg_a_t": "Domanda «Tutto bene?»",
+ "kg_a_d": "Conto alla rovescia di due minuti, vibrazione e domanda a voce. Tocca «Sto bene» e si chiude.",
+ "kg_b_t": "Pulsante SOS",
+ "kg_b_d": "Tienilo premuto: indirizzo, coordinate e gruppo sanguigno compaiono in grande, da leggere al telefono.",
+ "kg_c_t": "Messaggio ai tuoi contatti",
+ "kg_c_d": "L’app dei messaggi si apre con i contatti e la posizione già inseriti. A premere Invia sei tu.",
+ "kg_etiket": "Dettagli sulla sicurezza",
+ "kg_1_t": "Fino a quattro contatti di emergenza",
+ "kg_1_d": "Li scegli dalla rubrica in Impostazioni → Sicurezza. L’elenco resta sul tuo telefono e prima di partire puoi inviare un messaggio di prova.",
+ "kg_2_t": "Gruppo sanguigno e allergie",
+ "kg_2_d": "Se li inserisci, compaiono nella schermata di emergenza e nel messaggio di incidente. Anche questi restano sul tuo telefono.",
+ "kg_3_t": "SOS nel gruppo",
+ "kg_3_d": "In un giro di gruppo tieni premuto SOS: parte un conto alla rovescia di cinque secondi, poi tutti vedono il tuo nome e la tua posizione.",
+ "kg_4_t": "Se sei in ritardo",
+ "kg_4_d": "Se l’orario di arrivo previsto è passato da un pezzo, o non ti muovi per dieci minuti lontano dall’arrivo, torna la stessa domanda.",
+ "kg_5_t": "SOS a voce",
+ "kg_5_d": "Con AI CoRider (Pro) attivo, di’ «ho avuto un incidente» e si apre la schermata di emergenza.",
+ "kg_6_t": "Passo dopo passo dopo un incidente",
+ "kg_6_d": "Sei passi, dal mettersi al sicuro alle foto e all’assicurazione. Li spunti man mano.",
  "a6_etiket": "Dettagli su Esplora",
  "a6_s1_b": "9.668",
  "a6_s1_t": "baie e spiagge in Turchia",
