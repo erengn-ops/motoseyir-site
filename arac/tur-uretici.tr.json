@@ -6,7 +6,7 @@
   "eyebrow": "Ücretsiz, hesap gerekmez",
   "lead": "Burada rotayı nokta nokta çizmek yerine nasıl bir sürüş istediğini seçiyorsun: başlangıcı, ne kadar süreceğini ve yolların ne kadar virajlı olacağını. Oluşturucu gerçek yollarda başladığın yere dönen en fazla üç tur çiziyor. Gideceğin yer belliyse Duraklar sekmesinde başlangıcı ve bitişi yazıp araya 26'ya kadar durak koyabilirsin. Ücretsiz, hesap açmak gerekmez. Beğendiğin rotayı QR kodla telefonuna gönderip Motoseyir'de sesli navigasyonla sürersin.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-11-26",
+  "guncelleme": "2026-12-27",
   "ondalik": ",",
   "ui": {
     "ekmek": "Sayfa yolu",
@@ -312,6 +312,65 @@
       ]
     },
     {
+      "id": "gecitten-tur",
+      "h2": "Turu bir dağ geçidinden başlat",
+      "icerik": [
+        {
+          "p": "Oluşturucu bir geçidi başlangıç noktası olarak açabilir. Aşağıdan birini seç, süreyi ve viraj düzeyini ayarla; çizilen turlar aynı geçide döner. Kendi evinden çıkacaksan geçidi A'dan B'ye rotada durak olarak ekle."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Başlangıç noktası olarak açılan geçitler",
+            "baslik": [
+              "Geçit",
+              "Tur",
+              "Rakım",
+              "İki yönden mesafe"
+            ],
+            "satirlar": [
+              [
+                "<a href=\"/gecitler/kurtbeli-gecidi/\">Kurtbeli Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=40.49148,38.75883&amp;ad=Kurtbeli%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "2.160 m",
+                "Yağlıdere 76 km, Alucra 25 km"
+              ],
+              [
+                "<a href=\"/gecitler/gogubeli-gecidi/\">Göğübeli Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=36.84636,29.74521&amp;ad=G%C3%B6%C4%9F%C3%BCbeli%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "1.850 m",
+                "Elmalı 28 km, Seydikemer 56 km"
+              ],
+              [
+                "<a href=\"/gecitler/sertavul-gecidi/\">Sertavul Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=36.91502,33.26359&amp;ad=Sertavul%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "1.650 m",
+                "Karaman 33 km, Mut 41 km"
+              ],
+              [
+                "<a href=\"/gecitler/tekir-gecidi/\">Tekir Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=38.53035,35.52679&amp;ad=Tekir%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "2.215 m",
+                "Hacılar 18 km, Develi 18 km"
+              ],
+              [
+                "<a href=\"/gecitler/kizildag-gecidi/\">Kızıldağ Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=39.85998,38.42786&amp;ad=K%C4%B1z%C4%B1lda%C4%9F%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "2.190 m",
+                "İmranlı 32 km, Refahiye 40 km"
+              ],
+              [
+                "<a href=\"/gecitler/tendurek-gecidi/\">Tendürek Geçidi</a>",
+                "<a href=\"/tur-olusturucu/?bas=39.35300,44.02781&amp;ad=Tend%C3%BCrek%20Ge%C3%A7idi\">Bu geçitten tur çiz</a>",
+                "2.644 m",
+                "Doğubayazıt 35 km, Çaldıran 31 km"
+              ]
+            ],
+            "not": "Mesafeler OpenStreetMap yol ağından, yuvarlanmış. Kapalı ve karlı yolları oluşturucu bilmez; kışın çıkmadan önce Karayolları'nın yol durumu sayfasına bak."
+          }
+        }
+      ]
+    },
+    {
       "id": "hangisi",
       "h2": "Hangi durumda hangisini kullanmalısın?",
       "icerik": [
@@ -475,6 +534,18 @@
     {
       "s": "Yakınımdaki virajlı yolları nasıl bulurum?",
       "c": "“Konumumu kullan”a dokun, “Çok virajlı”yı ve bir uzunluk seç, sonra turu oluştur. Her tur kartı kilometre başına sert viraj sayısını gösterir; turların ne kadar virajlı olduğunu böyle karşılaştırırsın."
+    },
+    {
+      "s": "Çizdiğim turu internet olmadan kullanabilir miyim?",
+      "c": "Tarayıcıdaki oluşturucu internet ister. Turu Motoseyir'e gönderdikten sonra, Pro aboneliğiyle o turun haritasını yola çıkmadan telefonuna indirebilirsin; bu iPhone'da da Android'de de var. Sinyal bir süre kesilirse navigasyon kendiliğinden indirdiğin haritaya geçer. İndirme bir tur ya da haritada çerçevelediğin bir alan içindir, bütün ülke birden inmez."
+    },
+    {
+      "s": "Rotayı GPX olarak alabilir miyim?",
+      "c": "Bu sayfadan GPX inmez; tur, kodla uygulamaya gider. Motoseyir'de turu bağlantı, video ya da GPX dosyası olarak paylaşabilir, elindeki bir GPX rotasını da içeri alabilirsin."
+    },
+    {
+      "s": "Oluşturucu havayı ve kapalı yolları hesaba katıyor mu?",
+      "c": "Havayı gösterir: Duraklar sekmesinde her durak için oraya varacağın saatin tahmini yazar (veri MET Norway'den). Turun üstünde bir geçit varsa çoğunlukla kapalı olduğu ayları da görürsün. O gün kapanan yolları bilmez; yola çıkmadan Karayolları'nın sayfasına bak."
     }
   ],
   "urun": {

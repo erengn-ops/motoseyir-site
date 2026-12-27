@@ -374,3 +374,9 @@ soru başlıklı SSS + FAQPage (nerede, rakım, hangi yol, kaç km, asfalt mı, 
 - Rakımın ikinci kaynağı NASA SRTM 30 m (`gecit/srtm.tr.json`); fark ≥ 80 m ise rakım cevabı SRTM değerini ayrıca söyler, sayfa değeri değişmez.
 - Yol durumu için canlı veri yok: KGM Kapalı Yollar (yol.kgm.gov.tr/kapaliyollar/) ve Yol Durumu sayfalarına bağlantı.
 - Sürücü kartı, harita ve EN/DE/FR… geçit metinleri değişmedi.
+
+## 12. Geçitlerde tıklama deneyi ve çevrimdışı harita cevapları (27 Ara 2026)
+
+36 geçit sayfasının başlığı, açıklaması ve ilk ekranı değişti, 17 benzer sayfa kontrol olarak ellenmedi. Gruplar, eski ve yeni başlıklar, taban
+sayılar: SIRA-TAKIP.md. Ölçüm 10 Ocak 2027; o güne kadar geçit şablonuna ve `style.css` dosyasına dokunma. Yalnız deney sayfaları:
+`gecit_deney()` / `gecit_profil()` (uret.py). llms.txt'e çevrimdışı harita ve ekran satırları eklendi.

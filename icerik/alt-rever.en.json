@@ -19,7 +19,7 @@
  "tarafsizlik": "We publish Motoseyir, so this page is not neutral. Both apps are scored with the rules and weights of our <a href=\"{@navi-vergleich}\">five-app comparison</a>, and every REVER fact links to REVER's own pages.",
  "hub_oku": "Compare REVER and Motoseyir",
  "yayin": "2026-12-14",
- "guncelleme": "2026-12-14",
+ "guncelleme": "2026-12-27",
  "ozet": "REVER and Motoseyir scored on twelve published criteria, with what each app does for free and where REVER is the better pick.",
  "bolumler": [
   {
@@ -96,6 +96,47 @@
    ]
   },
   {
+   "id": "screens",
+   "h2": "Which motorcycle screens can run offline map apps like Gaia GPS or REVER?",
+   "icerik": [
+    {
+     "p": "Three kinds: a phone on the handlebar, a CarPlay or Android Auto screen that mirrors the phone, and a standalone Android device you can install apps on. On a CarPlay or Android Auto screen the app and its maps stay on the phone, so the ride works offline only if you downloaded the map to the phone first."
+    },
+    {
+     "tablo": {
+      "baslik_metni": "Where each app runs and how it works offline",
+      "baslik": [
+       "App",
+       "Apple CarPlay screen",
+       "Android Auto screen",
+       "Offline maps"
+      ],
+      "satirlar": [
+       [
+        "REVER",
+        "Works, though REVER says it has not been optimized in a while (<a href=\"https://www.rever.co/faqs\" rel=\"noopener\">REVER FAQ</a>)",
+        "Not available, per the same FAQ",
+        "PRO; download before the ride"
+       ],
+       [
+        "Gaia GPS",
+        "Yes (<a href=\"https://blog.gaiagps.com/gaia-gps-on-android-auto/\" rel=\"noopener\">Gaia GPS blog</a>)",
+        "Yes (<a href=\"https://help.gaiagps.com/hc/en-us/articles/4403375185175-Gaia-GPS-and-Android-Auto\" rel=\"noopener\">Gaia GPS help</a>)",
+        "Premium; download before you leave coverage"
+       ],
+       [
+        "Motoseyir",
+        "Yes, iPhone with Pro",
+        "Not supported; use the phone screen",
+        "Pro, on iPhone and Android; download a tour or a framed area"
+       ]
+      ],
+      "not": "REVER and Gaia GPS details are from their own pages, checked on 27 December 2026. We have not tested individual screen models. For a standalone Android device, ask the maker whether it can install apps from Google Play."
+     }
+    }
+   ]
+  },
+  {
    "id": "fiyat",
    "h2": "What it costs",
    "icerik": [
@@ -139,6 +180,10 @@
   {
    "s": "Does Motoseyir work with Android Auto?",
    "c": "No. Motoseyir runs on Android phones, but its car screen support is Apple CarPlay on iPhone, part of Pro."
+  },
+  {
+   "s": "Do CarPlay and Android Auto motorcycle screens work without a signal?",
+   "c": "Yes, if the app on your phone has the map stored. The screen only displays the phone's app, so download the map before you ride. REVER needs PRO for offline maps, Gaia GPS needs Premium and Motoseyir needs Pro."
   }
  ],
  "kaynaklar": [
@@ -177,6 +222,18 @@
   {
    "ad": "Motoseyir on Google Play",
    "url": "https://play.google.com/store/apps/details?id=com.batuhanengin.motorota"
+  },
+  {
+   "ad": "REVER FAQ: CarPlay, Android Auto and offline maps",
+   "url": "https://www.rever.co/faqs"
+  },
+  {
+   "ad": "Gaia GPS: CarPlay and Android Auto",
+   "url": "https://blog.gaiagps.com/gaia-gps-on-android-auto/"
+  },
+  {
+   "ad": "Gaia GPS help: Android Auto",
+   "url": "https://help.gaiagps.com/hc/en-us/articles/4403375185175-Gaia-GPS-and-Android-Auto"
   }
  ],
  "urun": {

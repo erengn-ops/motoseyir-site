@@ -174,5 +174,52 @@
     "h2": "Beliebte Pässe",
     "p": "Um den Planer an einem Pass zu starten, öffne die Passseite; dort lädt ein Link den Pass als Startpunkt.",
     "tum": "Alle Alpenpässe →"
+  },
+  "profil": {
+    "yol_h2": "Die Auffahrten zum Pass",
+    "yol_baslik": [
+      "Ab",
+      "Strecke",
+      "Höhenunterschied",
+      "Steilste 5 km (Mittel)",
+      "Kehren, letzte 10 km"
+    ],
+    "yol_caption": "{ad}: beide Auffahrten",
+    "duz": "etwa gleich hoch",
+    "yok": "keine",
+    "bos": "—",
+    "egim": "{n} %",
+    "yol_not": "Die Strecke stammt aus dem Straßennetz von OpenStreetMap (OSRM), die Höhe aus dem europäischen Höhenmodell EU-DEM; alle Werte sind gerundet. Als Kehre zählt eine Stelle, an der die Straße auf 100 Metern um mindestens 135 Grad dreht, gezählt an der Straßenlinie der Karte. Die Steigung ist der Schnitt der steilsten fünf Kilometer Richtung Pass; kurze Rampen können steiler sein. Ein Strich heißt: Höhenangabe und Modell passen nicht zusammen, deshalb nennen wir keine Zahl.",
+    "lead_yol": "Auf der Straße sind es {km1} km ab {a} und {km2} km ab {b}.",
+    "lead_toprak": "Laut unseren Daten ist die Straße unbefestigt.",
+    "lead_asfalt": "Die Straße ist asphaltiert.",
+    "lead_gece": "Im langjährigen Mittel liegen die Nächte am Pass von {aylar} unter null Grad.",
+    "lead_son": "Aktuelle Straßenzustände haben wir nicht; prüfe sie im Winter vor der Abfahrt.",
+    "kis_h2": "Nachttemperatur Monat für Monat",
+    "kis_p": "Rund um den Pass liegen die Nächte im Mittel von {aylar} unter null Grad.",
+    "kis_yok": "In keinem Monat liegt das Mittel der Nächte unter null Grad.",
+    "kis_ilik": "Monate, in denen die Nächte im Mittel über 5 °C bleiben: {aylar}.",
+    "kis_not": "Die mittleren täglichen Tiefsttemperaturen sind Mittelwerte 1981–2010 aus dem Klimamodell CHELSA (Zellen von etwa 1 km). Sie beschreiben das Klima, nicht den heutigen Straßenzustand, und sagen nicht, ob der Pass offen ist.",
+    "sss_h2": "Häufige Fragen zu {ad}",
+    "sss_yol": "Wie steil und kurvig ist die Straße: {ad}?",
+    "sss_yol_c": "{dik}{kehre}Die Anfahrt misst {km1} km ab {a} und {km2} km ab {b}.",
+    "sss_dik": "Die steilsten fünf Kilometer Richtung Pass haben im Schnitt rund {n} % Steigung. ",
+    "sss_kehre": "Auf den letzten 10 km beider Seiten liegen zusammen {n} Kehren. ",
+    "sss_kehre1": "Auf den letzten 10 km beider Seiten liegt insgesamt eine Kehre. ",
+    "sss_kehre0": "Auf den letzten 10 km beider Seiten zeigt die Karte keine Kehren. ",
+    "sss_kis": "In welchen Monaten gibt es am Pass Nachtfrost?",
+    "sss_kis_kaynak": "Grundlage sind Mittelwerte 1981–2010 aus dem Klimamodell CHELSA, nicht der aktuelle Straßenzustand.",
+    "ac": [
+      "{ad}, {rakim}: Strecke, Steigung und Kehren ab {a} und ab {b}, dazu die Monate mit Nachtfrost.",
+      "{ad}, {rakim}: Strecke und Steigung ab {a} und ab {b}, Monate mit Nachtfrost."
+    ],
+    "ac_kuyruk": [
+      "",
+      " Mit Pässen in der Nähe.",
+      " Mit Pässen in der Nähe und Rundtour-Planer.",
+      " Mit Rundtour-Planer.",
+      " Dazu Pässe in der Nähe, die genaue Lage und ein Rundtour-Planer."
+    ],
+    "tur_dugme": "Rundtour ab diesem Pass planen"
   }
 }

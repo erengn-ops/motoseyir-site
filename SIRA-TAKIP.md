@@ -118,6 +118,76 @@ okunmadı. Google otomatik tamamlama (suggestqueries, hl/gl) sorgunun gerçekten
 | clump, virajapp, touride, motosocial, motorota, motoraj, motoway, roamo (+ alternatif / benzeri / ücretli mi) | uygulama | — | — | otomatik tamamlama boş | TR App Store "motosiklet navigasyon / motor rota" ilk 10'unda çıkan yerli uygulamalar; hiçbirinin bu kalıpta araması yok | 2026-12-28 |
 | kurviger / rever / riser / detecht + alternatif (TR) | uygulama | — | — | otomatik tamamlama boş | TR sayfası açılmadı | 2026-12-28 |
 
+## Tıklama deneyi: geçit başlıkları (27 Ara 2026)
+
+Sorun: geçit sayfaları çok gösteriliyor, az tıklanıyor. Varsayım: eski başlık ("... nerede? Rakım 2.160 m, konum ve yol") cevabı sonuç sayfasında verip tıklama nedeni bırakmıyor. Bu kanıtlanmadı; deney onu ölçüyor.
+
+- Değişen 36 sayfa: 30 tık / 10.743 gösterim, gösterim ağırlıklı konum 8,5
+- Kontrol 17 sayfa (ellenmedi, bayt bayt aynı): 4 tık / 3.573 gösterim, konum 8,8
+- Taban dönem: Search Console, 28 Kas–25 Ara 2026. Atama: dil içinde gösterime göre üçlüler, her üçlüden rastgele biri kontrol (tohum 20261227); her dilin en çok gösterilen sayfası bilerek değişen grupta.
+- **Sonraki ölçüm: 10 Ocak 2027.** Yeni başlığın dizine girdiği günden sonrasını karşılaştır; iki grubun tık oranı değişimini ve konumunu yan yana koy. Tık sayısı küçük (30 ve 4): iki haftada kesin sonuç beklenmez, gerekirse 24 Ocak'ta bir daha bak.
+- **O güne kadar geçit şablonunu ve `style.css` dosyasını değiştirme:** ikisi de kontrol sayfalarını değiştirir. Deneyin stili bu yüzden satır içi (`GECIT_DENEY_STIL`).
+- Sayfaya eklenen veri `gecit/profil.json` içinde: OSRM mesafesi, SRTM/NED/EU-DEM yüksekliği, yol çizgisinden U viraj sayımı, CHELSA V2.1 1981–2010 aylık en düşük sıcaklık ortalaması. Başlık ve gruplar `gecit/deney-2026-12-27.json`. Anlık yol durumu verimiz yok, sayfada da yazıyor.
+- Kar örtüsü günü de hesaplandı ama yazılmadı: model alçak geçitlerde inandırıcı olmayan yüksek değer verdi.
+
+| Sayfa | Grup | Tık | Gösterim | Konum | Eski başlık | Yeni başlık |
+|---|---|---:|---:|---:|---|---|
+| en/monida-pass | değişen | 6 | 1606 | 9,2 | Monida Pass (Idaho): Elevation, Location & Road | Monida Pass on I-15: Winter, Grades and Elevation |
+| en/disautel-pass | değişen | 2 | 607 | 8,4 | Disautel Pass (Washington): Elevation, Location & Road | Disautel Pass (SR-155): Elevation, Grades and Winter |
+| en/soldier-summit | değişen | 0 | 358 | 9,2 | Soldier Summit (Utah): Elevation, Location & Road | Soldier Summit, Utah (US-6): Elevation, Grades and Winter |
+| en/blue-mountain-summit | değişen | 0 | 164 | 7,9 | Blue Mountain Summit (Oregon): Elevation, Location & Road | Blue Mountain Summit, Oregon: Elevation, Grades and Winter |
+| en/devils-gate-pass | değişen | 1 | 93 | 6,9 | Devil's Gate Pass (California): Elevation, Location & Road | Devil's Gate Pass (US-395): Elevation, Grades and Winter |
+| tr/kurtbeli-gecidi | değişen | 0 | 1455 | 8,1 | Kurtbeli Geçidi nerede? Rakım 2.160 m, konum ve yol | Kurtbeli Geçidi nerede? Yağlıdere–Alucra yolu, viraj ve kış |
+| tr/sertavul-gecidi | değişen | 0 | 855 | 9,2 | Sertavul Geçidi nerede? Rakım 1.650 m, Mersin · Konum ve yol | Sertavul Geçidi: Karaman–Mut yolu kaç km, rakım ve kış |
+| tr/kizildag-gecidi | değişen | 0 | 538 | 8,7 | Kızıldağ Geçidi nerede? Rakım 2.190 m, Sivas · Konum ve yol | Kızıldağ Geçidi nerede? İmranlı–Refahiye yolu ve kış ayları |
+| tr/spikor-gecidi | değişen | 7 | 410 | 7,6 | Spikör Geçidi nerede? Rakım 2.390 m, konum ve yol | Spikör (Sipikör) Geçidi nerede? Erzincan yolu ve kış ayları |
+| tr/tendurek-gecidi | değişen | 1 | 363 | 7,3 | Tendürek Geçidi nerede? Rakım 2.644 m, Van · Konum ve yol | Tendürek Geçidi: Doğubayazıt–Çaldıran yolu ve kış ayları |
+| tr/dumbelek-bogazi | değişen | 2 | 293 | 7,5 | Dümbelek Boğazı nerede? Rakım 1.981 m, Mersin · Konum ve yol | Dümbelek Boğazı: Mersin yolu kaç km, virajlar, toprak yol |
+| tr/yagdonduran-gecidi | değişen | 0 | 284 | 9,0 | Yağdonduran Geçidi nerede? Rakım 1.750 m, konum ve yol | Yağdonduran Geçidi: tünel mi, eski yol mu? Rakım ve kış |
+| tr/camlibel-gecidi | değişen | 0 | 261 | 8,9 | Çamlıbel Geçidi nerede? Rakım 1.650 m, Sivas · Konum ve yol | Çamlıbel Geçidi: Tokat–Sivas yolu, tünel çalışması ve kış |
+| tr/cankurtaran-gecidi | değişen | 0 | 242 | 8,3 | Cankurtaran Geçidi nerede? Rakım 690 m, konum ve yol | Cankurtaran Geçidi: tünel mi, eski yol mu? Hopa–Borçka |
+| tr/gogubeli-gecidi | değişen | 1 | 239 | 6,8 | Göğübeli Geçidi nerede? Rakım 1.850 m, konum ve yol | Göğübeli Geçidi: Elmalı–Seydikemer yolu, virajlar ve kış |
+| tr/tersun-dagi-gecidi | değişen | 0 | 234 | 8,1 | Tersun Dağı Geçidi nerede? Rakım 2.000 m, konum ve yol | Tersun Dağı Geçidi: Torul–Şiran yolu, eğim ve kış ayları |
+| tr/karabel-gecidi | değişen | 0 | 230 | 8,0 | Karabel Geçidi nerede? Rakım 465 m, İzmir · Konum ve yol | Karabel Geçidi: Kemalpaşa–Torbalı yolu kaç km, rakım |
+| tr/gezbeli | değişen | 0 | 168 | 7,3 | Gezbeli nerede? Rakım 1.990 m, Adana · Konum ve yol | Gezbeli Geçidi: Develi–Tufanbeyli yolu kaç km, kışı nasıl? |
+| tr/akyarma-gecidi | değişen | 1 | 155 | 6,0 | Akyarma Geçidi nerede? Rakım 1.469 m, Ankara · Konum ve yol | Akyarma Geçidi: Kızılcahamam–Gerede yolu ve kış ayları |
+| tr/cubukbeli-gecidi | değişen | 0 | 143 | 10,8 | Çubukbeli Geçidi nerede? Rakım 1.166 m, konum ve yol | Çubukbeli Geçidi: Çubuk–Şabanözü yolu kaç km, kışı nasıl? |
+| tr/hop-gecidi | değişen | 1 | 124 | 5,6 | Hop Geçidi nerede? Rakım 1.075 m, Mardin · Konum ve yol | Hop Geçidi: Mardin–Ömerli yolu kaç km, rakım ve kış |
+| tr/tahir-gecidi | değişen | 1 | 123 | 7,3 | Tahir Geçidi nerede? Rakım 2.475 m, Ağrı · Konum ve yol | Tahir Geçidi: Eleşkirt yolu, toprak zemin ve kış ayları |
+| tr/belenbasi-beli | değişen | 0 | 119 | 6,9 | Belenbaşı Beli nerede? Rakım 1.460 m, Konya · Konum ve yol | Belenbaşı Beli: Konya–Derbent yolu kaç km, rakım ve kış |
+| tr/tekir-gecidi | değişen | 0 | 107 | 6,7 | Tekir Geçidi nerede? Rakım 2.215 m, Kayseri · Konum ve yol | Tekir Geçidi (Erciyes): Hacılar–Develi yolu, eğim ve kış |
+| tr/kuruca-gecidi | değişen | 0 | 102 | 4,9 | Kuruca Geçidi nerede? Rakım 1.780 m, Bingöl · Konum ve yol | Kuruca Geçidi: Bingöl–Karakoçan yolu kaç km, eğim ve kış |
+| tr/kubbe-gecidi | değişen | 0 | 102 | 7,9 | Kubbe Geçidi nerede? Rakım 1.930 m, Malatya · Konum ve yol | Kubbe Geçidi: Malatya yolu kaç km, eğim ve kış ayları |
+| tr/haruna-gecidi | değişen | 1 | 95 | 6,3 | Haruna Geçidi nerede? Rakım 2.110 m, Hakkâri · Konum ve yol | Haruna Geçidi: Yüksekova–Şemdinli yolu, eğim ve kış ayları |
+| tr/egribel-gecidi | değişen | 1 | 95 | 8,2 | Eğribel Geçidi nerede? Rakım 2.200 m, Giresun · Konum ve yol | Eğribel Geçidi: tünel mi, eski yol mu? Rakım, eğim ve kış |
+| tr/kazikbeli-gecidi | değişen | 1 | 89 | 6,6 | Kazıkbeli Geçidi nerede? Rakım 1.250 m, konum ve yol | Kazıkbeli Geçidi: Denizli–Acıpayam yolu, rakım ve kış |
+| tr/ipek-gecidi | değişen | 0 | 88 | 7,0 | İpek Geçidi nerede? Rakım 2.025 m, Ağrı · Konum ve yol | İpek Geçidi: Diyadin–Doğubayazıt yolu kaç km ve kış ayları |
+| de/pyhrnpass | değişen | 1 | 251 | 10,8 | Pyhrnpass (954 m) mit dem Motorrad – Österreich | Pyhrnpass mit dem Motorrad: Kehren, Steigung, Tunnelmaut |
+| de/potschenpass | değişen | 1 | 250 | 10,7 | Pötschenpass (993 m) mit dem Motorrad – Österreich | Pötschenpass mit dem Motorrad: Kehren, Steigung, Winter |
+| de/schwagalp-passhohe | değişen | 2 | 188 | 10,1 | Schwägalp Passhöhe (1.300 m) mit dem Motorrad – Schweiz | Schwägalp Passhöhe mit dem Motorrad: Kehren und Steigung |
+| de/nassfeldpass-passo-di-pramollo | değişen | 0 | 112 | 11,9 | Nassfeldpass / Passo di Pramollo (1.530 m) mit dem Motorrad | Nassfeldpass mit dem Motorrad: Kehren, Steigung, Winter |
+| de/obdacher-sattel | değişen | 0 | 104 | 9,8 | Obdacher Sattel (955 m) mit dem Motorrad – Österreich | Obdacher Sattel mit dem Motorrad: Strecke, Steigung, Winter |
+| de/radlpass-radeljski-prelaz | değişen | 0 | 96 | 11,5 | Radlpass / Radeljski prelaz (661 m) mit dem Motorrad | Radlpass mit dem Motorrad: Kehren, Steigung, Winter |
+| en/snoqualmie-pass | kontrol | 0 | 344 | 10,3 | Snoqualmie Pass (Washington): Elevation, Location & Road | (aynı) |
+| en/bozeman-pass | kontrol | 0 | 217 | 10,5 | Bozeman Pass (Montana): Elevation, Location & Road | (aynı) |
+| en/sherburne-pass | kontrol | 0 | 89 | 8,1 | Sherburne Pass (Vermont): Elevation, Location & Road | (aynı) |
+| tr/ahmetusta-gecidi | kontrol | 0 | 445 | 7,5 | Ahmetusta Geçidi nerede? Rakım 1.030 m, konum ve yol | (aynı) |
+| tr/dokuzdolambac-gecidi | kontrol | 0 | 406 | 6,8 | Dokuzdolambaç Geçidi nerede? Rakım 1.910 m, konum ve yol | (aynı) |
+| tr/cubuk-beli-gecidi | kontrol | 2 | 322 | 8,2 | Çubuk Beli Geçidi nerede? Rakım 925 m, konum ve yol | (aynı) |
+| tr/kop-gecidi | kontrol | 0 | 272 | 9,3 | Kop Geçidi nerede? Rakım 2.409 m, Erzurum · Konum ve yol | (aynı) |
+| tr/cam-sahara-gecidi | kontrol | 1 | 237 | 8,1 | Çam (Sahara) Geçidi nerede? Rakım 2.470 m, konum ve yol | (aynı) |
+| tr/zigana-gecidi | kontrol | 0 | 182 | 11,1 | Zigana Geçidi nerede? Rakım 2.032 m, konum ve yol | (aynı) |
+| tr/belen-gecidi | kontrol | 0 | 151 | 9,4 | Belen Geçidi nerede? Rakım 660 m, Hatay · Konum ve yol | (aynı) |
+| tr/suolmaz-gecidi | kontrol | 1 | 142 | 6,9 | Suolmaz Geçidi nerede? Rakım 1.690 m, Mersin · Konum ve yol | (aynı) |
+| tr/ziyaret-gecidi | kontrol | 0 | 104 | 6,4 | Ziyaret Geçidi nerede? Rakım 1.925 m, Sivas · Konum ve yol | (aynı) |
+| tr/ilgaz-dagi-gecidi | kontrol | 0 | 103 | 8,9 | Ilgaz Dağı Geçidi nerede? Rakım 1.862 m, konum ve yol | (aynı) |
+| tr/karabet-gecidi | kontrol | 0 | 91 | 7,5 | Karabet Geçidi nerede? Rakım 2.994 m, Van · Konum ve yol | (aynı) |
+| tr/ecevit-gecidi | kontrol | 0 | 89 | 9,2 | Ecevit Geçidi nerede? Rakım 1.196 m, konum ve yol | (aynı) |
+| de/prabichl | kontrol | 0 | 214 | 10,0 | Präbichl (1.226 m) mit dem Motorrad – Österreich | (aynı) |
+| de/fernpass | kontrol | 0 | 165 | 11,5 | Fernpass (1.216 m) mit dem Motorrad – Österreich | (aynı) |
+
+Aynı gün: üç tur aracı sayfasına (TR/EN/DE) "geçitten tur" tablosu ve çevrimdışı kullanım cevabı, `/en/guides/rever-alternative/` sayfasına motosiklet ekranları bölümü eklendi. Taban (tık/gösterim/konum): DE araç 8/401/29,2 · EN araç 3/228/15,6 · TR araç 4/112/6,4 · rever 92 gösterim, konum 9,3.
+
 ## Kazanılabilir / zor / şimdilik imkânsız
 
 - **Kazanılabilir:** TR geçit adları ("<geçit>", "<geçit> nerede", "<geçit> rakım"). Sıramız 7–11; üstte Vikipedi, haber

@@ -2220,7 +2220,137 @@ def gecit_yol_metni(g: dict, m: dict) -> str:
     return " · ".join(parca)
 
 
+# TIKLAMA DENEYİ (27 Ara 2026): çok gösterim alıp tıklanmayan 53 geçit sayfasından 36'sı değişti, 17'si KONTROL olarak ellenmedi.
+# Gruplar ve başlıklar gecit/deney-2026-12-27.json + SIRA-TAKIP.md; ölçüm 10 Oca 2027. O güne kadar geçit ŞABLONUNU değiştirme:
+# kontrol sayfaları da değişir, deney bozulur. gecit/profil.json: iki yakadan yol (OSRM), yükseklik (SRTM/NED/EU-DEM), U viraj sayımı,
+# CHELSA V2.1 1981–2010 aylık ortalama en düşük sıcaklık ("gece", °C). Kar örtüsü günü denendi, alçak geçitlerde inandırıcı çıkmadı, yazılmadı.
+GECIT_DENEY_TARIH = "2026-12-27"
+# Satır içi: style.css değişince sürüm damgası bütün sayfaları (kontrol grubunu da) değiştirir. Deney bitince style.css'e taşınabilir.
+GECIT_DENEY_STIL = """<style>
+.gecit-tur-dugme { margin: 1.2rem 0; }
+.gecit-yaka table { min-width: 0; }
+@media (max-width: 560px) { .gecit-yaka table { font-size: .84rem; } .gecit-yaka th, .gecit-yaka td { padding: .55rem .4rem; } .gecit-yaka caption { padding: .8rem .4rem .2rem; }
+  .gecit-yaka thead th { font-size: .66rem; letter-spacing: 0; text-transform: none; hyphens: auto; } }
+.rehber-bolum .gecit-aylar { list-style: none; padding: 0; margin: 0 0 1rem; display: grid; grid-template-columns: repeat(auto-fill, minmax(8.2rem, 1fr)); gap: .5rem; }
+.gecit-aylar li { margin: 0; padding: .55rem .8rem; display: flex; justify-content: space-between; gap: .5rem; background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 12px; font-size: .92rem; }
+.gecit-aylar .soguk { background: var(--yuksek); }
+.gecit-aylar b { white-space: nowrap; }
+</style>"""
+
+
+def gecit_deney(kod: str, g: dict | None) -> dict | None:
+    """Sayfa deneyin değişen grubundaysa {baslik, h1, not...}; değilse None (kontrol grubu ve diğer bütün geçitler)."""
+    if "_deney" not in globals():
+        ham = json.loads((GECIT_DIZIN / "deney-2026-12-27.json").read_text(encoding="utf-8"))
+        globals()["_deney"] = {(k[:2], d["id"]): d for k, d in ham.items() if d["grup"] == "degisen"}
+        globals()["_profil"] = json.loads((GECIT_DIZIN / "profil.json").read_text(encoding="utf-8"))
+    return globals()["_deney"].get((kod, g["id"])) if g and g.get("id") else None
+
+
+def _ay_araligi(aylar: list, uygun: list, ayrac: str) -> str:
+    """[1,2,3,11,12] → "Kasım ile Mart" (yıl sonunu aşan kesintisiz aralık); kesintiliyse virgülle."""
+    if len(uygun) == 12:
+        return ayrac.join((aylar[0], aylar[11]))
+    bas = [a for a in uygun if (a - 1) % 12 not in uygun]
+    son = [a for a in uygun if (a + 1) % 12 not in uygun]
+    if len(bas) != 1:
+        return ", ".join(aylar[a] for a in uygun)
+    return aylar[bas[0]] if bas == son else ayrac.join((aylar[bas[0]], aylar[son[0]]))
+
+
+def gecit_profil(kod: str, g: dict, m: dict, ui: dict, p: dict, ilk: str) -> dict | None:
+    """Deney sayfasının ek parçaları: giriş, iki yaka tablosu, ay tablosu, tünel notu, SSS, başlık/H1/açıklama."""
+    d = gecit_deney(kod, g)
+    if not d:
+        return None
+    e = _html.escape
+    t = m["profil"]
+    x = globals()["_profil"][g["id"]]
+    abd = g["bolge"] == "abd"
+    ad = g["gad"]
+    yan = x["yan"]
+    ondalik = (lambda n: f"{n:.1f}") if kod == "en" else (lambda n: f"{n:.1f}".replace(".", ","))
+
+    def uzak(km):
+        return _sayi(km / 1.609344 if abd else km, m)
+
+    def fark_metni(y):
+        if abs(g["rakimM"] - y["ust"]) > 60:  # rakım kaydı ile yükseklik modeli uyuşmuyor: sayı yazılmaz
+            return t["bos"]
+        f = g["rakimM"] - y["alt"]
+        if abs(f) < 20:
+            return t["duz"]
+        n = round(f * 3.28084 / 50) * 50 if abd else round(f / 10) * 10
+        return ("−" if n < 0 else "") + _sayi(abs(n), m) + (" ft" if abd else " m")
+
+    gece = x["gece"]
+    aylar = ui["aylar"]
+    ay_ic = [a.lower() for a in aylar] if kod == "tr" else aylar  # cümle içinde Türkçe ay adı küçük harfle
+    ayrac = {"tr": " ile ", "en": " to ", "de": " bis "}[kod]
+    soguk = [i for i, c in enumerate(gece) if c < 0]
+    ilik = [i for i, c in enumerate(gece) if c > 5]
+    # giriş
+    q = {"ad": ad}
+    if yan:
+        q.update(a=yan[0]["ad"], b=yan[1]["ad"], km1=uzak(yan[0]["km"]), km2=uzak(yan[1]["km"]))
+    lead = [ilk, d.get("not_ozet", "")]
+    if yan:
+        lead.append(t["lead_yol"].format(**q))
+    lead.append(t["lead_toprak"] if g.get("toprak") else t["lead_asfalt"])
+    if soguk:
+        lead.append(t["lead_gece"].format(aylar=_ay_araligi(ay_ic, soguk, ayrac)))
+    lead.append(t["lead_son"])
+    html = [GECIT_DENEY_STIL]
+    if d.get("not"):
+        k_ad, k_url = d["not_kaynak"]
+        html.append(f'<section id="tunel" class="rehber-bolum"><h2>{e(d["not_h2"])}</h2><p>{e(d["not"])}</p>'
+                    f'<p class="kucuk">{e(m["gecit"]["b_kaynak"])}: <a href="{e(k_url, quote=True)}" rel="noopener">{e(k_ad)}</a></p></section>')
+    if yan:
+        satir = "".join(
+            f'<tr><th scope="row">{e(y["ad"])}</th><td>{uzak(y["km"])} {"mi" if abd else "km"}</td><td>{fark_metni(y)}</td>'
+            f'<td>{t["egim"].format(n=ondalik(y["dik5"])) if y["dik5"] else t["bos"]}</td><td>{y["kehre"] or t["yok"]}</td></tr>' for y in yan)
+        html.append(f'<section id="yol" class="rehber-bolum"><h2>{e(t["yol_h2"])}</h2><div class="rehber-tablo gecit-yaka"><table><caption>{e(t["yol_caption"].format(ad=ad))}</caption>'
+                    f'<thead><tr>{"".join(f"""<th scope="col">{e(b)}</th>""" for b in t["yol_baslik"])}</tr></thead><tbody>{satir}</tbody></table></div>'
+                    + (f'<p>{e(t["ara"].format(n=uzak(x["serbest_km"]), **q))}</p>' if x.get("serbest_km") else "")
+                    + f'<p class="kucuk">{e(t["yol_not"])}</p></section>')
+
+    def derece(c):
+        c = c * 9 / 5 + 32 if abd else c
+        n = int(round(c))
+        return ("−" if n < 0 else "") + str(abs(n)) + (" °F" if abd else " °C")
+    kis = [t["kis_p"].format(aylar=_ay_araligi(ay_ic, soguk, ayrac)) if soguk else t["kis_yok"]]
+    if ilik:
+        kis.append(t["kis_ilik"].format(aylar=_ay_araligi(ay_ic, ilik, "–")))
+    html.append(f'<section id="aylar" class="rehber-bolum"><h2>{e(t["kis_h2"])}</h2><p>{e(" ".join(kis))}</p><ul class="gecit-aylar">'
+                + "".join(f'<li{" class=" + chr(34) + "soguk" + chr(34) if c < 0 else ""}><span>{e(aylar[i])}</span> <b>{derece(c)}</b></li>' for i, c in enumerate(gece))
+                + f'</ul><p class="kucuk">{e(t["kis_not"])}</p></section>')
+    # SSS (görünen ile FAQPage aynı)
+    sss = []
+    if yan:
+        dik = max((y["dik5"] for y in yan if y["dik5"]), default=None)
+        kehre = sum(y["kehre"] for y in yan)
+        q.update(dik=t["sss_dik"].format(n=ondalik(dik)) if dik else "", kehre=t["sss_kehre"].format(n=kehre) if kehre else t["sss_kehre0"],
+                 zemin=t["lead_toprak"] if g.get("toprak") else t["lead_asfalt"], toplam=uzak(yan[0]["km"] + yan[1]["km"]))
+        if kehre == 1 and "sss_kehre1" in t:
+            q["kehre"] = t["sss_kehre1"]
+        sss.append((t["sss_yol"].format(**q), t["sss_yol_c"].format(**q)))
+    if "sss_kis" in t:
+        sss.append((t["sss_kis"], kis[0] + " " + t["sss_kis_kaynak"]))
+    # açıklama: 140–160
+    q.update(rakim=gecit_rakim(g, kod, m), il=g.get("il", ""))
+    if d.get("aciklama"):
+        aciklama = d["aciklama"]
+    else:
+        govdeler = [t["ac_tunel"]] if (kod == "tr" and d.get("not") and "tünel mi" in d["baslik"]) else list(reversed(t["ac"]))
+        aday = [b.format(**q) + k for b in govdeler for k in t["ac_kuyruk"]]
+        aciklama = next((a for a in aday if 140 <= len(a) <= 160), None) or min(aday, key=lambda a: abs(len(a) - 150))
+    return {"lead": " ".join(x for x in lead if x), "html": html, "sss": sss, "baslik": d["baslik"], "h1": d["h1"], "aciklama": aciklama,
+            "dugme": t["tur_dugme"]}
+
+
 def gecit_tarih(kod: str, tur: str, nesne=None) -> str:
+    if tur == "gecit" and gecit_deney(kod, nesne):
+        return GECIT_DENEY_TARIH
     # 4 Ara 2026: geçit sayfaları (Yol satırı) ve liste sayfaları (yeni dil eşleri, hreflang) aynı gün değişti
     # 7 Ara 2026: ABD geçit sayfaları (ilk cümle, ilçe, kasaba, SSS) ve ABD eyalet listeleri (doğrulanmış rakım)
     if kod == "en" and nesne is not None and (nesne.get("bolge") == "abd" or str(nesne.get("id", "")).startswith("abd-")):
@@ -2773,6 +2903,10 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ab = gecit_abd_parca(g, m, ui, p) if (kod == "en" and g["bolge"] == "abd") else None
     if ab:
         baslik, aciklama, h1 = ab["baslik"], ab["aciklama"], ab["h1"]
+    lead = ab["lead"] if ab else gm["lead_il" if il_var else "lead"].format(**p)
+    dn = gecit_profil(kod, g, m, ui, p, re.split(r" Motosikletle geçilir mi| By road | The nearest town| Nach Höhe| It is the ", lead)[0])
+    if dn:  # 27 Ara 2026 tıklama deneyi: yalnız gecit/deney-2026-12-27.json'daki değişen sayfalar
+        baslik, aciklama, h1, lead = dn["baslik"], dn["aciklama"], dn["h1"], dn["lead"]
     e = _html.escape
     # sayfa yolu
     ek = [f'<a href="{sayfa_yolu(kod, "index.html")}">{metin["nav_anasayfa"]}</a>']
@@ -2786,7 +2920,8 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     ekmek = f'<nav class="rehber-ekmek" aria-label="{ui["ekmek"]}">' + ' <span aria-hidden="true">›</span> '.join(ek) + "</nav>"
     parca = ['<section class="section rehber-ust gecit-ust"><div class="wrap">', ekmek,
              f'<span class="eyebrow">{e(ab["eyebrow"] if ab else gm["eyebrow"].format(**p))}</span>', f"<h1>{e(h1)}</h1>",
-             f'<p class="section-lead">{e(ab["lead"] if ab else gm["lead_il" if il_var else "lead"].format(**p)).replace("  ", " ")}</p>',
+             f'<p class="section-lead">{e(lead).replace("  ", " ")}</p>',
+             *([f'<p class="gecit-tur-dugme"><a class="btn btn-primary" href="{gecit_arac_baglanti(kod, g)}">{e(dn["dugme"])}</a></p>'] if dn else []),
              gecit_kart(kod, g, m), gecit_ust_tur(kod, g, m, p), *([rehber_bag] if rehber_bag else []), "</div></section>",
              '<section class="section section-2 rehber-govde"><div class="wrap"><div class="rehber-kolon">']
     # fotoğraf
@@ -2803,6 +2938,8 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
             atif = gm["foto_atif"].format(yazar=e(yazar), lisans=e(f0["lisans"]))
         parca.append(f'<figure class="gecit-foto"><img src="/m/gecit/{g["id"]}.webp" alt="{e(gm["foto_alt"].format(**p), quote=True)}" '
                      f'width="{w}" height="{hh}" fetchpriority="high"><figcaption><a href="{commons}" rel="noopener">{atif}</a></figcaption></figure>')
+    if dn:
+        parca += dn["html"]
     # kısaca
     yer = ", ".join(e(x[1]) for x in g["hublar"]) if g["bolge"] != "abd" else e(f'{p["bolge"]}, {m["ulkeler"]["US"]}')
     yuzey = m["toprak"] if g.get("toprak") else m["asfalt"]
@@ -2826,6 +2963,9 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
     if ab:
         sss = [(s, c) for s, c, _ in ab["sss"]]
         sss_html = [(e(s), h or e(c)) for s, c, h in ab["sss"]]
+    if dn and dn["sss"]:
+        sss_html = (sss_html or [(e(s), e(c)) for s, c in sss]) + [(e(s), e(c)) for s, c in dn["sss"]]
+        sss = sss + dn["sss"]
     p["sss"] = sss
     yol_m = ab["yol"] if (ab and ab["yol"]) else gecit_yol_metni(g, m)
     if not yol_m and kod == "tr" and il_var:  # 14 Ara 2026: yol.json'da numarası olmayan TR geçidi → yol-ek.tr.json
@@ -2841,7 +2981,7 @@ def gecit_govde(kod: str, g: dict, m: dict, ui: dict, metin: dict) -> tuple:
                  + f'</dl><p class="kucuk">{m["abd"]["not"] if ab else gm["rakim_not"]}{(" " + gm["il_not"]) if il_var else ""}'
                  + (f' {gm["merkez_not"]}' if sss and gecit_merkez_bilgisi(g) else "") + '</p></section>')
     if sss:
-        parca.append(f'<section id="sss" class="rehber-bolum"><h2>{e((m["abd"]["sss_h2"] if ab else gm["sss_h2"]).format(**p))}</h2>'
+        parca.append(f'<section id="sss" class="rehber-bolum"><h2>{e((m["abd"]["sss_h2"] if ab else gm.get("sss_h2") or m["profil"]["sss_h2"]).format(**p))}</h2>'
                      + '<ul class="gecit-sss">' + "".join(f"<li><h3>{s}</h3><p>{c}</p></li>" for s, c in (sss_html or [(e(s), e(c)) for s, c in sss])) + "</ul></section>")
     if ab and ab["surus"]:
         parca.append(ab["surus"])
@@ -3499,6 +3639,11 @@ def llms_txt() -> str:
             "$8.99 a month, $22.99 for 3 months or $39.99 a year; prices differ by country and are shown in the app before purchase. "
             "There is no free trial.",
             f"- Data: routes and maps are based on OpenStreetMap; sources and credits at {ALAN}/veri-kaynaklari/.",
+            # 27 Ara 2026 (GEO): moto-rota CEVRIMDISI_HARITA_ACIK = true, 1.1.9'dan beri; 1.5.0'da doğrulandı.
+            "- Offline maps: yes, with Pro, on iPhone and Android. You download the map of a tour or of an area you frame on the map (not a whole "
+            "country) before the ride; when the signal is gone for a while, navigation switches to the downloaded map on its own.",
+            "- Screens: the phone on the handlebar, or an Apple CarPlay screen (iPhone, Pro). Android Auto is not supported. A CarPlay screen shows "
+            "the phone's app, so offline use depends on the map downloaded to the phone.",
             # 4 Ara 2026 (GEO): özellik listesi sitedeki EN metinlerden (ozellikler/anasayfa); sürüm anasayfanın sürüm notlarından.
             "- What it does: routes by distance, with Back roads and Coast modes; Generate a tour draws round trips from your start, "
             "direction, length and curviness; Best order sorts multi-stop and courier routes; a mountain pass map (1,600+ passes, warns about "

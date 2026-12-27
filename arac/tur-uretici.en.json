@@ -6,7 +6,7 @@
   "eyebrow": "Loops or A to B, no account",
   "lead": "Here you describe the ride instead of drawing it point by point: pick a start, how long you want to ride and how twisty the roads should be, and the planner draws up to three loops on real roads that bring you back where you started. If you already know where you are headed, open Stops, set a start and an end and add up to 26 stops in between. It is free and needs no account. Send the route to your phone with a QR code and ride it in Motoseyir with voice guidance.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-12-05",
+  "guncelleme": "2026-12-27",
   "ondalik": ".",
   "ui": {
     "ekmek": "Breadcrumb",
@@ -312,6 +312,112 @@
       ]
     },
     {
+      "id": "features",
+      "h2": "What the route generator does, and what the app takes over",
+      "icerik": [
+        {
+          "tablo": {
+            "baslik_metni": "In the browser and in the app",
+            "baslik": [
+              "Feature",
+              "In the browser (this page)",
+              "In the Motoseyir app"
+            ],
+            "satirlar": [
+              [
+                "Round trip from your start",
+                "Yes, three suggestions",
+                "Tour generator (Pro)"
+              ],
+              [
+                "A to B with stops",
+                "Yes, up to 26 stops",
+                "Yes, up to 26 stops; Best order (Pro)"
+              ],
+              [
+                "Weather",
+                "Forecast for each stop at your arrival time",
+                "Rain warning along the route"
+              ],
+              [
+                "GPX",
+                "No, the tour goes to the app by code",
+                "Share a tour as a GPX file, import a GPX file"
+              ],
+              [
+                "Turn-by-turn voice navigation",
+                "No",
+                "Yes"
+              ],
+              [
+                "Offline maps",
+                "No",
+                "Yes (Pro)"
+              ],
+              [
+                "Account needed",
+                "No",
+                "No"
+              ]
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "loop-from-a-pass",
+      "h2": "Start your loop at a mountain pass",
+      "icerik": [
+        {
+          "p": "The generator can open with a pass already set as the start. Pick one below, choose how long you want to ride and how twisty it should be, and the loops come back to the same pass. If you are leaving from home instead, add the pass as a stop on an A to B route."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Passes that open as the start point",
+            "baslik": [
+              "Pass",
+              "Loop",
+              "Elevation",
+              "Road distance"
+            ],
+            "satirlar": [
+              [
+                "<a href=\"/en/passes/devils-gate-pass/\">Devil's Gate Pass</a>",
+                "<a href=\"/en/motorcycle-route-generator/?bas=38.34849,-119.36199&amp;ad=Devil%27s%20Gate%20Pass\">Draw a loop from here</a>",
+                "7,520 ft",
+                "Bridgeport 12 mi, Walker 20 mi"
+              ],
+              [
+                "<a href=\"/en/passes/soldier-summit/\">Soldier Summit</a>",
+                "<a href=\"/en/motorcycle-route-generator/?bas=39.92852,-111.07916&amp;ad=Soldier%20Summit\">Draw a loop from here</a>",
+                "7,477 ft",
+                "Spanish Fork 37 mi, Price 30 mi"
+              ],
+              [
+                "<a href=\"/en/passes/monida-pass/\">Monida Pass</a>",
+                "<a href=\"/en/motorcycle-route-generator/?bas=44.55857,-112.30511&amp;ad=Monida%20Pass\">Draw a loop from here</a>",
+                "6,870 ft",
+                "Spencer 15 mi, Lima 16 mi"
+              ],
+              [
+                "<a href=\"/en/passes/blue-mountain-summit/\">Blue Mountain Summit</a>",
+                "<a href=\"/en/motorcycle-route-generator/?bas=44.54790,-118.35065&amp;ad=Blue%20Mountain%20Summit\">Draw a loop from here</a>",
+                "5,105 ft",
+                "Prairie City 24 mi, Unity 12 mi"
+              ],
+              [
+                "<a href=\"/en/passes/disautel-pass/\">Disautel Pass</a>",
+                "<a href=\"/en/motorcycle-route-generator/?bas=48.27992,-119.14278&amp;ad=Disautel%20Pass\">Draw a loop from here</a>",
+                "3,251 ft",
+                "Omak 23 mi, Nespelem 13 mi"
+              ]
+            ],
+            "not": "Distances are from the OpenStreetMap road network and rounded. The generator does not know about snow or a closure on the day, so check the state road report in winter."
+          }
+        }
+      ]
+    },
+    {
       "id": "which-tool",
       "h2": "Which planner fits the ride you have in mind?",
       "icerik": [
@@ -479,6 +585,18 @@
     {
       "s": "How do I find twisty roads near me?",
       "c": "Tap Use my location, choose Very twisty and a length, then generate. Each round trip card shows its sharp bends per kilometre, so you can compare how curvy the loops are."
+    },
+    {
+      "s": "Can I use the route offline?",
+      "c": "The generator in the browser needs a connection. Once the tour is in Motoseyir, a Pro subscription lets you download the map for that tour before you leave, on iPhone and on Android. If the signal is gone for a while, navigation switches to the downloaded map on its own. You download a tour or an area you frame on the map, not a whole country."
+    },
+    {
+      "s": "Can I export the route as GPX?",
+      "c": "Not from this page: it sends the tour to the app by code. In Motoseyir you can share a tour as a link, a video or a GPX file, and import a GPX route you already have."
+    },
+    {
+      "s": "Does the generator take weather and closures into account?",
+      "c": "Weather, yes: the Stops tab shows the forecast for each stop at the time you will get there (data from MET Norway). If there is a pass on the loop, the map shows the months when it is usually closed. It does not know about closures on the day, so check the road authority's report before you ride."
     }
   ],
   "urun": {

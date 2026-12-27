@@ -6,7 +6,7 @@
   "eyebrow": "Ohne Anmeldung, im Browser",
   "lead": "In diesem Motorrad Routenplaner beschreibst du die Fahrt, statt sie Punkt für Punkt zu zeichnen: Du wählst Startpunkt, Fahrzeit und wie kurvig es sein soll, und der Routenplaner zeichnet auf echten Straßen bis zu drei Rundtouren, die dich zum Start zurückbringen. Steht das Ziel schon fest, öffnest du den Tab Stopps, trägst Start und Ziel ein und setzt bis zu 26 Stopps dazwischen. Kostenlos und ohne Anmeldung. Die Route schickst du per QR-Code aufs Handy und fährst sie in Motoseyir mit Sprachansagen.",
   "yayin": "2026-10-25",
-  "guncelleme": "2026-12-05",
+  "guncelleme": "2026-12-27",
   "ondalik": ",",
   "ui": {
     "ekmek": "Brotkrumen-Navigation",
@@ -379,6 +379,59 @@
       ]
     },
     {
+      "id": "runde-ab-pass",
+      "h2": "Rundtour direkt an einem Pass beginnen",
+      "icerik": [
+        {
+          "p": "Der Planer kann einen Pass gleich als Startpunkt öffnen. Wähle unten einen aus und stelle Dauer und Kurven ein; die Rundtouren enden wieder am selben Pass. Startest du zu Hause, nimm den Pass als Stopp in eine Route von A nach B auf."
+        },
+        {
+          "tablo": {
+            "baslik_metni": "Pässe, die als Startpunkt geöffnet werden",
+            "baslik": [
+              "Pass",
+              "Rundtour",
+              "Höhe",
+              "Anfahrt"
+            ],
+            "satirlar": [
+              [
+                "<a href=\"/de/paesse/nassfeldpass-passo-di-pramollo/\">Nassfeldpass / Passo di Pramollo</a>",
+                "<a href=\"/de/motorrad-rundtour-planen/?bas=46.55996,13.27556&amp;ad=Nassfeldpass%20/%20Passo%20di%20Pramollo\">Runde ab hier zeichnen</a>",
+                "1.530 m",
+                "Hermagor 20 km, Pontebba 13 km"
+              ],
+              [
+                "<a href=\"/de/paesse/schwagalp-passhohe/\">Schwägalp Passhöhe</a>",
+                "<a href=\"/de/motorrad-rundtour-planen/?bas=47.25353,9.30369&amp;ad=Schw%C3%A4galp%20Passh%C3%B6he\">Runde ab hier zeichnen</a>",
+                "1.300 m",
+                "Urnäsch 11 km, Neu St. Johann 10 km"
+              ],
+              [
+                "<a href=\"/de/paesse/potschenpass/\">Pötschenpass</a>",
+                "<a href=\"/de/motorrad-rundtour-planen/?bas=47.62203,13.69522&amp;ad=P%C3%B6tschenpass\">Runde ab hier zeichnen</a>",
+                "993 m",
+                "Bad Ischl 20 km, Bad Aussee 9 km"
+              ],
+              [
+                "<a href=\"/de/paesse/radlpass-radeljski-prelaz/\">Radlpass / Radeljski prelaz</a>",
+                "<a href=\"/de/motorrad-rundtour-planen/?bas=46.64509,15.20649&amp;ad=Radlpass%20/%20Radeljski%20prelaz\">Runde ab hier zeichnen</a>",
+                "661 m",
+                "Eibiswald 7 km, Radlje ob Dravi 7 km"
+              ],
+              [
+                "<a href=\"/de/paesse/pyhrnpass/\">Pyhrnpass</a>",
+                "<a href=\"/de/motorrad-rundtour-planen/?bas=47.61909,14.29797&amp;ad=Pyhrnpass\">Runde ab hier zeichnen</a>",
+                "954 m",
+                "Windischgarsten 14 km, Liezen 8 km"
+              ]
+            ],
+            "not": "Strecken aus dem Straßennetz von OpenStreetMap, gerundet. Schnee und aktuelle Sperrungen kennt der Planer nicht; prüfe im Winter vorher den Straßenzustand."
+          }
+        }
+      ]
+    },
+    {
       "id": "welcher-weg",
       "h2": "Welcher Weg passt zu deiner Tour?",
       "icerik": [
@@ -558,6 +611,10 @@
     {
       "s": "Wie finde ich kurvenreiche Strecken in der Nähe?",
       "c": "Tippe auf „Meinen Standort nutzen“, wähle „Sehr kurvig“ und eine Länge und generiere. Jede Karte zeigt die scharfen Kurven pro Kilometer, so vergleichst du, wie kurvig die Runden sind."
+    },
+    {
+      "s": "Kann ich die Rundtour offline fahren?",
+      "c": "Der Planer im Browser braucht Internet. Liegt die Tour in Motoseyir, lädst du mit Pro vor der Abfahrt die Karte dieser Tour aufs Handy, auf dem iPhone und unter Android. Ist das Signal eine Weile weg, wechselt die Navigation von selbst auf die geladene Karte. Geladen wird eine Tour oder ein Ausschnitt, den du auf der Karte wählst, nicht ein ganzes Land."
     }
   ],
   "urun": {

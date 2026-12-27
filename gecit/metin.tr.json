@@ -200,5 +200,50 @@
     "h2": "Popüler geçitler",
     "p": "Rota oluşturucuyu bir geçitten başlatmak için sayfasını aç; her geçit sayfasından, geçidin konumu başlangıç seçili olarak tur çizebilirsin.",
     "tum": "Bütün Türkiye geçitleri →"
+  },
+  "profil": {
+    "yol_h2": "Geçide çıkan yol",
+    "yol_baslik": [
+      "Nereden",
+      "Mesafe",
+      "Kot farkı",
+      "En dik 5 km (ort.)",
+      "U viraj, son 10 km"
+    ],
+    "yol_caption": "{ad}: iki yakadan yol",
+    "duz": "hemen hemen aynı yükseklik",
+    "yok": "yok",
+    "bos": "—",
+    "egim": "%{n}",
+    "yol_not": "Mesafe OpenStreetMap yol ağından (OSRM), yükseklik NASA SRTM modelinden hesaplandı; değerler yuvarlak. U viraj, yolun 100 metre içinde en az 135 derece döndüğü yerdir ve haritadaki yol çizgisinden sayıldı. Eğim sütunu, geçide doğru en dik beş kilometrenin ortalaması; kısa rampalar daha dik olabilir. Çizgi olan yerde kayıtlı rakım ile yükseklik modeli uyuşmadığı için sayı yazmadık.",
+    "lead_yol": "Yolu {a} yönünden {km1} km, {b} yönünden {km2} km.",
+    "lead_toprak": "Kayıtlarımıza göre yol toprak ya da stabilize.",
+    "lead_asfalt": "Kayıtlarımıza göre yol asfalt.",
+    "lead_gece": "Uzun yıllar ortalamasında geceler {aylar} arasında sıfırın altında.",
+    "lead_son": "Anlık yol durumu bizde yok; kışın çıkmadan önce Karayolları'na bak.",
+    "kis_h2": "Ay ay gece sıcaklığı",
+    "kis_p": "Geçidin çevresinde geceler ortalama olarak {aylar} arasında sıfırın altında.",
+    "kis_yok": "Aylık ortalamalara göre geçidin çevresinde gece sıcaklığı hiçbir ayda sıfırın altına inmiyor; tek tek soğuk geceler yine olur.",
+    "kis_ilik": "Gecelerin 5 derecenin üstünde kaldığı aylar: {aylar}.",
+    "kis_not": "Günlük en düşük sıcaklığın aylık ortalaması, CHELSA iklim modelinin 1981–2010 ortalaması (yaklaşık 1 km'lik hücre). Bu bir iklim ortalamasıdır; bugünkü yol durumunu ya da yolun kapalı olup olmadığını göstermez.",
+    "sss_yol": "{ad} motosikletle nasıl bir yol?",
+    "sss_yol_c": "{a} yönünden {km1} km, {b} yönünden {km2} km. {a} ile {b} arası geçit üzerinden toplam {toplam} km. {dik}{kehre}{zemin}",
+    "sss_dik": "Geçide doğru en dik beş kilometrenin ortalama eğimi yaklaşık %{n}. ",
+    "sss_kehre": "Tepeye en yakın 10'ar kilometrede toplam {n} U viraj var. ",
+    "sss_kehre0": "Tepeye en yakın 10'ar kilometrede U viraj görünmüyor. ",
+    "ac": [
+      "{ad}: {rakim}. {a}–{b} yolu kaç km, eğim, U virajlar ve gecelerin sıfırın altına indiği aylar tabloda.",
+      "{ad} nerede, yolu nasıl? {rakim}, {il}. {a}–{b} yolu kaç km, eğim, U virajlar ve gecelerin sıfırın altına indiği aylar tabloda."
+    ],
+    "ac_kuyruk": [
+      "",
+      " Güncel durum için KGM bağlantısı da var.",
+      " Yakındaki geçitler ve KGM bağlantısı da burada.",
+      " Yakındaki geçitler de burada.",
+      " KGM bağlantısı da burada."
+    ],
+    "ac_tunel": "{ad} ({rakim}, {il}) bugün nasıl geçiliyor? Tünel ile eski geçit yolunun farkı, kaynağıyla birlikte; ay ay gece sıcaklığı da burada.",
+    "ara": "OpenStreetMap yol ağında {a}–{b} arasındaki en hızlı yol ({n} km) bu geçitten geçmiyor. Geçidin üstünden gitmek istiyorsan onu rotana ara durak olarak ekle.",
+    "tur_dugme": "Bu geçitten başlayan bir tur oluştur"
   }
 }

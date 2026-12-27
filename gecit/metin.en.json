@@ -239,5 +239,47 @@
     "h2": "Popular mountain passes",
     "p": "To start the planner from a pass, open its page; each pass page has a link that loads the pass as the start point.",
     "tum": "All mountain passes →"
+  },
+  "profil": {
+    "yol_h2": "The road up to the pass",
+    "yol_baslik": [
+      "From",
+      "Distance",
+      "Elevation change",
+      "Steepest 3 mi (avg.)",
+      "Hairpins, last 6 mi"
+    ],
+    "yol_caption": "{ad}: the road from both sides",
+    "duz": "about the same height",
+    "yok": "none",
+    "bos": "—",
+    "egim": "{n}%",
+    "yol_not": "Distance is from the OpenStreetMap road network (OSRM) and elevation from the USGS National Elevation Dataset; figures are rounded. A hairpin here is a spot where the road turns at least 135 degrees within 100 meters, counted on the mapped road line. The grade column is the average over the steepest 5 km (3.1 miles) towards the pass; short stretches can be steeper. A dash means the listed elevation and the model disagree, so we give no figure.",
+    "lead_yol": "By road it is {km1} miles from {a} and {km2} miles from {b}.",
+    "lead_toprak": "Our records list the road as unpaved.",
+    "lead_asfalt": "The road is paved.",
+    "lead_gece": "On long-term averages, nights around the pass drop below freezing from {aylar}.",
+    "lead_son": "We do not have live road conditions, so check the state road report in winter.",
+    "kis_h2": "Night temperatures month by month",
+    "kis_p": "Average nights around the pass are below freezing from {aylar}.",
+    "kis_yok": "No month averages below freezing at night.",
+    "kis_ilik": "Months when nights average above 41 °F (5 °C): {aylar}.",
+    "kis_not": "Average daily minimum temperatures are 1981–2010 means from the CHELSA climate model (cells of about 1 km). They describe the climate, not today’s road, and do not tell you whether the pass is open.",
+    "sss_yol": "How steep is {ad}?",
+    "sss_yol_c": "{dik}{kehre}The road distance is {km1} miles from {a} and {km2} miles from {b}.",
+    "sss_dik": "The steepest 3 miles towards the pass average about {n}%. ",
+    "sss_kehre": "There are {n} hairpins in the last 6 miles on either side combined. ",
+    "sss_kehre1": "There is one hairpin in the last 6 miles. ",
+    "sss_kehre0": "The mapped road shows no hairpins in the last 6 miles on either side. ",
+    "ac": [
+      "{ad} tops out at {rakim}. Distance and grade from {a} and {b}, a hairpin count, and average night temperatures month by month."
+    ],
+    "ac_kuyruk": [
+      "",
+      " Nearby passes too.",
+      " Plus passes nearby.",
+      " With a road report link."
+    ],
+    "tur_dugme": "Generate a loop from this pass"
   }
 }

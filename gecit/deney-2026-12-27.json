@@ -1,0 +1,536 @@
+{
+ "en/monida-pass": {
+  "id": "osm-10154339894",
+  "grup": "degisen",
+  "gosterim": 1606,
+  "tik": 6,
+  "konum": 9.2,
+  "eski_baslik": "Monida Pass (Idaho): Elevation, Location & Road — Motoseyir",
+  "baslik": "Monida Pass on I-15: Winter, Grades and Elevation",
+  "h1": "Monida Pass on I-15: elevation, grades and winter"
+ },
+ "en/disautel-pass": {
+  "id": "osm-10196810129",
+  "grup": "degisen",
+  "gosterim": 607,
+  "tik": 2,
+  "konum": 8.4,
+  "eski_baslik": "Disautel Pass (Washington): Elevation, Location & Road",
+  "baslik": "Disautel Pass (SR-155): Elevation, Grades and Winter",
+  "h1": "Disautel Pass on SR-155: elevation, grades and winter"
+ },
+ "en/soldier-summit": {
+  "id": "osm-10188411259",
+  "grup": "degisen",
+  "gosterim": 358,
+  "tik": 0,
+  "konum": 9.2,
+  "eski_baslik": "Soldier Summit (Utah): Elevation, Location & Road",
+  "baslik": "Soldier Summit, Utah (US-6): Elevation, Grades and Winter",
+  "h1": "Soldier Summit on US-6: elevation, grades and winter"
+ },
+ "en/snoqualmie-pass": {
+  "id": "osm-35831495",
+  "grup": "kontrol",
+  "gosterim": 344,
+  "tik": 0,
+  "konum": 10.3,
+  "eski_baslik": "Snoqualmie Pass (Washington): Elevation, Location & Road"
+ },
+ "en/bozeman-pass": {
+  "id": "osm-40778497",
+  "grup": "kontrol",
+  "gosterim": 217,
+  "tik": 0,
+  "konum": 10.5,
+  "eski_baslik": "Bozeman Pass (Montana): Elevation, Location & Road"
+ },
+ "en/blue-mountain-summit": {
+  "id": "osm-10169126768",
+  "grup": "degisen",
+  "gosterim": 164,
+  "tik": 0,
+  "konum": 7.9,
+  "eski_baslik": "Blue Mountain Summit (Oregon): Elevation, Location & Road",
+  "baslik": "Blue Mountain Summit, Oregon: Elevation, Grades and Winter",
+  "h1": "Blue Mountain Summit: elevation, grades and winter"
+ },
+ "en/devils-gate-pass": {
+  "id": "osm-89737487",
+  "grup": "degisen",
+  "gosterim": 93,
+  "tik": 1,
+  "konum": 6.9,
+  "eski_baslik": "Devil's Gate Pass (California): Elevation, Location & Road",
+  "baslik": "Devil's Gate Pass (US-395): Elevation, Grades and Winter",
+  "h1": "Devil's Gate Pass on US-395: elevation, grades and winter"
+ },
+ "en/sherburne-pass": {
+  "id": "osm-10188420110",
+  "grup": "kontrol",
+  "gosterim": 89,
+  "tik": 0,
+  "konum": 8.1,
+  "eski_baslik": "Sherburne Pass (Vermont): Elevation, Location & Road"
+ },
+ "tr/kurtbeli-gecidi": {
+  "id": "osm-1836131744",
+  "grup": "degisen",
+  "gosterim": 1455,
+  "tik": 0,
+  "konum": 8.1,
+  "eski_baslik": "Kurtbeli Geçidi nerede? Rakım 2.160 m, konum ve yol",
+  "baslik": "Kurtbeli Geçidi nerede? Yağlıdere–Alucra yolu, viraj ve kış",
+  "h1": "Kurtbeli Geçidi: Yağlıdere–Alucra yolu, virajlar ve kış"
+ },
+ "tr/sertavul-gecidi": {
+  "id": "sertavul",
+  "grup": "degisen",
+  "gosterim": 855,
+  "tik": 0,
+  "konum": 9.2,
+  "eski_baslik": "Sertavul Geçidi nerede? Rakım 1.650 m, Mersin · Konum ve yol",
+  "baslik": "Sertavul Geçidi: Karaman–Mut yolu kaç km, rakım ve kış",
+  "h1": "Sertavul Geçidi: Karaman–Mut yolu, rakım ve kış"
+ },
+ "tr/kizildag-gecidi": {
+  "id": "kizildag",
+  "grup": "degisen",
+  "gosterim": 538,
+  "tik": 0,
+  "konum": 8.7,
+  "eski_baslik": "Kızıldağ Geçidi nerede? Rakım 2.190 m, Sivas · Konum ve yol",
+  "baslik": "Kızıldağ Geçidi nerede? İmranlı–Refahiye yolu ve kış ayları",
+  "h1": "Kızıldağ Geçidi: İmranlı–Refahiye yolu ve kış ayları"
+ },
+ "tr/ahmetusta-gecidi": {
+  "id": "osm-2399750624",
+  "grup": "kontrol",
+  "gosterim": 445,
+  "tik": 0,
+  "konum": 7.5,
+  "eski_baslik": "Ahmetusta Geçidi nerede? Rakım 1.030 m, konum ve yol"
+ },
+ "tr/spikor-gecidi": {
+  "id": "osm-1074627016",
+  "grup": "degisen",
+  "gosterim": 410,
+  "tik": 7,
+  "konum": 7.6,
+  "eski_baslik": "Spikör Geçidi nerede? Rakım 2.390 m, konum ve yol",
+  "baslik": "Spikör (Sipikör) Geçidi nerede? Erzincan yolu ve kış ayları",
+  "h1": "Spikör (Sipikör) Geçidi: Erzincan–Kelkit yolu ve kış"
+ },
+ "tr/dokuzdolambac-gecidi": {
+  "id": "osm-1823097056",
+  "grup": "kontrol",
+  "gosterim": 406,
+  "tik": 0,
+  "konum": 6.8,
+  "eski_baslik": "Dokuzdolambaç Geçidi nerede? Rakım 1.910 m, konum ve yol"
+ },
+ "tr/tendurek-gecidi": {
+  "id": "tendurek",
+  "grup": "degisen",
+  "gosterim": 363,
+  "tik": 1,
+  "konum": 7.3,
+  "eski_baslik": "Tendürek Geçidi nerede? Rakım 2.644 m, Van · Konum ve yol",
+  "baslik": "Tendürek Geçidi: Doğubayazıt–Çaldıran yolu ve kış ayları",
+  "h1": "Tendürek Geçidi: Doğubayazıt–Çaldıran yolu ve kış"
+ },
+ "tr/cubuk-beli-gecidi": {
+  "id": "osm-12944211812",
+  "grup": "kontrol",
+  "gosterim": 322,
+  "tik": 2,
+  "konum": 8.2,
+  "eski_baslik": "Çubuk Beli Geçidi nerede? Rakım 925 m, konum ve yol"
+ },
+ "tr/dumbelek-bogazi": {
+  "id": "osm-702222488",
+  "grup": "degisen",
+  "gosterim": 293,
+  "tik": 2,
+  "konum": 7.5,
+  "eski_baslik": "Dümbelek Boğazı nerede? Rakım 1.981 m, Mersin · Konum ve yol",
+  "baslik": "Dümbelek Boğazı: Mersin yolu kaç km, virajlar, toprak yol",
+  "h1": "Dümbelek Boğazı: Mersin'den çıkan yol, virajlar ve zemin"
+ },
+ "tr/yagdonduran-gecidi": {
+  "id": "osm-146282344",
+  "grup": "degisen",
+  "gosterim": 284,
+  "tik": 0,
+  "konum": 9.0,
+  "eski_baslik": "Yağdonduran Geçidi nerede? Rakım 1.750 m, konum ve yol",
+  "baslik": "Yağdonduran Geçidi: tünel mi, eski yol mu? Rakım ve kış",
+  "h1": "Yağdonduran Geçidi: tünel ve eski geçit yolu",
+  "not_ozet": "Ana yol bugün Yağdonduran Tüneli'nden geçiyor; geçit eski yolun üzerinde.",
+  "not_h2": "Tünel mi, eski geçit yolu mu?",
+  "not": "Ulaş ile Kangal arasındaki ana yol artık geçidin tepesine çıkmıyor: 1.567 metrelik, çift tüplü Yağdonduran Tüneli'nden geçiyor. Ulaştırma ve Altyapı Bakanı'nın açılışta verdiği bilgiye göre güzergâh 2,2 km kısaldı. Geçidin kendisi eski yolun üzerinde; acelen varsa tünel, tepeyi görmek istiyorsan eski yol.",
+  "not_kaynak": [
+   "İşçi Haber, tünelin açılışı",
+   "https://www.iscihaber.net/siyaset/bakan-uraloglu-tunel-sayesinde-yillik-2531-milyon-lira-tasarruf-edecegiz/106146"
+  ]
+ },
+ "tr/kop-gecidi": {
+  "id": "kop",
+  "grup": "kontrol",
+  "gosterim": 272,
+  "tik": 0,
+  "konum": 9.3,
+  "eski_baslik": "Kop Geçidi nerede? Rakım 2.409 m, Erzurum · Konum ve yol"
+ },
+ "tr/camlibel-gecidi": {
+  "id": "osm-8259488001",
+  "grup": "degisen",
+  "gosterim": 261,
+  "tik": 0,
+  "konum": 8.9,
+  "eski_baslik": "Çamlıbel Geçidi nerede? Rakım 1.650 m, Sivas · Konum ve yol",
+  "baslik": "Çamlıbel Geçidi: Tokat–Sivas yolu, tünel çalışması ve kış",
+  "h1": "Çamlıbel Geçidi: Tokat–Sivas yolu, tünel çalışması ve kış",
+  "aciklama": "Çamlıbel Geçidi nerede? 1.650 m, Sivas. Tokat ve Sivas yönünden kaç km, eğimi ne kadar, yapımı süren tünel ne durumda ve geceler hangi aylarda donuyor?",
+  "not_ozet": "Altında bir tünel yapılıyor ama yol şimdilik geçidin üstünden gidiyor.",
+  "not_h2": "Çamlıbel Tüneli ne durumda?",
+  "not": "Geçidin altına bir tünel yapılıyor. Çamlıbel Tüneli'nin temeli Temmuz 2026'da atıldı; tamamlanınca 13 keskin virajı devre dışı bırakacak. Açılışına dair bir haber bulamadık (Aralık 2026), yani Tokat–Sivas yolu şimdilik geçidin üstünden gidiyor. Çalışma bölgesinde trafik düzeni değişebilir.",
+  "not_kaynak": [
+   "Milliyet Uzmanpara, 5 Temmuz 2026",
+   "https://uzmanpara.milliyet.com.tr/uzmanpara/sivas-tokat-yolunda-ilk-kazma-vuruldu-camlibel-tuneli-ile-13-keskin-viraj-tarihe-karisacak-7617933"
+  ]
+ },
+ "tr/cankurtaran-gecidi": {
+  "id": "osm-611140967",
+  "grup": "degisen",
+  "gosterim": 242,
+  "tik": 0,
+  "konum": 8.3,
+  "eski_baslik": "Cankurtaran Geçidi nerede? Rakım 690 m, konum ve yol",
+  "baslik": "Cankurtaran Geçidi: tünel mi, eski yol mu? Hopa–Borçka",
+  "h1": "Cankurtaran Geçidi: tünel ve eski Hopa–Borçka yolu",
+  "not_ozet": "Ana yol 2018'den beri 5.228 metrelik Cankurtaran Tüneli'nden geçiyor; geçit eski yolun üzerinde.",
+  "not_h2": "Tünel mi, eski geçit yolu mu?",
+  "not": "Hopa ile Borçka arasındaki ana yol, 1 Mart 2018'de açılan 5.228 metrelik Cankurtaran Tüneli'nden geçiyor. 690 metredeki geçit, OpenStreetMap'te Eski Artvin - Rize Yolu adıyla kayıtlı eski yolun üzerinde. Acelen varsa tünel yeter; tepeye çıkmak istiyorsan eski yola sapman gerekir. Eski yolun bugünkü bakım durumunu doğrulayamadık.",
+  "not_kaynak": [
+   "Karayolları Genel Müdürlüğü, Cankurtaran Tüneli",
+   "https://www.kgm.gov.tr/Sayfalar/KGM/SiteEng/Projeler/ProjelerDetay.aspx?q=8"
+  ]
+ },
+ "tr/gogubeli-gecidi": {
+  "id": "osm-1273238237",
+  "grup": "degisen",
+  "gosterim": 239,
+  "tik": 1,
+  "konum": 6.8,
+  "eski_baslik": "Göğübeli Geçidi nerede? Rakım 1.850 m, konum ve yol",
+  "baslik": "Göğübeli Geçidi: Elmalı–Seydikemer yolu, virajlar ve kış",
+  "h1": "Göğübeli Geçidi: Elmalı–Seydikemer yolu, virajlar ve kış"
+ },
+ "tr/cam-sahara-gecidi": {
+  "id": "sahara",
+  "grup": "kontrol",
+  "gosterim": 237,
+  "tik": 1,
+  "konum": 8.1,
+  "eski_baslik": "Çam (Sahara) Geçidi nerede? Rakım 2.470 m, konum ve yol"
+ },
+ "tr/tersun-dagi-gecidi": {
+  "id": "osm-1836756549",
+  "grup": "degisen",
+  "gosterim": 234,
+  "tik": 0,
+  "konum": 8.1,
+  "eski_baslik": "Tersun Dağı Geçidi nerede? Rakım 2.000 m, konum ve yol",
+  "baslik": "Tersun Dağı Geçidi: Torul–Şiran yolu, eğim ve kış ayları",
+  "h1": "Tersun Dağı Geçidi: Torul–Şiran yolu, eğim ve kış"
+ },
+ "tr/karabel-gecidi": {
+  "id": "osm-2425661008",
+  "grup": "degisen",
+  "gosterim": 230,
+  "tik": 0,
+  "konum": 8.0,
+  "eski_baslik": "Karabel Geçidi nerede? Rakım 465 m, İzmir · Konum ve yol",
+  "baslik": "Karabel Geçidi: Kemalpaşa–Torbalı yolu kaç km, rakım",
+  "h1": "Karabel Geçidi: Kemalpaşa–Torbalı yolu ve rakım",
+  "aciklama": "Karabel Geçidi nerede, yolu nasıl? 465 m, İzmir. Kemalpaşa ve Torbalı yönünden kaç km, eğimi ne kadar, U viraj var mı ve geceler ay ay kaç derece?"
+ },
+ "tr/zigana-gecidi": {
+  "id": "zigana",
+  "grup": "kontrol",
+  "gosterim": 182,
+  "tik": 0,
+  "konum": 11.1,
+  "eski_baslik": "Zigana Geçidi nerede? Rakım 2.032 m, konum ve yol"
+ },
+ "tr/gezbeli": {
+  "id": "osm-6031950947",
+  "grup": "degisen",
+  "gosterim": 168,
+  "tik": 0,
+  "konum": 7.3,
+  "eski_baslik": "Gezbeli nerede? Rakım 1.990 m, Adana · Konum ve yol",
+  "baslik": "Gezbeli Geçidi: Develi–Tufanbeyli yolu kaç km, kışı nasıl?",
+  "h1": "Gezbeli Geçidi: Develi–Tufanbeyli yolu ve kış"
+ },
+ "tr/akyarma-gecidi": {
+  "id": "osm-2192392599",
+  "grup": "degisen",
+  "gosterim": 155,
+  "tik": 1,
+  "konum": 6.0,
+  "eski_baslik": "Akyarma Geçidi nerede? Rakım 1.469 m, Ankara · Konum ve yol",
+  "baslik": "Akyarma Geçidi: Kızılcahamam–Gerede yolu ve kış ayları",
+  "h1": "Akyarma Geçidi: Kızılcahamam–Gerede yolu ve kış"
+ },
+ "tr/belen-gecidi": {
+  "id": "osm-8757660104",
+  "grup": "kontrol",
+  "gosterim": 151,
+  "tik": 0,
+  "konum": 9.4,
+  "eski_baslik": "Belen Geçidi nerede? Rakım 660 m, Hatay · Konum ve yol"
+ },
+ "tr/cubukbeli-gecidi": {
+  "id": "osm-946522005",
+  "grup": "degisen",
+  "gosterim": 143,
+  "tik": 0,
+  "konum": 10.8,
+  "eski_baslik": "Çubukbeli Geçidi nerede? Rakım 1.166 m, konum ve yol",
+  "baslik": "Çubukbeli Geçidi: Çubuk–Şabanözü yolu kaç km, kışı nasıl?",
+  "h1": "Çubukbeli Geçidi: Çubuk–Şabanözü yolu ve kış"
+ },
+ "tr/suolmaz-gecidi": {
+  "id": "osm-1170127430",
+  "grup": "kontrol",
+  "gosterim": 142,
+  "tik": 1,
+  "konum": 6.9,
+  "eski_baslik": "Suolmaz Geçidi nerede? Rakım 1.690 m, Mersin · Konum ve yol"
+ },
+ "tr/hop-gecidi": {
+  "id": "osm-599958163",
+  "grup": "degisen",
+  "gosterim": 124,
+  "tik": 1,
+  "konum": 5.6,
+  "eski_baslik": "Hop Geçidi nerede? Rakım 1.075 m, Mardin · Konum ve yol",
+  "baslik": "Hop Geçidi: Mardin–Ömerli yolu kaç km, rakım ve kış",
+  "h1": "Hop Geçidi: Mardin–Ömerli yolu, rakım ve kış"
+ },
+ "tr/tahir-gecidi": {
+  "id": "tahir",
+  "grup": "degisen",
+  "gosterim": 123,
+  "tik": 1,
+  "konum": 7.3,
+  "eski_baslik": "Tahir Geçidi nerede? Rakım 2.475 m, Ağrı · Konum ve yol",
+  "baslik": "Tahir Geçidi: Eleşkirt yolu, toprak zemin ve kış ayları",
+  "h1": "Tahir Geçidi: Eleşkirt yolu, toprak zemin ve kış"
+ },
+ "tr/belenbasi-beli": {
+  "id": "osm-10229999427",
+  "grup": "degisen",
+  "gosterim": 119,
+  "tik": 0,
+  "konum": 6.9,
+  "eski_baslik": "Belenbaşı Beli nerede? Rakım 1.460 m, Konya · Konum ve yol",
+  "baslik": "Belenbaşı Beli: Konya–Derbent yolu kaç km, rakım ve kış",
+  "h1": "Belenbaşı Beli: Konya–Derbent yolu, rakım ve kış"
+ },
+ "tr/tekir-gecidi": {
+  "id": "osm-6675808686",
+  "grup": "degisen",
+  "gosterim": 107,
+  "tik": 0,
+  "konum": 6.7,
+  "eski_baslik": "Tekir Geçidi nerede? Rakım 2.215 m, Kayseri · Konum ve yol",
+  "baslik": "Tekir Geçidi (Erciyes): Hacılar–Develi yolu, eğim ve kış",
+  "h1": "Tekir Geçidi: Erciyes'te Hacılar–Develi yolu, eğim ve kış"
+ },
+ "tr/ziyaret-gecidi": {
+  "id": "osm-1828446570",
+  "grup": "kontrol",
+  "gosterim": 104,
+  "tik": 0,
+  "konum": 6.4,
+  "eski_baslik": "Ziyaret Geçidi nerede? Rakım 1.925 m, Sivas · Konum ve yol"
+ },
+ "tr/ilgaz-dagi-gecidi": {
+  "id": "ilgaz",
+  "grup": "kontrol",
+  "gosterim": 103,
+  "tik": 0,
+  "konum": 8.9,
+  "eski_baslik": "Ilgaz Dağı Geçidi nerede? Rakım 1.862 m, konum ve yol"
+ },
+ "tr/kuruca-gecidi": {
+  "id": "osm-1788583967",
+  "grup": "degisen",
+  "gosterim": 102,
+  "tik": 0,
+  "konum": 4.9,
+  "eski_baslik": "Kuruca Geçidi nerede? Rakım 1.780 m, Bingöl · Konum ve yol",
+  "baslik": "Kuruca Geçidi: Bingöl–Karakoçan yolu kaç km, eğim ve kış",
+  "h1": "Kuruca Geçidi: Bingöl–Karakoçan yolu, eğim ve kış"
+ },
+ "tr/kubbe-gecidi": {
+  "id": "osm-527844068",
+  "grup": "degisen",
+  "gosterim": 102,
+  "tik": 0,
+  "konum": 7.9,
+  "eski_baslik": "Kubbe Geçidi nerede? Rakım 1.930 m, Malatya · Konum ve yol",
+  "baslik": "Kubbe Geçidi: Malatya yolu kaç km, eğim ve kış ayları",
+  "h1": "Kubbe Geçidi: Malatya'dan çıkan yol, eğim ve kış"
+ },
+ "tr/haruna-gecidi": {
+  "id": "osm-1108889451",
+  "grup": "degisen",
+  "gosterim": 95,
+  "tik": 1,
+  "konum": 6.3,
+  "eski_baslik": "Haruna Geçidi nerede? Rakım 2.110 m, Hakkâri · Konum ve yol",
+  "baslik": "Haruna Geçidi: Yüksekova–Şemdinli yolu, eğim ve kış ayları",
+  "h1": "Haruna Geçidi: Yüksekova–Şemdinli yolu, eğim ve kış"
+ },
+ "tr/egribel-gecidi": {
+  "id": "osm-873449545",
+  "grup": "degisen",
+  "gosterim": 95,
+  "tik": 1,
+  "konum": 8.2,
+  "eski_baslik": "Eğribel Geçidi nerede? Rakım 2.200 m, Giresun · Konum ve yol",
+  "baslik": "Eğribel Geçidi: tünel mi, eski yol mu? Rakım, eğim ve kış",
+  "h1": "Eğribel Geçidi: tünel ve eski geçit yolu",
+  "not_ozet": "Ana yol bugün 5,9 km'lik Eğribel Tüneli'nden geçiyor; geçit eski yolun üzerinde.",
+  "not_h2": "Tünel mi, eski geçit yolu mu?",
+  "not": "Dereli ile Şebinkarahisar arasındaki ana yol artık 5,9 km'lik Eğribel Tüneli'nden geçiyor. Tünelin ilk tüpü 2021'in sonunda, çift yönlü olarak trafiğe açıldı; ikinci tüpün yapımı 2023'te tamamlandı. 2.200 metredeki geçit eski yolun üzerinde. Eski yolun kışın açık tutulup tutulmadığını doğrulayamadık; çıkmadan önce karayollarına sor.",
+  "not_kaynak": [
+   "TRT Haber, Eğribel Tüneli",
+   "https://www.trthaber.com/haber/gundem/egribel-tunelinin-insasi-tamamlandi-764173.html"
+  ]
+ },
+ "tr/karabet-gecidi": {
+  "id": "karabet",
+  "grup": "kontrol",
+  "gosterim": 91,
+  "tik": 0,
+  "konum": 7.5,
+  "eski_baslik": "Karabet Geçidi nerede? Rakım 2.994 m, Van · Konum ve yol"
+ },
+ "tr/kazikbeli-gecidi": {
+  "id": "osm-1378373401",
+  "grup": "degisen",
+  "gosterim": 89,
+  "tik": 1,
+  "konum": 6.6,
+  "eski_baslik": "Kazıkbeli Geçidi nerede? Rakım 1.250 m, konum ve yol",
+  "baslik": "Kazıkbeli Geçidi: Denizli–Acıpayam yolu, rakım ve kış",
+  "h1": "Kazıkbeli Geçidi: Denizli–Acıpayam yolu ve kış"
+ },
+ "tr/ecevit-gecidi": {
+  "id": "osm-946825550",
+  "grup": "kontrol",
+  "gosterim": 89,
+  "tik": 0,
+  "konum": 9.2,
+  "eski_baslik": "Ecevit Geçidi nerede? Rakım 1.196 m, konum ve yol"
+ },
+ "tr/ipek-gecidi": {
+  "id": "osm-639517250",
+  "grup": "degisen",
+  "gosterim": 88,
+  "tik": 0,
+  "konum": 7.0,
+  "eski_baslik": "İpek Geçidi nerede? Rakım 2.025 m, Ağrı · Konum ve yol",
+  "baslik": "İpek Geçidi: Diyadin–Doğubayazıt yolu kaç km ve kış ayları",
+  "h1": "İpek Geçidi: Diyadin–Doğubayazıt yolu ve kış"
+ },
+ "de/pyhrnpass": {
+  "id": "osm-147748361",
+  "grup": "degisen",
+  "gosterim": 251,
+  "tik": 1,
+  "konum": 10.8,
+  "eski_baslik": "Pyhrnpass (954 m) mit dem Motorrad – Österreich — Motoseyir",
+  "baslik": "Pyhrnpass mit dem Motorrad: Kehren, Steigung, Tunnelmaut",
+  "h1": "Pyhrnpass mit dem Motorrad: Kehren, Steigung und Tunnelmaut",
+  "aciklama": "Pyhrnpass (954 m): Strecke, Steigung und Kehren ab Windischgarsten und Liezen, was der Bosrucktunnel fürs Motorrad kostet und wann es nachts friert.",
+  "not_ozet": "Die B138 führt über den Pass, die mautpflichtige A9 im Bosrucktunnel darunter hindurch.",
+  "not_h2": "Pass oder Bosrucktunnel?",
+  "not": "Über den Pass führt die B138. Die Autobahn A9 unterquert ihn im Bosrucktunnel, und dort fällt zusätzlich zur Vignette eine Sondermaut an: für Motorräder 7 Euro im Jahr 2026 und 7,50 Euro im Jahr 2027. Wer den Pass fährt, braucht den Tunnel nicht.",
+  "not_kaynak": [
+   "ADAC: Maut in Österreich",
+   "https://www.adac.de/reise-freizeit/maut-vignette/oesterreich/"
+  ]
+ },
+ "de/potschenpass": {
+  "id": "osm-14208120",
+  "grup": "degisen",
+  "gosterim": 250,
+  "tik": 1,
+  "konum": 10.7,
+  "eski_baslik": "Pötschenpass (993 m) mit dem Motorrad – Österreich",
+  "baslik": "Pötschenpass mit dem Motorrad: Kehren, Steigung, Winter",
+  "h1": "Pötschenpass mit dem Motorrad: Kehren, Steigung und Winter"
+ },
+ "de/prabichl": {
+  "id": "osm-411747035",
+  "grup": "kontrol",
+  "gosterim": 214,
+  "tik": 0,
+  "konum": 10.0,
+  "eski_baslik": "Präbichl (1.226 m) mit dem Motorrad – Österreich — Motoseyir"
+ },
+ "de/schwagalp-passhohe": {
+  "id": "osm-3098387428",
+  "grup": "degisen",
+  "gosterim": 188,
+  "tik": 2,
+  "konum": 10.1,
+  "eski_baslik": "Schwägalp Passhöhe (1.300 m) mit dem Motorrad – Schweiz",
+  "baslik": "Schwägalp Passhöhe mit dem Motorrad: Kehren und Steigung",
+  "h1": "Schwägalp Passhöhe mit dem Motorrad: Kehren, Steigung und Winter"
+ },
+ "de/fernpass": {
+  "id": "osm-1439237561",
+  "grup": "kontrol",
+  "gosterim": 165,
+  "tik": 0,
+  "konum": 11.5,
+  "eski_baslik": "Fernpass (1.216 m) mit dem Motorrad – Österreich — Motoseyir"
+ },
+ "de/nassfeldpass-passo-di-pramollo": {
+  "id": "osm-1626728615",
+  "grup": "degisen",
+  "gosterim": 112,
+  "tik": 0,
+  "konum": 11.9,
+  "eski_baslik": "Nassfeldpass / Passo di Pramollo (1.530 m) mit dem Motorrad",
+  "baslik": "Nassfeldpass mit dem Motorrad: Kehren, Steigung, Winter",
+  "h1": "Nassfeldpass / Passo di Pramollo mit dem Motorrad: Kehren und Steigung"
+ },
+ "de/obdacher-sattel": {
+  "id": "osm-92345014",
+  "grup": "degisen",
+  "gosterim": 104,
+  "tik": 0,
+  "konum": 9.8,
+  "eski_baslik": "Obdacher Sattel (955 m) mit dem Motorrad – Österreich",
+  "baslik": "Obdacher Sattel mit dem Motorrad: Strecke, Steigung, Winter",
+  "h1": "Obdacher Sattel mit dem Motorrad: Strecke, Steigung und Winter"
+ },
+ "de/radlpass-radeljski-prelaz": {
+  "id": "osm-298353403",
+  "grup": "degisen",
+  "gosterim": 96,
+  "tik": 0,
+  "konum": 11.5,
+  "eski_baslik": "Radlpass / Radeljski prelaz (661 m) mit dem Motorrad",
+  "baslik": "Radlpass mit dem Motorrad: Kehren, Steigung, Winter",
+  "h1": "Radlpass / Radeljski prelaz mit dem Motorrad: Kehren und Steigung"
+ }
+}
