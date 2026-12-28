@@ -65,7 +65,7 @@ def statik_tarih(dosya: str, kod: str) -> str:
 
 
 ELLE_GUNCELLEME = {  # elle tutulan sayfalar (gizlilik, impressum): son içerik commit'i
-    "/gizlilik/": "2026-11-24", "/gizlilik/en/": "2026-11-24", "/gizlilik/de/": "2026-11-24",  # 24 Kas: yol uyarıları, paylaşılan bağlantı, sesle yanıt
+    "/gizlilik/": "2026-12-28", "/gizlilik/en/": "2026-12-28", "/gizlilik/de/": "2026-12-28",  # 28 Ara: Android aramasında Google Places (1.5.1)
     "/impressum/": "2026-10-21", "/impressum/en/": "2026-10-21",
     "/veri-kaynaklari/": "2026-11-18",  # 18 Kas: "7 gün deneme" sözü kalktı (git log)  # yalnız TR, hreflang eşi yok (18 Kas: sitemap'e alındı)
 }
