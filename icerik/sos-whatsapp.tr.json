@@ -6,8 +6,8 @@
   "h1": "SOS ve WhatsApp bildirimi: kaza yaparsan yakınların nasıl haber alıyor",
   "eyebrow": "Güvenlik · Acil durum",
   "lead": "Kaza yaptığında telefonuna uzanabiliyorsan SOS’u basılı tutup yakınlarına konumunu gönderiyorsun. Uzanamıyorsan WhatsApp bildirimi devreye giriyor: Motoseyir’in sorusuna cevap vermediğinde, seçtiğin kişilere son konumunla mesaj gidiyor. Bu yazıda ikisinin nasıl çalıştığını, kişine tam olarak ne yazdığını ve hangi durumda işe yaramadığını bulacaksın.",
-  "yayin": "2026-12-29",
-  "guncelleme": "2026-12-29",
+  "yayin": "2026-12-30",
+  "guncelleme": "2026-12-30",
   "ozet": "SOS’u basılı tutunca ve “İyi misin?” sorusuna cevap gelmeyince ne oluyor: süreler, kişine giden mesaj, onay adımları ve özelliğin çalışmadığı durumlar.",
   "bolumler": [
     {
@@ -255,7 +255,7 @@
     "p": [
       "Ayarlar → Güvenlik’te rehberinden en çok dört kişi seçiyorsun. Kan grubunu ve alerjini de yazarsan acil ekranında ve kaza mesajında görünüyor. SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, WhatsApp bildirimi Pro’da."
     ],
-    "ikincil": "Listeni kurduktan sonra aynı ekrandan bir deneme mesajı gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.",
+    "ikincil": "Listeni kurduktan sonra aynı ekrandan bir deneme SMS’i gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.",
     "gorsel": "acil",
     "gorsel_alt": "Motoseyir acil durum ekranı: ne olduğu, adres, koordinat, kan grubu, mesaj ve arama düğmeleri"
   },

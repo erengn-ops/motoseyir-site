@@ -47,7 +47,7 @@ Motoseyir is made for motorcyclists, not for cars: it calculates by distance ins
 - [RISER app alternative: Cardo Ride (formerly RISER) and Motoseyir, feature by feature](https://motoseyir-app.com/en/guides/riser-alternative/): The RISER app is now Cardo Ride. Here it is scored against Motoseyir on 12 published criteria, from free navigation to group rides. Checked 14 December 2026. Updated 2026-12-14.
 - [Detecht alternative: Detecht and Motoseyir compared, feature by feature](https://motoseyir-app.com/en/guides/detecht-alternative/): Detecht and Motoseyir scored on 12 published criteria: curvy routes, free navigation, group rides, CarPlay, speed cameras. Detecht facts checked 14 Dec 2026. Updated 2026-12-14.
 - [Best motorcycle roads in Colorado](https://motoseyir-app.com/en/guides/best-motorcycle-roads-colorado/): Colorado motorcycle roads: Trail Ridge Road at 12,183 ft, Independence Pass, the Million Dollar Highway and Mount Blue Sky, with seasons, permits and fees. Updated 2026-12-16.
-- [SOS and WhatsApp alerts: how your contacts find out after a crash](https://motoseyir-app.com/en/guides/sos-whatsapp-alerts/): Hold SOS to send your location after a motorcycle crash. If you can’t answer, a WhatsApp alert goes to your contacts. Timing, message, setup and limits. Updated 2026-12-29.
+- [SOS and WhatsApp alerts: how your contacts find out after a crash](https://motoseyir-app.com/en/guides/sos-whatsapp-alerts/): Hold SOS to send your location after a motorcycle crash. If you can’t answer, a WhatsApp alert goes to your contacts. Timing, message, setup and limits. Updated 2026-12-30.
 - [Dolomites by motorcycle: the Sellaronda, Giau and three more passes](https://motoseyir-app.com/en/guides/dolomites-motorcycle/): Dolomites by motorcycle: the four Sellaronda passes plus Giau, Falzarego, Valparola and Fedaia, with heights, gradients, loops and 2027 closure days. Updated 2026-12-23.
 
 ## App comparisons
@@ -8448,7 +8448,7 @@ Safety · Emergency
 
 If you crash and can reach your phone, you hold SOS and send your location to people you trust. When you can’t, the WhatsApp alert takes over: Motoseyir asks if you’re OK, gets no answer, and messages the contacts you chose with your last known location. This guide covers how both work, what the message says word for word, and when they won’t help.
 
-Published: 29 December 2026 · Updated: 29 December 2026
+Published: 30 December 2026 · Updated: 30 December 2026
 
 ## SOS and the WhatsApp alert, side by side
 
@@ -8561,7 +8561,7 @@ On a road between towns there’s often no postcode to give. The emergency scree
 
 Pick up to four people from your phone’s contacts in Settings → Safety. If you add your blood type and allergies, they show on the emergency screen and in the crash message. SOS, emergency contacts and the “Are you OK?” check are free. The WhatsApp alert is part of Pro.
 
-Once your list is ready, send a test message from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.
+Once your list is ready, send a test text from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.
 
 Download on the App StoreGet it on Google Play
 
@@ -9022,6 +9022,12 @@ Il est généralement fermé du 1er novembre au 31 mai, les dates variant avec l
 
 Les deux cols se trouvent sur la Route des Grandes Alpes. L’Iseran est le plus haut des deux, 2 764 m contre 2 642 m. Comme leurs dates d’ouverture peuvent différer d’une à deux semaines, vérifiez les deux avant de partir.
 
+## Autres guides
+
+- Comment choisir un GPS moto : huit critères à vérifier
+
+Tous les guides →
+
 ## Sources
 
 Les chiffres viennent des pages ci-dessous et des données de Motoseyir. Les dates d’ouverture et de fermeture des cols changent chaque année avec la neige ; avant de partir, consultez l’avis en cours de l’exploitant ou du gestionnaire de la route.
@@ -9037,6 +9043,163 @@ Les chiffres viennent des pages ci-dessous et des données de Motoseyir. Les dat
 - Côte d’Azur France : col de Turini
 
 - Tourmalet Pic du Midi : le col du Tourmalet
+
+
+================================================================================
+## Comment choisir un GPS moto : huit critères à vérifier (Français)
+URL: https://motoseyir-app.com/fr/guides/comment-choisir-gps-moto/
+
+Navigation moto
+
+# Comment choisir un GPS moto : huit critères à vérifier
+
+Appareil dédié ou téléphone sur le guidon, les questions à se poser sont les mêmes : ce que la loi autorise, ce que la fixation supporte, la façon dont l’itinéraire est calculé et ce qui reste gratuit. Pour chaque critère, nous indiquons aussi ce que fait Motoseyir, y compris ce qu’il ne fait pas.
+
+Publié: 30 décembre 2026 · Mis à jour: 30 décembre 2026
+
+## Appareil dédié ou téléphone : par où commencer ?
+
+Un appareil dédié reste sur la moto et laisse le téléphone dans la poche. Une application utilise l’écran que vous avez déjà, sans second achat, mais elle expose le téléphone aux vibrations, à la pluie et à la décharge. Partez de votre usage : quelques balades par an ne demandent pas le même équipement que des semaines de voyage.
+
+Avant d’acheter un boîtier, un essai simple aide à décider. Installez une application gratuite, faites une sortie que vous connaissez et notez ce qui vous a gêné : l’écran, le son, l’itinéraire ou l’autonomie. Les critères ci-dessous reprennent ces points un par un.
+
+## 1. Ce que la loi autorise en France
+
+Un écran de navigation est permis, un écran qui sert à autre chose ne l’est pas. Le dépliant de la Sécurité routière (novembre 2023) range parmi les interdictions le fait de placer dans le champ de vision du conducteur un appareil en fonctionnement dont l’écran n’est pas une aide à la conduite ou à la navigation.
+
+| Situation | Règle | Sanction indiquée |
+|---|---|---|
+| Téléphone tenu en main ou manipulé | Interdit | Amende forfaitaire de 135 € et retrait de 3 points |
+| Écouteur, oreillette ou casque audio porté à l’oreille | Interdit | Amende forfaitaire de 135 € et retrait de 3 points pour un véhicule motorisé |
+| Écran allumé sans rapport avec la conduite ou la navigation | Interdit | Amende pouvant aller jusqu’à 1 500 € et retrait de 3 points |
+| Dispositif audio intégré au casque de moto | Autorisé, bien que déconseillé par la Sécurité routière | — |
+
+Sources : Sécurité routière, dépliant de novembre 2023 ; service-public.gouv.fr, fiche vérifiée le 16 juin 2026. Vérifiez la version en vigueur, et les règles du pays où vous roulez.
+
+Conséquence pratique : si vous voulez entendre les instructions, prévoyez un système intégré au casque plutôt que des écouteurs glissés dessous. Et comme le téléphone ne se manipule pas en roulant, la destination se saisit à l’arrêt.
+
+## 2. La fixation et les vibrations
+
+Apple déconseille de fixer un iPhone sur une moto à moteur de forte puissance ou de grosse cylindrée : les vibrations transmises par le châssis et le guidon peuvent, à la longue, dégrader la stabilisation optique et la mise au point de l’appareil photo. Pour un scooter ou un cyclomoteur, les vibrations sont plus faibles, et Apple recommande tout de même un support amortisseur.
+
+Trois solutions existent donc : un appareil dédié, un ancien téléphone réservé à la moto, ou le téléphone gardé en poche avec le guidage vocal dans le casque. Si vous choisissez le support, vérifiez aussi qu’il ne masque pas le tableau de bord et ne gêne pas le guidon en butée.
+
+## 3. La façon de calculer l’itinéraire
+
+C’est là que les produits diffèrent le plus. Un guidage pensé pour la voiture cherche le trajet le plus rapide, souvent par la voie rapide. Regardez si vous pouvez demander autre chose : moins de kilomètres, pas d’autoroute, pas de péage, davantage de virages.
+
+Motoseyir compare plusieurs variantes entre deux points et propose la plus courte, même si elle prend un peu plus de temps. Le mode Petites routes évite l’autoroute ; sur l’écran Itinéraire, le passage de l’un à l’autre est gratuit. Pour imposer une route précise, appuyez longuement sur la carte et touchez « Passer par ici ».
+
+## 4. Les étapes et l’échange de fichiers GPX
+
+Une balade a rarement deux points seulement. Comptez le nombre d’étapes acceptées, regardez si l’ordre se modifie facilement et si un fichier GPX reçu d’un ami s’ouvre sans passer par un ordinateur.
+
+- Un tour Motoseyir accepte jusqu’à 26 étapes, ajoutées par la recherche ou par un appui long sur la carte.
+
+- « Meilleur ordre » (Pro) reclasse les étapes pour la distance totale la plus courte. Dans l’exemple de l’application, quatre arrêts à Istanbul passent de 57,1 à 46,9 km.
+
+- Un fichier GPX importé arrive dans l’onglet Pistes avec sa distance et son dénivelé ; vos sorties s’exportent aussi en GPX.
+
+Pour un premier tracé, les altitudes et les périodes d’ouverture de quatre grands cols de France donnent une base, et la liste des cols permet d’en chercher d’autres.
+
+## 5. La lisibilité et l’usage avec des gants
+
+Les gants sont obligatoires à moto, pour le conducteur comme pour le passager. Essayez donc l’écran avec les vôtres, à l’arrêt et en plein soleil. La prochaine manœuvre doit se lire d’un coup d’œil, et les instructions vocales doivent suffire quand vous ne regardez pas l’écran.
+
+En navigation, Motoseyir affiche la manœuvre, la distance restante et l’heure d’arrivée. Téléphone en paysage, ces informations se regroupent à gauche et la carte occupe le reste. Le guidage vocal passe par le casque relié en Bluetooth, et un réglage permet des annonces plus courtes.
+
+## 6. Le réseau et la batterie
+
+En montagne, le signal peut disparaître. Demandez si la carte se télécharge à l’avance, et si ce téléchargement est payant. Dans Motoseyir, il fait partie de Pro : vous téléchargez la carte d’un tour ou d’une zone, et la navigation bascule dessus quand le réseau manque.
+
+Côté batterie, un écran allumé toute la journée consomme beaucoup. Une prise sur la moto règle la question ; à défaut, cherchez un mode économe. Motoseyir peut remplacer la carte par un écran noir avec le virage, la vitesse et l’arrivée tant que la prochaine manœuvre est loin.
+
+## 7. Rouler à plusieurs
+
+Si vous roulez en groupe, vérifiez que tout le monde peut suivre le même itinéraire, et regardez à quel moment votre position est partagée. Un partage qui ne s’arrête jamais n’est pas anodin.
+
+Un groupe Motoseyir réunit jusqu’à 12 motards autour d’un code. La position est partagée pendant la navigation ou l’enregistrement d’une sortie ; un interrupteur permet de la montrer en dehors, 24 heures au maximum. Rejoindre un groupe est gratuit, en créer un demande Pro.
+
+## 8. Le prix et la version gratuite
+
+« Gratuit » peut désigner un essai de quelques jours, un nombre d’itinéraires limité ou une navigation complète. Lisez la liste de ce qui est payant avant de vous habituer à une application, et pour un appareil dédié, demandez si les mises à jour de carte sont comprises.
+
+| Fonction | Gratuit | Pro |
+|---|---|---|
+| Itinéraire et navigation guidée en Europe | Oui, sans limite et sans compte | Oui |
+| Tours enregistrés | 1 | Illimités |
+| Groupe | Rejoindre | Rejoindre et créer |
+| Cartes hors ligne | Non | Oui |
+| Apple CarPlay (iPhone) | Non | Oui |
+| Android Auto | Non pris en charge | Non pris en charge |
+
+État au 30 décembre 2026. Le prix de Pro varie selon la région et s’affiche dans l’application.
+
+## La liste à garder sous la main
+
+- Le son arrive-t-il par un système intégré au casque ?
+
+- Le support amortit-il les vibrations ?
+
+- Peut-on éviter l’autoroute et les péages, et choisir la route ?
+
+- Combien d’étapes, et le GPX s’importe-t-il ?
+
+- L’écran se lit-il au soleil et répond-il avec vos gants ?
+
+- La carte fonctionne-t-elle sans réseau ?
+
+- Qui voit votre position en groupe, et jusqu’à quand ?
+
+- Que reste-t-il une fois l’essai terminé ?
+
+Le détail de chaque fonction citée ici se trouve sur la page des fonctions, et les gestes pas à pas dans le mode d’emploi. Pour une présentation rapide de l’application, voyez l’accueil.
+
+## Essayez sur une route que vous connaissez
+
+Tracez dans Motoseyir une boucle que vous faites souvent : un départ, une arrivée, deux ou trois étapes placées à la main. Vous verrez vite si l’itinéraire proposé, l’affichage et la voix vous conviennent, sans créer de compte.
+
+Si vous manquez d’idées, l’onglet Légendaires contient aussi des itinéraires prêts à l’emploi, que vous pouvez modifier.
+
+Télécharger sur l’App StoreDisponible sur Google Play
+
+## Questions fréquentes
+
+### A-t-on le droit d’utiliser son téléphone comme GPS à moto ?
+
+Oui, si le téléphone est fixé et que son écran sert à la navigation. Le tenir en main ou le manipuler en roulant est interdit : 135 € d’amende forfaitaire et 3 points, selon la Sécurité routière.
+
+### Peut-on écouter le GPS avec des écouteurs sous le casque ?
+
+Non. Porter à l’oreille un écouteur ou une oreillette est interdit en conduisant. Seuls les dispositifs intégrés au casque de moto sont autorisés.
+
+### Les vibrations de la moto abîment-elles un iPhone ?
+
+Elles peuvent dégrader l’appareil photo. Apple déconseille la fixation sur une moto à moteur puissant ou de grosse cylindrée, et recommande un support amortisseur sur un scooter ou un cyclomoteur.
+
+### Existe-t-il un GPS moto gratuit ?
+
+Dans Motoseyir, le calcul d’itinéraire et la navigation guidée sont gratuits et illimités en Europe, sans compte. La version gratuite garde 1 tour enregistré ; les cartes hors ligne, CarPlay et la création de groupe font partie de Pro.
+
+## Autres guides
+
+- Balade moto : quatre grands cols de France
+
+Tous les guides →
+
+## Sources
+
+Les chiffres viennent des pages ci-dessous et des données de Motoseyir. Les dates d’ouverture et de fermeture des cols changent chaque année avec la neige ; avant de partir, consultez l’avis en cours de l’exploitant ou du gestionnaire de la route.
+
+- Sécurité routière : dépliant « Téléphone et conduite » (novembre 2023, PDF)
+
+- Service-public.gouv.fr : équipements obligatoires pour conduire une moto (vérifié le 16 juin 2026)
+
+- Assistance Apple : vibrations des moteurs de moto et appareil photo de l’iPhone
+
+- Motoseyir : toutes les fonctions
+
+- Motoseyir : mode d’emploi
 
 
 ================================================================================
@@ -10736,7 +10899,7 @@ Güvenlik · Acil durum
 
 Kaza yaptığında telefonuna uzanabiliyorsan SOS’u basılı tutup yakınlarına konumunu gönderiyorsun. Uzanamıyorsan WhatsApp bildirimi devreye giriyor: Motoseyir’in sorusuna cevap vermediğinde, seçtiğin kişilere son konumunla mesaj gidiyor. Bu yazıda ikisinin nasıl çalıştığını, kişine tam olarak ne yazdığını ve hangi durumda işe yaramadığını bulacaksın.
 
-Yayın: 29 Aralık 2026 · Güncelleme: 29 Aralık 2026
+Yayın: 30 Aralık 2026 · Güncelleme: 30 Aralık 2026
 
 ## SOS ile WhatsApp bildirimi arasındaki fark
 
@@ -10851,7 +11014,7 @@ Bölünmüş yoldaysan hangi istikamette olduğunu da mutlaka belirtmen isteniyo
 
 Ayarlar → Güvenlik’te rehberinden en çok dört kişi seçiyorsun. Kan grubunu ve alerjini de yazarsan acil ekranında ve kaza mesajında görünüyor. SOS, acil kişiler ve “İyi misin?” sorusu ücretsiz, WhatsApp bildirimi Pro’da.
 
-Listeni kurduktan sonra aynı ekrandan bir deneme mesajı gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.
+Listeni kurduktan sonra aynı ekrandan bir deneme SMS’i gönder; kişilerin mesajı tanısın, sen de numaraların doğru olduğunu gör.
 
 App Store’da İndirGoogle Play’den Alın
 

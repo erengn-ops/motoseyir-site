@@ -50,8 +50,8 @@ YIL = "2026"
 # Rehber/araç/tanıtım sayfalarında tarih kendi içerik dosyasındaki `guncelleme` alanında; aşağıdakiler elle tutulan sayfalar.
 # Bir sayfanın METNİ gerçekten değişince ilgili satırı o günün tarihine çek.
 STATIK_GUNCELLEME = {
-    "index.html": "2026-12-29",         # 29 Ara: gizlilik özetinde WhatsApp uyarısı; 25 Ara: Güvenlik bölümü, 1.3.1–1.5.0 sürüm notları
-    "ozellikler.html": "2026-12-29",    # 29 Ara: Güvenlik kümesinde WhatsApp uyarısı (Pro); 25 Ara: SOS, acil kişiler, ani duruş
+    "index.html": "2026-12-30",         # 29 Ara: gizlilik özetinde WhatsApp uyarısı; 25 Ara: Güvenlik bölümü, 1.3.1–1.5.0 sürüm notları
+    "ozellikler.html": "2026-12-30",    # 29 Ara: Güvenlik kümesinde WhatsApp uyarısı (Pro); 25 Ara: SOS, acil kişiler, ani duruş
     "nasil-yapilir.html": "2026-11-22",  # 22 Kas: abo4 — Pro'yla 5 dk CoRider tadımı
     "corider.html": "2026-11-22",        # 22 Kas: Pro'da 5 dk tadım, sonrası paket (1.2.2'den beri)
 }
@@ -65,7 +65,7 @@ def statik_tarih(dosya: str, kod: str) -> str:
 
 
 ELLE_GUNCELLEME = {  # elle tutulan sayfalar (gizlilik, impressum): son içerik commit'i
-    "/gizlilik/": "2026-12-29", "/gizlilik/en/": "2026-12-29", "/gizlilik/de/": "2026-12-29",  # 29 Ara: ani duruşta gruba haber; 28 Ara: Android aramasında Google Places (1.5.1)
+    "/gizlilik/": "2026-12-30", "/gizlilik/en/": "2026-12-30", "/gizlilik/de/": "2026-12-30",  # 29 Ara: ani duruşta gruba haber; 28 Ara: Android aramasında Google Places (1.5.1)
     "/impressum/": "2026-10-21", "/impressum/en/": "2026-10-21",
     "/veri-kaynaklari/": "2026-11-18",  # 18 Kas: "7 gün deneme" sözü kalktı (git log)  # yalnız TR, hreflang eşi yok (18 Kas: sitemap'e alındı)
 }

@@ -41,6 +41,7 @@ bu tablodaki bir sorguyu hedefler (`REHBER-GOREVI.md`). İki haftada bir aynı y
 | dolomites motorcycle | bilgi | `/en/guides/dolomites-motorcycle/` | gösterim yok | ölçülmedi | 2026-12-23: rehber yayında (8 geçit tablosu, Sellaronda + 3 tur, 2027 Bike Day kapanışları, Grödner Joch trafik planı, SSS 5; geçit sayfalarına iç bağlantı) | 2027-01-06 |
 | dolomiten motorrad | bilgi | `/de/ratgeber/dolomiten-motorrad/` | gösterim yok | ölçülmedi | 2026-12-23: rehber yayında (8 geçit tablosu, Sellaronda + 3 tur, 2027 Bike Day kapanışları, Grödner Joch trafik planı, SSS 5; geçit sayfalarına iç bağlantı) | 2027-01-06 |
 | dolomiti in moto | bilgi | `/it/guide/dolomiti-in-moto/` | gösterim yok | ölçülmedi | 2026-12-23: rehber yayında (8 geçit tablosu, Sellaronda + 3 tur, 2027 Bike Day kapanışları, Grödner Joch trafik planı, SSS 5; geçit sayfalarına iç bağlantı) | 2027-01-06 |
+| comment choisir un gps moto / quel gps moto choisir | bilgi | `/fr/guides/comment-choisir-gps-moto/` | gösterim yok | ölçülmedi | 2026-12-30: rehber yayında (8 ölçüt, Fransa'daki kulaklık/ekran kuralları tablosu, Apple titreşim uyarısı, ücretsiz/Pro tablosu, SSS 4). Çıplak "gps moto" sorgusunun hedefi `/fr/` anasayfası; yazı oraya bağlantı veriyor | 2027-01-13 |
 | picos de europa en moto | bilgi | `/es/guias/rutas-en-moto-picos-de-europa/` | 47,8 (25) | ölçülmedi | — | 2026-12-19 |
 
 ## ABD geçitleri (8 Ara 2026 turu)

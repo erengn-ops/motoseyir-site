@@ -6,8 +6,8 @@
   "h1": "SOS and WhatsApp alerts: how your contacts find out after a crash",
   "eyebrow": "Safety · Emergency",
   "lead": "If you crash and can reach your phone, you hold SOS and send your location to people you trust. When you can’t, the WhatsApp alert takes over: Motoseyir asks if you’re OK, gets no answer, and messages the contacts you chose with your last known location. This guide covers how both work, what the message says word for word, and when they won’t help.",
-  "yayin": "2026-12-29",
-  "guncelleme": "2026-12-29",
+  "yayin": "2026-12-30",
+  "guncelleme": "2026-12-30",
   "ozet": "What happens when you hold SOS, and when you don’t answer “Are you OK?”: the timing, the exact message, how contacts opt in, and when it doesn’t work.",
   "bolumler": [
     {
@@ -250,7 +250,7 @@
     "p": [
       "Pick up to four people from your phone’s contacts in Settings → Safety. If you add your blood type and allergies, they show on the emergency screen and in the crash message. SOS, emergency contacts and the “Are you OK?” check are free. The WhatsApp alert is part of Pro."
     ],
-    "ikincil": "Once your list is ready, send a test message from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.",
+    "ikincil": "Once your list is ready, send a test text from the same screen. Your contacts will recognize it, and you’ll know the numbers are right.",
     "gorsel": "acil",
     "gorsel_alt": "Motoseyir emergency screen: what happened, address, coordinates, blood type, message and call buttons"
   },
